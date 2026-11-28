@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-11-28T11:00:03-03:00",
+  "gerado_em": "2026-11-28T13:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -208,9 +208,9 @@ window.DADOS = {
     },
     {
       "id": "coaf",
-      "status": "falhou",
-      "itens": 0,
-      "erro": "respondeu, mas 0 itens reconhecidos"
+      "status": "ok",
+      "itens": 20,
+      "erro": null
     },
     {
       "id": "cade",
@@ -267,6 +267,23 @@ window.DADOS = {
       "coletado_em": "2026-11-28T11:00:03-03:00"
     },
     {
+      "id": "6254779fb9c4700e",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "‘Supremo na Semana’ comenta decisão sobre aplicação do piso nacional de professores por estados e municípios",
+      "link": "https://noticias.stf.jus.br/postsnoticias/supremo-na-semana-comenta-decisao-sobre-aplicacao-do-piso-nacional-de-professores-por-estados-e-municipios/",
+      "resumo": "Episódio #212 está disponível nas principais plataformas de áudio e no YouTube",
+      "publicado_em": "2026-11-28T12:00:00-03:00",
+      "dia": "2026-11-28",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "decisao",
+        "acao"
+      ],
+      "coletado_em": "2026-11-28T13:00:03-03:00"
+    },
+    {
       "id": "93981d52ae2663e2",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
@@ -309,6 +326,36 @@ window.DADOS = {
       "coletado_em": "2026-11-28T11:00:03-03:00"
     },
     {
+      "id": "aff032daa8eebc51",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Lula elogia Cleitinho e defende parceria com governo de Minas Gerais",
+      "link": "https://www.congressoemfoco.com.br/noticia/131976/lula-elogia-cleitinho-e-defende-parceria-com-governo-de-minas-gerais",
+      "resumo": "Presidente destacou a trajetória do governador eleito e afirmou que diferenças partidárias não devem impedir a cooperação entre os governos.",
+      "publicado_em": "2026-11-28T12:03:31-03:00",
+      "dia": "2026-11-28",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-28T13:00:03-03:00"
+    },
+    {
+      "id": "81a8ee8d55d71315",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Lula se desculpa por fala sobre FHC e diz que críticas são aprendizado",
+      "link": "https://www.congressoemfoco.com.br/noticia/131975/lula-se-desculpa-por-fala-sobre-fhc-e-diz-que-criticas-sao-aprendizado",
+      "resumo": "Durante live, presidente reconheceu que cometeu uma gafe e afirmou que as críticas fazem parte do preço da liberdade de expressão.",
+      "publicado_em": "2026-11-28T11:37:14-03:00",
+      "dia": "2026-11-28",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-28T13:00:03-03:00"
+    },
+    {
       "id": "14313fe69c467cfa",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -349,6 +396,20 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-11-28T11:00:03-03:00"
+    },
+    {
+      "id": "95d20621ebf5b634",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Jornada da Leitura no Cárcere tem Conceição Evaristo e debates sobre cidadania e clima",
+      "link": "https://www.cnj.jus.br/jornada-da-leitura-no-carcere-tem-conceicao-evaristo-e-debates-sobre-cidadania-e-clima/",
+      "resumo": "Mais de 320 unidades prisionais participaram da 7ª Jornada da Leitura no Cárcere, evento virtual promovido nesta semana pelo Conselho Nacional de Justiça em parceria com o Observatório do Livro e da Leitura  e com a Secretaria Nacional de Políticas Penais, com debates sobre literatura, emergência cl",
+      "publicado_em": "2026-11-28T12:00:00-03:00",
+      "dia": "2026-11-28",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-28T13:00:03-03:00"
     },
     {
       "id": "d0c36e896b11965b",
@@ -1394,6 +1455,20 @@ window.DADOS = {
       "coletado_em": "2026-11-28T08:00:03-03:00"
     },
     {
+      "id": "2b52b8f7aa16173a",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Bandeira tarifária verde será mantida em dezembro",
+      "link": "https://agenciagov.ebc.com.br/noticias/202611/dezembro-tera-bandeira-tarifaria-verde",
+      "resumo": "",
+      "publicado_em": "2026-11-27T22:25:00-03:00",
+      "dia": "2026-11-27",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-28T13:00:03-03:00"
+    },
+    {
       "id": "5495b27db5eb93a2",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
@@ -2159,6 +2234,24 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-11-27T08:00:03-03:00"
+    },
+    {
+      "id": "a879ee19b04dc2c9",
+      "fonte_id": "coaf",
+      "fonte_nome": "Coaf",
+      "titulo": "Saiba quais empresas foram multadas pelo Coaf no último julgamento",
+      "link": "https://www.gov.br/coaf/pt-br/assuntos/noticias/ultimas-noticias/saiba-quais-empresas-foram-multadas-pelo-coaf-por-descumprimento-de-regras-de-prevencao-a-lavagem-de-dinheiro",
+      "resumo": "",
+      "publicado_em": "2026-11-27T17:50:03-03:00",
+      "dia": "2026-11-27",
+      "data_estimada": false,
+      "score": 72,
+      "tags": [
+        "julgamento",
+        "julga",
+        "multa"
+      ],
+      "coletado_em": "2026-11-28T13:00:03-03:00"
     },
     {
       "id": "7435a9c0b35c0556",
@@ -4241,6 +4334,23 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-11-26T17:00:03-03:00"
+    },
+    {
+      "id": "fc8f3841d11124d5",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Bancada do PCdoB propõe criação de Fundo Soberano de Desenvolvimento",
+      "link": "https://www.congressoemfoco.com.br/noticia/131922/bancada-do-pcdob-propoe-criacao-de-fundo-soberano-de-desenvolvimento",
+      "resumo": "Proposta prevê destinação de receitas de estatais, concessões públicas e exploração de recursos naturais a investimentos estratégicos.",
+      "publicado_em": "2026-11-26T14:01:50-03:00",
+      "dia": "2026-11-26",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "recurso",
+        "acao"
+      ],
+      "coletado_em": "2026-11-28T13:00:03-03:00"
     },
     {
       "id": "2d3479cc4e377d87",
