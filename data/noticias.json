@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-28T17:00:03-03:00",
+  "gerado_em": "2026-11-29T08:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -301,6 +301,36 @@
       "coletado_em": "2026-11-28T13:00:03-03:00"
     },
     {
+      "id": "71133671f78702b8",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Brasil já tem 95% dos serviços públicos federais disponíveis em formato digital",
+      "link": "https://agenciagov.ebc.com.br/noticias/202611/brasil-chega-a-95-de-transformacao-digital-nos-servicos-publicos-federais",
+      "resumo": "",
+      "publicado_em": "2026-11-28T18:35:00-03:00",
+      "dia": "2026-11-28",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-29T08:00:03-03:00"
+    },
+    {
+      "id": "fe11f084b186682e",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "No mês da Consciência Negra, governo amplia regularização fundiária e direitos a comunidades quilombolas",
+      "link": "https://agenciagov.ebc.com.br/noticias/202611/no-mes-da-consciencia-negra-governo-do-brasil-amplia-acoes-de-regularizacao-fundiaria-e-garante-direitos-a-comunidades-quilombolas",
+      "resumo": "",
+      "publicado_em": "2026-11-28T18:00:00-03:00",
+      "dia": "2026-11-28",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-29T08:00:03-03:00"
+    },
+    {
       "id": "93981d52ae2663e2",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
@@ -341,6 +371,53 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-11-28T11:00:03-03:00"
+    },
+    {
+      "id": "086603322d2a3481",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Cleitinho sobe ao palco e canta antes de show de Zezé Di Camargo",
+      "link": "https://www.congressoemfoco.com.br/noticia/131982/cleitinho-sobe-ao-palco-e-canta-antes-de-show-de-zeze-di-camargo",
+      "resumo": "Governador eleito de Minas Gerais trabalhou como cantor antes de ingressar na política e tem apresentação prevista para o Réveillon.",
+      "publicado_em": "2026-11-28T21:22:24-03:00",
+      "dia": "2026-11-28",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-29T08:00:03-03:00"
+    },
+    {
+      "id": "0da2e1562be02448",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Zucco escolhe cover de Elvis Presley como secretário de seu governo",
+      "link": "https://www.congressoemfoco.com.br/noticia/131981/zucco-escolhe-cover-de-elvis-presley-como-secretario-de-seu-governo",
+      "resumo": "Ex-prefeito de Farroupilha, Fabiano Feltrin concilia a carreira política com apresentações musicais há mais de duas décadas.",
+      "publicado_em": "2026-11-28T20:47:08-03:00",
+      "dia": "2026-11-28",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-29T08:00:03-03:00"
+    },
+    {
+      "id": "b6ae838863562667",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "PF prende ex-sócio de Vorcaro em nova fase da operação do Banco Master",
+      "link": "https://www.congressoemfoco.com.br/noticia/131980/pf-prende-ex-socio-de-vorcaro-em-nova-fase-da-operacao-do-banco-master",
+      "resumo": "Augusto Lima foi alvo da 11ª fase da Operação Compliance Zero por descumprimento de medidas cautelares impostas pela Justiça.",
+      "publicado_em": "2026-11-28T20:21:38-03:00",
+      "dia": "2026-11-28",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "compliance",
+        "acao"
+      ],
+      "coletado_em": "2026-11-29T08:00:03-03:00"
     },
     {
       "id": "89ff2e3e5d18cf93",
@@ -1989,6 +2066,22 @@
         "acao"
       ],
       "coletado_em": "2026-11-27T17:00:03-03:00"
+    },
+    {
+      "id": "d63579396ea5af19",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Projeto de Chinaglia garante controle de algoritmos por usuários",
+      "link": "https://www.congressoemfoco.com.br/noticia/131961/projeto-de-chinaglia-garante-controle-de-algoritmos-por-usuarios",
+      "resumo": "Proposta prevê a oferta de modalidades de exibição de publicações sem recomendações baseadas no perfil comportamental dos usuários.",
+      "publicado_em": "2026-11-27T14:55:29-03:00",
+      "dia": "2026-11-27",
+      "data_estimada": false,
+      "score": 20,
+      "tags": [
+        "comenda"
+      ],
+      "coletado_em": "2026-11-29T08:00:03-03:00"
     },
     {
       "id": "8b321bddfdbe19de",
@@ -9679,6 +9772,20 @@
       "coletado_em": "2026-11-24T17:59:32-03:00"
     },
     {
+      "id": "7427586f69ee7ddb",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Projeto dá prioridade ao Código do Consumidor em conflitos aéreos",
+      "link": "https://www.congressoemfoco.com.br/noticia/131826/projeto-da-prioridade-ao-codigo-do-consumidor-em-conflitos-aereos",
+      "resumo": "Proposta estabelece a prevalência das normas de defesa do consumidor em casos de atrasos, cancelamentos e extravio de bagagens.",
+      "publicado_em": "2026-11-24T12:19:06-03:00",
+      "dia": "2026-11-24",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-29T08:00:03-03:00"
+    },
+    {
       "id": "b914bf4f745832a2",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -11731,6 +11838,22 @@
         "comenda"
       ],
       "coletado_em": "2026-11-23T19:27:29-03:00"
+    },
+    {
+      "id": "41c9c24ae333b06c",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Deputado quer manter porte de arma de guardas municipais aposentados",
+      "link": "https://www.congressoemfoco.com.br/noticia/131797/deputado-quer-manter-porte-de-arma-de-guardas-municipais-aposentados",
+      "resumo": "Texto prevê manutenção do porte funcional após o fim da carreira, sob fiscalização da Polícia Federal.",
+      "publicado_em": "2026-11-23T14:38:59-03:00",
+      "dia": "2026-11-23",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-29T08:00:03-03:00"
     },
     {
       "id": "e273f450dda0107c",
@@ -128865,41 +128988,6 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-08-28T23:37:30-03:00"
-    },
-    {
-      "id": "f57cecc4154bbc4f",
-      "fonte_id": "tjsp",
-      "fonte_nome": "TJSP",
-      "titulo": "Hospital indenizará paciente após exigir depósito prévio para internação",
-      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=115164&pagina=1",
-      "resumo": "Violação do CDC e de lei federal. \n\n\n\tA 29ª Câmara de Direito Privado do Tribunal de Justiça de São Paulo manteve a condenação de um hospital",
-      "publicado_em": "2026-08-30T12:00:00-03:00",
-      "dia": "2026-08-30",
-      "data_estimada": true,
-      "score": 66,
-      "tags": [
-        "condenacao",
-        "indenizar",
-        "acao"
-      ],
-      "coletado_em": "2026-08-31T14:57:26-03:00"
-    },
-    {
-      "id": "48d3d4e02195d25b",
-      "fonte_id": "tjsp",
-      "fonte_nome": "TJSP",
-      "titulo": "Autorização eletrônica de viagem para crianças e adolescentes",
-      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=115159&pagina=1",
-      "resumo": "Requerimento não substitui autorização judicial.\n \n\tA Autorização Eletrônica de Viagem (AEV), instituída pelo Provimento nº 38/21 da Corregedoria Geral da Justiça, pode ser emitida para",
-      "publicado_em": "2026-08-30T12:00:00-03:00",
-      "dia": "2026-08-30",
-      "data_estimada": true,
-      "score": 54,
-      "tags": [
-        "judicial",
-        "acao"
-      ],
-      "coletado_em": "2026-08-31T14:57:26-03:00"
     }
   ]
 }
