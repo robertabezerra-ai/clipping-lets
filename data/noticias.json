@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-29T13:00:03-03:00",
+  "gerado_em": "2026-11-29T17:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -208,9 +208,9 @@
     },
     {
       "id": "coaf",
-      "status": "falhou",
-      "itens": 0,
-      "erro": "respondeu, mas 0 itens reconhecidos"
+      "status": "ok",
+      "itens": 20,
+      "erro": null
     },
     {
       "id": "cade",
@@ -266,6 +266,22 @@
         "indenizar"
       ],
       "coletado_em": "2026-11-29T11:00:03-03:00"
+    },
+    {
+      "id": "6e6c0760eaa96182",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "TJSP na Mídia:  SP2 repercute 3º Simpósio Consciência Negra",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116178&pagina=1",
+      "resumo": "Tribunal discutiu racismo e igualdade.\n \n\tO telejornal SP2, um dos líderes de audiência da Rede Globo, repercutiu, na última quinta-feira (26), a realização do 3º Simpósio",
+      "publicado_em": "2026-11-29T12:00:00-03:00",
+      "dia": "2026-11-29",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-29T17:00:03-03:00"
     },
     {
       "id": "495532baab5b4c60",
@@ -2301,6 +2317,22 @@
         "acao"
       ],
       "coletado_em": "2026-11-27T13:00:03-03:00"
+    },
+    {
+      "id": "260bf779601a82b4",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Caso de biomédica inspira projeto para excluir nome de pais agressores",
+      "link": "https://www.congressoemfoco.com.br/noticia/131948/caso-de-biomedica-inspira-projeto-para-excluir-nome-de-pais-agressores",
+      "resumo": "Texto busca evitar a revitimização de pessoas que sofreram violência familiar, sem comprometer seus direitos sucessórios.",
+      "publicado_em": "2026-11-27T10:03:54-03:00",
+      "dia": "2026-11-27",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-29T17:00:03-03:00"
     },
     {
       "id": "f0978ebf0bd5463d",
@@ -9823,6 +9855,20 @@
       "coletado_em": "2026-11-24T17:59:32-03:00"
     },
     {
+      "id": "421f58736cedebac",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Cabo Gilberto propõe registro biométrico de recém-nascidos e mães",
+      "link": "https://www.congressoemfoco.com.br/noticia/131828/cabo-gilberto-propoe-registro-biometrico-de-recem-nascidos-e-maes",
+      "resumo": "Inspirada em modelo adotado no Rio de Janeiro, medida busca reforçar a segurança das crianças desde o nascimento.",
+      "publicado_em": "2026-11-24T12:45:25-03:00",
+      "dia": "2026-11-24",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-29T17:00:03-03:00"
+    },
+    {
       "id": "7427586f69ee7ddb",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -9879,6 +9925,20 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-11-29T11:00:03-03:00"
+    },
+    {
+      "id": "8ce21a224255f425",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Sidney Leite quer proibir que bancos financiem pesquisas eleitorais",
+      "link": "https://www.congressoemfoco.com.br/noticia/131820/sidney-leite-quer-proibir-que-bancos-financiem-pesquisas-eleitorais",
+      "resumo": "Proposta veta acesso privilegiado a informações sobre a intenção de voto dos eleitores por meio do financiamento de levantamentos.",
+      "publicado_em": "2026-11-24T10:48:27-03:00",
+      "dia": "2026-11-24",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-29T17:00:03-03:00"
     },
     {
       "id": "e8debbd19619e864",
