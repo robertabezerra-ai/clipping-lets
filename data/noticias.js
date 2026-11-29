@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-11-29T08:00:03-03:00",
+  "gerado_em": "2026-11-29T11:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -208,9 +208,9 @@ window.DADOS = {
     },
     {
       "id": "coaf",
-      "status": "ok",
-      "itens": 20,
-      "erro": null
+      "status": "falhou",
+      "itens": 0,
+      "erro": "respondeu, mas 0 itens reconhecidos"
     },
     {
       "id": "cade",
@@ -250,6 +250,23 @@ window.DADOS = {
     }
   ],
   "noticias": [
+    {
+      "id": "e2019b207e341f4b",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "Município indenizará companheira de motociclista que morreu em enchente",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116116&pagina=1",
+      "resumo": "Ausência de providências em área com inundações frequentes.\n \n\tA 8ª Câmara de Direito Público do Tribunal de Justiça de São Paulo manteve decisão da 3ª",
+      "publicado_em": "2026-11-29T12:00:00-03:00",
+      "dia": "2026-11-29",
+      "data_estimada": true,
+      "score": 62,
+      "tags": [
+        "decisao",
+        "indenizar"
+      ],
+      "coletado_em": "2026-11-29T11:00:03-03:00"
+    },
     {
       "id": "1196551013a43945",
       "fonte_id": "tjsp",
@@ -9814,6 +9831,20 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-11-24T17:59:32-03:00"
+    },
+    {
+      "id": "28aaf7930c46d1fe",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Capitão Augusto propõe que PRF notifique buracos em rodovias federais",
+      "link": "https://www.congressoemfoco.com.br/noticia/131822/capitao-augusto-propoe-que-prf-notifique-buracos-em-rodovias-federais",
+      "resumo": "Iniciativa prevê uma plataforma pública para que motoristas acompanhem as ocorrências e as providências adotadas.",
+      "publicado_em": "2026-11-24T11:28:15-03:00",
+      "dia": "2026-11-24",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-29T11:00:03-03:00"
     },
     {
       "id": "e8debbd19619e864",
