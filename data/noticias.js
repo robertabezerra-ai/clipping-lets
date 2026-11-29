@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-11-29T11:00:03-03:00",
+  "gerado_em": "2026-11-29T13:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -266,6 +266,23 @@ window.DADOS = {
         "indenizar"
       ],
       "coletado_em": "2026-11-29T11:00:03-03:00"
+    },
+    {
+      "id": "495532baab5b4c60",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Lula interrompe corrida para cumprimentar apoiadores e seus pets",
+      "link": "https://www.congressoemfoco.com.br/noticia/131983/lula-interrompe-corrida-para-cumprimentar-apoiadores-e-seus-pets",
+      "resumo": "Presidente distribuiu abraços e fez carinho nos animais durante evento em celebração ao aniversário do MEC.",
+      "publicado_em": "2026-11-29T11:17:41-03:00",
+      "dia": "2026-11-29",
+      "data_estimada": false,
+      "score": 26,
+      "tags": [
+        "acao",
+        "aniversario"
+      ],
+      "coletado_em": "2026-11-29T13:00:03-03:00"
     },
     {
       "id": "1196551013a43945",
@@ -9570,6 +9587,23 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-11-24T17:59:32-03:00"
+    },
+    {
+      "id": "05d620cf206bcb50",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Dani Cunha propõe destinar IBS aos municípios que abrigam data centers",
+      "link": "https://www.congressoemfoco.com.br/noticia/131843/dani-cunha-propoe-destinar-ibs-aos-municipios-que-abrigam-data-centers",
+      "resumo": "Projeto estabelece critério territorial para a tributação de serviços de hospedagem, processamento de dados e computação em nuvem.",
+      "publicado_em": "2026-11-24T17:01:56-03:00",
+      "dia": "2026-11-24",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "ibs",
+        "acao"
+      ],
+      "coletado_em": "2026-11-29T13:00:03-03:00"
     },
     {
       "id": "4f44457f31a00dea",
