@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-11-30T08:00:03-03:00",
+  "gerado_em": "2026-11-30T11:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -251,6 +251,107 @@ window.DADOS = {
   ],
   "noticias": [
     {
+      "id": "e3720b1f31cae894",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Perícia que reconheceu risco elétrico é considerada válida mesmo sem medição quantitativa da tensão",
+      "link": "https://www.tst.jus.br/-/pericia-que-reconheceu-risco-eletrico-e-considerada-valida-mesmo-sem-medicao-quantitativa-da-tensao",
+      "resumo": "Laudo foi considerado tecnicamente fundamentado e suficiente para caracterizar periculosidade Imprimir Resumo: Um técnico fazia reparos e testes em equipamentos energizados e pediu adicional de periculosidade. O laudo pericial apontou exposição habitual ao risco elétrico e enquadrou a atividade no A",
+      "publicado_em": "2026-11-30T09:29:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 34,
+      "tags": [
+        "adi",
+        "exposicao"
+      ],
+      "coletado_em": "2026-11-30T11:00:03-03:00"
+    },
+    {
+      "id": "74ade0b0a7d4b091",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Promotora de vendas assediada por WhatsApp obtém aumento de indenização",
+      "link": "https://www.tst.jus.br/-/promotora-de-vendas-assediada-por-whatsapp-obtem-aumento-de-indenizacao",
+      "resumo": "8ª Turma majorou valor diante da comprovação da gravidade dos fatos Imprimir Resumo: A 8ª Turma do TST aumentou de R$ 10 mil para R$ 50 mil a indenização devida pela TIM e pela Atento Brasil a uma promotora de vendas que sofreu assédio sexual de um gerente regional. O assédio ocorria pessoalmente e ",
+      "publicado_em": "2026-11-30T09:17:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "indenizacao",
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T11:00:03-03:00"
+    },
+    {
+      "id": "a603c90d87df450b",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Coleta de lixo em condomínio: audiência pública vai além do adicional de insalubridade",
+      "link": "https://www.tst.jus.br/-/coleta-de-lixo-em-condominio-audiencia-publica-vai-alem-do-adicional-de-insalubridade",
+      "resumo": "Expositores mostraram no TST a realidade de quem trabalha nessa atividade Imprimir 30112026 - O Tribunal Superior do Trabalho (TST) realizou, na sexta-feira (27), audiência pública para debater o direito ao adicional de insalubridade na coleta de lixo em condomínios residenciais. A discussão foi mai",
+      "publicado_em": "2026-11-30T09:06:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "adi"
+      ],
+      "coletado_em": "2026-11-30T11:00:03-03:00"
+    },
+    {
+      "id": "196f07732b51e109",
+      "fonte_id": "trt2",
+      "fonte_nome": "TRT-2",
+      "titulo": "Justiça garante pagamento de diferenças do piso nacional do magistério a professora celetista",
+      "link": "https://ww2.trt2.jus.br/noticias/noticias/noticia/justica-garante-pagamento-de-diferencas-do-piso-nacional-do-magisterio-a-professora-celetista",
+      "resumo": "",
+      "publicado_em": "2026-11-30T12:00:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T11:00:03-03:00"
+    },
+    {
+      "id": "e84130ecd3b3a538",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Ordinária, extraordinária ou solene: conheça os tipos de sessão do STF",
+      "link": "https://noticias.stf.jus.br/postsnoticias/ordinaria-extraordinaria-ou-solene-conheca-os-tipos-de-sessao-do-stf/",
+      "resumo": "Entenda como funcionam essas sessões e quem define os julgamentos",
+      "publicado_em": "2026-11-30T10:00:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 62,
+      "tags": [
+        "julgamento",
+        "julga"
+      ],
+      "coletado_em": "2026-11-30T11:00:03-03:00"
+    },
+    {
+      "id": "75b9b3bd3b61d33d",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "STF vai analisar prazo para ações de indenização por danos morais indiretos na Justiça do Trabalho",
+      "link": "https://noticias.stf.jus.br/postsnoticias/stf-vai-analisar-prazo-para-acoes-de-indenizacao-por-danos-morais-indiretos-na-justica-do-trabalho/",
+      "resumo": "Discussão envolve aplicação do prazo de dois anos da legislação trabalhista ou de três anos do Código Civil",
+      "publicado_em": "2026-11-30T09:15:24-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 90,
+      "tags": [
+        "indenizacao",
+        "prazo",
+        "trabalhista",
+        "codigo civil",
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T11:00:03-03:00"
+    },
+    {
       "id": "4c69b9dbbcf2b5aa",
       "fonte_id": "stf",
       "fonte_nome": "STF",
@@ -265,6 +366,237 @@ window.DADOS = {
         "falecimento"
       ],
       "coletado_em": "2026-11-30T08:00:03-03:00"
+    },
+    {
+      "id": "b585b8b53adf8011",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Lei homenageia engenheiro piauiense",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/30/lei-homenageia-engenheiro-piauiense",
+      "resumo": "",
+      "publicado_em": "2026-11-30T10:47:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 20,
+      "tags": [
+        "homenageia"
+      ],
+      "coletado_em": "2026-11-30T11:00:03-03:00"
+    },
+    {
+      "id": "f7171087edd403f8",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Sancionada lei que cria campanha contra o câncer ginecológico",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/30/sancionada-lei-que-cria-campanha-contra-o-cancer-ginecologico",
+      "resumo": "",
+      "publicado_em": "2026-11-30T09:43:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 52,
+      "tags": [
+        "sancionada"
+      ],
+      "coletado_em": "2026-11-30T11:00:03-03:00"
+    },
+    {
+      "id": "210d1946d1a39c8c",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Ex-presidente do Senado, Eunício Oliveira morre neste domingo, aos 74 anos",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/11/ex-presidente-do-senado-eunicio-oliveira-morre-neste-domingo-aos-74-anos",
+      "resumo": "",
+      "publicado_em": "2026-11-30T08:58:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T11:00:03-03:00"
+    },
+    {
+      "id": "ddbbb16aa0347c4f",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Projeto estabelece piso salarial de engenharia, agronomia e geociências",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/11/projeto-estabelece-piso-salarial-de-engenharia-agronomia-e-geociencias",
+      "resumo": "",
+      "publicado_em": "2026-11-30T08:23:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T11:00:03-03:00"
+    },
+    {
+      "id": "ade8630e13e0f4fb",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Receita Federal contribui para a construção de estratégias internacionais de Cidadania Fiscal em encontro do CIAT",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-contribui-para-a-construcao-de-estrategias-internacionais-de-cidadania-fiscal-em-encontro-do-ciat",
+      "resumo": "",
+      "publicado_em": "2026-11-30T09:10:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T11:00:03-03:00"
+    },
+    {
+      "id": "403a5c997ac15708",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Receita Federal, Polícia Federal e Ministério Público Federal deflagram Operação Black Friday em Belo Horizonte",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-policia-federal-e-ministerio-publico-federal-deflagram-operacao-black-friday-em-belo-horizonte",
+      "resumo": "",
+      "publicado_em": "2026-11-30T08:50:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T11:00:03-03:00"
+    },
+    {
+      "id": "c41f1a9194b1bb3a",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Demanda de energia elétrica bate recordes no Brasil",
+      "link": "https://agenciagov.ebc.com.br/noticias/202611/demanda-de-energia-eletrica-bate-recordes-no-brasil",
+      "resumo": "",
+      "publicado_em": "2026-11-30T10:35:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T11:00:03-03:00"
+    },
+    {
+      "id": "aff7f1a87d25874e",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Governo Federal lança painel de monitoramento de risco da dengue",
+      "link": "https://agenciagov.ebc.com.br/noticias/202611/governo-federal-lanca-painel-de-estratificacao-de-risco-da-dengue",
+      "resumo": "",
+      "publicado_em": "2026-11-30T10:00:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T11:00:03-03:00"
+    },
+    {
+      "id": "da49fe9007df1a11",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Anvisa aprova primeira semaglutida sintética para perda de peso",
+      "link": "https://agenciagov.ebc.com.br/noticias/202611/anvisa-aprova-primeira-semaglutida-sintetica-para-perda-de-peso",
+      "resumo": "",
+      "publicado_em": "2026-11-30T09:51:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-11-30T11:00:03-03:00"
+    },
+    {
+      "id": "45acede9804b1d97",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Lula destaca legado político de Eunício Oliveira em nota de pesar",
+      "link": "https://www.congressoemfoco.com.br/noticia/131994/lula-destaca-legado-politico-de-eunicio-oliveira-em-nota-de-pesar",
+      "resumo": "Presidente relembra a parceria com o ex-ministro das Comunicações e ex-presidente do Senado e ressalta sua atuação na construção de acordos para garantir a governabilidade.",
+      "publicado_em": "2026-11-30T09:56:44-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T11:00:03-03:00"
+    },
+    {
+      "id": "616df4ec40b6a7f2",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Redução da maioridade penal: Relator deve apresentar parecer na terça",
+      "link": "https://www.congressoemfoco.com.br/noticia/131993/reducao-da-maioridade-penal-relator-deve-apresentar-parecer-na-terca",
+      "resumo": "Deputado Mendonça Filho defende a responsabilização criminal a partir dos 16 anos. Governo e oposição divergem sobre quais crimes devem ser abrangidos pela mudança.",
+      "publicado_em": "2026-11-30T09:15:10-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T11:00:03-03:00"
+    },
+    {
+      "id": "517da88cb3fdfa3e",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Quem foi Eunício Oliveira: O legado político e legislativo do deputado",
+      "link": "https://www.congressoemfoco.com.br/noticia/131992/quem-foi-eunicio-oliveira-o-legado-politico-e-legislativo-do-deputado",
+      "resumo": "Empresário e filiado ao MDB por 54 anos, o ex-presidente do Senado transitou por diferentes governos e deixou contribuições à legislação sobre crédito rural, agências reguladoras e controle das contas públicas.",
+      "publicado_em": "2026-11-30T08:29:58-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T11:00:03-03:00"
+    },
+    {
+      "id": "503b6e2010904b7b",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Lei da Dosimetria volta à pauta do STF após seis meses de suspensão",
+      "link": "https://www.congressoemfoco.com.br/noticia/131991/lei-da-dosimetria-volta-a-pauta-do-stf-apos-seis-meses-de-suspensao",
+      "resumo": "Suspensa desde maio, legislação altera os critérios de punição e pode beneficiar cerca de 455 condenados por atos golpistas.",
+      "publicado_em": "2026-11-30T08:28:59-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "condenado",
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T11:00:03-03:00"
+    },
+    {
+      "id": "ce71926c41792285",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Valdemar cancela reunião com Lula e diz que oposição é \"inegociável\"",
+      "link": "https://www.congressoemfoco.com.br/noticia/131990/valdemar-cancela-reuniao-com-lula-e-diz-que-oposicao-e-inegociavel",
+      "resumo": "Dirigente acusa integrantes do PT de distorcerem o objetivo do encontro, que seria discutir a anistia a Bolsonaro e aos demais condenados pela trama golpista.",
+      "publicado_em": "2026-11-30T08:10:03-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "condenado"
+      ],
+      "coletado_em": "2026-11-30T11:00:03-03:00"
+    },
+    {
+      "id": "98bd432c72eb4951",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Alcolumbre, Motta e lideranças lamentam morte de Eunício Oliveira",
+      "link": "https://www.congressoemfoco.com.br/noticia/131989/alcolumbre-motta-e-liderancas-lamentam-morte-de-eunicio-oliveira",
+      "resumo": "Da esquerda à direita, políticos de diferentes partidos destacaram a capacidade de diálogo e articulação do ex-presidente do Senado.",
+      "publicado_em": "2026-11-30T07:41:56-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T11:00:03-03:00"
     },
     {
       "id": "737c6bdc0280c70b",
@@ -299,6 +631,155 @@ window.DADOS = {
       "coletado_em": "2026-11-30T08:00:03-03:00"
     },
     {
+      "id": "ec52946ea7c1a9de",
+      "fonte_id": "coaf",
+      "fonte_nome": "Coaf",
+      "titulo": "Inteligência artificial: Campus Coaf inicia atividades em parceria com a UnB",
+      "link": "https://www.gov.br/coaf/pt-br/assuntos/noticias/ultimas-noticias/inteligencia-artificial-campus-coaf-inicia-atividades-em-parceria-com-a-unb",
+      "resumo": "",
+      "publicado_em": "2026-11-30T10:45:09-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T11:00:03-03:00"
+    },
+    {
+      "id": "0330c3fc52c851a9",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Diretrizes para grupos reflexivos com autores de violência doméstica padronizam atuação",
+      "link": "https://www.cnj.jus.br/diretrizes-para-grupos-reflexivos-com-autores-de-violencia-domestica-padronizam-atuacao/",
+      "resumo": "A responsabilização de homens autores de violência doméstica e familiar contra as mulheres integra as estratégias do Poder Judiciário para prevenir a repetição desses casos. Com esse foco, o Conselho Nacional de Justiça (CNJ) publicou nesta semana a Resolução CNJ n. 707/2026, que estabelece diretriz",
+      "publicado_em": "2026-11-30T12:00:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": true,
+      "score": 56,
+      "tags": [
+        "resolucao",
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T11:00:03-03:00"
+    },
+    {
+      "id": "ef5004d861de40e0",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "SireneJud: Curso orienta sobre uso do painel de dados ambientais da Justiça",
+      "link": "https://www.cnj.jus.br/sirenejud-curso-orienta-sobre-uso-do-painel-de-dados-ambientais-da-justica/",
+      "resumo": "Uma nova capacitação autoinstrucional apresenta as funcionalidades do Painel Interativo Nacional de Dados Ambientais do Poder Judiciário (SireneJud), que reúne informações sobre ações judiciais de tema ambiental, áreas protegidas, terras indígenas e áreas de desmatamento, entre outros temas. O conte",
+      "publicado_em": "2026-11-30T12:00:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T11:00:03-03:00"
+    },
+    {
+      "id": "ea1914f888cbcd6e",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Lula lamenta morte de Eunício Oliveira, que foi ministro das Comunicações no seu primeiro mandato",
+      "link": "https://www.camara.leg.br/noticias/1324002-lula-lamenta-morte-de-eunicio-oliveira-que-foi-ministro-das-comunicacoes-no-seu-primeiro-mandato",
+      "resumo": "",
+      "publicado_em": "2026-11-30T10:48:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T11:00:03-03:00"
+    },
+    {
+      "id": "2cfed9102ffcf201",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Para ministro da Secretaria de Relações Institucionais, Eunício era um negociador habilidoso",
+      "link": "https://www.camara.leg.br/noticias/1323969-para-ministro-da-secretaria-de-relacoes-institucionais-eunicio-era-um-negociador-habilidoso",
+      "resumo": "",
+      "publicado_em": "2026-11-30T10:20:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T11:00:03-03:00"
+    },
+    {
+      "id": "02a401d4609d4e8a",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Governo do Ceará decreta luto oficial de três dias pela morte de Eunício Oliveira",
+      "link": "https://www.camara.leg.br/noticias/1323982-governo-do-ceara-decreta-luto-oficial-de-tres-dias-pela-morte-de-eunicio-oliveira",
+      "resumo": "",
+      "publicado_em": "2026-11-30T10:16:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 18,
+      "tags": [
+        "luto"
+      ],
+      "coletado_em": "2026-11-30T11:00:03-03:00"
+    },
+    {
+      "id": "b60947c46d016492",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Eunício foi um articulador de palavra honrada, diz líder do MDB no Senado",
+      "link": "https://www.camara.leg.br/noticias/1323972-eunicio-foi-um-articulador-de-palavra-honrada-diz-lider-do-mdb-no-senado",
+      "resumo": "",
+      "publicado_em": "2026-11-30T10:11:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T11:00:03-03:00"
+    },
+    {
+      "id": "c68b3da5056ed9ca",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Eunício teve carreira marcada pela dedicação aos valores democráticos, diz presidente do MDB",
+      "link": "https://www.camara.leg.br/noticias/1323959-eunicio-teve-carreira-marcada-pela-dedicacao-aos-valores-democraticos-diz-presidente-do-mdb",
+      "resumo": "",
+      "publicado_em": "2026-11-30T09:59:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T11:00:03-03:00"
+    },
+    {
+      "id": "a0a11e6216510546",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Para Alcolumbre, Eunício foi um homem firme e honrou a confiança do povo cearense",
+      "link": "https://www.camara.leg.br/noticias/1323945-para-alcolumbre-eunicio-foi-um-homem-firme-e-honrou-a-confianca-do-povo-cearense",
+      "resumo": "",
+      "publicado_em": "2026-11-30T09:38:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T11:00:03-03:00"
+    },
+    {
+      "id": "b067e8b1fcef3ff2",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate efeitos do fim do regime de transição do pedágio free flow; participe",
+      "link": "https://www.camara.leg.br/noticias/1323199-comissao-debate-efeitos-do-fim-do-regime-de-transicao-do-pedagio-free-flow-participe",
+      "resumo": "",
+      "publicado_em": "2026-11-30T08:37:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T11:00:03-03:00"
+    },
+    {
       "id": "eea6d3f990ac425f",
       "fonte_id": "camara",
       "fonte_nome": "Câmara dos Deputados",
@@ -311,6 +792,38 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-11-30T08:00:03-03:00"
+    },
+    {
+      "id": "4eddf2b48ba992e3",
+      "fonte_id": "cade",
+      "fonte_nome": "Cade",
+      "titulo": "Cade leva experiência brasileira em defesa da concorrência ao Fórum Digital do BRICS+",
+      "link": "https://www.gov.br/cade/pt-br/assuntos/noticias/cade-leva-experiencia-brasileira-em-defesa-da-concorrencia-ao-forum-digital-do-brics",
+      "resumo": "",
+      "publicado_em": "2026-11-30T12:00:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": true,
+      "score": 50,
+      "tags": [
+        "cade"
+      ],
+      "coletado_em": "2026-11-30T11:00:03-03:00"
+    },
+    {
+      "id": "9611e070a78e1884",
+      "fonte_id": "cade",
+      "fonte_nome": "Cade",
+      "titulo": "Lei de Defesa da Concorrência celebra 15 anos de sanção",
+      "link": "https://www.gov.br/cade/pt-br/assuntos/noticias/lei-de-defesa-da-concorrencia-celebra-15-anos-de-sancao",
+      "resumo": "",
+      "publicado_em": "2026-11-30T12:00:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": true,
+      "score": 50,
+      "tags": [
+        "sancao"
+      ],
+      "coletado_em": "2026-11-30T11:00:03-03:00"
     },
     {
       "id": "e2019b207e341f4b",
@@ -374,6 +887,22 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-11-30T08:00:03-03:00"
+    },
+    {
+      "id": "cf839a16a3536ded",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "'A gente vai continuar investindo na educação', diz Lula ao participar da Corrida e Caminhada MEC 2026",
+      "link": "https://agenciagov.ebc.com.br/noticias/202611/lula-participa-da-corrida-e-caminhada-mec-2026-201ca-gente-vai-continuar-investindo-na-educacao201d",
+      "resumo": "",
+      "publicado_em": "2026-11-29T09:43:00-03:00",
+      "dia": "2026-11-29",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T11:00:03-03:00"
     },
     {
       "id": "c3b7837e009704cb",
@@ -501,6 +1030,20 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-11-29T08:00:03-03:00"
+    },
+    {
+      "id": "40eb85088f1d46f5",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Plataforma Rota Viva já conecta mais de 3 mil pescadores a políticas públicas no Amapá",
+      "link": "https://agenciagov.ebc.com.br/noticias/202611/plataforma-rota-viva-ja-conecta-mais-de-3-mil-pescadores-a-politicas-do-midr-no-amapa",
+      "resumo": "",
+      "publicado_em": "2026-11-28T15:33:00-03:00",
+      "dia": "2026-11-28",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T11:00:03-03:00"
     },
     {
       "id": "93981d52ae2663e2",
