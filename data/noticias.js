@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-11-30T13:00:03-03:00",
+  "gerado_em": "2026-11-30T17:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -161,7 +161,7 @@ window.DADOS = {
     {
       "id": "senado",
       "status": "ok",
-      "itens": 18,
+      "itens": 20,
       "erro": null
     },
     {
@@ -173,7 +173,7 @@ window.DADOS = {
     {
       "id": "receita_federal",
       "status": "ok",
-      "itens": 28,
+      "itens": 27,
       "erro": null
     },
     {
@@ -250,6 +250,155 @@ window.DADOS = {
     }
   ],
   "noticias": [
+    {
+      "id": "22b78f06388ee6ca",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "TST realiza segunda audiência pública sobre adicional de insalubridade na coleta de lixo",
+      "link": "https://www.tst.jus.br/-/tst-realiza-segunda-audi%C3%AAncia-p%C3%BAblica-sobre-adicional-de-insalubridade-na-coleta-de-lixo",
+      "resumo": "Baixe o áudio O direito ao adicional de insalubridade para trabalhadores que recolhem lixo em condomínios residenciais foi tema de audiência pública em Brasília. O debate reuniu trabalhadores, especialistas, magistrados e representantes de entidades para discutir os riscos à saúde e as característic",
+      "publicado_em": "2026-11-30T16:42:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "adi"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "19c6e7f895ab921c",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "TST debate adicional de insalubridade para coleta de lixo em condomínios",
+      "link": "https://www.tst.jus.br/-/tst-debate-adicional-de-insalubridade-para-coleta-de-lixo-em-condominios",
+      "resumo": "Baixe o áudio O Tribunal Superior do Trabalho realiza audiência pública para discutir se trabalhadores responsáveis pela coleta de lixo em condomínios residenciais têm direito ao adicional de insalubridade. O debate reúne trabalhadores, especialistas, magistrados e representantes de entidades. A dec",
+      "publicado_em": "2026-11-30T16:32:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "adi"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "0a16d12bb3e1ae51",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "TST realiza audiência pública sobre combate ao racismo nas relações de trabalho",
+      "link": "https://www.tst.jus.br/-/tst-realiza-audiencia-publica-sobre-combate-ao-racismo-nas-relacoes-de-trabalho",
+      "resumo": "Baixe o áudio O Tribunal Superior do Trabalho realiza audiência pública para discutir como as empresas podem prevenir e combater a discriminação racial no ambiente de trabalho. O debate aborda a implementação da Convenção Interamericana contra o Racismo e busca fortalecer políticas de enfrentamento ",
+      "publicado_em": "2026-11-30T16:18:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "0711f2ef49fcd3be",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "TST debate adicional de insalubridade na coleta de lixo em condomínios",
+      "link": "https://www.tst.jus.br/-/tst-debate-adicional-de-insalubridade-na-coleta-de-lixo-em-condominios",
+      "resumo": "Baixe o áudio O Tribunal Superior do Trabalho realiza audiência pública para discutir o direito ao adicional de insalubridade para trabalhadores que fazem a coleta de lixo em condomínios residenciais. O debate vai considerar os riscos à saúde e as características dos resíduos recolhidos, ajudando a ",
+      "publicado_em": "2026-11-30T16:02:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "adi"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "3687525e322f1ca1",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "TST e STM firmam parceria para prevenir assédio e discriminação",
+      "link": "https://www.tst.jus.br/-/tst-e-stm-firmam-parceria-para-prevenir-assedio-e-discriminacao",
+      "resumo": "Baixe o áudio O Tribunal Superior do Trabalho (TST) e o Superior Tribunal Militar (STM) firmaram parceria para reforçar o combate ao assédio moral, ao assédio sexual e à discriminação no ambiente de trabalho. O acordo prevê o compartilhamento de ferramentas educativas, cursos, palestras e conhecimen",
+      "publicado_em": "2026-11-30T15:24:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "0752b0a2a86a6e6b",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Empresa de mineração é condenada a pagar R$ 1 milhão à família de trabalhador morto em acidente",
+      "link": "https://www.tst.jus.br/-/empresa-de-mineracao-e-condenada-a-pagar-r-1-milhao-a-familia-de-trabalhador-morto-em-acidente",
+      "resumo": "Baixe o áudio A Justiça do Trabalho condenou uma empresa de mineração a pagar R$ 1 milhão aos familiares de um jovem de 19 anos que morreu quatro dias após sofrer um acidente de trabalho em Ouro Preto (MG). A decisão reconheceu falhas de segurança e a falta de treinamento para operar uma máquina. A ",
+      "publicado_em": "2026-11-30T15:19:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 68,
+      "tags": [
+        "decisao",
+        "condenada",
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "057a36b6e449b3bc",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Corregedoria-Geral da Justiça do Trabalho reduz em 15% o número de processos pendentes",
+      "link": "https://www.tst.jus.br/-/corregedoria-geral-da-justica-do-trabalho-reduz-em-15-o-numero-de-processos-pendentes-2",
+      "resumo": "Balanço apresentado ao CSJT registra 2.384 decisões e correições ordinárias em oito tribunais regionais Imprimir 30/11/2026 – A Corregedoria-Geral da Justiça do Trabalho chegou ao fim de setembro com 58 processos pendentes a menos em seu acervo, uma redução de 15% desde o início da gestão. O correge",
+      "publicado_em": "2026-11-30T14:56:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "processo"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "98b5c4101d45e94e",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "13º salário: saiba quem tem direito e como calcular a gratificação natalina",
+      "link": "https://www.tst.jus.br/-/13-salario-saiba-quem-tem-direito-e-como-calcular-a-gratificacao-natalina",
+      "resumo": "Primeira parcela deve ser paga até 30 de novembro; mudanças no Imposto de Renda e entendimentos do TST podem influenciar valor recebido Imprimir 30/11/2026 – Termina nesta segunda-feira (30) o prazo para as empresas pagarem a primeira parcela do 13º salário. Já a segunda parte deverá ser depositada ",
+      "publicado_em": "2026-11-30T14:29:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 68,
+      "tags": [
+        "prazo",
+        "imposto",
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "c20b70715930cd0e",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Professor dispensado durante tratamento de câncer será reintegrado ao emprego | Programa completo",
+      "link": "https://www.tst.jus.br/-/professor-dispensado-durante-tratamento-de-cancer-sera-reintegrado-ao-emprego-%7C-programa-completo",
+      "resumo": "16/11/2026 - Veja os destaques desta edição: ( 01:50 ) Cooperativa é condenada por homofobia contra engenheiro ( 06:45 ) 4º Encontro de Comissões de Prevenção e Enfrentamento ao Assédio ( 10:18 ) Ex-gerente não tem estabilidade por ser dirigente de cooperativa ( 11:58 ) Bancário obtém reparação por ",
+      "publicado_em": "2026-11-30T14:24:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "condenada",
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
     {
       "id": "4267bbcf9307412a",
       "fonte_id": "tst",
@@ -331,6 +480,38 @@ window.DADOS = {
       "coletado_em": "2026-11-30T11:00:03-03:00"
     },
     {
+      "id": "a43fc48c3401a9af",
+      "fonte_id": "trt2",
+      "fonte_nome": "TRT-2",
+      "titulo": "Livro sobre 10 anos do Código de Processo Civil reúne nomes do TRT-2 nesta quinta (3/12)",
+      "link": "https://ww2.trt2.jus.br/noticias/noticias/noticia/livro-sobre-10-anos-do-codigo-de-processo-civil-reune-nomes-do-trt-2-nesta-quinta-3-12",
+      "resumo": "",
+      "publicado_em": "2026-11-30T12:00:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "processo"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "1cd73c7b4bf919f2",
+      "fonte_id": "trt2",
+      "fonte_nome": "TRT-2",
+      "titulo": "Pessoas com deficiência são foco em mutirão de conciliação",
+      "link": "https://ww2.trt2.jus.br/noticias/noticias/noticia/pessoas-com-deficiencia-sao-foco-em-mutirao-de-conciliacao",
+      "resumo": "",
+      "publicado_em": "2026-11-30T12:00:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
       "id": "57fd29aaddf86470",
       "fonte_id": "trt15",
       "fonte_nome": "TRT-15",
@@ -361,6 +542,133 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-11-30T13:00:03-03:00"
+    },
+    {
+      "id": "876d2e604bf44028",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "1ª Vara Estadual de Organizações Criminosas condena sete pessoas por organização criminosa e lavagem de dinheiro",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116187&pagina=1",
+      "resumo": "Penas variam de 18 a nove anos de reclusão. \n \n\tA 1ª Vara Estadual de Organizações Criminosas e Lavagem de Bens, Direitos e Valores condenou sete",
+      "publicado_em": "2026-11-30T12:00:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "d4821f96e8e15c93",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "TJSP acompanha aplicação do 6º Exame Nacional da Magistratura",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116185&pagina=1",
+      "resumo": "Estado de São Paulo registra 5 mil inscritos. \n \n\tO sexto Exame Nacional da Magistratura (Enam) foi realizado neste domingo (29), com mais de 28 mil",
+      "publicado_em": "2026-11-30T12:00:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "005be788150d6732",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "TJSP reconhece trajetória de servidores com a outorga do Diploma Ramos de Azevedo",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116184&pagina=1",
+      "resumo": "Relevantes serviços prestados à Justiça paulista. \n \n\tA dedicação e o comprometimento de 79 servidores que se destacaram no exercício de suas funções foram reconhecidos, na",
+      "publicado_em": "2026-11-30T12:00:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": true,
+      "score": 32,
+      "tags": [
+        "acao",
+        "diploma"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "6c230081f6be96f1",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "Novembro Azul: Tribunal estimula conscientização e prevenção do câncer de próstata",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116181&pagina=1",
+      "resumo": "Diagnóstico precoce salva vidas.\n \n\tA campanha Novembro Azul integra o calendário oficial do Tribunal de Justiça de São Paulo, que mais uma vez promove a",
+      "publicado_em": "2026-11-30T12:00:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "bdba5513780cb7e2",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "TJSP participa do 7º Encontro Nacional de Vice-Presidentes de Tribunais de Justiça do Brasil",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116180&pagina=1",
+      "resumo": "Desembargador Luís Francisco Aguilar Cortez presente no evento.\n \n\tO vice-presidente do Tribunal de Justiça de São Paulo, desembargador Luís Francisco Aguilar Cortez, participou, entre quinta",
+      "publicado_em": "2026-11-30T12:00:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "c225944e55f6886e",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "eproc: servidores da Upefaz iniciam capacitação nos próximos dias",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116183&pagina=1",
+      "resumo": "Treinamento em formato híbrido.\n \n\tO Tribunal de Justiça de São Paulo segue a capacitação em formato híbrido nas unidades do ciclo 3 do eproc. Nas",
+      "publicado_em": "2026-11-30T12:00:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "ad859be395eb5856",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "STF recebe ação contra reconhecimento de relações extraconjugais anteriores a 1988",
+      "link": "https://noticias.stf.jus.br/postsnoticias/stf-recebe-acao-contra-reconhecimento-de-relacoes-extraconjugais-anteriores-a-1988/",
+      "resumo": "Questionamento envolve decisões que deram status de união estável a relações paralelas ao casamento em época em que vínculo matrimonial era indissolúvel",
+      "publicado_em": "2026-11-30T16:42:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "1afda2a6934d8caa",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "STF determina reforço no combate a incêndios florestais no Pará e no Maranhão",
+      "link": "https://noticias.stf.jus.br/postsnoticias/stf-determina-reforco-no-combate-a-incendios-florestais-no-para-e-no-maranhao/",
+      "resumo": "Ministro Flávio Dino determinou medidas à União e a estados em ação que monitora a prevenção e o combate a incêndios na Amazônia e no Pantanal",
+      "publicado_em": "2026-11-30T15:33:42-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
     },
     {
       "id": "4073bbe0a072780e",
@@ -448,6 +756,168 @@ window.DADOS = {
       "coletado_em": "2026-11-30T08:00:03-03:00"
     },
     {
+      "id": "3d66efa9a3dc181c",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "MP que subsidia diesel é prorrogada; medida anterior perde a validade",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/30/mp-que-subsidia-diesel-e-prorrogada-medida-anterior-perde-a-validade",
+      "resumo": "",
+      "publicado_em": "2026-11-30T16:49:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "prorrogad"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "7fb313e9e93545e2",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Regras para descarte de armas e outros produtos controlados está em análise na CMA",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/11/regras-para-descarte-de-armas-e-outros-produtos-controlados-esta-em-analise-na-cma",
+      "resumo": "",
+      "publicado_em": "2026-11-30T15:02:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "4b505c20a177056a",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Dispositivo que abre porta-malas por dentro pode se tornar obrigatório",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/11/dispositivo-que-abre-porta-malas-por-dentro-pode-se-tornar-obrigatorio",
+      "resumo": "",
+      "publicado_em": "2026-11-30T14:59:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 52,
+      "tags": [
+        "obrigatorio"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "9d7400b6a8633cb4",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Representantes dos três Poderes lamentam morte de Eunício Oliveira",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/11/representantes-dos-tres-poderes-lamentam-morte-de-eunicio-oliveira",
+      "resumo": "",
+      "publicado_em": "2026-11-30T14:11:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "122278e36f4547e2",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Projeto exige que motéis sejam cadastrados como meios de hospedagem",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/11/projeto-exige-que-moteis-sejam-cadastrados-como-meios-de-hospedagem",
+      "resumo": "",
+      "publicado_em": "2026-11-30T14:02:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "6e53c5af56a276c6",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "CSP analisa confisco de bens usados em crimes sexuais e tráfico de crianças",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/11/copy_of_csp-analisa-confisco-de-bens-usados-em-crimes-sexuais-e-trafico-de-criancas",
+      "resumo": "",
+      "publicado_em": "2026-11-30T13:55:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "77addb9607015763",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Lei cria campanha permanente de prevenção de engasgos",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/30/lei-cria-campanha-permanente-de-prevencao-de-engasgos",
+      "resumo": "",
+      "publicado_em": "2026-11-30T13:54:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "8f7eb9a5b75b9ffa",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Vai à CAE projeto que protege aeroclubes de remoção sem necessidade comprovada",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/11/vai-a-cae-projeto-que-protege-aeroclubes-de-remocao-sem-necessidade-comprovada",
+      "resumo": "",
+      "publicado_em": "2026-11-30T13:50:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "e6b0c18d4173e484",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Debate abordará projeto que criminaliza cirurgia de transexualização em menores",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/11/debate-abordara-projeto-que-criminaliza-cirurgia-de-transexualizacao-em-menores",
+      "resumo": "",
+      "publicado_em": "2026-11-30T13:39:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "fed33f249fe51936",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Senado promove em dezembro Semana de Valorização das Pessoas com Deficiência",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/11/senado-promove-em-dezembro-semana-de-valorizacao-das-pessoas-com-deficiencia",
+      "resumo": "",
+      "publicado_em": "2026-11-30T13:28:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "ca39ed31180640c1",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Pesquisadoras defendem garantias institucionais para cientistas mulheres",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/11/pesquisadoras-defendem-garantias-institucionais-para-cientistas-mulheres",
+      "resumo": "",
+      "publicado_em": "2026-11-30T13:22:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
       "id": "525d3e97f23c648a",
       "fonte_id": "senado",
       "fonte_nome": "Senado",
@@ -508,6 +978,20 @@ window.DADOS = {
       "coletado_em": "2026-11-30T11:00:03-03:00"
     },
     {
+      "id": "83a1116bf721eeee",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Ex-presidente do Senado, Eunício Oliveira morre aos 74 anos",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/11/ex-presidente-do-senado-eunicio-oliveira-morre-aos-74-anos",
+      "resumo": "",
+      "publicado_em": "2026-11-30T08:58:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
       "id": "ddbbb16aa0347c4f",
       "fonte_id": "senado",
       "fonte_nome": "Senado",
@@ -520,6 +1004,37 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-11-30T11:00:03-03:00"
+    },
+    {
+      "id": "568c7b55b99c1aea",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Receita Federal apreende 316 kg de maconha em ação integrada na fronteira",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-apreende-316-kg-de-maconha-em-acao-integrada-na-fronteira",
+      "resumo": "",
+      "publicado_em": "2026-11-30T16:09:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 32,
+      "tags": [
+        "acao",
+        "apreende"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "91993facd2b5fedc",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Cidadania Fiscal da Receita Federal participa de painel em evento do Grupo de Trabalho 66 (GT66) do Conselho Nacional de Política Fazendária (Confaz)",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/cidadania-fiscal-da-receita-federal-participa-de-painel-em-evento-do-grupo-de-trabalho-66-gt66-do-conselho-nacional-de-politica-fazendaria-confaz",
+      "resumo": "",
+      "publicado_em": "2026-11-30T14:31:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
     },
     {
       "id": "ade8630e13e0f4fb",
@@ -550,6 +1065,172 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-11-30T11:00:03-03:00"
+    },
+    {
+      "id": "3d0e3f16a23a44ec",
+      "fonte_id": "pgfn",
+      "fonte_nome": "PGFN",
+      "titulo": "Retomado atendimento na unidade da PGFN em Alagoas",
+      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/retomado-atendimento-na-unidade-da-pgfn-em-alagoas",
+      "resumo": "",
+      "publicado_em": "2026-11-30T12:00:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "693b2210e9cd4a98",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Senacon abre monitoramento sobre preços de passagens aéreas no período da posse presidencial",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-abre-monitoramento-sobre-precos-de-passagens-aereas-no-periodo-da-posse-presidencial",
+      "resumo": "",
+      "publicado_em": "2026-11-30T12:00:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": true,
+      "score": 22,
+      "tags": [
+        "posse"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "a14c535cd5a275db",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Mutirão de negociação de dívidas reúne bancos e empresas de água e energia no MJSP",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/mutirao-de-negociacao-de-dividas-reune-bancos-e-empresas-de-agua-e-energia-no-mjsp",
+      "resumo": "",
+      "publicado_em": "2026-11-30T12:00:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "fd3ffc80020b1b21",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Escola Nacional de Segurança Pública oferecerá pós-graduação sobre uso diferenciado da força",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/escola-nacional-de-seguranca-publica-oferecera-pos-graduacao-sobre-uso-diferenciado-da-forca",
+      "resumo": "",
+      "publicado_em": "2026-11-30T12:00:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "869d5673b36ecf9a",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Rede-Lab estabelece diretrizes para capacitação de profissionais no combate à lavagem de dinheiro",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/rede-lab-estabelece-diretrizes-para-capacitacao-de-profissionais-no-combate-a-lavagem-de-dinheiro",
+      "resumo": "",
+      "publicado_em": "2026-11-30T12:00:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "fe11f084b186682e",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "No mês da Consciência Negra, governo amplia regularização fundiária e direitos a comunidades quilombolas. Assista",
+      "link": "https://agenciagov.ebc.com.br/noticias/202611/no-mes-da-consciencia-negra-governo-do-brasil-amplia-acoes-de-regularizacao-fundiaria-e-garante-direitos-a-comunidades-quilombolas",
+      "resumo": "",
+      "publicado_em": "2026-11-30T15:35:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-29T08:00:03-03:00"
+    },
+    {
+      "id": "95cee59201f4f455",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Polícia Federal divulga guia para orientar pais sobre segurança de crianças e adolescentes na internet",
+      "link": "https://agenciagov.ebc.com.br/noticias/202611/pf-divulga-guia-para-orientar-pais-sobre-seguranca-de-criancas-e-adolescentes-na-internet",
+      "resumo": "",
+      "publicado_em": "2026-11-30T14:58:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "c4a3640d2c32c583",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Brasil gera 1,26 milhão de empregos com carteira assinada de janeiro a outubro",
+      "link": "https://agenciagov.ebc.com.br/noticias/202611/brasil-gera-1-26-milhao-de-empregos-formais-de-janeiro-a-outubro-de-2026",
+      "resumo": "",
+      "publicado_em": "2026-11-30T14:46:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "3a23a532632b36c4",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Com ingressos a partir de R$ 30, Copa do Mundo Feminina 2027 abre vendas na terça-feira (1º)",
+      "link": "https://agenciagov.ebc.com.br/noticias/202611/com-ingressos-a-partir-de-r-30-copa-do-mundo-feminina-2027-abre-vendas-na-terca-feira-1o",
+      "resumo": "",
+      "publicado_em": "2026-11-30T13:05:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "e1a0433a8fef9fd6",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Melhor em Casa completa 15 anos com mais de 2.166 equipes de atenção domiciliar em todo o país",
+      "link": "https://agenciagov.ebc.com.br/noticias/202611/melhor-em-casa-completa-15-anos-com-mais-de-2-166-equipes-de-atencao-domiciliar-em-todo-o-pais",
+      "resumo": "",
+      "publicado_em": "2026-11-30T12:20:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "d1e6ccaf86cdbf67",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "CPNU 2: publicadas nomeações de pessoas aprovadas para nove órgãos federais",
+      "link": "https://agenciagov.ebc.com.br/noticias/202611/cpnu-2-publicadas-nomeacoes-de-pessoas-aprovadas-para-nove-orgaos-federais",
+      "resumo": "",
+      "publicado_em": "2026-11-30T12:14:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
     },
     {
       "id": "c41f1a9194b1bb3a",
@@ -596,6 +1277,99 @@ window.DADOS = {
       "coletado_em": "2026-11-30T11:00:03-03:00"
     },
     {
+      "id": "75a5aeb8cd4c2a78",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Receita Federal participa de painel em evento do grupo de trabalho sobre educação fiscal do Confaz",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-participa-de-painel-em-evento-do-grupo-de-trabalho-sobre-educacao-fiscal-do-confaz",
+      "resumo": "",
+      "publicado_em": "2026-11-30T12:00:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "dc595f0fb3a1f445",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Receita Federal participa do Encontro Regional de Cidadania Fiscal 2026 em Bogotá, na Colômbia",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-participa-do-encontro-regional-de-cidadania-fiscal-2026-em-bogota-na-colombia",
+      "resumo": "",
+      "publicado_em": "2026-11-30T12:00:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "24aeaeec79d91aa4",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Receita prepara programa para afastar punições a empresas de boa-fé na transição da Reforma Tributária",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-prepara-programa-para-afastar-punicoes-a-empresas-de-boa-fe-na-transicao-da-reforma-tributaria-1",
+      "resumo": "",
+      "publicado_em": "2026-11-30T12:00:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": true,
+      "score": 58,
+      "tags": [
+        "reforma tributaria"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "81c8113f60e5dcde",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Receita abre consulta pública sobre regulamentação da tributação de altas rendas e de lucros e dividendos",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-abre-consulta-publica-sobre-regulamentacao-da-tributacao-de-altas-rendas-e-de-lucros-e-dividendos",
+      "resumo": "",
+      "publicado_em": "2026-11-30T12:00:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": true,
+      "score": 60,
+      "tags": [
+        "regulamenta",
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "debde697381bb3c1",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Fazenda formaliza parcerias e detalha infraestrutura do mercado regulado de carbono em São Paulo",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/fazenda-formaliza-parcerias-e-detalha-infraestrutura-do-mercado-regulado-de-carbono-em-sao-paulo",
+      "resumo": "",
+      "publicado_em": "2026-11-30T12:00:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "d6638a03dc7ab72c",
+      "fonte_id": "cvm",
+      "fonte_nome": "CVM",
+      "titulo": "50 anos de CVM: ex-presidentes da Autarquia se reúnem em debate sobre a história e o futuro do regulador",
+      "link": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/especial-50-anos-cvm/50-anos-de-cvm-ex-presidentes-da-autarquia-se-reunem-em-debate-sobre-a-historia-e-o-futuro-do-regulador",
+      "resumo": "Painel integra evento que acontece de 30/11 a 2/12, no Rio de Janeiro, e debate as cinco décadas e o futuro da regulação, supervisão e desenvolvimento do mercado de capitais brasileiro",
+      "publicado_em": "2026-11-30T16:52:51-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
       "id": "85a3ba227717e1e0",
       "fonte_id": "cvm",
       "fonte_nome": "CVM",
@@ -610,6 +1384,156 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-11-30T13:00:03-03:00"
+    },
+    {
+      "id": "d8713db1fb7d3b7a",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Valdemar não descarta reunião com Lula: \"nós temos que conversar\"",
+      "link": "https://www.congressoemfoco.com.br/noticia/132019/valdemar-nao-descarta-reuniao-com-lula--nos-temos-que-conversar",
+      "resumo": "Presidente do PL rebateu críticas de adversários da negociação com o governo pela liberdade dos condenados pelos atos de 8 de janeiro.",
+      "publicado_em": "2026-11-30T16:34:15-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "condenado",
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "15c974c08800fdfe",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "1ª Turma tem dois votos para manter apreensão de passaportes de Flávio",
+      "link": "https://www.congressoemfoco.com.br/noticia/132015/1-turma-tem-dois-votos-para-manter-apreensao-de-passaportes-de-flavio",
+      "resumo": "Flávio Dino acompanhou nesta segunda-feira o voto do relator Alexandre de Moraes para rejeitar o recurso; julgamento ocorre no plenário virtual da Corte e está previsto para terminar às 23h59.",
+      "publicado_em": "2026-11-30T15:46:41-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "julgamento",
+        "julga",
+        "recurso",
+        "apreensao"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "b9ec2def0dcfc5e6",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "O que acontece com os documentos digitais em 30 anos?",
+      "link": "https://www.congressoemfoco.com.br/artigo/132014/o-que-acontece-com-os-documentos-digitais-em-30-anos",
+      "resumo": "Obsolescência tecnológica e perda de metadados exigem estratégias para manter documentos digitais acessíveis, autênticos e confiáveis.",
+      "publicado_em": "2026-11-30T15:28:22-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "938073bafabcea91",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Pessoas de má-fé distorceram reunião de Valdemar e Lula, diz Sóstenes",
+      "link": "https://www.congressoemfoco.com.br/noticia/132013/pessoas-de-ma-fe-distorceram-reuniao-de-valdemar-e-lula-diz-sostenes",
+      "resumo": "Líder do PL na Câmara rejeitou suspeitas de negociação para a adesão de parte da bancada do partido à base de apoio do governo.",
+      "publicado_em": "2026-11-30T14:43:35-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "a5bf3af7ebdd444c",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Cem dias para destravar a educação no Brasil",
+      "link": "https://www.congressoemfoco.com.br/artigo/132011/cem-dias-para-destravar-a-educacao-no-brasil",
+      "resumo": "Alfabetização, qualidade dos materiais didáticos, formação de professores e governança educacional devem orientar a atuação do MEC em 2027.",
+      "publicado_em": "2026-11-30T14:32:45-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "1b82c6d4ec0e881a",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Eunício será velado no Congresso, que suspende votações de terça",
+      "link": "https://www.congressoemfoco.com.br/noticia/132009/eunicio-sera-velado-no-congresso-que-suspende-votacoes-de-terca",
+      "resumo": "Cerimônia de despedida será realizada nesta terça-feira (1º), das 10h às 13h, no Salão Negro; as duas Casas decretaram luto oficial pela morte do deputado e ex-presidente do Senado.",
+      "publicado_em": "2026-11-30T13:10:32-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 18,
+      "tags": [
+        "luto"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "47a642da89f50cd3",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Janja é nomeada para coordenar cerimônia de posse de Lula em 2027",
+      "link": "https://www.congressoemfoco.com.br/noticia/132007/janja-e-nomeada-para-coordenar-cerimonia-de-posse-de-lula-em-2027",
+      "resumo": "Primeira-dama comandará equipe de 14 integrantes, que atuará sem remuneração na organização do evento marcado para 5 de janeiro.",
+      "publicado_em": "2026-11-30T12:55:53-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 28,
+      "tags": [
+        "acao",
+        "posse"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "d34132108ee33893",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Deputadas do PT pedem à Justiça anulação de medalha a Campopiano",
+      "link": "https://www.congressoemfoco.com.br/noticia/132006/deputadas-do-pt-pedem-a-justica-anulacao-de-medalha-a-campopiano",
+      "resumo": "Luna Zarattini e Duda Hidalgo questionam a justificativa apresentada pela Câmara Municipal do Rio de Janeiro para a homenagem.",
+      "publicado_em": "2026-11-30T12:52:23-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 8,
+      "tags": [
+        "acao",
+        "homenagem",
+        "medalha"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "c238d8243cae028f",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Feminicídio em queda: há, sim, motivos para comemorar",
+      "link": "https://www.congressoemfoco.com.br/artigo/132004/feminicidio-em-queda-ha-sim-motivos-para-comemorar",
+      "resumo": "Os números indicam redução dos feminicídios no Brasil, enquanto novas propostas aprovadas na Câmara buscam acelerar a proteção das vítimas e ampliar o monitoramento de agressores.",
+      "publicado_em": "2026-11-30T12:42:47-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 32,
+      "tags": [
+        "aprova",
+        "comemora"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
     },
     {
       "id": "619867fdf51e98d6",
@@ -640,6 +1564,22 @@ window.DADOS = {
         "diploma"
       ],
       "coletado_em": "2026-11-30T13:00:03-03:00"
+    },
+    {
+      "id": "77124351183b6018",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Educação: O direito de aprender sem doutrinação",
+      "link": "https://www.congressoemfoco.com.br/artigo/132001/educacao-o-direito-de-aprender-sem-doutrinacao",
+      "resumo": "Formação escolar deve priorizar o conhecimento, o pensamento crítico e os valores democráticos, sem interferências partidárias ou doutrinárias.",
+      "publicado_em": "2026-11-30T12:05:59-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
     },
     {
       "id": "2c6abc3f122a6cf4",
@@ -689,6 +1629,22 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-11-30T13:00:03-03:00"
+    },
+    {
+      "id": "d87231a8a3b2381d",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Sob pressão do STF, Congresso pede R$ 7,3 bi em emendas Pix",
+      "link": "https://www.congressoemfoco.com.br/noticia/131997/sob-pressao-do-stf-congresso-pede-r-7-3-bi-em-emendas-pix",
+      "resumo": "Mais de três quartos dos parlamentares recorreram à modalidade para 2027, apesar do endurecimento das regras de fiscalização. Transferências especiais perdem espaço entre as emendas individuais pelo terceiro ano consecutivo.",
+      "publicado_em": "2026-11-30T10:57:11-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
     },
     {
       "id": "e50c1bb865829f11",
@@ -884,6 +1840,67 @@ window.DADOS = {
       "coletado_em": "2026-11-30T11:00:03-03:00"
     },
     {
+      "id": "7ade30b8282c24f1",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Comitês regionais discutem propostas para fortalecer o primeiro grau de jurisdição",
+      "link": "https://www.cnj.jus.br/comites-regionais-discutem-propostas-para-fortalecer-o-primeiro-grau-de-jurisdicao/",
+      "resumo": "Magistrados e magistradas de todo o país que integram comitês regionais participaram nesta segunda-feira (30/11) de oficinas temáticas e apresentaram propostas para fortalecer a Política Nacional de Atenção Prioritária ao Primeiro Grau de Jurisdição. A construção coletiva de soluções para aperfeiçoa",
+      "publicado_em": "2026-11-30T12:00:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "7c390dd2534d5bbf",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Presidência do CNJ e do STF debate modernização e integridade da magistratura",
+      "link": "https://www.cnj.jus.br/presidencia-do-cnj-e-do-stf-debate-modernizacao-e-integridade-da-magistratura/",
+      "resumo": "O presidente do Conselho Nacional de Justiça (CNJ) e do Supremo Tribunal Federal (STF), ministro Edson Fachin, reuniu-se nesta segunda-feira (30/11), em Fortaleza (CE), com dirigentes e representantes da Associação dos Juízes Federais do Brasil (Ajufe), da Associação dos Magistrados Brasileiros (AMB",
+      "publicado_em": "2026-11-30T12:00:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "1eaa8dd6251aec2f",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "CNJ participa de caravana pelo trabalho decente no interior de MG",
+      "link": "https://www.cnj.jus.br/cnj-participa-de-caravana-pelo-trabalho-decente-no-interior-de-mg/",
+      "resumo": "A prevenção ao trabalho infantil, o enfrentamento ao trabalho análogo à escravidão e ao tráfico de pessoas e a promoção de ambientes de trabalho seguros mobilizaram autoridades e representantes da sociedade civil em Unaí, no Noroeste de Minas Gerais, nos dias 26 e 27 de novembro. O conselheiro Paulo",
+      "publicado_em": "2026-11-30T12:00:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "968afc28c728f59e",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Nota de pesar: deputado federal Eunício Oliveira",
+      "link": "https://www.cnj.jus.br/nota-de-pesar-deputado-federal-eunicio-oliveira/",
+      "resumo": "A Presidência do Conselho Nacional de Justiça manifesta pesar pelo falecimento do deputado federal Eunício Oliveira, ocorrido neste domingo, 29 de novembro de 2026. Presidente do Senado Federal e do Congresso Nacional no biênio 2017–2018, dedicou décadas à vida pública e à representação do Ceará no ",
+      "publicado_em": "2026-11-30T12:00:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": true,
+      "score": 28,
+      "tags": [
+        "acao",
+        "falecimento"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
       "id": "5da01ed45d70ebdb",
       "fonte_id": "carf",
       "fonte_nome": "CARF",
@@ -896,6 +1913,164 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-11-30T13:00:03-03:00"
+    },
+    {
+      "id": "f204d7bcd643afeb",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova regra contra venda casada na contratação de crédito rural",
+      "link": "https://www.camara.leg.br/noticias/1324050-comissao-aprova-regra-contra-venda-casada-na-contratacao-de-credito-rural",
+      "resumo": "",
+      "publicado_em": "2026-11-30T16:48:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "80f6b266e38470cd",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Lei cria campanha permanente de prevenção de engasgos",
+      "link": "https://www.camara.leg.br/noticias/1324181-lei-cria-campanha-permanente-de-prevencao-de-engasgos",
+      "resumo": "",
+      "publicado_em": "2026-11-30T15:23:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "f64c821fa30bb2f6",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Relatório setorial de Trabalho e Previdência do Orçamento de 2027 aponta incertezas sobre despesas e receitas",
+      "link": "https://www.camara.leg.br/noticias/1324183-relatorio-setorial-de-trabalho-e-previdencia-do-orcamento-de-2027-aponta-incertezas-sobre-despesas-e-receitas",
+      "resumo": "",
+      "publicado_em": "2026-11-30T15:18:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "1c4945e322f40e59",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Nova lei atualiza ECA para garantir educação básica obrigatória",
+      "link": "https://www.camara.leg.br/noticias/1323921-nova-lei-atualiza-eca-para-garantir-educacao-basica-obrigatoria",
+      "resumo": "",
+      "publicado_em": "2026-11-30T15:04:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "832154a7c069a1ea",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova incentivo a tecnologias de conforto e acessibilidade no transporte público",
+      "link": "https://www.camara.leg.br/noticias/1324017-comissao-aprova-incentivo-a-tecnologias-de-conforto-e-acessibilidade-no-transporte-publico",
+      "resumo": "",
+      "publicado_em": "2026-11-30T15:00:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "4acc2b48f185f194",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Seminário sobre atuação da Comissão da Amazônia em defesa dos povos originários e tradicionais será realizado na quarta-feira",
+      "link": "https://www.camara.leg.br/noticias/1323195-seminario-sobre-atuacao-da-comissao-da-amazonia-em-defesa-dos-povos-originarios-e-tradicionais-sera-realizado-na-quarta-feira",
+      "resumo": "",
+      "publicado_em": "2026-11-30T14:58:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "adi",
+        "acao",
+        "seminario"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "c9ab0a88af53e3b6",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Cancelado debate sobre aumento da violência sexual contra crianças e adolescentes",
+      "link": "https://www.camara.leg.br/noticias/1323193-cancelado-debate-sobre-aumento-da-violencia-sexual-contra-criancas-e-adolescentes",
+      "resumo": "",
+      "publicado_em": "2026-11-30T14:53:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "d1193d788e4faacf",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Relatório setorial do Orçamento prevê aumento de 65% nos recursos para o Ministério do Esporte em 2027",
+      "link": "https://www.camara.leg.br/noticias/1324115-relatorio-setorial-do-orcamento-preve-aumento-de-65-nos-recursos-para-o-ministerio-do-esporte-em-2027",
+      "resumo": "",
+      "publicado_em": "2026-11-30T14:23:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "recurso"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "8b018e29faa77ebd",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Integração e Meio Ambiente recebem mais R$ 2,5 bilhões em emendas no Orçamento de 2027",
+      "link": "https://www.camara.leg.br/noticias/1324090-integracao-e-meio-ambiente-recebem-mais-r-25-bilhoes-em-emendas-no-orcamento-de-2027",
+      "resumo": "",
+      "publicado_em": "2026-11-30T14:21:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "1352e8de985cc419",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão especial adia votação de parecer sobre redução da maioridade penal para quarta-feira",
+      "link": "https://www.camara.leg.br/noticias/1323243-comissao-especial-adia-votacao-de-parecer-sobre-reducao-da-maioridade-penal-para-quarta-feira",
+      "resumo": "",
+      "publicado_em": "2026-11-30T13:45:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "adi",
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
     },
     {
       "id": "4e951c644f40f920",
@@ -1106,6 +2281,22 @@ window.DADOS = {
       "coletado_em": "2026-11-30T11:00:03-03:00"
     },
     {
+      "id": "ef04bb8f0fa311d7",
+      "fonte_id": "cade",
+      "fonte_nome": "Cade",
+      "titulo": "Cade requisita três servidores públicos para composição do Serviço de Gestão de Contratos",
+      "link": "https://www.gov.br/cade/pt-br/assuntos/noticias/cade-requisita-tres-servidores-publicos-para-composicao-do-servico-de-gestao-de-contratos-segec",
+      "resumo": "",
+      "publicado_em": "2026-11-30T12:00:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": true,
+      "score": 50,
+      "tags": [
+        "cade"
+      ],
+      "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
       "id": "e2019b207e341f4b",
       "fonte_id": "tjsp",
       "fonte_nome": "TJSP",
@@ -1307,22 +2498,6 @@ window.DADOS = {
       "data_estimada": false,
       "score": 40,
       "tags": [],
-      "coletado_em": "2026-11-29T08:00:03-03:00"
-    },
-    {
-      "id": "fe11f084b186682e",
-      "fonte_id": "governo_federal",
-      "fonte_nome": "Governo Federal",
-      "titulo": "No mês da Consciência Negra, governo amplia regularização fundiária e direitos a comunidades quilombolas",
-      "link": "https://agenciagov.ebc.com.br/noticias/202611/no-mes-da-consciencia-negra-governo-do-brasil-amplia-acoes-de-regularizacao-fundiaria-e-garante-direitos-a-comunidades-quilombolas",
-      "resumo": "",
-      "publicado_em": "2026-11-28T18:00:00-03:00",
-      "dia": "2026-11-28",
-      "data_estimada": false,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
       "coletado_em": "2026-11-29T08:00:03-03:00"
     },
     {
