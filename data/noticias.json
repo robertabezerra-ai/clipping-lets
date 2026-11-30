@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-30T11:00:03-03:00",
+  "gerado_em": "2026-11-30T13:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -251,6 +251,22 @@
   ],
   "noticias": [
     {
+      "id": "4267bbcf9307412a",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Corregedoria-Geral da Justiça do Trabalho reduz em 15% o número de processos pendentes",
+      "link": "https://www.tst.jus.br/-/corregedoria-geral-da-justica-do-trabalho-reduz-em-15-o-numero-de-processos-pendentes-1",
+      "resumo": "Balanço apresentado ao CSJT registra 2.384 decisões e correições ordinárias em oito tribunais regionais Imprimir 30/11/2026 – A Corregedoria-Geral da Justiça do Trabalho chegou ao fim de setembro com 58 processos pendentes a menos em seu acervo, uma redução de 15% desde o início da gestão. O correge",
+      "publicado_em": "2026-11-30T12:23:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "processo"
+      ],
+      "coletado_em": "2026-11-30T13:00:03-03:00"
+    },
+    {
       "id": "e3720b1f31cae894",
       "fonte_id": "tst",
       "fonte_nome": "TST",
@@ -315,6 +331,70 @@
       "coletado_em": "2026-11-30T11:00:03-03:00"
     },
     {
+      "id": "57fd29aaddf86470",
+      "fonte_id": "trt15",
+      "fonte_nome": "TRT-15",
+      "titulo": "Equidade na era tecnológica é tema de seminário no TRT-15",
+      "link": "https://trt15.jus.br/noticia/2026/equidade-na-era-tecnologica-e-tema-de-seminario-no-trt-15",
+      "resumo": "Equidade na era tecnológica é tema de seminário no TRT-15 anagatto Seg, 30/11/2026 - 11:55 Equidade na era tecnológica é tema de seminário no TRT-15 Conteúdo da Notícia O Subcomitê de Equidade e Combate à Discriminação e a Escola Judicial do Tribunal Regional do Trabalho da 15ª Região promovem, no d",
+      "publicado_em": "2026-11-30T11:55:22-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 44,
+      "tags": [
+        "judicial",
+        "acao",
+        "seminario"
+      ],
+      "coletado_em": "2026-11-30T13:00:03-03:00"
+    },
+    {
+      "id": "d4d4c06fd9964aba",
+      "fonte_id": "trt15",
+      "fonte_nome": "TRT-15",
+      "titulo": "TRT-15 amplia acesso à Justiça com projeto-piloto de itinerância em comunidade quilombola",
+      "link": "https://trt15.jus.br/noticia/2026/trt-15-amplia-acesso-justica-com-projeto-piloto-de-itinerancia-em-comunidade",
+      "resumo": "TRT-15 amplia acesso à Justiça com projeto-piloto de itinerância em comunidade quilombola anagatto Seg, 30/11/2026 - 10:49 TRT-15 amplia acesso à Justiça com projeto-piloto de itinerância em comunidade quilombola Conteúdo da Notícia O Tribunal Regional do Trabalho da 15ª Região  foi ao encontro da p",
+      "publicado_em": "2026-11-30T10:49:01-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T13:00:03-03:00"
+    },
+    {
+      "id": "4073bbe0a072780e",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Presidência do STF e do CNJ debate modernização e integridade da magistratura",
+      "link": "https://noticias.stf.jus.br/postsnoticias/presidencia-do-stf-e-do-cnj-dialoga-com-entidades-da-magistratura-sobre-modernizacao-integridade-e-estabilidade-da-carreira/",
+      "resumo": "Ministro Edson Fachin destacou a importância da segurança jurídica, da valorização da carreira e do diálogo com as entidades representativas",
+      "publicado_em": "2026-11-30T12:35:13-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T13:00:03-03:00"
+    },
+    {
+      "id": "708b218a11f9c2de",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "STF apresenta pesquisa nacional e experiências de escuta territorializada em encontro de ouvidores judiciais",
+      "link": "https://noticias.stf.jus.br/postsnoticias/stf-apresenta-pesquisa-nacional-e-experiencias-de-escuta-territorializada-em-encontro-de-ouvidores-judiciais/",
+      "resumo": "Participação da Ouvidoria do Supremo destacou o fortalecimento das ouvidorias judiciais e a superação de barreiras de acesso à Justiça",
+      "publicado_em": "2026-11-30T11:21:40-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T13:00:03-03:00"
+    },
+    {
       "id": "e84130ecd3b3a538",
       "fonte_id": "stf",
       "fonte_nome": "STF",
@@ -366,6 +446,20 @@
         "falecimento"
       ],
       "coletado_em": "2026-11-30T08:00:03-03:00"
+    },
+    {
+      "id": "525d3e97f23c648a",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Eunício Oliveira deixa trajetória de destaque na política nacional",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/30/eunicio-oliveira-deixa-trajetoria-de-destaque-na-politica-nacional",
+      "resumo": "",
+      "publicado_em": "2026-11-30T11:41:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T13:00:03-03:00"
     },
     {
       "id": "b585b8b53adf8011",
@@ -500,6 +594,118 @@
         "aprova"
       ],
       "coletado_em": "2026-11-30T11:00:03-03:00"
+    },
+    {
+      "id": "85a3ba227717e1e0",
+      "fonte_id": "cvm",
+      "fonte_nome": "CVM",
+      "titulo": "Presidente Otto Lobo abre a Conferência em celebração aos 50 anos da CVM",
+      "link": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/especial-50-anos-cvm/presidente-otto-lobo-abre-a-conferencia-em-celebracao-aos-50-anos-da-cvm",
+      "resumo": "Evento acontece de 30/11 a 2/12, no Rio de Janeiro, e debate sobre as cinco décadas e o futuro da regulação, supervisão e desenvolvimento do mercado de capitais brasileiro",
+      "publicado_em": "2026-11-30T12:20:13-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T13:00:03-03:00"
+    },
+    {
+      "id": "619867fdf51e98d6",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Dino dá cinco dias para União reforçar combate a queimadas no Norte",
+      "link": "https://www.congressoemfoco.com.br/noticia/132003/dino-da-cinco-dias-para-uniao-reforcar-combate-a-queimadas-no-norte",
+      "resumo": "Ministro deu cinco dias à União para mobilizar as Forças Armadas, a Força Nacional e bombeiros de outros Estados.",
+      "publicado_em": "2026-11-30T12:32:20-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T13:00:03-03:00"
+    },
+    {
+      "id": "d4ee0f508641e319",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Lula parabeniza Alberto Núñez Feijóo por vitória da direita na Espanha",
+      "link": "https://www.congressoemfoco.com.br/noticia/132002/lula-parabeniza-alberto-nunez-feijoo-por-vitoria-da-direita-na-espanha",
+      "resumo": "Presidente desejou sucesso ao futuro governo e ressaltou a importância de manter a parceria econômica e diplomática entre os dois países.",
+      "publicado_em": "2026-11-30T12:31:44-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 26,
+      "tags": [
+        "diploma"
+      ],
+      "coletado_em": "2026-11-30T13:00:03-03:00"
+    },
+    {
+      "id": "2c6abc3f122a6cf4",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Deputada que sugeriu demitir petistas faz acordo de R$ 100 mil com MPT",
+      "link": "https://www.congressoemfoco.com.br/noticia/132000/deputada-que-sugeriu-demitir-petistas-faz-acordo-de-r-100-mil-com-mpt",
+      "resumo": "Índia Armelau deve realizar o pagamento em parcela única, no prazo de dez dias, com destinação ao Fundo de Amparo ao Trabalhador (FAT).",
+      "publicado_em": "2026-11-30T11:53:38-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "prazo",
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T13:00:03-03:00"
+    },
+    {
+      "id": "a46d68a4c4a94e9c",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "\"Bibi\" e \"Leila\": Dois nomes, dois destinos",
+      "link": "https://www.congressoemfoco.com.br/coluna/131999/bibi-e-leila--dois-nomes-dois-destinos",
+      "resumo": "Título histórico do Palmeiras e medida do Talibã expõem realidades distintas da luta das mulheres por reconhecimento, igualdade e direitos.",
+      "publicado_em": "2026-11-30T11:50:42-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T13:00:03-03:00"
+    },
+    {
+      "id": "4f2e40aa4e8dd0fa",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Vence nesta segunda prazo dado por Dino para transparência das emendas",
+      "link": "https://www.congressoemfoco.com.br/noticia/131998/vence-nesta-segunda-prazo-dado-por-dino-para-transparencia-das-emendas",
+      "resumo": "Governo e Congresso devem apresentar balanço das medidas de fiscalização e proposta de criação de um código único para rastrear os recursos públicos desde a indicação parlamentar até a execução.",
+      "publicado_em": "2026-11-30T11:16:37-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 66,
+      "tags": [
+        "prazo",
+        "recurso",
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T13:00:03-03:00"
+    },
+    {
+      "id": "e50c1bb865829f11",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "MPE pede desaprovação das contas de campanha de Michelle Bolsonaro",
+      "link": "https://www.congressoemfoco.com.br/noticia/131995/mpe-pede-desaprovacao-das-contas-de-campanha-de-michelle-bolsonaro",
+      "resumo": "Procuradoria apontou repasses irregulares a candidatos de outros partidos e pediu a devolução de R$ 2,3 mil ao Tesouro Nacional.",
+      "publicado_em": "2026-11-30T10:32:32-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T13:00:03-03:00"
     },
     {
       "id": "45acede9804b1d97",
@@ -637,7 +843,7 @@
       "titulo": "Inteligência artificial: Campus Coaf inicia atividades em parceria com a UnB",
       "link": "https://www.gov.br/coaf/pt-br/assuntos/noticias/ultimas-noticias/inteligencia-artificial-campus-coaf-inicia-atividades-em-parceria-com-a-unb",
       "resumo": "",
-      "publicado_em": "2026-11-30T10:45:09-03:00",
+      "publicado_em": "2026-11-30T11:04:57-03:00",
       "dia": "2026-11-30",
       "data_estimada": false,
       "score": 40,
@@ -665,7 +871,7 @@
       "id": "ef5004d861de40e0",
       "fonte_id": "cnj",
       "fonte_nome": "CNJ",
-      "titulo": "SireneJud: Curso orienta sobre uso do painel de dados ambientais da Justiça",
+      "titulo": "SireneJud: curso orienta sobre uso do painel de dados ambientais da Justiça",
       "link": "https://www.cnj.jus.br/sirenejud-curso-orienta-sobre-uso-do-painel-de-dados-ambientais-da-justica/",
       "resumo": "Uma nova capacitação autoinstrucional apresenta as funcionalidades do Painel Interativo Nacional de Dados Ambientais do Poder Judiciário (SireneJud), que reúne informações sobre ações judiciais de tema ambiental, áreas protegidas, terras indígenas e áreas de desmatamento, entre outros temas. O conte",
       "publicado_em": "2026-11-30T12:00:00-03:00",
@@ -676,6 +882,80 @@
         "acao"
       ],
       "coletado_em": "2026-11-30T11:00:03-03:00"
+    },
+    {
+      "id": "5da01ed45d70ebdb",
+      "fonte_id": "carf",
+      "fonte_nome": "CARF",
+      "titulo": "Plataforma VER recebe novas funcionalidades para a pesquisa de jurisprudência do CARF",
+      "link": "https://www.gov.br/carf/pt-br/assuntos/noticias/2026/plataforma-ver-recebe-novas-funcionalidades-para-a-pesquisa-de-jurisprudencia-do-carf",
+      "resumo": "Ferramenta ganha nova interface e amplia as possibilidades de consulta às decisões do Conselho, facilitando o acesso à jurisprudência.",
+      "publicado_em": "2026-11-30T11:26:56-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T13:00:03-03:00"
+    },
+    {
+      "id": "4e951c644f40f920",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Fachin lamenta morte de Eunício Oliveira e destaca trajetória política do parlamentar",
+      "link": "https://www.camara.leg.br/noticias/1324026-fachin-lamenta-morte-de-eunicio-oliveira-e-destaca-trajetoria-politica-do-parlamentar",
+      "resumo": "",
+      "publicado_em": "2026-11-30T11:25:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T13:00:03-03:00"
+    },
+    {
+      "id": "00de73916ab5f09e",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate transparência de algoritmos e moderação de conteúdo nas plataformas digitais",
+      "link": "https://www.camara.leg.br/noticias/1323346-comissao-debate-transparencia-de-algoritmos-e-moderacao-de-conteudo-nas-plataformas-digitais",
+      "resumo": "",
+      "publicado_em": "2026-11-30T11:23:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T13:00:03-03:00"
+    },
+    {
+      "id": "724758f51d2471aa",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão discute papel da filosofia e da sociologia na educação brasileira",
+      "link": "https://www.camara.leg.br/noticias/1323388-comissao-discute-papel-da-filosofia-e-da-sociologia-na-educacao-brasileira",
+      "resumo": "",
+      "publicado_em": "2026-11-30T11:13:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T13:00:03-03:00"
+    },
+    {
+      "id": "6298ced480d2e6b5",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Eunício Oliveira foi autor de emenda constitucional que reforça autonomia dos tribunais de contas",
+      "link": "https://www.camara.leg.br/noticias/1324019-eunicio-oliveira-foi-autor-de-emenda-constitucional-que-reforca-autonomia-dos-tribunais-de-contas",
+      "resumo": "",
+      "publicado_em": "2026-11-30T11:13:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T13:00:03-03:00"
     },
     {
       "id": "ea1914f888cbcd6e",
@@ -887,6 +1167,20 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-11-30T08:00:03-03:00"
+    },
+    {
+      "id": "55fdb7f719ecc55e",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "De escola em escola, jovens constroem uma ciência que cresce em rede",
+      "link": "https://agenciagov.ebc.com.br/noticias/202611/de-escola-em-escola-jovens-constroem-uma-ciencia-que-cresce-em-rede",
+      "resumo": "",
+      "publicado_em": "2026-11-29T12:13:00-03:00",
+      "dia": "2026-11-29",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-30T13:00:03-03:00"
     },
     {
       "id": "cf839a16a3536ded",
@@ -1261,7 +1555,7 @@
       "fonte_nome": "CNJ",
       "titulo": "Jornada da Leitura no Cárcere tem Conceição Evaristo e debates sobre cidadania e clima",
       "link": "https://www.cnj.jus.br/jornada-da-leitura-no-carcere-tem-conceicao-evaristo-e-debates-sobre-cidadania-e-clima/",
-      "resumo": "Mais de 320 unidades prisionais participaram da 7ª Jornada da Leitura no Cárcere, evento virtual promovido nesta semana pelo Conselho Nacional de Justiça em parceria com o Observatório do Livro e da Leitura  e com a Secretaria Nacional de Políticas Penais, com debates sobre literatura, emergência cl",
+      "resumo": "Mais de 320 unidades prisionais participaram da 7ª Jornada da Leitura no Cárcere, evento virtual promovido nesta semana pelo Conselho Nacional de Justiça em parceria com o Observatório do Livro e da Leitura e com a Secretaria Nacional de Políticas Penais, com debates sobre literatura, emergência cli",
       "publicado_em": "2026-11-28T12:00:00-03:00",
       "dia": "2026-11-28",
       "data_estimada": true,
@@ -3253,7 +3547,7 @@
       "fonte_nome": "CNJ",
       "titulo": "Justiça do Amapá adere a acordo para enfrentamento à violência contra a mulher no Judiciário",
       "link": "https://www.cnj.jus.br/justica-do-amapa-adere-a-acordo-para-enfrentamento-a-violencia-contra-a-mulher-no-judiciario/",
-      "resumo": "O Tribunal de Justiça do Estado do Amapá (TJAP) aderiu, nesta sexta-feira (27), ao acordo de cooperação técnica que prevê a implementação de medidas de prevenção e enfrentamento à violência contra a mulher no âmbito das corregedorias de Justiça. A assinatura ocorreu durante o encerramento da inspeçã",
+      "resumo": "O Tribunal de Justiça do Estado do Amapá (TJAP) aderiu, nesta sexta-feira (27), ao acordo de cooperação técnica que prevê a implementação de medidas de prevenção e enfrentamento à violência contra a mulher no âmbito das corregedorias de justiça. A assinatura ocorreu durante o encerramento da inspeçã",
       "publicado_em": "2026-11-27T12:00:00-03:00",
       "dia": "2026-11-27",
       "data_estimada": true,
@@ -3262,6 +3556,22 @@
         "acao"
       ],
       "coletado_em": "2026-11-28T11:00:03-03:00"
+    },
+    {
+      "id": "5325bc643e5dc68c",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Fórum de memória da Justiça do Trabalho completa 20 anos com projeto de preservação digital",
+      "link": "https://www.cnj.jus.br/forum-de-memoria-da-justica-do-trabalho-completa-20-anos-com-projeto-de-preservacao-digital/",
+      "resumo": "O Fórum Nacional Permanente em Defesa da Memória da Justiça do Trabalho (Memojutra) completa 20 anos em 2026. Como forma de destacar o marco histórico, magistrados e servidores que atuam na conservação e na preservação da memória da Justiça do Trabalho nos TRTs participaram de uma série de palestras",
+      "publicado_em": "2026-11-27T12:00:00-03:00",
+      "dia": "2026-11-27",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T13:00:03-03:00"
     },
     {
       "id": "bd7ffef257889807",
