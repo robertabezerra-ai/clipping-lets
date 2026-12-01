@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-01T11:00:03-03:00",
+  "gerado_em": "2026-12-01T13:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -302,6 +302,141 @@
       "coletado_em": "2026-12-01T11:00:03-03:00"
     },
     {
+      "id": "4146778f0dfb73c8",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "EPM promove congresso internacional sobre desafios contemporâneos da responsabilidade civil",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116195&pagina=1",
+      "resumo": "Magistrados do CSM prestigiaram evento.\n \n \n\tA Escola Paulista da Magistratura realizou, na última quinta (26) e sexta-feira (27), o VII Congresso Internacional de Responsabilidade",
+      "publicado_em": "2026-12-01T12:00:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T13:00:03-03:00"
+    },
+    {
+      "id": "16da4b8ced3d3782",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "Júri Simulado Faculdade Nove de Julho",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116150&pagina=1",
+      "resumo": "Magistrado presidiu a atividade.\n \n\tEstudantes de Direito da Faculdade Nove de Julho – Campus Mauá, participaram, na última quarta-feira (25), de júri simulado no Palácio",
+      "publicado_em": "2026-12-01T12:00:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T13:00:03-03:00"
+    },
+    {
+      "id": "4c3880610400b55d",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Confira os destaques da pauta do Plenário do STF para dezembro",
+      "link": "https://noticias.stf.jus.br/postsnoticias/confira-os-destaques-da-pauta-do-plenario-do-stf-para-dezembro/",
+      "resumo": "Julgamentos previstos envolvem temas como anistia a partidos por descumprimento de cotas raciais e de gênero e regras sobre recusa a tratamento médico",
+      "publicado_em": "2026-12-01T11:12:08-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 62,
+      "tags": [
+        "julgamento",
+        "julga"
+      ],
+      "coletado_em": "2026-12-01T13:00:03-03:00"
+    },
+    {
+      "id": "c9cb69199b27dcb2",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Trabalho infantil cai 9,2%, mas ainda afeta 1,5 milhão",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/trabalho-infantil-cai-9-2-mas-ainda-afeta-1-5-milhao",
+      "resumo": "",
+      "publicado_em": "2026-12-01T12:07:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T13:00:03-03:00"
+    },
+    {
+      "id": "37f4af36605bfe6a",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "MP destina R$ 24,6 milhões a terras indígenas e unidades de conservação",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/01/mp-destina-r-24-6-milhoes-a-terras-indigenas-e-unidades-de-conservacao",
+      "resumo": "",
+      "publicado_em": "2026-12-01T11:34:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T13:00:03-03:00"
+    },
+    {
+      "id": "6567737b16ffa8f8",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Velório de Eunício Oliveira reúne autoridades no Salão Negro do Congresso",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/velorio-de-eunicio-oliveira-reune-autoridades-no-salao-negro-do-congresso",
+      "resumo": "",
+      "publicado_em": "2026-12-01T11:34:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T13:00:03-03:00"
+    },
+    {
+      "id": "9ea42338188964ef",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "MP permite prorrogação de contratos temporários para emergências ambientais",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/01/mp-permite-prorrogacao-de-contratos-temporarios-para-emergencias-ambientais",
+      "resumo": "",
+      "publicado_em": "2026-12-01T11:26:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T13:00:03-03:00"
+    },
+    {
+      "id": "13cb449325d90756",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Senado conquista pela primeira vez Selo Diamante em avaliação de transparência",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/01/senado-conquista-pela-primeira-vez-selo-diamante-em-avaliacao-de-transparencia",
+      "resumo": "",
+      "publicado_em": "2026-12-01T11:24:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T13:00:03-03:00"
+    },
+    {
+      "id": "a2d1963cca5953a6",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "MP abre crédito de R$ 11 bilhões para subsidiar combustíveis",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/01/mp-abre-credito-de-r-11-bilhoes-para-subsidiar-combustiveis",
+      "resumo": "",
+      "publicado_em": "2026-12-01T11:12:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T13:00:03-03:00"
+    },
+    {
       "id": "3d60e271146069ff",
       "fonte_id": "senado",
       "fonte_nome": "Senado",
@@ -433,6 +568,20 @@
       "coletado_em": "2026-12-01T11:00:03-03:00"
     },
     {
+      "id": "2850cee15c98cfe6",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "RFB disponibiliza funcionalidades para Pessoas Físicas com Atividade Econômica (PFAE)  e expansão do atendimento ao Produtor Rural  (PRPF)",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/rfb-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf",
+      "resumo": "",
+      "publicado_em": "2026-12-01T12:04:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T13:00:03-03:00"
+    },
+    {
       "id": "f53e42b25638eec9",
       "fonte_id": "receita_federal",
       "fonte_nome": "Receita Federal",
@@ -449,6 +598,57 @@
       "coletado_em": "2026-12-01T08:00:03-03:00"
     },
     {
+      "id": "8bf71597c49c39dc",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Senad apresenta balanço de quatro anos da política sobre drogas com foco nas pessoas e nos territórios",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/senad-apresenta-balanco-de-quatro-anos-da-politica-sobre-drogas-com-foco-nas-pessoas-e-nos-territorios",
+      "resumo": "",
+      "publicado_em": "2026-12-01T12:00:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": true,
+      "score": 20,
+      "tags": [
+        "droga"
+      ],
+      "coletado_em": "2026-12-01T13:00:03-03:00"
+    },
+    {
+      "id": "15828d0d3cf29d33",
+      "fonte_id": "cvm",
+      "fonte_nome": "CVM",
+      "titulo": "Segundo dia da Conferência dos 50 anos da CVM abre com palestra do presidente da CNV da Argentina",
+      "link": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/especial-50-anos-cvm/segundo-dia-da-conferencia-dos-50-anos-da-cvm-abre-com-palestra-do-presidente-da-cnvda-argentina",
+      "resumo": "Roberto Silva, da Comisión Nacional de Valores, destacou temas como tokenização e regulação",
+      "publicado_em": "2026-12-01T11:44:39-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T13:00:03-03:00"
+    },
+    {
+      "id": "987c9769c1d16cbf",
+      "fonte_id": "cvm",
+      "fonte_nome": "CVM",
+      "titulo": "Exposição interativa celebra os 50 anos da CVM durante Conferência comemorativa",
+      "link": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/especial-50-anos-cvm/exposicao-interativa-celebra-os-50-anos-da-cvm-durante-conferencia-comemorativa",
+      "resumo": "Em 2027, a exposição completa estará disponível para visitação no Museu da B3, em São Paulo",
+      "publicado_em": "2026-12-01T11:31:14-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 2,
+      "tags": [
+        "acao",
+        "comemora",
+        "visita",
+        "exposicao"
+      ],
+      "coletado_em": "2026-12-01T13:00:03-03:00"
+    },
+    {
       "id": "d004a7fddd62e970",
       "fonte_id": "cvm",
       "fonte_nome": "CVM",
@@ -463,6 +663,116 @@
         "resolucao"
       ],
       "coletado_em": "2026-12-01T11:00:03-03:00"
+    },
+    {
+      "id": "70ad301e884040df",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Lula vai ao velório de Eunício Oliveira, seu ex-ministro, no Congresso",
+      "link": "https://www.congressoemfoco.com.br/noticia/132041/lula-vai-ao-velorio-de-eunicio-oliveira-seu-ex-ministro-no-congresso",
+      "resumo": "Recebido por Davi Alcolumbre e Hugo Motta, presidente prestou solidariedade à família do deputado, com quem manteve uma relação política de mais de duas décadas.",
+      "publicado_em": "2026-12-01T11:56:07-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 32,
+      "tags": [
+        "acao",
+        "solidariedade"
+      ],
+      "coletado_em": "2026-12-01T13:00:03-03:00"
+    },
+    {
+      "id": "4accb4b3c3e92393",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Prefeito de Sorocaba anuncia projeto para vetar uso de burca e niqab",
+      "link": "https://www.congressoemfoco.com.br/noticia/132040/prefeito-de-sorocaba-anuncia-projeto-para-vetar-uso-de-burca-e-niqab",
+      "resumo": "Rodrigo Manga afirmou que a proposta busca facilitar a identificação de pessoas e prevenir possíveis situações de violência.",
+      "publicado_em": "2026-12-01T11:51:01-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T13:00:03-03:00"
+    },
+    {
+      "id": "2ec7fc239d1b9ec8",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Vereador da Bahia é assassinado a tiros após sair de sessão da Câmara",
+      "link": "https://www.congressoemfoco.com.br/noticia/132039/vereador-da-bahia-e-assassinado-a-tiros-apos-sair-de-sessao-da-camara",
+      "resumo": "Nô do Papagaio cumpria seu primeiro mandato em Barra, no oeste baiano. Polícia Civil investiga a autoria e a motivação do crime.",
+      "publicado_em": "2026-12-01T11:34:10-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T13:00:03-03:00"
+    },
+    {
+      "id": "e8b0bfc45a5b0b88",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Indicação feminina ao STF teria ampla aprovação no Senado, diz Vieira",
+      "link": "https://www.congressoemfoco.com.br/noticia/132038/indicacao-feminina-ao-stf-teria-ampla-aprovacao-no-senado-diz-vieira",
+      "resumo": "Senador afirmou que as notícias sobre resistências a uma eventual indicação feminina fazem parte de uma tentativa de pressionar o presidente da República.",
+      "publicado_em": "2026-12-01T11:15:11-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T13:00:03-03:00"
+    },
+    {
+      "id": "37f281c009ac50d1",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Deputada propõe vetar reposição de aulas em fins de semana e feriados",
+      "link": "https://www.congressoemfoco.com.br/noticia/132036/deputada-propoe-vetar-reposicao-de-aulas-em-fins-de-semana-e-feriados",
+      "resumo": "Proposta busca assegurar o descanso semanal dos profissionais da educação e preservar o tempo de convivência familiar dos estudantes.",
+      "publicado_em": "2026-12-01T10:47:31-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T13:00:03-03:00"
+    },
+    {
+      "id": "9045f516a4d29edd",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Menos mortes, mais golpes: O cenário que Alckmin herdará na Segurança",
+      "link": "https://www.congressoemfoco.com.br/noticia/132033/menos-mortes-mais-golpes-o-cenario-que-alckmin-herdara-na-seguranca",
+      "resumo": "Em sete anos, os registros de roubos caíram 59% e os de estelionato cresceram 430%. A nova pasta também terá de lidar com a expansão das facções, a violência contra a mulher e a letalidade policial.",
+      "publicado_em": "2026-12-01T09:13:43-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T13:00:03-03:00"
+    },
+    {
+      "id": "7da7ed57f0ee454d",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Além das rodas de samba: Artistas que trocaram os palcos pela política",
+      "link": "https://www.congressoemfoco.com.br/noticia/132032/alem-das-rodas-de-samba-artistas-que-trocaram-os-palcos-pela-politica",
+      "resumo": "Da construção do Maracanã à defesa da igualdade racial e da cultura popular, sambistas de diferentes gerações deixaram suas marcas no Legislativo.",
+      "publicado_em": "2026-12-01T08:51:41-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T13:00:03-03:00"
     },
     {
       "id": "18fa37745f2bccf6",
@@ -530,6 +840,115 @@
         "acao"
       ],
       "coletado_em": "2026-12-01T08:00:03-03:00"
+    },
+    {
+      "id": "195efac0dee7d2a1",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Nova pesquisa do CNJ vai atualizar o perfil sociodemográfico da magistratura brasileira",
+      "link": "https://www.cnj.jus.br/nova-pesquisa-do-cnj-vai-atualizar-o-perfil-sociodemografico-da-magistratura-brasileira/",
+      "resumo": "Magistradas e magistrados de todo o país estão convidados a participar da nova edição da Pesquisa de Perfil Sociodemográfico das Magistradas e Magistrados. O levantamento busca conhecer as características demográficas, sociais, acadêmicas e profissionais de quem exerce ou exerceu a magistratura no B",
+      "publicado_em": "2026-12-01T12:00:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": true,
+      "score": 50,
+      "tags": [
+        "cade"
+      ],
+      "coletado_em": "2026-12-01T13:00:03-03:00"
+    },
+    {
+      "id": "67dd1f481df429c4",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "CNJ aprova política nacional para integrar ações do Judiciário voltadas à infância e juventude",
+      "link": "https://www.cnj.jus.br/cnj-aprova-politica-nacional-para-integrar-acoes-do-judiciario-voltadas-a-infancia-e-juventude/",
+      "resumo": "O Conselho Nacional de Justiça (CNJ) aprovou, por maioria, a Política Judiciária Nacional da Infância e Juventude (PJN-IJ), concebida como Política Judiciária Nacional Programática de caráter integrador. O documento tem como objetivo unificar o planejamento, a governança, a implementação, o monitora",
+      "publicado_em": "2026-12-01T12:00:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": true,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T13:00:03-03:00"
+    },
+    {
+      "id": "a7b561cf7248d5f9",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Em dois anos, IA generativa integra rotina de trabalho de 84% de magistrados consultados pelo CNJ",
+      "link": "https://www.cnj.jus.br/em-dois-anos-ia-generativa-integra-rotina-de-trabalho-de-84-de-magistrados-consultados-pelo-cnj/",
+      "resumo": "Em dois anos, o uso de inteligência artificial generativa (IAG) nas atividades profissionais do Poder Judiciário passou de 13,3% para 84% entre magistrados e magistradas consultados pelo Conselho Nacional de Justiça (CNJ). Entre servidores e servidoras, o percentual saltou de 15,5% para 80,6%. Os da",
+      "publicado_em": "2026-12-01T12:00:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T13:00:03-03:00"
+    },
+    {
+      "id": "235cc4a5602de6c6",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Deputados destacam atuação de Eunício Oliveira em defesa do Ceará",
+      "link": "https://www.camara.leg.br/noticias/1324513-deputados-destacam-atuacao-de-eunicio-oliveira-em-defesa-do-ceara",
+      "resumo": "",
+      "publicado_em": "2026-12-01T12:35:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T13:00:03-03:00"
+    },
+    {
+      "id": "e0a9f43b5f28c8e6",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Emendas parlamentares elevam orçamento de 2027 do Ministério do Turismo",
+      "link": "https://www.camara.leg.br/noticias/1324420-emendas-parlamentares-elevam-orcamento-de-2027-do-ministerio-do-turismo",
+      "resumo": "",
+      "publicado_em": "2026-12-01T12:05:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T13:00:03-03:00"
+    },
+    {
+      "id": "6679cce45f4a0c23",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova ampliação de fontes de recursos para o Fundo Nacional de Segurança Pública",
+      "link": "https://www.camara.leg.br/noticias/1324424-comissao-aprova-ampliacao-de-fontes-de-recursos-para-o-fundo-nacional-de-seguranca-publica",
+      "resumo": "",
+      "publicado_em": "2026-12-01T11:57:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 62,
+      "tags": [
+        "aprova",
+        "recurso",
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T13:00:03-03:00"
+    },
+    {
+      "id": "bde76cdaec3347c3",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Autoridades destacam capacidade de diálogo de Eunício Oliveira",
+      "link": "https://www.camara.leg.br/noticias/1324441-autoridades-destacam-capacidade-de-dialogo-de-eunicio-oliveira",
+      "resumo": "",
+      "publicado_em": "2026-12-01T11:16:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T13:00:03-03:00"
     },
     {
       "id": "457f4d0d08ab4a61",
@@ -2157,6 +2576,22 @@
       "coletado_em": "2026-12-01T08:00:03-03:00"
     },
     {
+      "id": "22489a18f2c0fb5c",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Câmara vota novas regras para planos de saúde pet",
+      "link": "https://www.congressoemfoco.com.br/artigo/132021/camara-vota-novas-regras-para-planos-de-saude-pet",
+      "resumo": "Debate na Câmara deve definir como garantir atendimento de urgência quando a rede credenciada falha.",
+      "publicado_em": "2026-11-30T17:22:08-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "novas regras"
+      ],
+      "coletado_em": "2026-12-01T13:00:03-03:00"
+    },
+    {
       "id": "e86ed8c231ab3e91",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -2188,6 +2623,22 @@
         "acao"
       ],
       "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "8db7a39d92d2dffc",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Ensinar a pensar de certo modo ou ensinar a pensar do modo certo?",
+      "link": "https://www.congressoemfoco.com.br/coluna/132018/ensinar-a-pensar-de-certo-modo-ou-ensinar-a-pensar-do-modo-certo",
+      "resumo": "Tema escolhido para a prova de 2026 levanta questionamentos sobre a capacidade do exame de avaliar a argumentação e o pensamento crítico.",
+      "publicado_em": "2026-11-30T16:33:21-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T13:00:03-03:00"
     },
     {
       "id": "a21cfa3b13941016",
