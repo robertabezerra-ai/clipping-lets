@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-12-01T08:00:03-03:00",
+  "gerado_em": "2026-12-01T11:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -251,6 +251,188 @@ window.DADOS = {
   ],
   "noticias": [
     {
+      "id": "e0f7abd3279a9137",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Banco é condenado por exigir que empregados batessem ponto e continuassem trabalhando",
+      "link": "https://www.tst.jus.br/-/banco-e-condenado-por-exigir-que-empregados-batessem-ponto-e-continuassem-trabalhando",
+      "resumo": "Para a 2ª Turma, prática registrada em agência no Rio de Janeiro caracteriza dano moral coletivo Imprimir Resumo: A 2ª Turma do TST manteve a condenação do Bradesco a pagar indenização por dano moral coletivo por adulterar a jornada de empregados. Numa agência do Rio de Janeiro, o gerente pressionav",
+      "publicado_em": "2026-12-01T10:00:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 76,
+      "tags": [
+        "condenado",
+        "condenacao",
+        "indenizacao",
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T11:00:03-03:00"
+    },
+    {
+      "id": "c5d235fe18005382",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Analista de TI de empresa pública pode trabalhar em outro estado por motivo de saúde",
+      "link": "https://www.tst.jus.br/-/analista-de-ti-de-empresa-publica-pode-trabalhar-em-outro-estado-por-motivo-de-saude",
+      "resumo": "Decisão aplicou, por analogia, norma do estatuto dos servidores públicos que admitem a remoção Imprimir Resumo: Um analista de TI da Cobra Tecnologia, empresa pública, pediu transferência de Brasília (DF) para João Pessoa (PB) para continuar o tratamento de saúde perto da família. A remoção foi refe",
+      "publicado_em": "2026-12-01T09:28:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 52,
+      "tags": [
+        "decisao"
+      ],
+      "coletado_em": "2026-12-01T11:00:03-03:00"
+    },
+    {
+      "id": "9edb10562b5ac708",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Conciliação no TST resulta em três acordos coletivos do setor marítimo",
+      "link": "https://www.tst.jus.br/-/conciliacao-no-tst-resulta-em-tres-acordos-coletivos-do-setor-maritimo",
+      "resumo": "Reajustes salariais, escala 1x1 e benefícios estão entre as condições negociadas para profissionais do apoio marítimo, de embarcações CTV e de unidades de produção (FPSOs) Imprimir 1º/12/2026 - Uma mesma mesa de conciliação no Tribunal Superior do Trabalho (TST) resultou na assinatura de três acordo",
+      "publicado_em": "2026-12-01T09:18:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T11:00:03-03:00"
+    },
+    {
+      "id": "3d60e271146069ff",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Lei homenageia legado dos poloneses no Brasil",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/01/lei-homenageia-legado-dos-poloneses-no-brasil",
+      "resumo": "",
+      "publicado_em": "2026-12-01T10:40:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 20,
+      "tags": [
+        "homenageia"
+      ],
+      "coletado_em": "2026-12-01T11:00:03-03:00"
+    },
+    {
+      "id": "20ecf69e4dd4dec4",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Pessoas com epilepsia poderão ter programa nacional de atenção no SUS",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/01/pessoas-com-epilepsia-poderao-ter-programa-nacional-de-atencao-no-sus",
+      "resumo": "",
+      "publicado_em": "2026-12-01T10:17:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T11:00:03-03:00"
+    },
+    {
+      "id": "9b80ce60c6b0d387",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Orçamento de 2027: relatórios setoriais serão apresentados nesta semana",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/orcamento-de-2027-relatorios-setoriais-serao-apresentados-nesta-semana",
+      "resumo": "",
+      "publicado_em": "2026-12-01T09:44:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T11:00:03-03:00"
+    },
+    {
+      "id": "c809d8a784a062e8",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Material didático para PcD deve ser disponibilizado com os demais, propõe Mara",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/material-didatico-para-pcd-deve-ser-disponibilizado-com-os-demais-propoe-mara",
+      "resumo": "",
+      "publicado_em": "2026-12-01T09:25:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T11:00:03-03:00"
+    },
+    {
+      "id": "3004c6ce366b2793",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Plenário: autonomia da segurança do DF e celulares em presídios estão na pauta",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/plenario-autonomia-da-seguranca-do-df-e-celulares-em-presidios-estao-na-pauta",
+      "resumo": "",
+      "publicado_em": "2026-12-01T09:10:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T11:00:03-03:00"
+    },
+    {
+      "id": "6581a5fbf187098c",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Lei que atualiza ECA para garantir educação básica obrigatória é sancionada",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/lei-que-atualiza-eca-para-garantir-educacao-basica-obrigatoria-e-sancionada",
+      "resumo": "",
+      "publicado_em": "2026-12-01T08:52:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "sancionada",
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T11:00:03-03:00"
+    },
+    {
+      "id": "66657dca66f54bc7",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Nova lei prevê campanha para primeiros socorros em caso de engasgo",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/nova-lei-preve-campanha-para-primeiros-socorros-em-caso-de-engasgo",
+      "resumo": "",
+      "publicado_em": "2026-12-01T08:46:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T11:00:03-03:00"
+    },
+    {
+      "id": "118e09e2db59ec4b",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Lei das Estatais e segurança pública são destaques do Plenário",
+      "link": "https://www12.senado.leg.br/noticias/videos/2026/12/lei-das-estatais-e-seguranca-publica-sao-destaques-do-plenario",
+      "resumo": "",
+      "publicado_em": "2026-12-01T08:40:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T11:00:03-03:00"
+    },
+    {
+      "id": "f63a560bfb55b0a6",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Comissão de Assuntos Sociais analisa plano contra doença pulmonar crônica",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/comissao-de-assuntos-sociais-analisa-plano-contra-doenca-pulmonar-cronica",
+      "resumo": "",
+      "publicado_em": "2026-12-01T08:26:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T11:00:03-03:00"
+    },
+    {
       "id": "f53e42b25638eec9",
       "fonte_id": "receita_federal",
       "fonte_nome": "Receita Federal",
@@ -267,6 +449,73 @@ window.DADOS = {
       "coletado_em": "2026-12-01T08:00:03-03:00"
     },
     {
+      "id": "d004a7fddd62e970",
+      "fonte_id": "cvm",
+      "fonte_nome": "CVM",
+      "titulo": "CVM edita regra com ajustes pontuais à Resolução 160",
+      "link": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/cvm-edita-regra-com-ajustes-pontuais-a-resolucao-cvm-160",
+      "resumo": "Norma incorpora entendimentos consolidados na supervisão e em contribuições do mercado",
+      "publicado_em": "2026-12-01T09:30:31-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "resolucao"
+      ],
+      "coletado_em": "2026-12-01T11:00:03-03:00"
+    },
+    {
+      "id": "18fa37745f2bccf6",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Prefeito fica ilhado e usa bote para sair de casa após enchente em MG",
+      "link": "https://www.congressoemfoco.com.br/noticia/132031/prefeito-fica-ilhado-e-usa-bote-para-sair-de-casa-apos-enchente-em-mg",
+      "resumo": "Temporal atingiu Matias Barbosa, na Zona da Mata mineira, deixou cerca de 300 pessoas desalojadas e levou município a decretar situação de emergência.",
+      "publicado_em": "2026-12-01T08:25:21-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T11:00:03-03:00"
+    },
+    {
+      "id": "f943af8326453695",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Alckmin na Segurança: Veja 10 desafios do futuro ministro no Congresso",
+      "link": "https://www.congressoemfoco.com.br/noticia/132030/alckmin-na-seguranca-veja-10-desafios-do-futuro-ministro-no-congresso",
+      "resumo": "Da redução da maioridade penal ao combate às facções, Geraldo Alckmin terá de negociar mudanças na legislação, recursos e a integração das forças policiais. O primeiro desafio será estruturar o próprio ministério.",
+      "publicado_em": "2026-12-01T07:50:38-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "recurso",
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T11:00:03-03:00"
+    },
+    {
+      "id": "e0470ec851f2303b",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Erika Hilton critica nova ofensiva de empresários contra o fim da 6x1",
+      "link": "https://www.congressoemfoco.com.br/noticia/132029/erika-hilton-critica-nova-ofensiva-de-empresarios-contra-o-fim-da-6x1",
+      "resumo": "Deputada defende regulamentação do governo Lula e cobra respeito à redução da jornada aprovada pelo Congresso.",
+      "publicado_em": "2026-12-01T07:43:29-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 68,
+      "tags": [
+        "regulamenta",
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T11:00:03-03:00"
+    },
+    {
       "id": "7a0cc45d07253d68",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -281,6 +530,79 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-01T08:00:03-03:00"
+    },
+    {
+      "id": "457f4d0d08ab4a61",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissões debatem risco de desabastecimento de óleo diesel no país",
+      "link": "https://www.camara.leg.br/noticias/1323953-comissoes-debatem-risco-de-desabastecimento-de-oleo-diesel-no-pais",
+      "resumo": "",
+      "publicado_em": "2026-12-01T10:25:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T11:00:03-03:00"
+    },
+    {
+      "id": "d81971953e4ececb",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Projeto aumenta valor máximo para transferência de imóvel sem necessidade de escritura pública",
+      "link": "https://www.camara.leg.br/noticias/1307453-projeto-aumenta-valor-maximo-para-transferencia-de-imovel-sem-necessidade-de-escritura-publica",
+      "resumo": "",
+      "publicado_em": "2026-12-01T09:36:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T11:00:03-03:00"
+    },
+    {
+      "id": "ca3bff7264a791ad",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Cancelado debate sobre os efeitos do fim do regime de transição do pedágio free flow",
+      "link": "https://www.camara.leg.br/noticias/1323199-cancelado-debate-sobre-os-efeitos-do-fim-do-regime-de-transicao-do-pedagio-free-flow",
+      "resumo": "",
+      "publicado_em": "2026-12-01T08:35:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T11:00:03-03:00"
+    },
+    {
+      "id": "8c6707df09e9346c",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Cancelado debate sobre mortandade de peixes em rios no sul do Pará",
+      "link": "https://www.camara.leg.br/noticias/1323205-cancelado-debate-sobre-mortandade-de-peixes-em-rios-no-sul-do-para",
+      "resumo": "",
+      "publicado_em": "2026-12-01T08:25:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T11:00:03-03:00"
+    },
+    {
+      "id": "545d695963a4db15",
+      "fonte_id": "cade",
+      "fonte_nome": "Cade",
+      "titulo": "Cade abre vaga de estágio para estudantes de Economia, Estatística e Ciência de Dados",
+      "link": "https://www.gov.br/cade/pt-br/assuntos/noticias/cade-abre-vaga-de-estagio-para-estudantes-de-economia-estatistica-e-ciencia-de-dados",
+      "resumo": "",
+      "publicado_em": "2026-12-01T12:00:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": true,
+      "score": 25,
+      "tags": [
+        "cade",
+        "vaga de estagio"
+      ],
+      "coletado_em": "2026-12-01T11:00:03-03:00"
     },
     {
       "id": "22b78f06388ee6ca",
@@ -1395,6 +1717,20 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-01T08:00:03-03:00"
+    },
+    {
+      "id": "4107330f1c6b3bbf",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Governo do Brasil reforça ações de combate a incêndios florestais no Pará",
+      "link": "https://agenciagov.ebc.com.br/noticias/202611/governo-do-brasil-reforca-acoes-de-combate-a-incendios-florestais-no-para-1",
+      "resumo": "",
+      "publicado_em": "2026-11-30T21:08:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T11:00:03-03:00"
     },
     {
       "id": "2b5d685a1755c8ef",
@@ -2514,6 +2850,36 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-01T08:00:03-03:00"
+    },
+    {
+      "id": "049cc1cb2da9e5ae",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Fachin defende responsabilidade, disposição e empatia na abertura do 20º Encontro Nacional do Judiciário",
+      "link": "https://www.cnj.jus.br/fachin-defende-responsabilidade-disposicao-e-empatia-na-abertura-do-20o-encontro-nacional-do-judiciario/",
+      "resumo": "O presidente do Conselho Nacional de Justiça (CNJ) e do Supremo Tribunal Federal (STF), ministro Edson Fachin, defendeu, na abertura do 20º Encontro Nacional do Poder Judiciário, nesta segunda-feira (30/11), em Fortaleza (CE), a independência de magistradas e magistrados como condição para a democra",
+      "publicado_em": "2026-11-30T12:00:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T11:00:03-03:00"
+    },
+    {
+      "id": "a71caf5d265a8eae",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "CNJ vai remunerar catadores que fazem coleta de resíduos do órgão",
+      "link": "https://www.cnj.jus.br/cnj-vai-remunerar-catadores-que-fazem-coleta-de-residuos-do-orgao/",
+      "resumo": "As orientações do Conselho Nacional de Justiça (CNJ) em relação à remuneração de catadores serão atendidas pelo próprio órgão. Nesta segunda-feira (30/11), foi assinado acordo com a Associação Nacional dos Catadores e Catadoras de Materiais Recicláveis (ANCAT), que fará o serviço de coleta dos resíd",
+      "publicado_em": "2026-11-30T12:00:00-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T11:00:03-03:00"
     },
     {
       "id": "5da01ed45d70ebdb",
