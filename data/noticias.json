@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-01T13:00:03-03:00",
+  "gerado_em": "2026-12-01T17:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -161,7 +161,7 @@
     {
       "id": "senado",
       "status": "ok",
-      "itens": 19,
+      "itens": 20,
       "erro": null
     },
     {
@@ -251,6 +251,116 @@
   ],
   "noticias": [
     {
+      "id": "1874d16865eb5a01",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Em pauta a melhor idade: mutirão movimenta mais de R$ 35 milhões",
+      "link": "https://www.tst.jus.br/-/em-pauta-a-melhor-idade-mutirao-movimenta-mais-de-r-35-milhoes",
+      "resumo": "30/11/2026 - A Justiça do Trabalho concluiu o projeto Em Pauta a Melhor Idade, iniciativa voltada à conciliação de processos trabalhistas envolvendo pessoas com 60 anos ou mais. Ao todo, foram realizadas 1.931 audiências e fechados 404 acordos, que movimentaram mais de R$ 35 milhões. A mobilização o",
+      "publicado_em": "2026-12-01T15:19:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 62,
+      "tags": [
+        "trabalhista",
+        "processo",
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "628a719778e21611",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Mudanças na escala 6x1 repercutem nas redes sociais do TST | Direto da Rede",
+      "link": "https://www.tst.jus.br/-/mudancas-na-escala-6x1-repercutem-nas-redes-sociais-do-tst-%7C-direto-da-rede",
+      "resumo": "30/11/2026 - A mudança na escala 6x1 movimentou as redes sociais e gerou dúvidas sobre a jornada de trabalho e o valor dos salários. Esse é o tema do quadro Direto da Rede. A Emenda Constitucional nº 141/2026 prevê a redução gradual da jornada máxima semanal de 44 para 40 horas, com dois dias de des",
+      "publicado_em": "2026-12-01T15:18:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "7e43c9d5f0e76424",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Professor dispensado durante tratamento de câncer deve ser indenizado",
+      "link": "https://www.tst.jus.br/-/professor-dispensado-durante-tratamento-de-cancer-deve-ser-indenizado",
+      "resumo": "30/11/2026 - A Segunda Turma do Tribunal Superior do Trabalho reconheceu como discriminatória a dispensa de um professor universitário que trabalhava havia quase 30 anos na instituição e enfrentava um tratamento contra o câncer. O colegiado determinou a reintegração imediata do profissional, com res",
+      "publicado_em": "2026-12-01T15:15:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "4eb1b9f07b8dcb96",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Bancário vítima de apelidos ofensivos por condição de saúde receberá indenização",
+      "link": "https://www.tst.jus.br/-/bancario-vitima-de-apelidos-ofensivos-por-condicao-de-saude-recebera-indenizacao",
+      "resumo": "30/11/2026 - A Terceira Turma do Tribunal Superior do Trabalho aumentou de R$ 10 mil para R$ 20 mil a indenização por danos morais a ser paga a um bancário vítima de apelidos pejorativos relacionados ao diagnóstico de lesão por esforços repetitivos (LER). Testemunhas confirmaram que colegas faziam c",
+      "publicado_em": "2026-12-01T15:10:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 72,
+      "tags": [
+        "repetitivo",
+        "indenizacao",
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "be67eec2142fac9b",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Ex-gerente de indústria farmacêutica não consegue estabilidade por dirigir cooperativa",
+      "link": "https://www.tst.jus.br/-/ex-gerente-de-industria-farmaceutica-nao-consegue-estabilidade-por-dirigir-cooperativa",
+      "resumo": "30/11/2026 - A Sétima Turma do Tribunal Superior do Trabalho negou o pedido de estabilidade no emprego feito por um ex-gerente de uma indústria farmacêutica que também exercia a função de dirigente de uma cooperativa de consumo. O trabalhador alegava ter direito à proteção contra a dispensa sem just",
+      "publicado_em": "2026-12-01T15:05:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "4afd4f6cbbea60e8",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Encontro nacional debate combate ao assédio e à discriminação",
+      "link": "https://www.tst.jus.br/-/encontro-nacional-debate-combate-ao-assedio-e-a-discriminacao",
+      "resumo": "30/11/2026 - O Tribunal Superior do Trabalho sediou o 4º Encontro Nacional das Comissões de Prevenção e Enfrentamento ao Assédio e à Discriminação, promovido pelo Conselho Nacional de Justiça. O evento reuniu magistrados, especialistas e representantes de tribunais de todo o país para discutir medid",
+      "publicado_em": "2026-12-01T15:03:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "1cc11f1cea656511",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Cooperativa responde por práticas homofóbicas de funcionários contra engenheiro",
+      "link": "https://www.tst.jus.br/-/cooperativa-responde-por-praticas-homofobicas-de-funcionarios-contra-engenheiro",
+      "resumo": "30/11/2026 - A Primeira Turma do Tribunal Superior do Trabalho manteve a responsabilidade de uma cooperativa por homofobia contra um engenheiro de produção. O trabalhador relatou ter sido alvo de piadas, comentários discriminatórios, mensagens intimidatórias e ameaças, além de ter encontrado express",
+      "publicado_em": "2026-12-01T14:58:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
       "id": "e0f7abd3279a9137",
       "fonte_id": "tst",
       "fonte_nome": "TST",
@@ -302,6 +412,34 @@
       "coletado_em": "2026-12-01T11:00:03-03:00"
     },
     {
+      "id": "321d0cc9a5cedd09",
+      "fonte_id": "trt2",
+      "fonte_nome": "TRT-2",
+      "titulo": "Segurança institucional do TRT-2 participa de encontro nacional no norte do Brasil",
+      "link": "https://ww2.trt2.jus.br/noticias/noticias/noticia/seguranca-institucional-do-trt-2-participa-de-encontro-nacional-no-norte-do-brasil",
+      "resumo": "",
+      "publicado_em": "2026-12-01T12:00:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "aaea16b8a90a6d90",
+      "fonte_id": "trt2",
+      "fonte_nome": "TRT-2",
+      "titulo": "TRT-2 é reconhecido por ações de combate ao racismo",
+      "link": "https://ww2.trt2.jus.br/noticias/noticias/noticia/trt-2-e-reconhecido-por-acoes-de-combate-ao-racismo",
+      "resumo": "",
+      "publicado_em": "2026-12-01T12:00:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
       "id": "4146778f0dfb73c8",
       "fonte_id": "tjsp",
       "fonte_nome": "TJSP",
@@ -319,15 +457,95 @@
       "id": "16da4b8ced3d3782",
       "fonte_id": "tjsp",
       "fonte_nome": "TJSP",
-      "titulo": "Júri Simulado Faculdade Nove de Julho",
+      "titulo": "TJSP recebe alunos de Direito para simulação de Tribunal do Júri",
       "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116150&pagina=1",
       "resumo": "Magistrado presidiu a atividade.\n \n\tEstudantes de Direito da Faculdade Nove de Julho – Campus Mauá, participaram, na última quarta-feira (25), de júri simulado no Palácio",
       "publicado_em": "2026-12-01T12:00:00-03:00",
       "dia": "2026-12-01",
       "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T13:00:03-03:00"
+    },
+    {
+      "id": "399f9649b0593e0c",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "InspirAÇÕES: servidores e magistrados se unem aos Correios para transformar Natal de crianças acolhidas institucionalmente",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116208&pagina=1",
+      "resumo": "Iniciativa dos Correios foi abraçada pelo TJSP.\n \n\tO período de Natal é associado a encontros familiares, celebrações e afeto. Para crianças e adolescentes que vivem",
+      "publicado_em": "2026-12-01T12:00:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": true,
       "score": 40,
       "tags": [],
-      "coletado_em": "2026-12-01T13:00:03-03:00"
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "22ac9aecf894fd34",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "PPA Novos Tempos promove recital no Museu do Tribunal",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116211&pagina=1",
+      "resumo": "Sarau musical reuniu talentos. \n \n\tO Programa Novos Tempos – Preparação à Aposentadoria de Magistrados(as) e Valorização dos(as) Aposentados(as) – PPA Novos Tempos, coordenado pela desembargadora",
+      "publicado_em": "2026-12-01T12:00:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "5dc5dd18ca7b7891",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Pesquisa do CNJ vai atualizar perfil sociodemográfico da magistratura brasileira",
+      "link": "https://noticias.stf.jus.br/postsnoticias/pesquisa-do-cnj-vai-atualizar-perfil-sociodemografico-da-magistratura-brasileira/",
+      "resumo": "Levantamento vai apontar como transformações tecnológicas e novas rotinas de trabalho repercutem na atividade e na saúde de juízas e juízes",
+      "publicado_em": "2026-12-01T16:51:08-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "74cae87e26033b79",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "STF determina que União e estados informem medidas contra responsáveis por incêndios florestais",
+      "link": "https://noticias.stf.jus.br/postsnoticias/stf-determina-que-uniao-e-estados-informem-medidas-contra-responsaveis-por-incendios-florestais/",
+      "resumo": "Ministro Flávio Dino também solicitou ao CNJ e ao CNMP informações sobre a atuação do Poder Judiciário e do Ministério Público em relação aos incêndios na Amazônia e no Pantanal",
+      "publicado_em": "2026-12-01T16:07:33-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "3c038905e627a9c2",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "STF mantém ressarcimento e punições definitivas por improbidade não intencional",
+      "link": "https://noticias.stf.jus.br/postsnoticias/stf-mantem-ressarcimento-e-punicoes-definitivas-por-improbidade-nao-intencional/",
+      "resumo": "Tribunal manteve entendimento de que devem ser mantidos efeitos das condenações sem possibilidade de recursos até a data em que a nova legislação entrou em vigor",
+      "publicado_em": "2026-12-01T13:00:15-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 66,
+      "tags": [
+        "improbidade",
+        "recurso",
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
     },
     {
       "id": "4c3880610400b55d",
@@ -345,6 +563,151 @@
         "julga"
       ],
       "coletado_em": "2026-12-01T13:00:03-03:00"
+    },
+    {
+      "id": "cadd21c334c73c28",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Congresso Nacional vai promulgar PEC da Segurança Pública nesta quinta-feira",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/01/congresso-nacional-vai-promulgar-pec-da-seguranca-publica-nesta-quinta-feira",
+      "resumo": "",
+      "publicado_em": "2026-12-01T16:49:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "b3c25dbb815e92e1",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Projeto prevê remoção e licença remunerada a servidoras vítimas de violência",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-preve-remocao-e-licenca-remunerada-a-servidoras-vitimas-de-violencia",
+      "resumo": "",
+      "publicado_em": "2026-12-01T16:30:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "d5bbdc9f9973b4f1",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Engenharia e agronomia podem ampliar representatividade em conselhos",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/engenharia-e-agronomia-podem-ampliar-representatividade-em-conselhos",
+      "resumo": "",
+      "publicado_em": "2026-12-01T16:16:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "2f8a2495f57cf1d6",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Operadoras do Sistema de Pagamentos Brasileiro podem ganhar marco legal",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/operadoras-do-sistema-de-pagamentos-brasileiro-podem-ganhar-marco-legal",
+      "resumo": "",
+      "publicado_em": "2026-12-01T15:49:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "0a658943e64c0c4f",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Paulo Paim deixa mensagem de carinho na parede de autógrafos da Rádio Senado",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/paulo-paim-deixa-mensagem-de-carinho-na-parede-de-autografos-da-radio-senado",
+      "resumo": "",
+      "publicado_em": "2026-12-01T14:53:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "adi"
+      ],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "daf2003e412a011c",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Lei institui 1º de junho como Dia Nacional da Parentalidade",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/01/lei-institui-1o-de-junho-como-dia-nacional-da-parentalidade",
+      "resumo": "",
+      "publicado_em": "2026-12-01T14:51:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "9b30c757797478c5",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "CAS analisa restrições a alimentos ultraprocessados em escolas",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/cas-analisa-restricoes-a-alimentos-ultraprocessados-em-escolas",
+      "resumo": "",
+      "publicado_em": "2026-12-01T14:44:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "47be4c44ff56b2ca",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Autoridades prestam últimas homenagens a Eunício Oliveira no Congresso",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/autoridades-prestam-ultimas-homenagens-a-eunicio-oliveira-no-congresso",
+      "resumo": "",
+      "publicado_em": "2026-12-01T14:37:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "5f21cfd79b8aa134",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Medida provisória que subsidia diesel é prorrogada por mais 60 dias",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/medida-provisoria-que-subsidia-diesel-e-prorrogada-por-mais-60-dias",
+      "resumo": "",
+      "publicado_em": "2026-12-01T14:34:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 60,
+      "tags": [
+        "medida provisoria",
+        "prorrogad"
+      ],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "f57511c6da20c579",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Velório de Eunício Oliveira reúne Davi, Motta e Lula no Salão Negro do Congresso",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/01/velorio-de-eunicio-oliveira-reune-davi-motta-e-lula-no-salao-negro-do-congresso",
+      "resumo": "",
+      "publicado_em": "2026-12-01T14:24:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
     },
     {
       "id": "c9cb69199b27dcb2",
@@ -568,6 +931,36 @@
       "coletado_em": "2026-12-01T11:00:03-03:00"
     },
     {
+      "id": "002bf242c46a8161",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Receita Federal apreende mais de R$ 1 milhão em mercadorias estrangeiras em Cascavel",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-apreende-mais-de-r-1-milhao-em-mercadorias-estrangeiras-em-cascavel",
+      "resumo": "",
+      "publicado_em": "2026-12-01T14:01:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 26,
+      "tags": [
+        "apreende"
+      ],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "f7c5989ee0d8eef4",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Receita Federal encontra R$ 5 milhões em mercadorias ocultas em ônibus de turismo",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-encontra-r-5-milhoes-em-mercadorias-ocultas-em-onibus-de-turismo",
+      "resumo": "",
+      "publicado_em": "2026-12-01T13:49:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
       "id": "2850cee15c98cfe6",
       "fonte_id": "receita_federal",
       "fonte_nome": "Receita Federal",
@@ -612,6 +1005,250 @@
         "droga"
       ],
       "coletado_em": "2026-12-01T13:00:03-03:00"
+    },
+    {
+      "id": "ca680c6d43e06100",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Força Nacional celebra aniversário e homenageia profissionais que contribuíram para missões em todo o País",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/forca-nacional-celebra-aniversario-e-homenageia-profissionais-que-contribuiram-para-missoes-em-todo-o-pais",
+      "resumo": "",
+      "publicado_em": "2026-12-01T12:00:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": true,
+      "score": 0,
+      "tags": [
+        "homenageia",
+        "aniversario"
+      ],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "3d2496e58da1c784",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Comitiva do Governo Federal chega à área de mata atingida por incêndios no Pará para avaliar danos e prestar assistência à região",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/comitiva-do-governo-federal-chega-a-area-de-mata-atingida-por-incendios-no-para-para-avaliar-os-danos-e-prestar-assistencia-a-regiao",
+      "resumo": "",
+      "publicado_em": "2026-12-01T12:00:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "e42c4c26554e8644",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "MJSP entrega antidrones às polícias do Rio de Janeiro e amplia capacidade de combate às facções",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/mjsp-entrega-antidrones-as-policias-do-rio-de-janeiro-e-amplia-capacidade-de-combate-as-faccoes",
+      "resumo": "",
+      "publicado_em": "2026-12-01T12:00:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "58cad673c10129e0",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Projeto Rua com Dignidade amplia acesso a direitos da população em situação de rua no DF",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/projeto-rua-com-dignidade-amplia-acesso-a-direitos-da-populacao-em-situacao-de-rua-no-df",
+      "resumo": "",
+      "publicado_em": "2026-12-01T12:00:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "771bb0ea2c070d64",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Crédito do Trabalhador chega a R$ 200 bilhões em empréstimos desde o lançamento",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/credito-do-trabalhador-chega-a-r-200-bilhoes-em-emprestimos-desde-o-lancamento",
+      "resumo": "",
+      "publicado_em": "2026-12-01T16:40:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "5efaa078d23e0fa3",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Acordo entre Ministério das Cidades e USP mira regulação de mobilidade e saneamento",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/acordo-entre-ministerio-das-cidades-e-usp-mira-regulacao-de-mobilidade-e-saneamento",
+      "resumo": "",
+      "publicado_em": "2026-12-01T15:24:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "ab985a8a6ff422bb",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Governo do Brasil regulamenta programa de pesquisa e inovação para agricultura familiar",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/governo-do-brasil-regulamenta-programa-de-pesquisa-e-inovacao-para-agricultura-familiar",
+      "resumo": "",
+      "publicado_em": "2026-12-01T15:01:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 60,
+      "tags": [
+        "regulamenta",
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "a4f2154c5a853343",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Wolney Queiroz fala sobre voto como prova de vida no 'Bom Dia, Ministro'",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/wolney-queiroz-destaca-o-numero-de-brasileiros-que-conseguiram-a-prova-de-vida-por-meio-do-voto-nas-eleicoes-2026-no-201cbom-dia-ministro201d",
+      "resumo": "",
+      "publicado_em": "2026-12-01T13:46:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "f83080e44af38724",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Pela 1ª vez em 40 anos, Brasil tem queda simultânea em casos e mortalidade de HIV e aids",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/pela-primeira-vez-em-40-anos-brasil-registra-queda-em-infeccoes-pelo-hiv-casos-de-aids-e-mortalidade",
+      "resumo": "",
+      "publicado_em": "2026-12-01T13:32:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "multa"
+      ],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "f1eed77dd7a91443",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Plano de integração do Rio São Francisco reserva 87% das águas para consumo humano",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/ana-aprova-plano-de-gestao-anual-do-projeto-de-integracao-do-rio-sao-francisco-para-2027-com-foco-na-seguranca-hidrica",
+      "resumo": "",
+      "publicado_em": "2026-12-01T12:28:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "468f5bd3eff9a890",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Receita Federal disponibiliza funcionalidades para Pessoas Físicas com Atividade Econômica (PFAE) e expansão do atendimento ao Produtor Rural (PRPF)",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf",
+      "resumo": "",
+      "publicado_em": "2026-12-01T12:00:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "c7dce6d8ca1fc17f",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Mercado regulado de carbono do Brasil ganha projeção na COP31",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/mercado-regulado-de-carbono-do-brasil-ganha-projecao-na-cop31",
+      "resumo": "",
+      "publicado_em": "2026-12-01T12:00:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "3de38584e0ec55f8",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "PGFN apresenta em seminário iniciativas para promover equidade de gênero e raça",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/pgfn-apresenta-em-seminario-iniciativas-para-promover-equidade-de-genero-e-raca",
+      "resumo": "",
+      "publicado_em": "2026-12-01T12:00:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": true,
+      "score": 30,
+      "tags": [
+        "seminario"
+      ],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "872c93153cae9e3e",
+      "fonte_id": "cvm",
+      "fonte_nome": "CVM",
+      "titulo": "Algoritmos e ativos tokenizados pautam debate sobre supervisão de mercado na Conferência CVM 50 anos",
+      "link": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/especial-50-anos-cvm/algoritmos-e-ativos-tokenizados-pautam-debate-sobre-supervisao-de-mercado-na-conferencia-cvm-50-anos",
+      "resumo": "Superintendes da SMD e SMI da Autarquia debatem sobre os desafios da supervisão no cenário atual do mercado de capitais",
+      "publicado_em": "2026-12-01T16:11:05-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "99ed53e9759f09cb",
+      "fonte_id": "cvm",
+      "fonte_nome": "CVM",
+      "titulo": "Secretário-Geral da IOSCO participa do segundo dia da Conferência em celebração aos 50 anos da CVM",
+      "link": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/especial-50-anos-cvm/secretario-geral-da-iosco-participa-do-segundo-dia-da-conferencia-em-celebracao-aos-50-anos-da-cvm",
+      "resumo": "Rodrigo Buenaventura palestrou durante o evento para participantes do mercado",
+      "publicado_em": "2026-12-01T15:41:48-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "ae9d448b047018fb",
+      "fonte_id": "cvm",
+      "fonte_nome": "CVM",
+      "titulo": "Painéis da Conferência em celebração aos 50 anos da CVM debatem infraestrutura do mercado de capitais e tokenização de ativos",
+      "link": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/especial-50-anos-cvm/paineis-da-conferencia-em-celebracao-aos-50-anos-da-cvm-debatem-infraestrutura-do-mercado-de-capitais-e-tokenizacao-de-ativos",
+      "resumo": "Diretor João Accioly e Superintendente da SDE, José Alexandre Vasco, participam das discussões no segundo dia do evento, no Rio de Janeiro",
+      "publicado_em": "2026-12-01T13:05:32-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
     },
     {
       "id": "15828d0d3cf29d33",
@@ -663,6 +1300,136 @@
         "resolucao"
       ],
       "coletado_em": "2026-12-01T11:00:03-03:00"
+    },
+    {
+      "id": "b3fcc03f114002e0",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Eleita deputada, mãe de Isabella Nardoni assume secretaria de Tarcísio",
+      "link": "https://www.congressoemfoco.com.br/noticia/132054/eleita-deputada-mae-de-isabella-nardoni-assume-secretaria-de-tarcisio",
+      "resumo": "Futura secretária estabelece como prioridade a ampliação do alcance das políticas de inclusão e acessibilidade em todo o território paulista.",
+      "publicado_em": "2026-12-01T16:25:22-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "d2ecbe816f37d225",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Consumo de insetos: Entenda o que prevê o plano do governo Lula",
+      "link": "https://www.congressoemfoco.com.br/noticia/132052/consumo-de-insetos-entenda-o-que-preve-o-plano-do-governo-lula",
+      "resumo": "Plano Setorial de Agricultura e Pecuária apresenta uma ação específica destinada à ampliação das cadeias de proteínas alternativas na agricultura familiar.",
+      "publicado_em": "2026-12-01T15:47:55-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "cade",
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "212609de0b36f258",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Desequilíbrio entre big techs e imprensa tradicional",
+      "link": "https://www.congressoemfoco.com.br/artigo/132048/desequilibrio-entre-big-techs-e-imprensa-tradicional",
+      "resumo": "Concentração de recursos eleitorais nas plataformas digitais reforça a necessidade de equilíbrio regulatório e transparência algorítmica.",
+      "publicado_em": "2026-12-01T14:40:30-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 64,
+      "tags": [
+        "adi",
+        "recurso",
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "8b48550f8140b482",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Quem tinha mais a perder com o fracasso do Plano Moretti?",
+      "link": "https://www.congressoemfoco.com.br/artigo/132047/quem-tinha-mais-a-perder-com-o-fracasso-do-plano-moretti",
+      "resumo": "O Plano Moretti e a barganha entre Lula, Alcolumbre e Motta sob a ótica da teoria dos jogos.",
+      "publicado_em": "2026-12-01T14:20:51-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "4ef90128dd02c1db",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "\"Responsabilidade fiscal não é escolha de ocasião\", diz Trabuco",
+      "link": "https://www.congressoemfoco.com.br/noticia/132046/responsabilidade-fiscal-nao-e-escolha-de-ocasiao--diz-trabuco",
+      "resumo": "Sucessor de Durigan definiu como prioridades o cumprimento das metas fiscais, manutenção de políticas sociais e a estabilização da dívida pública.",
+      "publicado_em": "2026-12-01T14:19:46-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "c579169b10077add",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Paulo Guedes é alvo de operação da PF contra fraudes com criptomoedas",
+      "link": "https://www.congressoemfoco.com.br/noticia/132045/paulo-guedes-e-alvo-de-operacao-da-pf-contra-fraudes-com-criptomoedas",
+      "resumo": "Justiça autorizou a quebra de sigilos do ex-ministro da Economia; investigação apura esquema bilionário de captação irregular de investimentos e lavagem de dinheiro.",
+      "publicado_em": "2026-12-01T14:14:54-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "c88be3efd61628bf",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Novos bugios na Amazônia após 85 anos, e a política pode extingui-los",
+      "link": "https://www.congressoemfoco.com.br/artigo/132043/novos-bugios-na-amazonia-apos-85-anos-e-a-politica-pode-extingui-los",
+      "resumo": "Descoberta de duas espécies de primatas já ameaçadas de extinção evidencia a importância da fiscalização e do licenciamento ambiental.",
+      "publicado_em": "2026-12-01T12:10:18-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "473674a0433542b9",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Aquecimento Prêmio Congresso em Foco: Veja quem mais ganhou até 2026",
+      "link": "https://www.congressoemfoco.com.br/noticia/132042/aquecimento-premio-congresso-em-foco-veja-quem-mais-ganhou-ate-2026",
+      "resumo": "Desde 2006, a premiação busca valorizar boas práticas, ao incentivar a participação cidadã e o compromisso democrático.",
+      "publicado_em": "2026-12-01T12:01:55-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 34,
+      "tags": [
+        "acao",
+        "premio"
+      ],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
     },
     {
       "id": "70ad301e884040df",
@@ -729,6 +1496,22 @@
         "acao"
       ],
       "coletado_em": "2026-12-01T13:00:03-03:00"
+    },
+    {
+      "id": "12b9f0a347dd3570",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "A ética da convivência: O desafio democrático depois das eleições",
+      "link": "https://www.congressoemfoco.com.br/artigo/132037/a-etica-da-convivencia-o-desafio-democratico-depois-das-eleicoes",
+      "resumo": "A reconstrução do diálogo exige empatia, reconhecimento das diferenças e compromisso com os direitos humanos, sem renunciar à responsabilização diante das injustiças.",
+      "publicado_em": "2026-12-01T10:51:31-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
     },
     {
       "id": "37f281c009ac50d1",
@@ -889,6 +1672,164 @@
       "coletado_em": "2026-12-01T13:00:03-03:00"
     },
     {
+      "id": "5476610773a16a9d",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova regras para atendimento no SUS a pessoas com transtornos do neurodesenvolvimento",
+      "link": "https://www.camara.leg.br/noticias/1324566-comissao-aprova-regras-para-atendimento-no-sus-a-pessoas-com-transtornos-do-neurodesenvolvimento",
+      "resumo": "",
+      "publicado_em": "2026-12-01T16:07:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "badfd695e897ec35",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova correção de bolsas e auxílios de pesquisa pela inflação a cada dois anos",
+      "link": "https://www.camara.leg.br/noticias/1324607-comissao-aprova-correcao-de-bolsas-e-auxilios-de-pesquisa-pela-inflacao-a-cada-dois-anos",
+      "resumo": "",
+      "publicado_em": "2026-12-01T16:02:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "b7a2836f582c7a4e",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Área de Assistência Social e Família do Orçamento de 2027 precisa de ajustes para o programa Bolsa Família",
+      "link": "https://www.camara.leg.br/noticias/1324590-area-de-assistencia-social-e-familia-do-orcamento-de-2027-precisa-de-ajustes-para-o-programa-bolsa-familia",
+      "resumo": "",
+      "publicado_em": "2026-12-01T15:57:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "b33d53d3834ee120",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Lei cria o Dia Nacional da Parentalidade, a ser celebrado em 1º de junho",
+      "link": "https://www.camara.leg.br/noticias/1324622-lei-cria-o-dia-nacional-da-parentalidade-a-ser-celebrado-em-1o-de-junho",
+      "resumo": "",
+      "publicado_em": "2026-12-01T15:54:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "22469720c6440806",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Medida provisória permite prorrogação de contratos temporários para emergências ambientais",
+      "link": "https://www.camara.leg.br/noticias/1324466-medida-provisoria-permite-prorrogacao-de-contratos-temporarios-para-emergencias-ambientais",
+      "resumo": "",
+      "publicado_em": "2026-12-01T15:48:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "medida provisoria",
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "8adf48617cf66418",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova programa de recuperação ambiental para pequenos produtores da Amazônia",
+      "link": "https://www.camara.leg.br/noticias/1324563-comissao-aprova-programa-de-recuperacao-ambiental-para-pequenos-produtores-da-amazonia",
+      "resumo": "",
+      "publicado_em": "2026-12-01T15:38:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "912ed6960879db66",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova incentivo a tecnologias de conforto no transporte público urbano",
+      "link": "https://www.camara.leg.br/noticias/1324569-comissao-aprova-incentivo-a-tecnologias-de-conforto-no-transporte-publico-urbano",
+      "resumo": "",
+      "publicado_em": "2026-12-01T15:31:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "5964859b6a32b501",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova venda a policiais e bombeiros de armas excedentes das corporações",
+      "link": "https://www.camara.leg.br/noticias/1324508-comissao-aprova-venda-a-policiais-e-bombeiros-de-armas-excedentes-das-corporacoes",
+      "resumo": "",
+      "publicado_em": "2026-12-01T15:21:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "365d1dc83610b9c3",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova criação de sistema nacional para integrar dados das forças policiais",
+      "link": "https://www.camara.leg.br/noticias/1324462-comissao-aprova-criacao-de-sistema-nacional-para-integrar-dados-das-forcas-policiais",
+      "resumo": "",
+      "publicado_em": "2026-12-01T14:48:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "d3aec6df5abaf20e",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Relatório setorial de Poderes de Estado no Orçamento 2027 aponta divergências sobre limite de despesas com pessoal",
+      "link": "https://www.camara.leg.br/noticias/1324530-relatorio-setorial-de-poderes-de-estado-no-orcamento-2027-aponta-divergencias-sobre-limite-de-despesas-com-pessoal",
+      "resumo": "",
+      "publicado_em": "2026-12-01T14:23:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
       "id": "235cc4a5602de6c6",
       "fonte_id": "camara",
       "fonte_nome": "Câmara dos Deputados",
@@ -1022,6 +1963,22 @@
         "vaga de estagio"
       ],
       "coletado_em": "2026-12-01T11:00:03-03:00"
+    },
+    {
+      "id": "6b4e5cfb9cda9b44",
+      "fonte_id": "anpd",
+      "fonte_nome": "ANPD",
+      "titulo": "ANPD assina contrato com Cebraspe e confirma banca como organizadora do 1º concurso da Agência",
+      "link": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-assina-contrato-com-cebraspe-primeiro-concurso",
+      "resumo": "A partir de agora, a comissão organizadora alinhará com a empresa a elaboração do edital e o cronograma com todas as fases do certame",
+      "publicado_em": "2026-12-01T15:34:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
     },
     {
       "id": "22b78f06388ee6ca",
@@ -3223,9 +4180,9 @@
       "id": "05f2328e4a63e90a",
       "fonte_id": "cnj",
       "fonte_nome": "CNJ",
-      "titulo": "Justiça Verde: Mutirão reforça jurisdição ambiental na Amazônia",
+      "titulo": "Justiça Verde: mutirão reforça jurisdição ambiental na Amazônia",
       "link": "https://www.cnj.jus.br/justica-verde-mutirao-reforca-jurisdicao-ambiental-na-amazonia/",
-      "resumo": "Com o propósito de reduzir  um estoque de mais de 75 mil processos ambientais, começou nesta segunda-feira (30) a fase presencial do Projeto Justiça Verde 2026. O mutirão, fruto da parceria entre o Conselho Nacional de Justiça (CNJ) e o Tribunal Regional Federal da 1ª Região (TRF1), acontece na Seçã",
+      "resumo": "Com o propósito de reduzir um estoque de mais de 75 mil processos ambientais, começou, nesta segunda-feira (30), a fase presencial do Projeto Justiça Verde 2026. O mutirão, fruto da parceria entre o Conselho Nacional de Justiça (CNJ) e o Tribunal Regional Federal da 1ª Região (TRF-1), acontece na Se",
       "publicado_em": "2026-11-30T12:00:00-03:00",
       "dia": "2026-11-30",
       "data_estimada": true,
@@ -3241,7 +4198,7 @@
       "fonte_nome": "CNJ",
       "titulo": "Conecta disponibiliza solução de IA para apoiar juizados especiais",
       "link": "https://www.cnj.jus.br/conecta-disponibiliza-solucao-de-ia-para-apoiar-juizados-especiais/",
-      "resumo": "A nacionalização da ferramenta Leitura Unificada e Zeladoria Inteligente de Atos (LuzIA) – Analisador de Projetos de Sentença foi anunciada nesta segunda-feira (30/11) pelo Conselho Nacional de Justiça (CNJ). A ferramenta utiliza inteligência artificial (IA) generativa para auxiliar a análise técnic",
+      "resumo": "A nacionalização da ferramenta Leitura Unificada e Zeladoria Inteligente de Atos (LuzIA) — Analisador de Projetos de Sentença — foi anunciada nesta segunda-feira (30/11) pelo Conselho Nacional de Justiça (CNJ). A ferramenta utiliza inteligência artificial (IA) generativa para auxiliar a análise técn",
       "publicado_em": "2026-11-30T12:00:00-03:00",
       "dia": "2026-11-30",
       "data_estimada": true,
@@ -3322,7 +4279,7 @@
       "fonte_nome": "CNJ",
       "titulo": "CNJ vai remunerar catadores que fazem coleta de resíduos do órgão",
       "link": "https://www.cnj.jus.br/cnj-vai-remunerar-catadores-que-fazem-coleta-de-residuos-do-orgao/",
-      "resumo": "As orientações do Conselho Nacional de Justiça (CNJ) em relação à remuneração de catadores serão atendidas pelo próprio órgão. Nesta segunda-feira (30/11), foi assinado acordo com a Associação Nacional dos Catadores e Catadoras de Materiais Recicláveis (ANCAT), que fará o serviço de coleta dos resíd",
+      "resumo": "As orientações do Conselho Nacional de Justiça (CNJ) em relação à remuneração de catadores serão atendidas pelo próprio órgão. Nesta segunda-feira (30/11), foi assinado acordo com a Associação Nacional dos Catadores e Catadoras de Materiais Recicláveis (Ancat), que fará o serviço de coleta dos resíd",
       "publicado_em": "2026-11-30T12:00:00-03:00",
       "dia": "2026-11-30",
       "data_estimada": true,
