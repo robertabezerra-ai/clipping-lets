@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-12-02T08:00:03-03:00",
+  "gerado_em": "2026-12-02T11:00:04-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -173,7 +173,7 @@ window.DADOS = {
     {
       "id": "receita_federal",
       "status": "ok",
-      "itens": 27,
+      "itens": 28,
       "erro": null
     },
     {
@@ -208,9 +208,9 @@ window.DADOS = {
     },
     {
       "id": "coaf",
-      "status": "ok",
-      "itens": 20,
-      "erro": null
+      "status": "falhou",
+      "itens": 0,
+      "erro": "respondeu, mas 0 itens reconhecidos"
     },
     {
       "id": "cade",
@@ -251,6 +251,247 @@ window.DADOS = {
   ],
   "noticias": [
     {
+      "id": "1c3c377a9013e679",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Engenheiros mecânicos que avaliavam imóveis devem ser enquadrados como bancários",
+      "link": "https://www.tst.jus.br/-/engenheiros-mecanicos-que-avaliavam-imoveis-devem-ser-enquadrados-como-bancarios",
+      "resumo": "TST reconheceu que as atividades não eram próprias de sua formação e restabeleceu jornada de seis horas Imprimir Resumo: Um sindicato pediu o enquadramento como bancários e o pagamento de horas extras para dois engenheiros mecânicos do Banco do Brasil que trabalhavam na avaliação de imóveis. A 2ª in",
+      "publicado_em": "2026-12-02T08:43:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-02T11:00:04-03:00"
+    },
+    {
+      "id": "c05a6bbb37a86f3d",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Jogadora do Flamengo será indenizada por lesões sofridas em 2021",
+      "link": "https://www.tst.jus.br/-/jogadora-do-flamengo-sera-indenizada-por-lesoes-sofridas-em-2021",
+      "resumo": "Clube não contratou seguro de acidentes pessoais para a atleta Imprimir Resumo: O Flamengo não contratou seguro obrigatório de acidentes pessoais para uma jogadora de futebol que sofreu duas lesões em 2021. O TRT-RJ decidiu que a atleta profissional tem direito a duas indenizações substitutivas ao s",
+      "publicado_em": "2026-12-02T08:36:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 52,
+      "tags": [
+        "obrigatorio"
+      ],
+      "coletado_em": "2026-12-02T11:00:04-03:00"
+    },
+    {
+      "id": "f5d039691ee2e0aa",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Confira a pauta do STF desta quarta-feira (2)",
+      "link": "https://noticias.stf.jus.br/postsnoticias/confira-a-pauta-do-stf-desta-quarta-feira-2-2/",
+      "resumo": "Sessão começa às 14h e será transmitida ao vivo pela Rádio e TV Justiça e pelo canal do STF no YouTube",
+      "publicado_em": "2026-12-02T09:54:15-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "adi"
+      ],
+      "coletado_em": "2026-12-02T11:00:04-03:00"
+    },
+    {
+      "id": "799d2837f3a49715",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Punição por violência de gênero e raça no Senado vai a Plenário",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/punicao-por-violencia-de-genero-e-raca-no-senado-vai-a-plenario",
+      "resumo": "",
+      "publicado_em": "2026-12-02T10:42:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-02T11:00:04-03:00"
+    },
+    {
+      "id": "d784c50d97450493",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Programa de prevenção de erros de medicação em hospitais vai à Câmara",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/programa-de-prevencao-de-erros-de-medicacao-em-hospitais-vai-a-camara",
+      "resumo": "",
+      "publicado_em": "2026-12-02T10:15:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-02T11:00:04-03:00"
+    },
+    {
+      "id": "6c4154b54d2204e0",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "CAS aprova vacinação em casa para pessoas com deficiência",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/cas-aprova-vacinacao-em-casa-para-pessoas-com-deficiencia",
+      "resumo": "",
+      "publicado_em": "2026-12-02T10:01:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-02T11:00:04-03:00"
+    },
+    {
+      "id": "b4de01d797529046",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "CEsp analisa atividade física na prevenção e no tratamento do câncer",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/cesp-analisa-atividade-fisica-na-prevencao-e-no-tratamento-do-cancer",
+      "resumo": "",
+      "publicado_em": "2026-12-02T09:39:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-02T11:00:04-03:00"
+    },
+    {
+      "id": "a16a0ebbda485ae8",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "CE debate Política Nacional Escola das Adolescências nesta quinta",
+      "link": "https://www12.senado.leg.br/noticias/videos/2026/12/ce-debate-politica-nacional-escola-das-adolescencias-nesta-quinta",
+      "resumo": "",
+      "publicado_em": "2026-12-02T09:18:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-02T11:00:04-03:00"
+    },
+    {
+      "id": "c0c3c8ad2f1a0d2f",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "CAS pode votar projeto que regulamenta o trabalho em telemarketing",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/cas-pode-votar-projeto-que-regulamenta-o-trabalho-em-telemarketing",
+      "resumo": "",
+      "publicado_em": "2026-12-02T09:11:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "regulamenta"
+      ],
+      "coletado_em": "2026-12-02T11:00:04-03:00"
+    },
+    {
+      "id": "8ce76237cb42e57b",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Congresso promulga Emenda da Segurança Pública nesta quinta",
+      "link": "https://www12.senado.leg.br/noticias/videos/2026/12/congresso-promulga-emenda-da-seguranca-publica-nesta-quinta",
+      "resumo": "",
+      "publicado_em": "2026-12-02T09:10:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-02T11:00:04-03:00"
+    },
+    {
+      "id": "bbe2c8712ff75464",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Atendimento individualizado na educação especial está na pauta da CE",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/atendimento-individualizado-na-educacao-especial-esta-na-pauta-da-ce",
+      "resumo": "",
+      "publicado_em": "2026-12-02T09:07:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-02T11:00:04-03:00"
+    },
+    {
+      "id": "70d80aa16ebad908",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Hipertensão atinge 28,3% das crianças e adolescentes do Brasil",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/hipertensao-atinge-28-3-das-criancas-e-adolescentes-do-brasil",
+      "resumo": "",
+      "publicado_em": "2026-12-02T08:31:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-02T11:00:04-03:00"
+    },
+    {
+      "id": "5fa49769592eaa8f",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Senado avalia aumento da pena para crimes em terras indígenas",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-avalia-aumento-da-pena-para-crimes-em-terras-indigenas",
+      "resumo": "",
+      "publicado_em": "2026-12-02T08:21:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-02T11:00:04-03:00"
+    },
+    {
+      "id": "e370587bd71a783d",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Receita Federal coloca Inteligência Artificial Generativa no ar para orientar cidadãos sobre compras internacionais em linguagem simples",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-coloca-inteligencia-artificial-generativa-no-ar-para-orientar-cidadaos-sobre-compras-internacionais-em-linguagem-simples",
+      "resumo": "",
+      "publicado_em": "2026-12-02T10:05:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-02T11:00:04-03:00"
+    },
+    {
+      "id": "d21f42565f3867e7",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Receita Federal inaugura nova Aduana da Ponte Internacional Tancredo Neves",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-inaugura-nova-aduana-da-ponte-internacional-tancredo-neves",
+      "resumo": "",
+      "publicado_em": "2026-12-02T08:33:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-02T11:00:04-03:00"
+    },
+    {
+      "id": "bccb72468a9102b1",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Receita Federal, PF e MPF deflagram operação contra esquema que causou prejuízo superior a R$ 1,2 bilhão",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-pf-e-mpf-deflagram-operacao-contra-esquema-que-causou-prejuizo-superior-a-r-1-2-bilhao",
+      "resumo": "",
+      "publicado_em": "2026-12-02T08:08:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-02T11:00:04-03:00"
+    },
+    {
       "id": "a99b5a5a790b496a",
       "fonte_id": "receita_federal",
       "fonte_nome": "Receita Federal",
@@ -283,6 +524,234 @@ window.DADOS = {
       "coletado_em": "2026-12-02T08:00:03-03:00"
     },
     {
+      "id": "ee94bc7511b6e841",
+      "fonte_id": "pgfn",
+      "fonte_nome": "PGFN",
+      "titulo": "Programa Comprei terá novas regras",
+      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/programa-comprei-tera-novas-regras",
+      "resumo": "",
+      "publicado_em": "2026-12-02T12:00:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": true,
+      "score": 54,
+      "tags": [
+        "novas regras"
+      ],
+      "coletado_em": "2026-12-02T11:00:04-03:00"
+    },
+    {
+      "id": "65f1d56ceb2ef1b9",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Fila de espera do INSS continua zerada, afirma ministro",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/fila-de-espera-do-inss-continua-zerada-afirma-ministro",
+      "resumo": "",
+      "publicado_em": "2026-12-02T10:40:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-02T11:00:04-03:00"
+    },
+    {
+      "id": "993998959e0eda8f",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "PIB avança 1,9% no acumulado do ano até setembro",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/pib-avanca-1-9-no-acumulado-do-ano-ate-setembro",
+      "resumo": "",
+      "publicado_em": "2026-12-02T09:49:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-02T11:00:04-03:00"
+    },
+    {
+      "id": "cfa1eb70eb81850d",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Operação Pará: Ministério da Defesa reforça pelo ar o combate a incêndios florestais",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/operacao-para-forcas-armadas-lancam-736-mil-litros-de-agua-em-areas-atingidas-por-incendios-florestais",
+      "resumo": "",
+      "publicado_em": "2026-12-02T08:50:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-02T11:00:04-03:00"
+    },
+    {
+      "id": "a4f2154c5a853343",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Wolney Queiroz fala sobre voto como prova de vida no 'Bom Dia, Ministro'",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/wolney-queiroz-destaca-o-numero-de-brasileiros-que-conseguiram-a-prova-de-vida-por-meio-do-voto-nas-eleicoes-2026-no-201cbom-dia-ministro201d",
+      "resumo": "",
+      "publicado_em": "2026-12-02T08:15:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T17:00:03-03:00"
+    },
+    {
+      "id": "0dfbd15bd5979e68",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Receita, PF e MPF desmontam esquema de fraude tributária de R$ 1,2 bilhão",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/receita-federal-pf-e-mpf-deflagram-operacao-contra-esquema-que-causou-prejuizo-superior-a-r-1-2-bilhao",
+      "resumo": "",
+      "publicado_em": "2026-12-02T08:08:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-02T11:00:04-03:00"
+    },
+    {
+      "id": "fc3c3c42a19c8ca7",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Relator endurece critérios para enquadrar empresas no PL das Big Techs",
+      "link": "https://www.congressoemfoco.com.br/noticia/132073/relator-endurece-criterios-para-enquadrar-empresas-no-pl-das-big-techs",
+      "resumo": "Aliel Machado amplia exigências para enquadramento de empresas no regime especial de regulação dos mercados digitais e delimita os poderes do Cade.",
+      "publicado_em": "2026-12-02T10:38:32-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "cade",
+        "acao"
+      ],
+      "coletado_em": "2026-12-02T11:00:04-03:00"
+    },
+    {
+      "id": "f0515543abb5baf0",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Tabata propõe ampliar licença para mães de crianças com deficiência",
+      "link": "https://www.congressoemfoco.com.br/noticia/132072/tabata-propoe-ampliar-licenca-para-maes-de-criancas-com-deficiencia",
+      "resumo": "Proposta de Tabata Amaral também contempla trabalhadoras que adotarem ou obtiverem guarda judicial de crianças e adolescentes com deficiência.",
+      "publicado_em": "2026-12-02T10:04:11-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "judicial"
+      ],
+      "coletado_em": "2026-12-02T11:00:04-03:00"
+    },
+    {
+      "id": "874c5307c2199fbc",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "PIB brasileiro cai 0,4% no trimestre, primeira retração desde 2021",
+      "link": "https://www.congressoemfoco.com.br/noticia/132070/pib-brasileiro-cai-0-4-no-trimestre-primeira-retracao-desde-2021",
+      "resumo": "Queda nos serviços, no consumo das famílias e nos investimentos marca a desaceleração da economia, que ainda acumula crescimento de 1,9% no ano, segundo o IBGE.",
+      "publicado_em": "2026-12-02T09:41:32-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-02T11:00:04-03:00"
+    },
+    {
+      "id": "56f6b96e56d8a5f9",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Cabo Gilberto propõe restringir uso de aviões da FAB por autoridades",
+      "link": "https://www.congressoemfoco.com.br/noticia/132069/cabo-gilberto-propoe-restringir-uso-de-avioes-da-fab-por-autoridades",
+      "resumo": "Texto proíbe viagens particulares, restringe deslocamentos eleitorais e exige divulgação dos nomes dos passageiros e dos custos de cada voo.",
+      "publicado_em": "2026-12-02T09:06:42-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-02T11:00:04-03:00"
+    },
+    {
+      "id": "757c315ec8355d67",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Fim da quarentena política para agências divide Senado e empresários",
+      "link": "https://www.congressoemfoco.com.br/noticia/132068/fim-da-quarentena-politica-para-agencias-divide-senado-e-empresarios",
+      "resumo": "Relatora defende fim da quarentena de três anos e facilita indicação de parlamentares. Oposição e entidades empresariais alertam para riscos à independência das agências. Projeto deve ser votado nesta quarta.",
+      "publicado_em": "2026-12-02T08:59:26-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-02T11:00:04-03:00"
+    },
+    {
+      "id": "392ddd68655d5713",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "\"Gemidão do WhatsApp\" interrompe sessão no Ceará e provoca gargalhadas",
+      "link": "https://www.congressoemfoco.com.br/noticia/132067/gemidao-do-whatsapp-interrompe-sessao-no-ceara-e-provoca-gargalhadas",
+      "resumo": "Parlamentares de Mombaça, no interior do Ceará, precisaram desligar os microfones para conter as gargalhadas e retomar a sessão.",
+      "publicado_em": "2026-12-02T08:34:54-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-02T11:00:04-03:00"
+    },
+    {
+      "id": "0b57ae743bd429d2",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Senado retoma votações com MPs, agências reguladoras e PEC do DF",
+      "link": "https://www.congressoemfoco.com.br/noticia/132066/senado-retoma-votacoes-com-mps-agencias-reguladoras-e-pec-do-df",
+      "resumo": "Após suspensão das atividades pela morte de Eunício Oliveira, Plenário analisa nesta quarta-feira propostas sobre indicações políticas e financiamento da capital federal",
+      "publicado_em": "2026-12-02T08:15:39-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-02T11:00:04-03:00"
+    },
+    {
+      "id": "ccb9a8f8fdbc94cb",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Erika Hilton nega saída do Psol, mas confirma conversas com o PT",
+      "link": "https://www.congressoemfoco.com.br/noticia/132065/erika-hilton-nega-saida-do-psol-mas-confirma-conversas-com-o-pt",
+      "resumo": "Deputada afirma que ainda avalia seu futuro partidário e garante que eventual mudança de sigla não alterará seus compromissos políticos.",
+      "publicado_em": "2026-12-02T08:00:28-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-02T11:00:04-03:00"
+    },
+    {
+      "id": "7247027d231b2b13",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "TSE confirma cassação de chapa por fraude à cota de gênero no Paraná",
+      "link": "https://www.congressoemfoco.com.br/noticia/132064/tse-confirma-cassacao-de-chapa-por-fraude-a-cota-de-genero-no-parana",
+      "resumo": "Solidariedade registrou candidato no gênero feminino para cumprir a cota de 30%, mas Justiça Eleitoral identificou fraude a partir de provas da campanha.",
+      "publicado_em": "2026-12-02T07:41:33-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 32,
+      "tags": [
+        "acao",
+        "solidariedade"
+      ],
+      "coletado_em": "2026-12-02T11:00:04-03:00"
+    },
+    {
       "id": "f228d6a11d503212",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -295,6 +764,163 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-02T08:00:03-03:00"
+    },
+    {
+      "id": "202021fc08902829",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Projetos premiados resgatam a história da escravidão e valorizam a trajetória de mulheres na Justiça",
+      "link": "https://www.cnj.jus.br/projetos-premiados-resgatam-a-historia-da-escravidao-e-valorizam-a-trajetoria-de-mulheres-na-justica/",
+      "resumo": "Entre as iniciativas reconhecidas pelo Prêmio CNJ Memória do Poder Judiciário — Edição 2026 estão registros do período da escravidão em Minas Gerais e histórias de mulheres que abriram caminhos na magistratura. Os trabalhos serão apresentados na edição desta quinta-feira (3/12) do ciclo de webinário",
+      "publicado_em": "2026-12-02T12:00:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": true,
+      "score": 28,
+      "tags": [
+        "premio"
+      ],
+      "coletado_em": "2026-12-02T11:00:04-03:00"
+    },
+    {
+      "id": "00de73916ab5f09e",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate transparência de algoritmos e moderação de conteúdo nas plataformas digitais",
+      "link": "https://www.camara.leg.br/noticias/1323346-comissao-debate-transparencia-de-algoritmos-e-moderacao-de-conteudo-nas-plataformas-digitais",
+      "resumo": "",
+      "publicado_em": "2026-12-02T08:42:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T13:00:03-03:00"
+    },
+    {
+      "id": "724758f51d2471aa",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão discute papel da filosofia e da sociologia na educação brasileira",
+      "link": "https://www.camara.leg.br/noticias/1323388-comissao-discute-papel-da-filosofia-e-da-sociologia-na-educacao-brasileira",
+      "resumo": "",
+      "publicado_em": "2026-12-02T08:39:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-11-30T13:00:03-03:00"
+    },
+    {
+      "id": "457f4d0d08ab4a61",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissões debatem risco de desabastecimento de óleo diesel no país",
+      "link": "https://www.camara.leg.br/noticias/1323953-comissoes-debatem-risco-de-desabastecimento-de-oleo-diesel-no-pais",
+      "resumo": "",
+      "publicado_em": "2026-12-02T08:36:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-01T11:00:03-03:00"
+    },
+    {
+      "id": "cb20f5009d6e0047",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão mista do Desenrola Brasil 3.0 analisa relatório nesta quarta",
+      "link": "https://www.camara.leg.br/noticias/1324552-comissao-mista-do-desenrola-brasil-3-0-analisa-relatorio-nesta-quarta",
+      "resumo": "",
+      "publicado_em": "2026-12-02T08:34:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-02T08:00:03-03:00"
+    },
+    {
+      "id": "a1b1337afd65c404",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão avalia ações de proteção durante a COP30 contra exploração sexual infantil",
+      "link": "https://www.camara.leg.br/noticias/1323383-comissao-avalia-acoes-de-protecao-durante-a-cop30-contra-exploracao-sexual-infantil",
+      "resumo": "",
+      "publicado_em": "2026-12-02T08:29:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-01T08:00:03-03:00"
+    },
+    {
+      "id": "6bc2d1ce0b459676",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão especial pode votar parecer sobre redução da maioridade penal nesta quarta-feira",
+      "link": "https://www.camara.leg.br/noticias/1323243-comissao-especial-pode-votar-parecer-sobre-reducao-da-maioridade-penal-nesta-quarta-feira",
+      "resumo": "",
+      "publicado_em": "2026-12-02T08:25:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-02T11:00:04-03:00"
+    },
+    {
+      "id": "6076726c4dfccf0e",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Seminário debate novo padrão de combustível para navios",
+      "link": "https://www.camara.leg.br/noticias/1323943-seminario-debate-novo-padrao-de-combustivel-para-navios",
+      "resumo": "",
+      "publicado_em": "2026-12-02T08:21:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 30,
+      "tags": [
+        "seminario"
+      ],
+      "coletado_em": "2026-12-02T11:00:04-03:00"
+    },
+    {
+      "id": "e41dc0cc022236b2",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Seminário sobre atuação da Comissão da Amazônia em defesa dos povos originários e tradicionais será realizado nesta quarta-feira",
+      "link": "https://www.camara.leg.br/noticias/1323195-seminario-sobre-atuacao-da-comissao-da-amazonia-em-defesa-dos-povos-originarios-e-tradicionais-sera-realizado-nesta-quarta-feira",
+      "resumo": "",
+      "publicado_em": "2026-12-02T08:15:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "adi",
+        "acao",
+        "seminario"
+      ],
+      "coletado_em": "2026-12-02T11:00:04-03:00"
+    },
+    {
+      "id": "698f89eaf19ad513",
+      "fonte_id": "cade",
+      "fonte_nome": "Cade",
+      "titulo": "Cade institui Política de Proteção de Dados Pessoais",
+      "link": "https://www.gov.br/cade/pt-br/assuntos/noticias/cade-institui-politica-de-protecao-de-dados-pessoais",
+      "resumo": "",
+      "publicado_em": "2026-12-02T12:00:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": true,
+      "score": 64,
+      "tags": [
+        "protecao de dados",
+        "cade"
+      ],
+      "coletado_em": "2026-12-02T11:00:04-03:00"
     },
     {
       "id": "484c48964f31d04b",
@@ -521,7 +1147,7 @@ window.DADOS = {
       "id": "aaea16b8a90a6d90",
       "fonte_id": "trt2",
       "fonte_nome": "TRT-2",
-      "titulo": "TRT-2 é reconhecido por ações de combate ao racismo",
+      "titulo": "2ª Região é reconhecida por ações de combate ao racismo",
       "link": "https://ww2.trt2.jus.br/noticias/noticias/noticia/trt-2-e-reconhecido-por-acoes-de-combate-ao-racismo",
       "resumo": "",
       "publicado_em": "2026-12-01T12:00:00-03:00",
@@ -1488,20 +2114,6 @@ window.DADOS = {
       "coletado_em": "2026-12-01T17:00:03-03:00"
     },
     {
-      "id": "a4f2154c5a853343",
-      "fonte_id": "governo_federal",
-      "fonte_nome": "Governo Federal",
-      "titulo": "Wolney Queiroz fala sobre voto como prova de vida no 'Bom Dia, Ministro'",
-      "link": "https://agenciagov.ebc.com.br/noticias/202612/wolney-queiroz-destaca-o-numero-de-brasileiros-que-conseguiram-a-prova-de-vida-por-meio-do-voto-nas-eleicoes-2026-no-201cbom-dia-ministro201d",
-      "resumo": "",
-      "publicado_em": "2026-12-01T13:46:00-03:00",
-      "dia": "2026-12-01",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-12-01T17:00:03-03:00"
-    },
-    {
       "id": "f83080e44af38724",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
@@ -1869,6 +2481,22 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-02T08:00:03-03:00"
+    },
+    {
+      "id": "bec5ad9ac2d5bbaf",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "O monopólio das big techs e o veto inconstitucional à imprensa",
+      "link": "https://www.congressoemfoco.com.br/artigo/132049/o-monopolio-das-big-techs-e-o-veto-inconstitucional-a-imprensa",
+      "resumo": "Proibir propaganda paga em veículos brasileiros enquanto centenas de milhões de reais do fundo eleitoral irrigam plataformas estrangeiras fere a isonomia e agrava desertos de notícias.",
+      "publicado_em": "2026-12-01T14:58:16-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "inconstitucional"
+      ],
+      "coletado_em": "2026-12-02T11:00:04-03:00"
     },
     {
       "id": "212609de0b36f258",
@@ -2495,20 +3123,6 @@ window.DADOS = {
       "coletado_em": "2026-12-02T08:00:03-03:00"
     },
     {
-      "id": "cb20f5009d6e0047",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Comissão mista do Desenrola Brasil 3.0 analisa relatório nesta quarta",
-      "link": "https://www.camara.leg.br/noticias/1324552-comissao-mista-do-desenrola-brasil-3-0-analisa-relatorio-nesta-quarta",
-      "resumo": "",
-      "publicado_em": "2026-12-01T17:07:00-03:00",
-      "dia": "2026-12-01",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-12-02T08:00:03-03:00"
-    },
-    {
       "id": "5476610773a16a9d",
       "fonte_id": "camara",
       "fonte_nome": "Câmara dos Deputados",
@@ -2727,20 +3341,6 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-01T13:00:03-03:00"
-    },
-    {
-      "id": "457f4d0d08ab4a61",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Comissões debatem risco de desabastecimento de óleo diesel no país",
-      "link": "https://www.camara.leg.br/noticias/1323953-comissoes-debatem-risco-de-desabastecimento-de-oleo-diesel-no-pais",
-      "resumo": "",
-      "publicado_em": "2026-12-01T10:25:00-03:00",
-      "dia": "2026-12-01",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-12-01T11:00:03-03:00"
     },
     {
       "id": "d81971953e4ececb",
@@ -5141,22 +5741,6 @@ window.DADOS = {
       "coletado_em": "2026-11-30T13:00:03-03:00"
     },
     {
-      "id": "a1b1337afd65c404",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Comissão avalia ações de proteção durante a COP30 contra exploração sexual infantil",
-      "link": "https://www.camara.leg.br/noticias/1323383-comissao-avalia-acoes-de-protecao-durante-a-cop30-contra-exploracao-sexual-infantil",
-      "resumo": "",
-      "publicado_em": "2026-11-30T18:43:00-03:00",
-      "dia": "2026-11-30",
-      "data_estimada": false,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-12-01T08:00:03-03:00"
-    },
-    {
       "id": "83b6171344651fee",
       "fonte_id": "camara",
       "fonte_nome": "Câmara dos Deputados",
@@ -5412,38 +5996,6 @@ window.DADOS = {
       "data_estimada": false,
       "score": 40,
       "tags": [],
-      "coletado_em": "2026-11-30T13:00:03-03:00"
-    },
-    {
-      "id": "00de73916ab5f09e",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Comissão debate transparência de algoritmos e moderação de conteúdo nas plataformas digitais",
-      "link": "https://www.camara.leg.br/noticias/1323346-comissao-debate-transparencia-de-algoritmos-e-moderacao-de-conteudo-nas-plataformas-digitais",
-      "resumo": "",
-      "publicado_em": "2026-11-30T11:23:00-03:00",
-      "dia": "2026-11-30",
-      "data_estimada": false,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-11-30T13:00:03-03:00"
-    },
-    {
-      "id": "724758f51d2471aa",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Comissão discute papel da filosofia e da sociologia na educação brasileira",
-      "link": "https://www.camara.leg.br/noticias/1323388-comissao-discute-papel-da-filosofia-e-da-sociologia-na-educacao-brasileira",
-      "resumo": "",
-      "publicado_em": "2026-11-30T11:13:00-03:00",
-      "dia": "2026-11-30",
-      "data_estimada": false,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
       "coletado_em": "2026-11-30T13:00:03-03:00"
     },
     {
