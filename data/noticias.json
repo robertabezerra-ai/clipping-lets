@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-02T11:00:04-03:00",
+  "gerado_em": "2026-12-02T13:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -208,9 +208,9 @@
     },
     {
       "id": "coaf",
-      "status": "falhou",
-      "itens": 0,
-      "erro": "respondeu, mas 0 itens reconhecidos"
+      "status": "ok",
+      "itens": 20,
+      "erro": null
     },
     {
       "id": "cade",
@@ -283,6 +283,37 @@
       "coletado_em": "2026-12-02T11:00:04-03:00"
     },
     {
+      "id": "8e6eec0af4e4dcd1",
+      "fonte_id": "trt15",
+      "fonte_nome": "TRT-15",
+      "titulo": "3ª Câmara reconhece caráter discriminatório de dispensa após empregada relatar problemas de saúde",
+      "link": "https://trt15.jus.br/noticia/2026/3a-camara-reconhece-carater-discriminatorio-de-dispensa-apos-empregada-relatar",
+      "resumo": "3ª Câmara reconhece caráter discriminatório de dispensa após empregada relatar problemas de saúde anagatto Qua, 02/12/2026 - 10:27 3ª Câmara reconhece caráter discriminatório de dispensa após empregada relatar problemas de saúde Conteúdo da Notícia A 3ª Câmara do Tribunal Regional do Trabalho da 15ª",
+      "publicado_em": "2026-12-02T10:27:37-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-02T13:00:03-03:00"
+    },
+    {
+      "id": "5851446dca5d63f4",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "Lei de Santa Bárbara d'Oeste que prevê funcionamento de semáforos em amarelo intermitente é inconstitucional, decide OE",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116220&pagina=1",
+      "resumo": "Medida deve ser precedida de estudos técnicos.\n \n\tO Órgão Especial do Tribunal de Justiça de São Paulo declarou a inconstitucionalidade da Lei nº 3.674/14, do",
+      "publicado_em": "2026-12-02T12:00:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": true,
+      "score": 68,
+      "tags": [
+        "decide",
+        "inconstitucional"
+      ],
+      "coletado_em": "2026-12-02T13:00:03-03:00"
+    },
+    {
       "id": "f5d039691ee2e0aa",
       "fonte_id": "stf",
       "fonte_nome": "STF",
@@ -297,6 +328,210 @@
         "adi"
       ],
       "coletado_em": "2026-12-02T11:00:04-03:00"
+    },
+    {
+      "id": "08b4b699a6907aa6",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "CE aprova Estatuto do Obeso com cotas em moradia e multa para discriminação",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/ce-aprova-estatuto-do-obeso-com-cotas-em-moradia-e-multa-para-discriminacao",
+      "resumo": "",
+      "publicado_em": "2026-12-02T12:38:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 74,
+      "tags": [
+        "adi",
+        "multa",
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-02T13:00:03-03:00"
+    },
+    {
+      "id": "a268f2e940c47458",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Projeto que proíbe cotas em seleção para residência médica vai à CAS",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/projeto-que-proibe-cotas-em-selecao-para-residencia-medica-vai-a-cas",
+      "resumo": "",
+      "publicado_em": "2026-12-02T12:26:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-02T13:00:03-03:00"
+    },
+    {
+      "id": "9e8eeb7f5e91ea17",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Avança projeto que amplia acessibilidade em sites e aplicativos",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/avanca-projeto-que-amplia-acessibilidade-em-sites-e-aplicativos",
+      "resumo": "",
+      "publicado_em": "2026-12-02T12:22:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-02T13:00:03-03:00"
+    },
+    {
+      "id": "491b9ffb1e482b70",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "CAS aprova proteção trabalhista para setor de refeições coletivas",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/cas-aprova-protecao-trabalhista-para-setor-de-refeicoes-coletivas",
+      "resumo": "",
+      "publicado_em": "2026-12-02T12:06:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "trabalhista",
+        "aprova"
+      ],
+      "coletado_em": "2026-12-02T13:00:03-03:00"
+    },
+    {
+      "id": "17150e4f44635ffc",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Regras para audiências públicas em processos judiciais passam na CCJ",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/regras-para-audiencias-publicas-em-processos-judiciais-passam-na-ccj",
+      "resumo": "",
+      "publicado_em": "2026-12-02T12:06:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "processo"
+      ],
+      "coletado_em": "2026-12-02T13:00:03-03:00"
+    },
+    {
+      "id": "ca9314515bf028d0",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "CCT aprova 34 concessões e renovações para emissoras de rádio e TV",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/cct-aprova-34-concessoes-e-renovacoes-para-emissoras-de-radio-e-tv",
+      "resumo": "",
+      "publicado_em": "2026-12-02T11:56:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "adi",
+        "aprova"
+      ],
+      "coletado_em": "2026-12-02T13:00:03-03:00"
+    },
+    {
+      "id": "d01d8b172ceb9c42",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "CE aprova reconhecimento oficial da Capital Moto Week como evento relevante",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/ce-aprova-reconhecimento-oficial-da-capital-moto-week-como-evento-relevante",
+      "resumo": "",
+      "publicado_em": "2026-12-02T11:47:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-02T13:00:03-03:00"
+    },
+    {
+      "id": "386c16e905261bed",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Biometria de mãe e bebê em maternidades vai à Câmara",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/biometria-de-mae-e-bebe-em-maternidades-vai-a-camara",
+      "resumo": "",
+      "publicado_em": "2026-12-02T11:42:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-02T13:00:03-03:00"
+    },
+    {
+      "id": "42cc8ceff67edf70",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Avança projeto que incentiva atividade física no cuidado de pessoas com câncer",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/avanca-projeto-que-incentiva-atividade-fisica-no-cuidado-de-pessoas-com-cancer",
+      "resumo": "",
+      "publicado_em": "2026-12-02T11:36:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-02T13:00:03-03:00"
+    },
+    {
+      "id": "768aebd213df05a5",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Vai a Plenário proibição de alterações no texto da Bíblia",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/vai-a-plenario-proibicao-de-alteracoes-no-texto-da-biblia",
+      "resumo": "",
+      "publicado_em": "2026-12-02T11:30:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-02T13:00:03-03:00"
+    },
+    {
+      "id": "7cc80c88e43aa7e3",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Vai a Plenário PEC que integra orçamento a planejamento de longo prazo",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/vai-a-plenario-pec-que-integra-orcamento-a-planejamento-de-longo-prazo",
+      "resumo": "",
+      "publicado_em": "2026-12-02T11:25:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 52,
+      "tags": [
+        "prazo"
+      ],
+      "coletado_em": "2026-12-02T13:00:03-03:00"
+    },
+    {
+      "id": "345b99c16e5bb9d6",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Proibição de ultraprocessados nas cantinas escolares é aprovada na CAS",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/proibicao-de-ultraprocessados-nas-cantinas-escolares-e-aprovada-na-cas",
+      "resumo": "",
+      "publicado_em": "2026-12-02T11:03:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-02T13:00:03-03:00"
+    },
+    {
+      "id": "2c2f38bc70b178f0",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Regulamentação da profissão de operador de telemarketing vai a Plenário",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/regulamentacao-da-profissao-de-operador-de-telemarketing-vai-a-plenario",
+      "resumo": "",
+      "publicado_em": "2026-12-02T11:00:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 60,
+      "tags": [
+        "regulamenta",
+        "acao"
+      ],
+      "coletado_em": "2026-12-02T13:00:03-03:00"
     },
     {
       "id": "799d2837f3a49715",
@@ -540,6 +775,36 @@
       "coletado_em": "2026-12-02T11:00:04-03:00"
     },
     {
+      "id": "29a7b8832136e450",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Maracatu Nação é reconhecido como Patrimônio Cultural Imaterial da Humanidade",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/maracatu-nacao-e-reconhecido-como-patrimonio-cultural-imaterial-da-humanidade",
+      "resumo": "",
+      "publicado_em": "2026-12-02T11:35:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-02T13:00:03-03:00"
+    },
+    {
+      "id": "09492eeafed137bc",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Passaporte Seleção Brasileira impulsiona venda de ingressos da Copa do Mundo Feminina",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/copa-do-mundo-feminina-2027-tem-450-mil-ingressos-vendidos-nas-primeiras-3h30-com-brasil-entre-os-paises-que-mais-compraram",
+      "resumo": "",
+      "publicado_em": "2026-12-02T11:12:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-02T13:00:03-03:00"
+    },
+    {
       "id": "65f1d56ceb2ef1b9",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
@@ -557,7 +822,7 @@
       "id": "993998959e0eda8f",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
-      "titulo": "PIB avança 1,9% no acumulado do ano até setembro",
+      "titulo": "Indústria sobe no terceiro trimestre e PIB avança 1,9% no acumulado até setembro",
       "link": "https://agenciagov.ebc.com.br/noticias/202612/pib-avanca-1-9-no-acumulado-do-ano-ate-setembro",
       "resumo": "",
       "publicado_em": "2026-12-02T09:49:00-03:00",
@@ -612,6 +877,190 @@
       "coletado_em": "2026-12-02T11:00:04-03:00"
     },
     {
+      "id": "044798ce28cb972c",
+      "fonte_id": "cvm",
+      "fonte_nome": "CVM",
+      "titulo": "Painel na Conferência dos 50 anos da CVM debate novos horizontes para a educação financeira com Conselheira da OCDE",
+      "link": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/especial-50-anos-cvm/painel-na-conferencia-dos-50-anos-da-cvm-debate-novos-horizontes-para-a-educacao-financeira-com-conselheira-da-ocde",
+      "resumo": "Flore-Anne Messy modera roda de conversa sobre iniciativas alternativas, com a participação da Gerente de Educação e Inclusão Financeira (GEIF/SOI) da CVM",
+      "publicado_em": "2026-12-02T12:13:29-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-02T13:00:03-03:00"
+    },
+    {
+      "id": "4a39e35499f5095b",
+      "fonte_id": "cvm",
+      "fonte_nome": "CVM",
+      "titulo": "Professora da Universidade de Stanford, EUA, faz palestra na Conferência de aniversário da CVM",
+      "link": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/especial-50-anos-cvm/professora-da-universidade-de-stanford-eua-faz-palestra-na-conferencia-de-aniversario-da-cvm",
+      "resumo": "Annamaria Lusardi abre o último dia do evento no Rio de Janeiro",
+      "publicado_em": "2026-12-02T11:32:26-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 20,
+      "tags": [
+        "aniversario"
+      ],
+      "coletado_em": "2026-12-02T13:00:03-03:00"
+    },
+    {
+      "id": "18bb660e9c87dbcb",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Dino cobra explicações do Executivo e do Congresso sobre fim da 6x1",
+      "link": "https://www.congressoemfoco.com.br/noticia/132087/dino-cobra-explicacoes-do-executivo-e-do-congresso-sobre-fim-da-6x1",
+      "resumo": "Prazo estabelecido pelo ministro do STF é de cinco dias.",
+      "publicado_em": "2026-12-02T12:40:39-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 52,
+      "tags": [
+        "prazo"
+      ],
+      "coletado_em": "2026-12-02T13:00:03-03:00"
+    },
+    {
+      "id": "de9ba8656dd42f62",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "CCJ aprova autorização ao pagamento de emendas no período eleitoral",
+      "link": "https://www.congressoemfoco.com.br/noticia/132085/ccj-aprova-autorizacao-ao-pagamento-de-emendas-no-periodo-eleitoral",
+      "resumo": "Proposta altera a Lei das Eleições para permitir transferências de recursos de emendas impositivas nos três meses que antecedem o pleito.",
+      "publicado_em": "2026-12-02T12:28:26-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 62,
+      "tags": [
+        "aprova",
+        "recurso",
+        "acao"
+      ],
+      "coletado_em": "2026-12-02T13:00:03-03:00"
+    },
+    {
+      "id": "5a3d5d48fc745f5d",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "CMO aprova R$ 108,5 milhões em emendas para Trabalho e Previdência",
+      "link": "https://www.congressoemfoco.com.br/noticia/132084/cmo-aprova-r-108-5-milhoes-em-emendas-para-trabalho-e-previdencia",
+      "resumo": "Relatório contempla 80 emendas parlamentares e prevê recursos para qualificação profissional, fiscalização trabalhista e fortalecimento da economia solidária.",
+      "publicado_em": "2026-12-02T12:11:58-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 72,
+      "tags": [
+        "trabalhista",
+        "aprova",
+        "recurso",
+        "acao"
+      ],
+      "coletado_em": "2026-12-02T13:00:03-03:00"
+    },
+    {
+      "id": "01e5fc048051d9b9",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Proibição de multas por condutas ligadas ao autismo vai ao Senado",
+      "link": "https://www.congressoemfoco.com.br/noticia/132082/proibicao-de-multas-por-condutas-ligadas-ao-autismo-vai-ao-senado",
+      "resumo": "Texto que veta aplicação de multas e outras sanções condominiais foi aprovado na CCJ da Câmara.",
+      "publicado_em": "2026-12-02T11:54:44-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 72,
+      "tags": [
+        "multa",
+        "aprovado",
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-02T13:00:03-03:00"
+    },
+    {
+      "id": "68d0e3cdbe34b3ac",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Comissão de Orçamento aprova R$ 1,1 bi em emendas para esporte em 2027",
+      "link": "https://www.congressoemfoco.com.br/noticia/132079/comissao-de-orcamento-aprova-r-1-1-bi-em-emendas-para-esporte-em-2027",
+      "resumo": "Relatório do senador Carlos Portinho eleva para R$ 2,81 bilhões o orçamento previsto para o Ministério do Esporte, aumento de 65,6% em relação à proposta do governo.",
+      "publicado_em": "2026-12-02T11:27:06-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-02T13:00:03-03:00"
+    },
+    {
+      "id": "48e2341586031dcf",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Cassação por violência política de gênero e raça vai ao plenário",
+      "link": "https://www.congressoemfoco.com.br/noticia/132078/cassacao-por-violencia-politica-de-genero-e-raca-vai-ao-plenario",
+      "resumo": "Texto amplia as hipóteses de quebra de decoro e estabelece prioridade na apuração de condutas discriminatórias.",
+      "publicado_em": "2026-12-02T11:19:52-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 60,
+      "tags": [
+        "tese",
+        "acao"
+      ],
+      "coletado_em": "2026-12-02T13:00:03-03:00"
+    },
+    {
+      "id": "93033cfa3e005720",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Mourão relembra Jetsons em votação de projeto sobre carros voadores",
+      "link": "https://www.congressoemfoco.com.br/noticia/132076/mourao-relembra-jetsons-em-votacao-de-projeto-sobre-carros-voadores",
+      "resumo": "Senador comparou os avanços tecnológicos às cenas do desenho animado e brincou com a diferença de idade entre os colegas.",
+      "publicado_em": "2026-12-02T11:04:53-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-02T13:00:03-03:00"
+    },
+    {
+      "id": "6b0c09b8c6dd3765",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Kim Kataguiri propõe revogar pensões a filhas de ministros do STF",
+      "link": "https://www.congressoemfoco.com.br/noticia/132075/kim-kataguiri-propoe-revogar-pensoes-a-filhas-de-ministros-do-stf",
+      "resumo": "Proposta barra legislação utilizada como fundamento para o pagamento de pensões vitalícias a filhas solteiras de ex-servidores públicos federais.",
+      "publicado_em": "2026-12-02T10:58:30-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-02T13:00:03-03:00"
+    },
+    {
+      "id": "194ffa35e8e92ce7",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "PL das Big Techs não alcança só as grandes plataformas",
+      "link": "https://www.congressoemfoco.com.br/artigo/132074/pl-das-big-techs-nao-alcanca-so-as-grandes-plataformas",
+      "resumo": "Proposta em análise na Câmara pode afetar milhares de pequenos negócios que dependem das plataformas digitais para alcançar consumidores.",
+      "publicado_em": "2026-12-02T10:54:02-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-02T13:00:03-03:00"
+    },
+    {
       "id": "fc3c3c42a19c8ca7",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -643,6 +1092,22 @@
         "judicial"
       ],
       "coletado_em": "2026-12-02T11:00:04-03:00"
+    },
+    {
+      "id": "6877e168f79ae6c1",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "CCJ aprova biometria de mães e bebês para evitar troca em maternidades",
+      "link": "https://www.congressoemfoco.com.br/noticia/132071/ccj-aprova-biometria-de-maes-e-bebes-para-evitar-troca-em-maternidades",
+      "resumo": "Texto padroniza a coleta de impressões no momento do parto e restringe o acesso às informações registradas.",
+      "publicado_em": "2026-12-02T10:03:25-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-02T13:00:03-03:00"
     },
     {
       "id": "874c5307c2199fbc",
@@ -766,6 +1231,20 @@
       "coletado_em": "2026-12-02T08:00:03-03:00"
     },
     {
+      "id": "b8b40beee1e107ef",
+      "fonte_id": "coaf",
+      "fonte_nome": "Coaf",
+      "titulo": "Coaf sedia III Workshop Sub-regional do grupo El Pacto em Brasília",
+      "link": "https://www.gov.br/coaf/pt-br/assuntos/noticias/ultimas-noticias/coaf-sedia-iii-workshop-sub-regional-do-grupo-el-pacto-em-brasilia",
+      "resumo": "",
+      "publicado_em": "2026-12-02T12:54:38-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-02T13:00:03-03:00"
+    },
+    {
       "id": "202021fc08902829",
       "fonte_id": "cnj",
       "fonte_nome": "CNJ",
@@ -780,6 +1259,67 @@
         "premio"
       ],
       "coletado_em": "2026-12-02T11:00:04-03:00"
+    },
+    {
+      "id": "a2733454c19cb519",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "21 Dias de Ativismo: Justiça leva prevenção à violência contra a mulher às escolas",
+      "link": "https://www.cnj.jus.br/21-dias-de-ativismo-justica-leva-prevencao-a-violencia-contra-a-mulher-as-escolas/",
+      "resumo": "A prevenção da violência contra meninas e mulheres deve começar na infância, por meio da educação para o respeito, da valorização das diferenças e da construção de relações baseadas na igualdade e no consentimento. É essa a proposta da campanha 21 Dias de Ativismo pelo Fim da Violência contra as",
+      "publicado_em": "2026-12-02T12:00:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-02T13:00:03-03:00"
+    },
+    {
+      "id": "b5b0c5d787a580e3",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão especial pode votar nesta quinta parecer sobre mudanças no Código de Trânsito",
+      "link": "https://www.camara.leg.br/noticias/1323183-comissao-especial-pode-votar-nesta-quinta-parecer-sobre-mudancas-no-codigo-de-transito",
+      "resumo": "",
+      "publicado_em": "2026-12-02T12:41:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-02T13:00:03-03:00"
+    },
+    {
+      "id": "68ec09597099997d",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Relatório setorial de Agricultura do Orçamento de 2027 recebe R$ 1,4 bilhão em emendas",
+      "link": "https://www.camara.leg.br/noticias/1324895-relatorio-setorial-de-agricultura-do-orcamento-de-2027-recebe-r-14-bilhao-em-emendas",
+      "resumo": "",
+      "publicado_em": "2026-12-02T11:14:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-02T13:00:03-03:00"
+    },
+    {
+      "id": "fe0a44dcceb5b709",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate diferimento de IBS e CBS em operações com produtos agropecuários",
+      "link": "https://www.camara.leg.br/noticias/1324879-comissao-debate-diferimento-de-ibs-e-cbs-em-operacoes-com-produtos-agropecuarios",
+      "resumo": "",
+      "publicado_em": "2026-12-02T11:11:00-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 64,
+      "tags": [
+        "ibs",
+        "cbs"
+      ],
+      "coletado_em": "2026-12-02T13:00:03-03:00"
     },
     {
       "id": "00de73916ab5f09e",
@@ -2359,6 +2899,20 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-02T08:00:03-03:00"
+    },
+    {
+      "id": "52a515076a5374f0",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Regular a IA não é o mesmo que controlá-la",
+      "link": "https://www.congressoemfoco.com.br/artigo/132058/regular-a-ia-nao-e-o-mesmo-que-controla-la",
+      "resumo": "Entre as Hinton Lectures, em Toronto, e o EmTech Brasil, em São Paulo, uma pergunta: estamos aprendendo a supervisionar a IA na velocidade em que ela avança?",
+      "publicado_em": "2026-12-01T17:30:48-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-02T13:00:03-03:00"
     },
     {
       "id": "14726d40c35fec87",
