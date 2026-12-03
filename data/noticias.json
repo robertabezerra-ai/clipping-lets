@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-03T11:00:03-03:00",
+  "gerado_em": "2026-12-03T13:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -161,7 +161,7 @@
     {
       "id": "senado",
       "status": "ok",
-      "itens": 17,
+      "itens": 18,
       "erro": null
     },
     {
@@ -208,9 +208,9 @@
     },
     {
       "id": "coaf",
-      "status": "ok",
-      "itens": 20,
-      "erro": null
+      "status": "falhou",
+      "itens": 0,
+      "erro": "respondeu, mas 0 itens reconhecidos"
     },
     {
       "id": "cade",
@@ -251,6 +251,40 @@
   ],
   "noticias": [
     {
+      "id": "c710373d81b47a01",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "CNJ - Instrução Normativa Corregedoria Nacional de Justiça n. 38, de 30.11.2026. DJE de 3.12.2026",
+      "link": "https://www.tst.jus.br/-/cnj-instrucao-normativa-corregedoria-nacional-de-justica-n.-38-de-30.11.2026.-dje-de-3.12.2026",
+      "resumo": "Altera a Instrução Normativa CN/CNJ nº 36/2026, que disciplina a estrutura, a utilização e a manutenção da Tabela Remuneratória Unificada (TRU), para reclassificar como indenizatória a rubrica do Pró-labore pela atividade de magistério e incluir rubricas de indenização de férias, e do respectivo ter",
+      "publicado_em": "2026-12-03T11:32:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 72,
+      "tags": [
+        "indenizacao",
+        "instrucao normativa",
+        "acao"
+      ],
+      "coletado_em": "2026-12-03T13:00:03-03:00"
+    },
+    {
+      "id": "aec045819e73d359",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Perícia psicológica na Justiça do Trabalho é o Tema do Mês da Biblioteca do TST",
+      "link": "https://www.tst.jus.br/-/pericia-psicologica-na-justica-do-trabalho-e-o-tema-do-mes-da-biblioteca-do-tst",
+      "resumo": "Lista bibliográfica reúne publicações e referências jurídicas sobre avaliação psicológica, saúde mental e relações de trabalho Imprimir 3/12/2026 – A Biblioteca do Tribunal Superior do Trabalho (TST) disponibiliza a edição do Tema do Mês para dezembro e janeiro: perícia psicológica no contexto da Ju",
+      "publicado_em": "2026-12-03T11:02:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-03T13:00:03-03:00"
+    },
+    {
       "id": "41009a858a977fb3",
       "fonte_id": "tst",
       "fonte_nome": "TST",
@@ -284,6 +318,48 @@
       "coletado_em": "2026-12-03T08:00:03-03:00"
     },
     {
+      "id": "de02d880c49d1fbe",
+      "fonte_id": "trt2",
+      "fonte_nome": "TRT-2",
+      "titulo": "Prevenção e tratamento da infecção por HIV é tema de palestra na 2ª Região",
+      "link": "https://ww2.trt2.jus.br/noticias/noticias/noticia/prevencao-e-tratamento-da-infeccao-por-hiv-e-tema-de-palestra-na-2a-regiao",
+      "resumo": "",
+      "publicado_em": "2026-12-03T12:00:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-03T13:00:03-03:00"
+    },
+    {
+      "id": "f0f9f90836841ca0",
+      "fonte_id": "trt2",
+      "fonte_nome": "TRT-2",
+      "titulo": "Acesso indevido ao Malote Digital: verifique se seus dados foram acessados",
+      "link": "https://ww2.trt2.jus.br/noticias/noticias/noticia/acesso-indevido-ao-malote-digital-verifique-se-seus-dados-foram-acessados",
+      "resumo": "",
+      "publicado_em": "2026-12-03T12:00:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-03T13:00:03-03:00"
+    },
+    {
+      "id": "e08b8fc678375feb",
+      "fonte_id": "trt15",
+      "fonte_nome": "TRT-15",
+      "titulo": "TRT-15 reforça ferramentas de acessibilidade no 1º grau e no PJe em alusão ao Dia Internacional da Pessoa com Deficiência",
+      "link": "https://trt15.jus.br/noticia/2026/trt-15-reforca-ferramentas-de-acessibilidade-no-1o-grau-e-no-pje-em-alusao-ao-dia",
+      "resumo": "TRT-15 reforça ferramentas de acessibilidade no 1º grau e no PJe em alusão ao Dia Internacional da Pessoa com Deficiência anagatto Qui, 03/12/2026 - 09:46 TRT-15 reforça ferramentas de acessibilidade no 1º grau e no PJe em alusão ao Dia Internacional da Pessoa com Deficiência Conteúdo da Notícia Em ",
+      "publicado_em": "2026-12-03T09:46:54-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-03T13:00:03-03:00"
+    },
+    {
       "id": "cf101bc4a39f3149",
       "fonte_id": "tjsp",
       "fonte_nome": "TJSP",
@@ -302,6 +378,23 @@
       "coletado_em": "2026-12-03T11:00:03-03:00"
     },
     {
+      "id": "9d45c9a131240049",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "TJSP e TCESP promovem Prêmio Plano Municipal pela Primeira Infância",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116227&pagina=1",
+      "resumo": "Valorização de políticas para crianças de até seis anos.\n \n\tO Tribunal de Justiça de São Paulo e o Tribunal de Contas do Estado promovem, de",
+      "publicado_em": "2026-12-03T12:00:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": true,
+      "score": 34,
+      "tags": [
+        "acao",
+        "premio"
+      ],
+      "coletado_em": "2026-12-03T13:00:03-03:00"
+    },
+    {
       "id": "0f09b77a61b0ce01",
       "fonte_id": "stf",
       "fonte_nome": "STF",
@@ -316,6 +409,72 @@
         "adi"
       ],
       "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
+      "id": "60041a0305cb8059",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Audiências públicas em processos judiciais podem ganhar regras mais claras",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/audiencias-publicas-em-processos-judiciais-podem-ganhar-regras-mais-claras",
+      "resumo": "",
+      "publicado_em": "2026-12-03T11:56:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "processo"
+      ],
+      "coletado_em": "2026-12-03T13:00:03-03:00"
+    },
+    {
+      "id": "93a5b26fd0ec97ec",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "CCJ aprova marco legal para 'carros voadores'",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/ccj-aprova-marco-legal-para-carros-voadores",
+      "resumo": "",
+      "publicado_em": "2026-12-03T11:34:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-03T13:00:03-03:00"
+    },
+    {
+      "id": "564dd4fdeab7c42d",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Proteção à qualidade do ar avança para votação no Plenário",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/qualidade-do-ar-como-direito-fundamental-avanca-para-o-plenario",
+      "resumo": "",
+      "publicado_em": "2026-12-03T11:12:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-03T13:00:03-03:00"
+    },
+    {
+      "id": "1737dd92f77a049d",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Sancionada com vetos ampliação do acesso ao adicional de fronteira",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/03/sancionada-com-vetos-ampliacao-do-acesso-ao-adicional-de-fronteira",
+      "resumo": "",
+      "publicado_em": "2026-12-03T11:06:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 68,
+      "tags": [
+        "adi",
+        "sancionada",
+        "acao"
+      ],
+      "coletado_em": "2026-12-03T13:00:03-03:00"
     },
     {
       "id": "77503baf18f19d85",
@@ -507,6 +666,20 @@
       "coletado_em": "2026-12-03T11:00:03-03:00"
     },
     {
+      "id": "bb649fa4cdf84b6e",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Ritual indígena Yaokwa é declarado Patrimônio Cultural da Humanidade",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/ritual-indigena-yaokwa-e-declarado-patrimonio-cultural-da-humanidade-1",
+      "resumo": "",
+      "publicado_em": "2026-12-03T10:27:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-03T13:00:03-03:00"
+    },
+    {
       "id": "335b68f06d785e89",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
@@ -583,6 +756,24 @@
       "coletado_em": "2026-12-03T11:00:03-03:00"
     },
     {
+      "id": "4a87fb7e6989d50c",
+      "fonte_id": "cvm",
+      "fonte_nome": "CVM",
+      "titulo": "CVM edita norma com ajuste pontual na Resolução 251",
+      "link": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/cvm-edita-norma-com-ajuste-pontual-na-resolucao-251",
+      "resumo": "Resolução CVM 253 informa sobre o prazo para as agências de classificação de risco de crédito se adaptarem à nova regra",
+      "publicado_em": "2026-12-03T11:59:09-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 68,
+      "tags": [
+        "resolucao",
+        "prazo",
+        "acao"
+      ],
+      "coletado_em": "2026-12-03T13:00:03-03:00"
+    },
+    {
       "id": "21443fa23c1320d3",
       "fonte_id": "cvm",
       "fonte_nome": "CVM",
@@ -595,6 +786,95 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
+      "id": "fb79be93ba7196b3",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Deputado quer simplificar compra, transferência e registro de armas",
+      "link": "https://www.congressoemfoco.com.br/noticia/132140/deputado-quer-simplificar-compra-transferencia-e-registro-de-armas",
+      "resumo": "Projeto prevê dispensar a reapresentação de documentos válidos, ampliar a validade de laudos e alterar regras para guias de tráfego de armas.",
+      "publicado_em": "2026-12-03T12:12:29-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-03T13:00:03-03:00"
+    },
+    {
+      "id": "1684fc1a37df26d9",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Infraestrutura perde espaço nos investimentos federais de 2027",
+      "link": "https://www.congressoemfoco.com.br/noticia/132138/infraestrutura-perde-espaco-nos-investimentos-federais-de-2027",
+      "resumo": "Relatório setorial aprovado pela Comissão Mista de Orçamento mostra que a participação da área nos investimentos da União cai de 25% para 16,8%. Rodovias concentram 81% dos recursos do setor.",
+      "publicado_em": "2026-12-03T11:39:46-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 70,
+      "tags": [
+        "aprovado",
+        "aprova",
+        "recurso",
+        "acao"
+      ],
+      "coletado_em": "2026-12-03T13:00:03-03:00"
+    },
+    {
+      "id": "64e63d01d1efdc24",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Projeto exige prova em foto ou vídeo para aplicação de multas",
+      "link": "https://www.congressoemfoco.com.br/noticia/132137/projeto-exige-prova-em-foto-ou-video-para-aplicacao-de-multas",
+      "resumo": "Medida abrange infrações de natureza média, grave ou gravíssima, passíveis de comprovação visual imediata ou estática.",
+      "publicado_em": "2026-12-03T11:15:49-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "multa",
+        "acao"
+      ],
+      "coletado_em": "2026-12-03T13:00:03-03:00"
+    },
+    {
+      "id": "01d5c5747eafd214",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Posse presumida: A idade do suplente de senador após a Lei 15.230/25",
+      "link": "https://www.congressoemfoco.com.br/artigo/132136/posse-presumida-a-idade-do-suplente-de-senador-apos-a-lei-15-230-25",
+      "resumo": "Mudança na legislação eleitoral uniformizou os prazos de aferição da idade mínima, mas deixou lacunas sobre as condições de elegibilidade dos suplentes.",
+      "publicado_em": "2026-12-03T10:59:03-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [
+        "prazo",
+        "acao",
+        "posse"
+      ],
+      "coletado_em": "2026-12-03T13:00:03-03:00"
+    },
+    {
+      "id": "be454813e2a3c5eb",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Educação: Relatório prevê mais verba para merenda e menos a Pé-de-Meia",
+      "link": "https://www.congressoemfoco.com.br/noticia/132135/educacao-relatorio-preve-mais-verba-para-merenda-e-menos-a-pe-de-meia",
+      "resumo": "Parecer aprovado pela Comissão Mista de Orçamento prevê aumento de 5,6% no orçamento do MEC em 2027, com reforço nas verbas para creches e livros didáticos e redução nos recursos para bolsas de estudo e alfabetização de adultos, em relação à proposta original de 2026.",
+      "publicado_em": "2026-12-03T10:55:18-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 70,
+      "tags": [
+        "aprovado",
+        "aprova",
+        "recurso",
+        "acao"
+      ],
+      "coletado_em": "2026-12-03T13:00:03-03:00"
     },
     {
       "id": "9802c19e7d334828",
@@ -619,7 +899,7 @@
       "id": "abdebd01bf8ea225",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
-      "titulo": "AO VIVO: Com Lula e Alckmin, Congresso promulga PEC da Segurança",
+      "titulo": "Com Lula e Alckmin, Congresso promulga PEC da Segurança",
       "link": "https://www.congressoemfoco.com.br/noticia/132133/ao-vivo-com-lula-e-alckmin-congresso-promulga-pec-da-seguranca",
       "resumo": "Após mais de um ano e meio de negociações, novo texto constitucional redefine a atuação das forças policiais e amplia os instrumentos de combate ao crime organizado.",
       "publicado_em": "2026-12-03T09:46:26-03:00",
@@ -841,6 +1121,100 @@
         "acao"
       ],
       "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
+      "id": "bb3b2c7690a21a63",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Você não está sozinha: conheça os caminhos para buscar proteção",
+      "link": "https://www.cnj.jus.br/voce-nao-esta-sozinha-conheca-os-caminhos-para-buscar-protecao/",
+      "resumo": "Mulheres que vivem em um ambiente de violência doméstica podem não saber por onde começar a procurar ajuda. Pode ter medo de denunciar, desconhecer os serviços disponíveis ou acreditar que precisa reunir provas antes de procurar a Justiça. No mês em que comemoramos os 21 Dias de Ativismo pelo Fim",
+      "publicado_em": "2026-12-03T12:00:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": true,
+      "score": 24,
+      "tags": [
+        "comemora"
+      ],
+      "coletado_em": "2026-12-03T13:00:03-03:00"
+    },
+    {
+      "id": "9525eec82e6f8256",
+      "fonte_id": "carf",
+      "fonte_nome": "CARF",
+      "titulo": "CARF terá recesso de julgamentos entre 20 de dezembro e 20 de janeiro",
+      "link": "https://www.gov.br/carf/pt-br/assuntos/noticias/carf-tera-recesso-de-julgamentos-entre-20-de-dezembro-e-20-de-janeiro",
+      "resumo": "Durante o período, não serão realizadas sessões de julgamento e os prazos processuais ficarão suspensos, conforme estabelece a Lei Complementar nº 227/2026.",
+      "publicado_em": "2026-12-03T12:36:24-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 74,
+      "tags": [
+        "julgamento",
+        "julga",
+        "prazo"
+      ],
+      "coletado_em": "2026-12-03T13:00:03-03:00"
+    },
+    {
+      "id": "e0a8711b9a1acf28",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Hugo Motta diz que promulgação de emenda constitucional inaugura nova etapa na segurança pública",
+      "link": "https://www.camara.leg.br/noticias/1325588-hugo-motta-diz-que-promulgacao-de-emenda-constitucional-inaugura-nova-etapa-na-seguranca-publica",
+      "resumo": "",
+      "publicado_em": "2026-12-03T12:15:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-03T13:00:03-03:00"
+    },
+    {
+      "id": "8830b8c209add088",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Promulgada emenda constitucional que fortalece a segurança pública e o combate ao crime organizado",
+      "link": "https://www.camara.leg.br/noticias/1325576-promulgada-emenda-constitucional-que-fortalece-a-seguranca-publica-e-o-combate-ao-crime-organizado",
+      "resumo": "",
+      "publicado_em": "2026-12-03T12:03:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-03T13:00:03-03:00"
+    },
+    {
+      "id": "648cb9f4309019fa",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Câmara pode votar projetos sobre primeira infância e mercados digitais",
+      "link": "https://www.camara.leg.br/noticias/1325454-camara-pode-votar-projetos-sobre-primeira-infancia-e-mercados-digitais",
+      "resumo": "",
+      "publicado_em": "2026-12-03T10:25:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-03T13:00:03-03:00"
+    },
+    {
+      "id": "eeed287b5eb95c52",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão mista aprova os 16 relatórios setoriais do Orçamento de 2027",
+      "link": "https://www.camara.leg.br/noticias/1325385-comissao-mista-aprova-os-16-relatorios-setoriais-do-orcamento-de-2027",
+      "resumo": "",
+      "publicado_em": "2026-12-03T10:05:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-03T13:00:03-03:00"
     },
     {
       "id": "038c60d0e184a8e7",
@@ -4614,7 +4988,7 @@
       "id": "d407c2dc3242e0e3",
       "fonte_id": "trt2",
       "fonte_nome": "TRT-2",
-      "titulo": "TRT-2 é destaque nacional por atendimento à população em situação de rua",
+      "titulo": "Justiça do Trabalho de São Paulo é destaque nacional por atendimento à população em situação de rua",
       "link": "https://ww2.trt2.jus.br/noticias/noticias/noticia/trt-2-e-destaque-nacional-por-atendimento-a-populacao-em-situacao-de-rua",
       "resumo": "",
       "publicado_em": "2026-12-01T12:00:00-03:00",
@@ -27354,6 +27728,22 @@
         "medalha"
       ],
       "coletado_em": "2026-11-18T16:14:33-03:00"
+    },
+    {
+      "id": "d004236374e1f803",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Mané Garrincha amplia opções para eventos de marcas e empresas",
+      "link": "https://www.congressoemfoco.com.br/noticia/131679/mane-garrincha-amplia-opcoes-para-eventos-de-marcas-e-empresas",
+      "resumo": "Arena BSB oferece ambientes exclusivos para encontros corporativos e consolida estádio como espaço de negócios, tecnologia, moda e experiências em Brasília.",
+      "publicado_em": "2026-11-18T08:27:04-03:00",
+      "dia": "2026-11-18",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "adi"
+      ],
+      "coletado_em": "2026-12-03T13:00:03-03:00"
     },
     {
       "id": "19c8532891593a12",
