@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-12-03T08:00:03-03:00",
+  "gerado_em": "2026-12-03T11:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -161,7 +161,7 @@ window.DADOS = {
     {
       "id": "senado",
       "status": "ok",
-      "itens": 16,
+      "itens": 17,
       "erro": null
     },
     {
@@ -208,9 +208,9 @@ window.DADOS = {
     },
     {
       "id": "coaf",
-      "status": "falhou",
-      "itens": 0,
-      "erro": "respondeu, mas 0 itens reconhecidos"
+      "status": "ok",
+      "itens": 20,
+      "erro": null
     },
     {
       "id": "cade",
@@ -251,6 +251,22 @@ window.DADOS = {
   ],
   "noticias": [
     {
+      "id": "41009a858a977fb3",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Dispensa de ofensor não afasta dever da empresa de indenizar vítima de injúria racial",
+      "link": "https://www.tst.jus.br/-/dispensa-de-ofensor-nao-afasta-dever-da-empresa-de-indenizar-vitima-de-injuria-racial",
+      "resumo": "Para a 3ª Turma, mesmo a empresa tendo adotado providências para apurar e punir o responsável, o dano deve ser reparado Imprimir Resumo: A 3ª Turma do TST condenou uma empresa de telemarketing a pagar R$ 50 mil a uma operadora vítima de injúria racial praticada por um colega de trabalho. O colegiado",
+      "publicado_em": "2026-12-03T08:00:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "indenizar"
+      ],
+      "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
       "id": "6545e2df2300e92f",
       "fonte_id": "tst",
       "fonte_nome": "TST",
@@ -268,6 +284,484 @@ window.DADOS = {
       "coletado_em": "2026-12-03T08:00:03-03:00"
     },
     {
+      "id": "cf101bc4a39f3149",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "Mensagem homofóbica em grupo de família no WhatsApp gera indenização por danos morais",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116225&pagina=1",
+      "resumo": "Decisão da 12ª Câmara de Direito Privado.\n \n\tA 12ª Câmara de Direito Privado do Tribunal de Justiça de São Paulo manteve decisão da 1ª Vara",
+      "publicado_em": "2026-12-03T12:00:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": true,
+      "score": 68,
+      "tags": [
+        "decisao",
+        "indenizacao",
+        "acao"
+      ],
+      "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
+      "id": "0f09b77a61b0ce01",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Confira a pauta do STF desta quinta-feira (3)",
+      "link": "https://noticias.stf.jus.br/postsnoticias/confira-a-pauta-do-stf-desta-quinta-feira-3-2/",
+      "resumo": "Sessão começa às 14h e será transmitida ao vivo pela Rádio e TV Justiça e pelo canal do STF no YouTube",
+      "publicado_em": "2026-12-03T09:50:35-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "adi"
+      ],
+      "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
+      "id": "77503baf18f19d85",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "CAE pode votar regras para o passe livre estudantil em todo o país",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/cae-pode-votar-regras-para-o-passe-livre-estudantil-em-todo-o-pais",
+      "resumo": "",
+      "publicado_em": "2026-12-03T10:26:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
+      "id": "66137c068d816455",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Estatuto do Aprendiz volta à Câmara após aprovação no Senado",
+      "link": "https://www12.senado.leg.br/noticias/videos/2026/12/estatuto-do-aprendiz-volta-a-camara-apos-aprovacao-no-senado",
+      "resumo": "",
+      "publicado_em": "2026-12-03T09:46:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
+      "id": "42a807a5f25fd53c",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Senado dará nome de Eunício Oliveira a novo espaço cultural",
+      "link": "https://www12.senado.leg.br/noticias/videos/2026/12/senado-dara-nome-de-eunicio-oliveira-a-novo-espaco-cultural",
+      "resumo": "",
+      "publicado_em": "2026-12-03T09:32:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
+      "id": "df72d7f7f1e6c2d2",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Indicação para ministro do STF ficará para 2027, anuncia Davi",
+      "link": "https://www12.senado.leg.br/noticias/videos/2026/12/indicacao-para-ministro-do-stf-ficara-para-2027-anuncia-davi",
+      "resumo": "",
+      "publicado_em": "2026-12-03T09:32:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
+      "id": "4feb40fc1a1f2f7f",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Aprovada inclusão do Fundo do DF na Constituição",
+      "link": "https://www12.senado.leg.br/noticias/videos/2026/12/aprovada-inclusao-do-fundo-do-df-na-constituicao",
+      "resumo": "",
+      "publicado_em": "2026-12-03T09:30:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
+      "id": "3d51d63210f6bf5f",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Mudança na quarentena para agências reguladoras é adiada para esta quinta",
+      "link": "https://www12.senado.leg.br/noticias/videos/2026/12/mudanca-na-quarentena-para-agencias-reguladoras-e-adiada-para-esta-quinta",
+      "resumo": "",
+      "publicado_em": "2026-12-03T09:20:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "adi"
+      ],
+      "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
+      "id": "1cded8cf5b9a1daf",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Senado aprova, com alterações, o Estatuto do Aprendiz",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-aprova-com-alteracoes-o-estatuto-do-aprendiz",
+      "resumo": "",
+      "publicado_em": "2026-12-03T08:34:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
+      "id": "27d0ef70b30f341e",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Aprovada inclusão da equoterapia nas práticas integrativas do SUS",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/aprovada-inclusao-da-equoterapia-nas-praticas-integrativas-do-sus",
+      "resumo": "",
+      "publicado_em": "2026-12-03T08:30:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
+      "id": "229091ad4ab0a870",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Aprovadas MPs de combate aos efeitos das mudanças climáticas",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/aprovadas-mps-de-combate-aos-efeitos-das-mudancas-climaticas",
+      "resumo": "",
+      "publicado_em": "2026-12-03T08:27:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
+      "id": "4721f2f9c9b859f7",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Receita Federal amplia prazo de adesão de cooperativas ao regime específico do IBS e da CBS",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-prazo-de-adesao-de-cooperativas-ao-regime-especifico-do-ibs-e-da-cbs",
+      "resumo": "",
+      "publicado_em": "2026-12-03T10:12:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 76,
+      "tags": [
+        "prazo",
+        "ibs",
+        "cbs"
+      ],
+      "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
+      "id": "c6cc9e07eb4f42b3",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Operação 404: MJSP mobiliza 11 países e bloqueia mais de 2,7 mil sites de pirataria digital",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/operacao-404-mjsp-mobiliza-11-paises-e-bloqueia-mais-de-2-7-mil-sites-de-pirataria-digital",
+      "resumo": "",
+      "publicado_em": "2026-12-03T12:00:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
+      "id": "63aae0f57f37664c",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Presidente Lula participa da Cúpula do Mercosul, em Montevidéu",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/presidente-lula-participa-da-cupula-do-mercosul-em-montevideu",
+      "resumo": "",
+      "publicado_em": "2026-12-03T10:52:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
+      "id": "335b68f06d785e89",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "BPC garante proteção social e renda a pessoas com deficiência",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/bpc-garante-protecao-social-e-renda-a-pessoas-com-deficiencia",
+      "resumo": "",
+      "publicado_em": "2026-12-03T09:37:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
+      "id": "e50895abb24ad2ad",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Operação mobiliza 11 países e bloqueia mais de 2,7 mil sites de pirataria digital",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/operacao-404-mjsp-mobiliza-11-paises-e-bloqueia-mais-de-2-7-mil-sites-de-pirataria-digital",
+      "resumo": "",
+      "publicado_em": "2026-12-03T09:22:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
+      "id": "7529922baa101087",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Governo Federal antecipa e unifica pagamentos do Bolsa Família para 10 de dezembro",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/governo-federal-antecipa-e-unifica-pagamentos-do-bolsa-familia-para-10-de-dezembro",
+      "resumo": "",
+      "publicado_em": "2026-12-03T09:20:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
+      "id": "977e821a2b8c9cd2",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Governo convoca 1.388 pessoas aprovadas em lista de espera do CPNU 1. Confira",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/mgi-convoca-1388-pessoas-aprovadas-em-lista-de-espera-do-cpnu-1",
+      "resumo": "",
+      "publicado_em": "2026-12-03T08:13:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
+      "id": "df1390bfe8f336ab",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Papai Noel dos Correios: prazos para entrega de presentes se encerram nos próximos dias",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/papai-noel-dos-correios-prazos-para-entrega-de-presentes-ja-se-encerram-nos-proximos-dias",
+      "resumo": "",
+      "publicado_em": "2026-12-03T00:00:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 52,
+      "tags": [
+        "prazo"
+      ],
+      "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
+      "id": "21443fa23c1320d3",
+      "fonte_id": "cvm",
+      "fonte_nome": "CVM",
+      "titulo": "Após três dias de debates, Otto Lobo avalia Conferência dos 50 anos da CVM: \"Foi um sucesso\"",
+      "link": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/especial-50-anos-cvm/apos-tres-dias-de-debates-otto-lobo-avalia-conferencia-dos-50-anos-da-cvm-foi-um-sucesso",
+      "resumo": "Evento contou com 20 painéis e 75 participantes, do Brasil e do mundo, que discutiram os mais diversos assuntos relacionados ao mercado de capitais",
+      "publicado_em": "2026-12-03T10:34:47-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
+      "id": "9802c19e7d334828",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Comissão aprova aumento de 70% em investimentos na Justiça e Segurança",
+      "link": "https://www.congressoemfoco.com.br/noticia/132134/comissao-aprova-aumento-de-70-em-investimentos-na-justica-e-seguranca",
+      "resumo": "Relatório setorial aprovado pela Comissão Mista de Orçamento eleva para R$ 28,2 bilhões os recursos previstos para a atual pasta, mas não discrimina verbas para a instalação do ministério que será comandado por Alckmin.",
+      "publicado_em": "2026-12-03T10:25:03-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 70,
+      "tags": [
+        "aprovado",
+        "aprova",
+        "recurso",
+        "acao"
+      ],
+      "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
+      "id": "abdebd01bf8ea225",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "AO VIVO: Com Lula e Alckmin, Congresso promulga PEC da Segurança",
+      "link": "https://www.congressoemfoco.com.br/noticia/132133/ao-vivo-com-lula-e-alckmin-congresso-promulga-pec-da-seguranca",
+      "resumo": "Após mais de um ano e meio de negociações, novo texto constitucional redefine a atuação das forças policiais e amplia os instrumentos de combate ao crime organizado.",
+      "publicado_em": "2026-12-03T09:46:26-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
+      "id": "0b4a581dd5786f32",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Mesmo com R$ 26 bi em emendas, Saúde ainda não atinge piso de 2027",
+      "link": "https://www.congressoemfoco.com.br/noticia/132132/mesmo-com-r-26-bi-em-emendas-saude-ainda-nao-atinge-piso-de-2027",
+      "resumo": "Relatório setorial aprovado pela Comissão Mista de Orçamento aponta insuficiência de R$ 417,4 milhões para atingir o piso constitucional da Saúde em 2027. Caberá ao relator-geral equacionar a diferença.",
+      "publicado_em": "2026-12-03T09:36:45-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "aprovado",
+        "aprova"
+      ],
+      "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
+      "id": "1b1fec13fac88c9b",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Amanda Vettorazzo propõe fim do \"vale-peru\" na Câmara de São Paulo",
+      "link": "https://www.congressoemfoco.com.br/noticia/132131/amanda-vettorazzo-propoe-fim-do-vale-peru-na-camara-de-sao-paulo",
+      "resumo": "Ex-coordenadora da campanha presidencial de Renan Santos, vereadora afirma que pagamento extra custou R$ 4 milhões ao Legislativo em 2025.",
+      "publicado_em": "2026-12-03T09:15:56-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
+      "id": "7aeb9d62e0b913c6",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Comissão aprova previsão de R$ 2,9 bi para caças Gripen em 2027",
+      "link": "https://www.congressoemfoco.com.br/noticia/132130/comissao-aprova-previsao-de-r-2-9-bi-para-cacas-gripen-em-2027",
+      "resumo": "Relatório setorial aprovado pela Comissão Mista de Orçamento prevê aumento de 113% nos recursos para a aquisição dos caças e de 34% nos investimentos da Defesa em 2027.",
+      "publicado_em": "2026-12-03T09:09:35-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 64,
+      "tags": [
+        "aprovado",
+        "aprova",
+        "recurso"
+      ],
+      "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
+      "id": "f03ee0f3eecdf3e3",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Duda Salabert propõe proibir casamento de menores de 18 anos no Brasil",
+      "link": "https://www.congressoemfoco.com.br/noticia/132129/duda-salabert-propoe-proibir-casamento-de-menores-de-18-anos-no-brasil",
+      "resumo": "Mudança pretende impedir que o consentimento familiar, a autorização judicial ou a emancipação permitam o casamento antes da maioridade.",
+      "publicado_em": "2026-12-03T08:37:14-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "judicial",
+        "acao"
+      ],
+      "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
+      "id": "073d41eb07d769c2",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Orçamento de 2027 prevê alta de R$ 182,5 bi nos gastos com juros",
+      "link": "https://www.congressoemfoco.com.br/noticia/132128/orcamento-de-2027-preve-alta-de-r-182-5-bi-nos-gastos-com-juros",
+      "resumo": "Relatório setorial aprovado pela Comissão Mista de Orçamento prevê R$ 825,3 bilhões para juros e encargos da dívida e acolhe R$ 7,3 bilhões em emendas Pix.",
+      "publicado_em": "2026-12-03T08:36:56-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "aprovado",
+        "aprova"
+      ],
+      "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
+      "id": "79c115d0c00c89bd",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Senado aprova projeto que proíbe alterações no texto da Bíblia Sagrada",
+      "link": "https://www.congressoemfoco.com.br/noticia/132127/senado-aprova-projeto-que-proibe-alteracoes-no-texto-da-biblia-sagrada",
+      "resumo": "Texto mantém a liberdade de tradução das escrituras, desde que baseada em manuscritos reconhecidos pelas igrejas cristãs.",
+      "publicado_em": "2026-12-03T08:13:38-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
+      "id": "4ab0e00294eafdaa",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Vereador leva \"mata-leão\" de colega após sessão no interior de SP",
+      "link": "https://www.congressoemfoco.com.br/noticia/132125/vereador-leva-mata-leao-de-colega-apos-sessao-no-interior-de-sp",
+      "resumo": "Imagens do circuito interno registraram o episódio após uma sessão em Sertãozinho.",
+      "publicado_em": "2026-12-03T07:48:56-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
+      "id": "20ecd89e67ca69a1",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Entenda o que muda com a PEC da Segurança no combate ao crime",
+      "link": "https://www.congressoemfoco.com.br/noticia/132124/entenda-o-que-muda-com-a-pec-da-seguranca-no-combate-ao-crime",
+      "resumo": "Emenda restringe direitos de presos, permite a criação de polícias municipais, amplia atribuições das forças federais e prevê mais recursos para a área.",
+      "publicado_em": "2026-12-03T07:33:25-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "recurso",
+        "acao"
+      ],
+      "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
       "id": "f80da4713d43d3df",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -282,6 +776,162 @@ window.DADOS = {
         "aprova"
       ],
       "coletado_em": "2026-12-03T08:00:03-03:00"
+    },
+    {
+      "id": "b0519a047f2fcf0d",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "TJSP promove ações de enfrentamento à violência doméstica durante a 34ª Semana da Justiça pela Paz em Casa",
+      "link": "https://www.cnj.jus.br/tjsp-promove-acoes-de-enfrentamento-a-violencia-domestica-durante-a-34a-semana-da-justica-pela-paz-em-casa/",
+      "resumo": "O Tribunal de Justiça de São Paulo (TJSP) participou da 34ª edição da Semana da Justiça pela Paz em Casa, promovida pelo Conselho Nacional de Justiça (CNJ), entre os dias 23 e 27 de novembro. A mobilização nacional reuniu os Tribunais de Justiça de todo o país em uma programação",
+      "publicado_em": "2026-12-03T12:00:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
+      "id": "b6e19be649f951ac",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Conselheiro do CNJ destaca importância de ações para promover a paz e a segurança nos estádios da Bahia",
+      "link": "https://www.cnj.jus.br/conselheiro-do-cnj-destaca-importancia-de-acoes-para-promover-a-paz-e-a-seguranca-nos-estadios-da-bahia/",
+      "resumo": "O conselheiro do Conselho Nacional de Justiça (CNJ) Paulo Régis, coordenador do Grupo de Trabalho Paz nas Arenas, destacou a importância de iniciativas voltadas à promoção da segurança, do acolhimento e da proteção dos direitos dos torcedores nos estádios brasileiros. A manifestação ocorreu nesta qu",
+      "publicado_em": "2026-12-03T12:00:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": true,
+      "score": 56,
+      "tags": [
+        "adi",
+        "acao"
+      ],
+      "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
+      "id": "37f49155fe95cfcb",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Pena Justa conclui ciclo de missões aos estados em 2026 alcançando metade do país",
+      "link": "https://www.cnj.jus.br/pena-justa-conclui-ciclo-de-missoes-aos-estados-em-2026-alcancando-metade-do-pais/",
+      "resumo": "O Conselho Nacional de Justiça (CNJ) concluiu nesta semana, no Espírito Santo, ciclo de missões nacionais de 2026 para o lançamento de ações estruturantes do Pena Justa: a Central de Regulação de Vagas (CRV) e do Emprega Lab, políticas públicas que enfrentam a superlotação carcerária e a fomentam tr",
+      "publicado_em": "2026-12-03T12:00:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
+      "id": "0247e1c4c6bfeb80",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Convenção faz 20 anos e reforça combate ao capacitismo",
+      "link": "https://www.cnj.jus.br/convencao-faz-20-anos-e-reforca-combate-ao-capacitismo/",
+      "resumo": "Garantir direitos às pessoas com deficiência não depende apenas da existência de leis. Exige mudanças de atitude, eliminação de barreiras e o reconhecimento de que toda pessoa tem direito à autonomia, à dignidade e à participação plena na sociedade. Vinte anos após a adoção da Convenção sobre os Dir",
+      "publicado_em": "2026-12-03T12:00:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
+      "id": "038c60d0e184a8e7",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissões debatem acesso de mulheres a cargos de liderança no sistema de Justiça",
+      "link": "https://www.camara.leg.br/noticias/1324892-comissoes-debatem-acesso-de-mulheres-a-cargos-de-lideranca-no-sistema-de-justica",
+      "resumo": "",
+      "publicado_em": "2026-12-03T08:16:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
+      "id": "d39bb35106fb7a70",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Orçamento da Saúde para 2027 tem R$ 26,3 bilhões em emendas parlamentares",
+      "link": "https://www.camara.leg.br/noticias/1325383-orcamento-da-saude-para-2027-tem-r-263-bilhoes-em-emendas-parlamentares",
+      "resumo": "",
+      "publicado_em": "2026-12-03T08:15:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-03T11:00:03-03:00"
+    },
+    {
+      "id": "99f3cbdc8d829d9d",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "PEC da Segurança Pública será promulgada nesta quinta-feira",
+      "link": "https://www.camara.leg.br/noticias/1324739-pec-da-seguranca-publica-sera-promulgada-nesta-quinta-feira",
+      "resumo": "",
+      "publicado_em": "2026-12-03T08:14:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-02T08:00:03-03:00"
+    },
+    {
+      "id": "fe0a44dcceb5b709",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate diferimento de IBS e CBS em operações com produtos agropecuários",
+      "link": "https://www.camara.leg.br/noticias/1324879-comissao-debate-diferimento-de-ibs-e-cbs-em-operacoes-com-produtos-agropecuarios",
+      "resumo": "",
+      "publicado_em": "2026-12-03T08:13:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 64,
+      "tags": [
+        "ibs",
+        "cbs"
+      ],
+      "coletado_em": "2026-12-02T13:00:03-03:00"
+    },
+    {
+      "id": "61ea0e3b8ee8e6df",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate desafios da responsabilização criminal por violência sexual infantojuvenil",
+      "link": "https://www.camara.leg.br/noticias/1324880-comissao-debate-desafios-da-responsabilizacao-criminal-por-violencia-sexual-infantojuvenil",
+      "resumo": "",
+      "publicado_em": "2026-12-03T08:11:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-02T17:00:03-03:00"
+    },
+    {
+      "id": "49603e7988e6f5fc",
+      "fonte_id": "cade",
+      "fonte_nome": "Cade",
+      "titulo": "Cade participa de agenda estratégica da OCDE sobre defesa da concorrência",
+      "link": "https://www.gov.br/cade/pt-br/assuntos/noticias/cade-participa-de-agenda-estrategica-da-ocde-sobre-defesa-da-concorrencia",
+      "resumo": "",
+      "publicado_em": "2026-12-03T12:00:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": true,
+      "score": 50,
+      "tags": [
+        "cade"
+      ],
+      "coletado_em": "2026-12-03T11:00:03-03:00"
     },
     {
       "id": "e22b65b63ca919ee",
@@ -3125,7 +3775,7 @@ window.DADOS = {
       "titulo": "Coaf sedia III Workshop Sub-regional do grupo El Pacto em Brasília",
       "link": "https://www.gov.br/coaf/pt-br/assuntos/noticias/ultimas-noticias/coaf-sedia-iii-workshop-sub-regional-do-grupo-el-pacto-em-brasilia",
       "resumo": "",
-      "publicado_em": "2026-12-02T13:00:57-03:00",
+      "publicado_em": "2026-12-02T22:33:43-03:00",
       "dia": "2026-12-02",
       "data_estimada": false,
       "score": 40,
@@ -3381,22 +4031,6 @@ window.DADOS = {
       "coletado_em": "2026-12-03T08:00:03-03:00"
     },
     {
-      "id": "61ea0e3b8ee8e6df",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Comissão debate desafios da responsabilização criminal por violência sexual infantojuvenil",
-      "link": "https://www.camara.leg.br/noticias/1324880-comissao-debate-desafios-da-responsabilizacao-criminal-por-violencia-sexual-infantojuvenil",
-      "resumo": "",
-      "publicado_em": "2026-12-02T16:45:00-03:00",
-      "dia": "2026-12-02",
-      "data_estimada": false,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-12-02T17:00:03-03:00"
-    },
-    {
       "id": "b5ce03ea3a961a5f",
       "fonte_id": "camara",
       "fonte_nome": "Câmara dos Deputados",
@@ -3564,23 +4198,6 @@ window.DADOS = {
       "data_estimada": false,
       "score": 40,
       "tags": [],
-      "coletado_em": "2026-12-02T13:00:03-03:00"
-    },
-    {
-      "id": "fe0a44dcceb5b709",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Comissão debate diferimento de IBS e CBS em operações com produtos agropecuários",
-      "link": "https://www.camara.leg.br/noticias/1324879-comissao-debate-diferimento-de-ibs-e-cbs-em-operacoes-com-produtos-agropecuarios",
-      "resumo": "",
-      "publicado_em": "2026-12-02T11:11:00-03:00",
-      "dia": "2026-12-02",
-      "data_estimada": false,
-      "score": 64,
-      "tags": [
-        "ibs",
-        "cbs"
-      ],
       "coletado_em": "2026-12-02T13:00:03-03:00"
     },
     {
@@ -5926,20 +6543,6 @@ window.DADOS = {
       "tags": [
         "aprova"
       ],
-      "coletado_em": "2026-12-02T08:00:03-03:00"
-    },
-    {
-      "id": "99f3cbdc8d829d9d",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "PEC da Segurança Pública será promulgada nesta quinta-feira",
-      "link": "https://www.camara.leg.br/noticias/1324739-pec-da-seguranca-publica-sera-promulgada-nesta-quinta-feira",
-      "resumo": "",
-      "publicado_em": "2026-12-01T17:35:00-03:00",
-      "dia": "2026-12-01",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
       "coletado_em": "2026-12-02T08:00:03-03:00"
     },
     {
