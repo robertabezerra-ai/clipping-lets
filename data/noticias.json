@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-04T13:00:03-03:00",
+  "gerado_em": "2026-12-04T17:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -161,7 +161,7 @@
     {
       "id": "senado",
       "status": "ok",
-      "itens": 20,
+      "itens": 19,
       "erro": null
     },
     {
@@ -208,9 +208,9 @@
     },
     {
       "id": "coaf",
-      "status": "falhou",
-      "itens": 0,
-      "erro": "respondeu, mas 0 itens reconhecidos"
+      "status": "ok",
+      "itens": 20,
+      "erro": null
     },
     {
       "id": "cade",
@@ -239,7 +239,7 @@
     {
       "id": "governo_federal",
       "status": "ok",
-      "itens": 19,
+      "itens": 20,
       "erro": null
     },
     {
@@ -331,6 +331,22 @@
       "coletado_em": "2026-12-04T11:00:04-03:00"
     },
     {
+      "id": "1a751ef528d8a7ec",
+      "fonte_id": "trt2",
+      "fonte_nome": "TRT-2",
+      "titulo": "Trabalhadora é indenizada por sofrer assédio sexual em festa de confraternização da empresa",
+      "link": "https://ww2.trt2.jus.br/noticias/noticias/noticia/trabalhadora-e-indenizada-por-sofrer-assedio-sexual-em-festa-de-confraternizacao-da-empresa",
+      "resumo": "",
+      "publicado_em": "2026-12-04T12:00:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
       "id": "1d82a8fdb77cc712",
       "fonte_id": "trt15",
       "fonte_nome": "TRT-15",
@@ -373,6 +389,23 @@
         "decisao"
       ],
       "coletado_em": "2026-12-04T13:00:03-03:00"
+    },
+    {
+      "id": "37aa54182e2b2ad6",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Relator adia audiência pública sobre Lei de Alienação Parental",
+      "link": "https://noticias.stf.jus.br/postsnoticias/relator-adia-audiencia-publica-sobre-lei-de-alienacao-parental/",
+      "resumo": "Ministro Flávio Dino levou em conta a necessidade de resolver questões organizacionais surgidas em razão da grande quantidade de pedidos de participação; nova data será designada posteriormente",
+      "publicado_em": "2026-12-04T15:42:09-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "adi",
+        "acao"
+      ],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
     },
     {
       "id": "68ce637125def68b",
@@ -420,6 +453,132 @@
         "julga"
       ],
       "coletado_em": "2026-12-04T11:00:04-03:00"
+    },
+    {
+      "id": "ed4baa771dda2a22",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Senado fará sessão especial pelo Dia dos Direitos Humanos nesta segunda",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-fara-sessao-especial-pelo-dia-dos-direitos-humanos-nesta-segunda",
+      "resumo": "",
+      "publicado_em": "2026-12-04T16:50:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "40e5e352b77f34de",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Regulamentação da profissão de operador de telemarketing segue para o Plenário",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/regulamentacao-da-profissao-de-operador-de-telemarketing-segue-para-o-plenario",
+      "resumo": "",
+      "publicado_em": "2026-12-04T16:48:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 60,
+      "tags": [
+        "regulamenta",
+        "acao"
+      ],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "242503ba49ad8b38",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Cálculo da alíquota da CBS e empréstimos externos estão na pauta da CAE",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/calculo-da-aliquota-da-cbs-e-emprestimos-externos-estao-na-pauta-da-cae",
+      "resumo": "",
+      "publicado_em": "2026-12-04T16:45:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 52,
+      "tags": [
+        "cbs"
+      ],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "fb7f8ca477a050d1",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Senado Aprova: Estatuto do Aprendiz",
+      "link": "https://www12.senado.leg.br/noticias/videos/2026/12/senado-aprova-estatuto-do-aprendiz",
+      "resumo": "",
+      "publicado_em": "2026-12-04T16:22:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "034a2091d92dd82c",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Senado fará na terça sessão especial em homenagem à trajetória de Paulo Paim",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/senado-fara-na-terca-sessao-especial-em-homenagem-a-trajetoria-de-paulo-paim",
+      "resumo": "",
+      "publicado_em": "2026-12-04T16:16:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 20,
+      "tags": [
+        "homenagem"
+      ],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "5f4f9b68db6e723c",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Conselho de Comunicação debate concorrência entre plataformas digitais",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/conselho-de-comunicacao-debate-concorrencia-entre-plataformas-digitais",
+      "resumo": "",
+      "publicado_em": "2026-12-04T15:48:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "129d565eee216e4d",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "País volta a ter Ministério da Segurança Pública",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/pais-volta-a-ter-ministerio-da-seguranca-publica",
+      "resumo": "",
+      "publicado_em": "2026-12-04T15:42:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "445bc901e88e706a",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "CE aprova tradições culturais de Roraima e do Rio Grande do Sul",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/ce-aprova-tradicoes-culturais-de-roraima-e-do-rio-grande-do-sul",
+      "resumo": "",
+      "publicado_em": "2026-12-04T13:07:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "adi",
+        "aprova"
+      ],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
     },
     {
       "id": "002daa66badf6eb7",
@@ -612,6 +771,22 @@
       "coletado_em": "2026-12-04T11:00:04-03:00"
     },
     {
+      "id": "d7cbb9b09f757a0b",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Receita Federal realiza mais uma apreensão inusitada na nova Aduana da Ponte Tancredo Neves: galhadas e peles de veado são retidas",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-realiza-mais-uma-apreensao-inusitada-na-nova-aduana-da-ponte-tancredo-neves-galhadas-e-peles-de-veado-sao-retidas",
+      "resumo": "",
+      "publicado_em": "2026-12-04T13:56:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 26,
+      "tags": [
+        "apreensao"
+      ],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
       "id": "9ec0e58657cbea1c",
       "fonte_id": "pgfn",
       "fonte_nome": "PGFN",
@@ -640,6 +815,171 @@
       "coletado_em": "2026-12-04T13:00:03-03:00"
     },
     {
+      "id": "a59e3f1ea42c591e",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "MJSP abre inscrições para curso livre de Acesso à Justiça Climática e Socioambiental",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/mjsp-abre-inscricoes-para-curso-livre-de-acesso-a-justica-climatica-e-socioambiental",
+      "resumo": "",
+      "publicado_em": "2026-12-04T12:00:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "308d2f7825b2dc34",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Lula recebe o Prêmio Pepe Mujica para Integração e Democracia",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/lula-recebe-o-premio-pepe-mujica-para-integracao-e-democracia",
+      "resumo": "",
+      "publicado_em": "2026-12-04T15:59:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 34,
+      "tags": [
+        "acao",
+        "premio"
+      ],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "6fc8e65b8e6cd0ef",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Superávit da balança comercial brasileira ultrapassa os US$ 7 bilhões em novembro",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/superavit-brasileiro-ultrapassa-os-us-7-bilhoes-no-mes-de-novembro",
+      "resumo": "",
+      "publicado_em": "2026-12-04T15:58:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "aec6d895dbb01bb7",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Governo inaugura UBS em Santarém para atender atingidos por queimadas e fumaça",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/governo-federal-inaugura-nova-unidade-basica-de-saude-para-fortalecer-assistencia-diante-das-queimadas-em-santarem-pa",
+      "resumo": "",
+      "publicado_em": "2026-12-04T15:10:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "c5fdf60a04c5b9d7",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Quase 4 em cada 10 trabalhadores com ensino superior exercem ocupações que não exigem essa formação",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/quase-4-em-cada-10-trabalhadores-com-ensino-superior-exercem-ocupacoes-que-nao-exigem-essa-formacao",
+      "resumo": "",
+      "publicado_em": "2026-12-04T15:01:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "69f2274d72875242",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Lula tem reunião bilateral com o presidente do Paraguai, Pedro Alliana",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/lula-tem-reuniao-bilateral-com-o-presidente-do-paraguai-pedro-alliana",
+      "resumo": "",
+      "publicado_em": "2026-12-04T14:35:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "fbfa97a1bb4ed253",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Fala.BR passa a receber envio de reclamações pelo WhatsApp",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/fala-br-passa-a-receber-envio-de-reclamacoes-pelo-whatsapp",
+      "resumo": "",
+      "publicado_em": "2026-12-04T14:23:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "ee7e02b66f9b9142",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Governo Federal regulamenta regras da escala 5x2 para jornadas de trabalho especiais",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/governo-federal-regulamenta-jornada-de-trabalho-e-repouso-semanal-em-regimes-especiais",
+      "resumo": "",
+      "publicado_em": "2026-12-04T14:14:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "regulamenta"
+      ],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "a090428fa0908754",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Em Montevidéu, Lula alerta para riscos de fragmentação de interesses do Mercosul",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/em-montevideu-lula-alerta-para-riscos-de-fragmentacao-de-interesses-do-mercosul",
+      "resumo": "",
+      "publicado_em": "2026-12-04T13:56:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "8d05c5da9bde09bb",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Brasil tem a menor taxa de pobreza da série histórica",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/brasil-tem-a-menor-taxa-de-pobreza-da-seria-historica",
+      "resumo": "",
+      "publicado_em": "2026-12-04T13:40:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T11:00:04-03:00"
+    },
+    {
+      "id": "0bad32bb7fcee080",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Prefeituras podem solicitar parceria do Governo Federal para iluminação e digitalização",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/prazo-de-inscricoes-para-estruturacao-de-ppps-de-iluminacao-publica-e-cidades-inteligentes-e-prorrogado-ate-o-fim-de-janeiro",
+      "resumo": "",
+      "publicado_em": "2026-12-04T12:57:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
       "id": "857312662fb87468",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
@@ -652,20 +992,6 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-04T13:00:03-03:00"
-    },
-    {
-      "id": "8d05c5da9bde09bb",
-      "fonte_id": "governo_federal",
-      "fonte_nome": "Governo Federal",
-      "titulo": "Brasil tem a menor taxa de pobreza da série histórica",
-      "link": "https://agenciagov.ebc.com.br/noticias/202612/brasil-tem-a-menor-taxa-de-pobreza-da-seria-historica",
-      "resumo": "",
-      "publicado_em": "2026-12-04T10:55:00-03:00",
-      "dia": "2026-12-04",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-12-04T11:00:04-03:00"
     },
     {
       "id": "cd76b1192ad208c9",
@@ -696,6 +1022,36 @@
       "coletado_em": "2026-12-04T08:00:03-03:00"
     },
     {
+      "id": "08f12e18fd26ed9c",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "PGFN encerra 145 mil ações de cobrança de dívidas da União na Justiça Estadual",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/pgfn-encerra-145-mil-acoes-de-cobranca-de-dividas-da-uniao-na-justica-estadual",
+      "resumo": "",
+      "publicado_em": "2026-12-04T12:00:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "47492154865eaa72",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Programa TD Impacta, iniciativa do Tesouro, anuncia seis soluções para ampliar educação financeira",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/programa-td-impacta-iniciativa-do-tesouro-anuncia-seis-solucoes-para-ampliar-educacao-financeira",
+      "resumo": "",
+      "publicado_em": "2026-12-04T12:00:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
       "id": "eec3d6f25a8d3671",
       "fonte_id": "cvm",
       "fonte_nome": "CVM",
@@ -713,6 +1069,216 @@
       "coletado_em": "2026-12-04T11:00:04-03:00"
     },
     {
+      "id": "fb799f7aefce93d1",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Planalto confirma presença de Roger Waters na posse de Lula",
+      "link": "https://www.congressoemfoco.com.br/noticia/132205/planalto-confirma-presenca-de-roger-waters-na-posse-de-lula",
+      "resumo": "Participação do músico britânico nas festividades foi acertada após semanas de negociações entre seus representantes e o governo federal.",
+      "publicado_em": "2026-12-04T16:24:46-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 28,
+      "tags": [
+        "acao",
+        "posse"
+      ],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "bf148aa97557306b",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Flávio Dino adia audiência pública sobre a Lei de Alienação Parental",
+      "link": "https://www.congressoemfoco.com.br/noticia/132203/flavio-dino-adia-audiencia-publica-sobre-a-lei-de-alienacao-parental",
+      "resumo": "Ministro decidiu rever o cronograma de discussão da constitucionalidade da lei diante do elevado número de interessados no debate.",
+      "publicado_em": "2026-12-04T16:00:54-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "adi",
+        "acao"
+      ],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "6c4f7a8c17234958",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Lula diz estar mais feliz com derrota de Trump do que com sua vitória",
+      "link": "https://www.congressoemfoco.com.br/noticia/132201/lula-diz-estar-mais-feliz-com-derrota-de-trump-do-que-com-sua-vitoria",
+      "resumo": "Declaração ocorreu durante a cerimônia de entrega da primeira edição do Prêmio Pepe Mujica, em Montevidéu.",
+      "publicado_em": "2026-12-04T15:52:41-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 34,
+      "tags": [
+        "acao",
+        "premio"
+      ],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "ab938b5c81d131f1",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "A lição de humildade de Warren Buffett",
+      "link": "https://www.congressoemfoco.com.br/artigo/132199/a-licao-de-humildade-de-warren-buffett",
+      "resumo": "Morto aos 96 anos, Buffett viveu na mesma casa desde 1958, recebeu o mesmo salário por quatro décadas e fez da confissão do erro um método que governos e investidores deveriam copiar.",
+      "publicado_em": "2026-12-04T15:07:26-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "3bb47519dd93d0ca",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Lula e Alliana definem prioridade para revisão do Tratado de Itaipu",
+      "link": "https://www.congressoemfoco.com.br/noticia/132198/lula-e-alliana-definem-prioridade-para-revisao-do-tratado-de-itaipu",
+      "resumo": "Presidentes se reuniram em Montevidéu e discutiram as regras de comercialização de energia, a integração regional e a devolução de um canhão histórico ao Paraguai.",
+      "publicado_em": "2026-12-04T15:02:35-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "50720bccb8263a8b",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Com voto de Zanin, STF tem 4x0 pela constitucionalidade da dosimetria",
+      "link": "https://www.congressoemfoco.com.br/noticia/132197/com-voto-de-zanin-stf-tem-4x0-pela-constitucionalidade-da-dosimetria",
+      "resumo": "Zanin respaldou o entendimento de que a revisão dos critérios de punição aos condenados pela tentativa de golpe não configura anistia.",
+      "publicado_em": "2026-12-04T14:57:41-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "condenado"
+      ],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "cf66377e937fa027",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "TRE/CE mantém Ciro Gomes inelegível por violência política de gênero",
+      "link": "https://www.congressoemfoco.com.br/noticia/132196/tre-ce-mantem-ciro-gomes-inelegivel-por-violencia-politica-de-genero",
+      "resumo": "Prevaleceu o entendimento da relatora, que votou para a condenação e alterou apenas a pena de multa.",
+      "publicado_em": "2026-12-04T14:51:44-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 66,
+      "tags": [
+        "condenacao",
+        "multa",
+        "acao"
+      ],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "8ffac330a9527218",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "A reforma tributária no novo mandato de Lula",
+      "link": "https://www.congressoemfoco.com.br/artigo/132195/a-reforma-tributaria-no-novo-mandato-de-lula",
+      "resumo": "Endividamento público, juros elevados e transição tributária ampliam os desafios do setor produtivo para 2027.",
+      "publicado_em": "2026-12-04T14:50:03-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "reforma tributaria"
+      ],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "b5930dbf886eac07",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Gilmar Mendes acompanha voto de Moraes a favor da Lei da Dosimetria",
+      "link": "https://www.congressoemfoco.com.br/noticia/132194/gilmar-mendes-acompanha-voto-de-moraes-a-favor-da-lei-da-dosimetria",
+      "resumo": "Decano respaldou o entendimento do relator sobre a autonomia do Congresso Nacional para modificar as penas por crimes contra a democracia.",
+      "publicado_em": "2026-12-04T14:11:22-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "b79308202e56e1f6",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "TSE tem maioria para aprovar contas da campanha de Lula e Alckmin",
+      "link": "https://www.congressoemfoco.com.br/noticia/132193/tse-tem-maioria-para-aprovar-contas-da-campanha-de-lula-e-alckmin",
+      "resumo": "Julgamento ocorre em sessão virtual extraordinária, com encerramento previsto para as 23h59.",
+      "publicado_em": "2026-12-04T14:08:20-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 70,
+      "tags": [
+        "julgamento",
+        "julga",
+        "aprova"
+      ],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "bc817438f3c894b9",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Leia a íntegra do discurso de Lula na cúpula do Mercosul no Uruguai",
+      "link": "https://www.congressoemfoco.com.br/noticia/132192/leia-a-integra-do-discurso-de-lula-na-cupula-do-mercosul-no-uruguai",
+      "resumo": "Em tom de advertência, presidente cobrou o cumprimento dos compromissos comerciais do bloco e sinalizou mudanças na postura brasileira diante dos demais sócios.",
+      "publicado_em": "2026-12-04T14:00:01-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "d59a5c0ff00fa0cc",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Alessandro Vieira propõe teto para penduricalhos no serviço público",
+      "link": "https://www.congressoemfoco.com.br/noticia/132191/alessandro-vieira-propoe-teto-para-penduricalhos-no-servico-publico",
+      "resumo": "Proposta restringe as exceções ao teto constitucional e inclui adicionais por tempo de serviço e acúmulo de funções no limite salarial.",
+      "publicado_em": "2026-12-04T13:58:13-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "adi"
+      ],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "ba498b5304ee40d2",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Tarcísio rebate tese de troca de carne por insetos: \"pânico moral\"",
+      "link": "https://www.congressoemfoco.com.br/noticia/132190/tarcisio-rebate-tese-de-troca-de-carne-por-insetos--panico-moral",
+      "resumo": "Declaração ocorreu em resposta a Bia Kicis, que levantou a possibilidade de que o incentivo à produção de insetos possa resultar na inclusão desses alimentos na merenda escolar.",
+      "publicado_em": "2026-12-04T12:51:37-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 60,
+      "tags": [
+        "tese",
+        "acao"
+      ],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
       "id": "364fcb332178bd4b",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -728,6 +1294,20 @@
         "acao"
       ],
       "coletado_em": "2026-12-04T13:00:03-03:00"
+    },
+    {
+      "id": "775cf05ba631963d",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Lula critica sócios do Mercosul e anuncia que Brasil negociará sozinho",
+      "link": "https://www.congressoemfoco.com.br/noticia/132188/lula-critica-socios-do-mercosul-e-anuncia-que-brasil-negociara-sozinho",
+      "resumo": "Durante cúpula em Montevidéu, presidente cobra reciprocidade dos parceiros e sinaliza mudanças nas regras comerciais do bloco.",
+      "publicado_em": "2026-12-04T12:49:59-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
     },
     {
       "id": "2d94a2a23c9963ee",
@@ -762,6 +1342,40 @@
         "acao"
       ],
       "coletado_em": "2026-12-04T13:00:03-03:00"
+    },
+    {
+      "id": "a8a5593c2b27286a",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Trump volta a dizer que gosta de Lula, mas critica eleição: \"injusta\"",
+      "link": "https://www.congressoemfoco.com.br/noticia/132186/trump-volta-a-dizer-que-gosta-de-lula-mas-critica-eleicao--injusta",
+      "resumo": "Declaração foi dada nesta sexta-feira (4), quando Trump conversava com jornalistas ao deixar a Casa Branca.",
+      "publicado_em": "2026-12-04T12:06:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "500fbe65b0469e9c",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "STF analisa pedido de instalação obrigatória da CPI do Master",
+      "link": "https://www.congressoemfoco.com.br/noticia/132185/stf-analisa-pedido-de-instalacao-obrigatoria-da-cpi-do-master",
+      "resumo": "Julgamento ocorre no Plenário virtual do STF, com fim previsto para 15 de dezembro.",
+      "publicado_em": "2026-12-04T11:50:24-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 68,
+      "tags": [
+        "julgamento",
+        "julga",
+        "acao"
+      ],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
     },
     {
       "id": "2caf7f322d260aa6",
@@ -973,6 +1587,231 @@
       "coletado_em": "2026-12-04T08:00:03-03:00"
     },
     {
+      "id": "d33c175c7b657d9b",
+      "fonte_id": "coaf",
+      "fonte_nome": "Coaf",
+      "titulo": "Brasil fica entre os três finalistas do prêmio de Melhor Caso do Gafilat",
+      "link": "https://www.gov.br/coaf/pt-br/assuntos/noticias/ultimas-noticias/brasil-fica-entre-os-tres-finalistas-do-premio-de-melhor-caso-do-gafilat",
+      "resumo": "",
+      "publicado_em": "2026-12-04T16:51:40-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 28,
+      "tags": [
+        "premio"
+      ],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "3f67ec0fcafa95e7",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Em Salvador, CNJ debate aprimoramento do processo de cotas raciais em concursos do Judiciário",
+      "link": "https://www.cnj.jus.br/em-salvador-cnj-debate-aprimoramento-do-processo-de-cotas-raciais-em-concursos-do-judiciario/",
+      "resumo": "Reparar desigualdades históricas no acesso às carreiras do Judiciário exige que as cotas alcancem as pessoas a quem se destinam. Exige ainda que o processo de reserva de vagas enfrente a sub-representação racial nesses espaços de poder com orientações mais robustas e sem reproduzir episódios de raci",
+      "publicado_em": "2026-12-04T12:00:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": true,
+      "score": 52,
+      "tags": [
+        "processo",
+        "acao"
+      ],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "799c7a062769a239",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Radar Fonajus reúne informações jurídicas e técnico-científicas sobre o Direito da Saúde",
+      "link": "https://www.cnj.jus.br/radar-fonajus-reune-informacoes-juridicas-e-tecnico-cientificas-sobre-o-direito-da-saude/",
+      "resumo": "Profissionais que atuam na área do Direito da Saúde, entre eles magistrados, servidores, advogados e procuradores, contam com uma nova ferramenta de atualização e consulta. O Conselho Nacional de Justiça (CNJ), em parceria com o Tribunal Regional Federal da 3ª Região (TRF-3), disponibiliza o Radar F",
+      "publicado_em": "2026-12-04T12:00:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": true,
+      "score": 56,
+      "tags": [
+        "acao",
+        "advogado"
+      ],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "c8c2e475ab48ca1f",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "TJMA lança Emprega Lab para ampliar oportunidades de trabalho a pessoas egressas do sistema prisional",
+      "link": "https://www.cnj.jus.br/tjma-lanca-emprega-lab-para-ampliar-oportunidades-de-trabalho-a-pessoas-egressas-do-sistema-prisional/",
+      "resumo": "“Não há reintegração social sem trabalho”. Com essa reflexão, o presidente do Tribunal de Justiça do Maranhão (TJMA), desembargador Ricardo Duailibe, destacou a importância da empregabilidade para a reconstrução de trajetórias e o fortalecimento da segurança pública durante o lançamento do Emprega L",
+      "publicado_em": "2026-12-04T12:00:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "66d8e38bb115b3a2",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova suspensão da CNH por 12 meses para agressor que usar veículo em violência contra mulher",
+      "link": "https://www.camara.leg.br/noticias/1326015-comissao-aprova-suspensao-da-cnh-por-12-meses-para-agressor-que-usar-veiculo-em-violencia-contra-mulher",
+      "resumo": "",
+      "publicado_em": "2026-12-04T16:38:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "5ae1130953ef1a8a",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova projeto que prevê pena de 25 a 40 anos para feminicídio político",
+      "link": "https://www.camara.leg.br/noticias/1326181-comissao-aprova-projeto-que-preve-pena-de-25-a-40-anos-para-feminicidio-politico",
+      "resumo": "",
+      "publicado_em": "2026-12-04T16:32:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "1de7207b18af2ffc",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Lei cria Dia Nacional da Música Instrumental Hermeto Pascoal",
+      "link": "https://www.camara.leg.br/noticias/1326120-lei-cria-dia-nacional-da-musica-instrumental-hermeto-pascoal",
+      "resumo": "",
+      "publicado_em": "2026-12-04T16:06:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "65652992f225baea",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Participantes de debate na Câmara cobram indicação de mulher negra para o Supremo",
+      "link": "https://www.camara.leg.br/noticias/1325861-participantes-de-debate-na-camara-cobram-indicacao-de-mulher-negra-para-o-supremo",
+      "resumo": "",
+      "publicado_em": "2026-12-04T15:45:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "5ad653c2128c5d9b",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova inclusão de pessoas em situação de rua em programas de qualificação e crédito",
+      "link": "https://www.camara.leg.br/noticias/1326054-comissao-aprova-inclusao-de-pessoas-em-situacao-de-rua-em-programas-de-qualificacao-e-credito",
+      "resumo": "",
+      "publicado_em": "2026-12-04T15:24:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "711dadea48c28e28",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Lei flexibiliza férias escolares durante a Copa do Mundo Feminina de Futebol",
+      "link": "https://www.camara.leg.br/noticias/1326022-lei-flexibiliza-ferias-escolares-durante-a-copa-do-mundo-feminina-de-futebol",
+      "resumo": "",
+      "publicado_em": "2026-12-04T13:36:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "311d14481da4494d",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova reserva de vagas para pessoas com deficiência em instituições federais de ensino",
+      "link": "https://www.camara.leg.br/noticias/1325691-comissao-aprova-reserva-de-vagas-para-pessoas-com-deficiencia-em-instituicoes-federais-de-ensino",
+      "resumo": "",
+      "publicado_em": "2026-12-04T13:26:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "45f94cb665aadefd",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova uso de inteligência artificial na agricultura familiar para aumentar produtividade",
+      "link": "https://www.camara.leg.br/noticias/1325977-comissao-aprova-uso-de-inteligencia-artificial-na-agricultura-familiar-para-aumentar-produtividade",
+      "resumo": "",
+      "publicado_em": "2026-12-04T13:25:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "53b69cdd6bca8774",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova regulamentação da profissão de biotecnologista",
+      "link": "https://www.camara.leg.br/noticias/1325805-comissao-aprova-regulamentacao-da-profissao-de-biotecnologista",
+      "resumo": "",
+      "publicado_em": "2026-12-04T13:25:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 68,
+      "tags": [
+        "regulamenta",
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "ca59b9c922c11337",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Câmara aprova inclusão da primeira infância como prioridade na Constituição",
+      "link": "https://www.camara.leg.br/noticias/1326129-camara-aprova-inclusao-da-primeira-infancia-como-prioridade-na-constituicao",
+      "resumo": "",
+      "publicado_em": "2026-12-04T13:14:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
       "id": "2e48a9f545a5b275",
       "fonte_id": "camara",
       "fonte_nome": "Câmara dos Deputados",
@@ -1043,6 +1882,20 @@
         "cade"
       ],
       "coletado_em": "2026-12-04T11:00:04-03:00"
+    },
+    {
+      "id": "514363bb43ecd9d9",
+      "fonte_id": "cade",
+      "fonte_nome": "Cade",
+      "titulo": "Dia Mundial da Concorrência: a força dos mercados competitivos",
+      "link": "https://www.gov.br/cade/pt-br/assuntos/noticias/dia-mundial-da-concorrencia-a-forca-dos-mercados-competitivos",
+      "resumo": "",
+      "publicado_em": "2026-12-04T12:00:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
     },
     {
       "id": "e62edbf7d7b300ec",
@@ -3223,6 +4076,20 @@
         "acao"
       ],
       "coletado_em": "2026-12-04T13:00:03-03:00"
+    },
+    {
+      "id": "354055f752454158",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Justiça concede 584 mil medidas protetivas nos dez primeiros meses de 2026",
+      "link": "https://www.cnj.jus.br/justica-concede-584-mil-medidas-protetivas-nos-dez-primeiros-meses-de-2026/",
+      "resumo": "O Poder Judiciário concedeu 584.063 medidas protetivas de urgência (MPU) entre janeiro e outubro de 2026. O número representa 88,09% dos 663.003 pedidos analisados no período, segundo dados do Conselho Nacional de Justiça (CNJ). As MPUs são instrumentos previstos na Lei Maria da Penha (Lei n. 11.340",
+      "publicado_em": "2026-12-03T12:00:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T17:00:03-03:00"
     },
     {
       "id": "9525eec82e6f8256",
