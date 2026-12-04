@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-12-04T08:00:03-03:00",
+  "gerado_em": "2026-12-04T11:00:04-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -161,7 +161,7 @@ window.DADOS = {
     {
       "id": "senado",
       "status": "ok",
-      "itens": 19,
+      "itens": 20,
       "erro": null
     },
     {
@@ -251,6 +251,402 @@ window.DADOS = {
   ],
   "noticias": [
     {
+      "id": "2df77eb5af33fb0f",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Operador tem estabilidade mesmo sendo o único culpado pelo acidente de trabalho",
+      "link": "https://www.tst.jus.br/-/operador-tem-estabilidade-mesmo-sendo-o-unico-culpado-pelo-acidente-de-trabalho",
+      "resumo": "A culpa exclusiva do trabalhador afasta a indenização, mas não a estabilidade, que é um direito previdenciário Imprimir Resumo: Um operador eletromecânico que se machucou ao se balançar no corrimão da empresa não recebeu indenização por danos morais e materiais, por ter culpa exclusiva no acidente. ",
+      "publicado_em": "2026-12-04T09:52:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "indenizacao",
+        "acao"
+      ],
+      "coletado_em": "2026-12-04T11:00:04-03:00"
+    },
+    {
+      "id": "9b6ec2332a3386b0",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "PJe-JT: 15 anos de inovação e construção coletiva na Justiça do Trabalho",
+      "link": "https://www.tst.jus.br/-/pje-jt-15-anos-de-inovacao-e-construcao-coletiva-na-justica-do-trabalho",
+      "resumo": "Pioneirismo na digitalização integral dos processos, uniformização nos 24 TRTs e evolução tecnológica marcam trajetória do sistema que modernizou prestação de serviços no Brasil Imprimir 4/12/2026 – Há 15 anos, a Justiça do Trabalho iniciava uma transformação que mudaria a forma de prestar serviços ",
+      "publicado_em": "2026-12-04T09:48:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 52,
+      "tags": [
+        "processo",
+        "acao"
+      ],
+      "coletado_em": "2026-12-04T11:00:04-03:00"
+    },
+    {
+      "id": "36421d1ba6c9c874",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "TST mantém condenação de cooperativa por homofobia contra engenheiro",
+      "link": "https://www.tst.jus.br/-/tst-mantem-condenacao-de-cooperativa-por-homofobia-contra-engenheiro",
+      "resumo": "Indenização foi reduzida com base na conduta do empregador para proteger trabalhador , que chegou a ter seu carro rabiscado no estacionamento Imprimir Resumo: A 1ª Turma do TST manteve a condenação de uma cooperativa agrícola por episódios de homofobia contra um engenheiro de produção. Contudo, o co",
+      "publicado_em": "2026-12-04T09:35:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 66,
+      "tags": [
+        "condenacao",
+        "indenizacao",
+        "acao"
+      ],
+      "coletado_em": "2026-12-04T11:00:04-03:00"
+    },
+    {
+      "id": "718259512181cfc0",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "5º Fórum Nacional das Corregedorias Regionais será realizado em 10 de dezembro",
+      "link": "https://www.tst.jus.br/-/5-forum-nacional-das-corregedorias-regionais-sera-realizado-em-10-de-dezembro",
+      "resumo": "Evento reunirá servidores no TST, em Brasília (DF), para promover o aprimoramento da atividade correcional na Justiça do Trabalho Imprimir 4/12/2026 – A Corregedoria-Geral da Justiça do Trabalho realizará, no dia 10 de dezembro, a quinta edição do Fórum Nacional das Corregedorias Regionais dos Tribu",
+      "publicado_em": "2026-12-04T08:54:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T11:00:04-03:00"
+    },
+    {
+      "id": "26063f97b675b9b0",
+      "fonte_id": "trt2",
+      "fonte_nome": "TRT-2",
+      "titulo": "Sessão do Tribunal Pleno ocorre a partir das 13h",
+      "link": "https://ww2.trt2.jus.br/noticias/noticias/noticia/sessao-do-tribunal-pleno-ocorre-a-partir-das-13h-2",
+      "resumo": "",
+      "publicado_em": "2026-12-04T12:00:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T11:00:04-03:00"
+    },
+    {
+      "id": "29e490c9de50ab78",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "Comunidade Local de Inteligência de São Paulo se reúne no Palácio da Justiça",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116241&pagina=1",
+      "resumo": "Grupo une instituições no combate ao crime.\n \n\tO Núcleo de Inteligência do Tribunal de Justiça (NITJ) recebeu, ontem (3), a última reunião mensal de 2026",
+      "publicado_em": "2026-12-04T12:00:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T11:00:04-03:00"
+    },
+    {
+      "id": "544fc468e9219b53",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Direito sem Juridiquês: saiba o que é tese de repercussão geral",
+      "link": "https://noticias.stf.jus.br/postsnoticias/direito-sem-juridiques-saiba-o-que-e-tese-de-repercussao-geral/",
+      "resumo": "Novo vídeo da série já está disponível no canal do STF no YouTube",
+      "publicado_em": "2026-12-04T10:00:14-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 72,
+      "tags": [
+        "tese",
+        "repercussao geral"
+      ],
+      "coletado_em": "2026-12-04T11:00:04-03:00"
+    },
+    {
+      "id": "0190419db820aac8",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Entenda: STF vai julgar ações contra Lei da Dosimetria",
+      "link": "https://noticias.stf.jus.br/postsnoticias/entenda-stf-vai-julgar-acoes-contra-lei-da-dosimetria/",
+      "resumo": "Análise das quatro ações ocorre na sessão virtual que vai de 4 a 15 de dezembro",
+      "publicado_em": "2026-12-04T09:22:37-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "julga"
+      ],
+      "coletado_em": "2026-12-04T11:00:04-03:00"
+    },
+    {
+      "id": "d734f985ff31d886",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Lei proíbe mamadeiras, bicos e chupetas com bisfenol-A na composição",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/lei-proibe-mamadeiras-bicos-e-chupetas-com-bisfenol-a-na-composicao",
+      "resumo": "",
+      "publicado_em": "2026-12-04T10:48:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T11:00:04-03:00"
+    },
+    {
+      "id": "e1c1bcb7f5369662",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "MP prevê até R$ 3 bilhões em crédito para companhias aéreas",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/mp-preve-ate-r-3-bilhoes-em-credito-para-companhias-aereas",
+      "resumo": "",
+      "publicado_em": "2026-12-04T10:37:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T11:00:04-03:00"
+    },
+    {
+      "id": "1215f940b7cc24f7",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Lei flexibiliza férias escolares durante Copa Feminina de Futebol",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/lei-flexibiliza-ferias-escolares-durante-copa-feminina-de-futebol",
+      "resumo": "",
+      "publicado_em": "2026-12-04T10:04:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T11:00:04-03:00"
+    },
+    {
+      "id": "2606ff2628402513",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "PEC proíbe que agressor de mulher assuma cargo público",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/pec-proibe-que-agressor-de-mulher-assuma-cargo-publico",
+      "resumo": "",
+      "publicado_em": "2026-12-04T09:49:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T11:00:04-03:00"
+    },
+    {
+      "id": "944fb3c983d32091",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Projeto cria selo para cafés artesanais e simplifica regras para pequeno produtor",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-cria-selo-para-cafes-artesanais-e-simplifica-regras-para-pequeno-produtor",
+      "resumo": "",
+      "publicado_em": "2026-12-04T09:34:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T11:00:04-03:00"
+    },
+    {
+      "id": "564a513bef07acd8",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Comissão pode votar criação do Dia de Conscientização sobre Paralisia Cerebral",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/comissao-pode-votar-criacao-do-dia-de-conscientizacao-sobre-paralisia-cerebral",
+      "resumo": "",
+      "publicado_em": "2026-12-04T09:10:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-04T11:00:04-03:00"
+    },
+    {
+      "id": "e88772f622fdd6bd",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Debatedores defendem inclusão profissional de PCDs",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/especialistas-defendem-inclusao-profissional-de-pcds",
+      "resumo": "",
+      "publicado_em": "2026-12-04T08:53:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T11:00:04-03:00"
+    },
+    {
+      "id": "f174ff56c2ad0806",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "CDH aprova uso de tecnologia para acelerar medidas protetivas",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/cdh-aprova-uso-de-tecnologia-para-acelerar-medidas-protetivas",
+      "resumo": "",
+      "publicado_em": "2026-12-04T08:32:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-04T11:00:04-03:00"
+    },
+    {
+      "id": "2d986536c8b5ce5a",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "CDH aprova reforço contra bullying e violência nas escolas",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/cdh-aprova-reforco-contra-bullying-e-violencia-nas-escolas",
+      "resumo": "",
+      "publicado_em": "2026-12-04T08:15:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-04T11:00:04-03:00"
+    },
+    {
+      "id": "9ec0e58657cbea1c",
+      "fonte_id": "pgfn",
+      "fonte_nome": "PGFN",
+      "titulo": "PGFN encerra 145 mil ações de cobrança de dívidas da União na Justiça Estadual",
+      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-encerra-145-mil-acoes-de-cobranca-de-dividas-da-uniao-na-justica-estadual",
+      "resumo": "",
+      "publicado_em": "2026-12-04T12:00:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T11:00:04-03:00"
+    },
+    {
+      "id": "8d05c5da9bde09bb",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Brasil tem a menor taxa de pobreza da série histórica",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/brasil-tem-a-menor-taxa-de-pobreza-da-seria-historica",
+      "resumo": "",
+      "publicado_em": "2026-12-04T10:55:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T11:00:04-03:00"
+    },
+    {
+      "id": "cd76b1192ad208c9",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "MP cria Ministério da Segurança Pública e redefine atribuições do Ministério da Justiça",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/medida-provisoria-cria-ministerio-da-seguranca-publica-e-redefine-atribuicoes-do-ministerio-da-justica",
+      "resumo": "",
+      "publicado_em": "2026-12-04T10:21:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T11:00:04-03:00"
+    },
+    {
+      "id": "79507fc0e0a72d60",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Com Central de Compras, Governo Federal faz economia de R$ 3,4 bi entre 2023 e 2026",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/central-de-compras-do-governo-federal-gera-economia-de-r-3-4-bilhoes-entre-2023-e-2026",
+      "resumo": "",
+      "publicado_em": "2026-12-04T08:20:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T08:00:03-03:00"
+    },
+    {
+      "id": "eec3d6f25a8d3671",
+      "fonte_id": "cvm",
+      "fonte_nome": "CVM",
+      "titulo": "R$ 15 mil aos vencedores e categorias atualizadas: as novidades do Prêmio Imprensa de Educação ao Investidor",
+      "link": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/as-novidades-do-premio-imprensa-r-15-mil-aos-vencedores-e-categorias-atualizadas",
+      "resumo": "Concurso completa 20 anos repaginado; mudanças contemplam evolução no mercado jornalístico e estímulo à produção de conteúdo sobre o mercado de capitais",
+      "publicado_em": "2026-12-04T09:27:03-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 34,
+      "tags": [
+        "acao",
+        "premio"
+      ],
+      "coletado_em": "2026-12-04T11:00:04-03:00"
+    },
+    {
+      "id": "ca9f6947d56a2372",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Vereador do PL oferece larvas à bancada do PT durante sessão em BH",
+      "link": "https://www.congressoemfoco.com.br/noticia/132172/vereador-do-pl-oferece-larvas-a-bancada-do-pt-durante-sessao-em-bh",
+      "resumo": "Parlamentar criticou o Plano Clima do governo federal; petistas anunciaram que levarão o caso à Corregedoria da Casa.",
+      "publicado_em": "2026-12-04T08:15:09-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T11:00:04-03:00"
+    },
+    {
+      "id": "ca060d0a108e8921",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Fim da escala 6x1: Governo define regras para jornadas especiais",
+      "link": "https://www.congressoemfoco.com.br/noticia/132171/fim-da-escala-6x1-governo-define-regras-para-jornadas-especiais",
+      "resumo": "Portaria disciplina a compensação de horários e o adiamento de folgas para 12 grupos profissionais e estabelece a redução gradual da jornada no telemarketing para 30 horas semanais até 2028.",
+      "publicado_em": "2026-12-04T08:13:06-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 66,
+      "tags": [
+        "adi",
+        "portaria",
+        "acao"
+      ],
+      "coletado_em": "2026-12-04T11:00:04-03:00"
+    },
+    {
+      "id": "329a3eee43fa25b8",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Governo Lula deve anunciar nesta sexta novo pacote de ajuste fiscal",
+      "link": "https://www.congressoemfoco.com.br/noticia/132170/governo-lula-deve-anunciar-nesta-sexta-novo-pacote-de-ajuste-fiscal",
+      "resumo": "Executivo pretende conter o crescimento das despesas públicas e aprovar medidas antes do recesso parlamentar. Propostas poderão alterar as previsões do Orçamento de 2027.",
+      "publicado_em": "2026-12-04T07:51:09-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-04T11:00:04-03:00"
+    },
+    {
+      "id": "cc92a2e30672a156",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Flávio critica Valdemar por dizer que PL levou \"baile\" nas eleições",
+      "link": "https://www.congressoemfoco.com.br/noticia/132169/flavio-critica-valdemar-por-dizer-que-pl-levou-baile-nas-eleicoes",
+      "resumo": "Senador classificou a declaração como a \"mais infeliz de todas\" e usou o desempenho da legenda na Câmara para rebater o dirigente.",
+      "publicado_em": "2026-12-04T07:32:59-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-04T11:00:04-03:00"
+    },
+    {
       "id": "b8fe2086a32de300",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -266,6 +662,50 @@ window.DADOS = {
         "aprova"
       ],
       "coletado_em": "2026-12-04T08:00:03-03:00"
+    },
+    {
+      "id": "16536a89c71c8268",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Câmara pode votar proposta que inclui primeira infância como prioridade na Constituição",
+      "link": "https://www.camara.leg.br/noticias/1325933-camara-pode-votar-proposta-que-inclui-primeira-infancia-como-prioridade-na-constituicao",
+      "resumo": "",
+      "publicado_em": "2026-12-04T08:55:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T11:00:04-03:00"
+    },
+    {
+      "id": "bb1cce4167100f19",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate atendimento educacional a crianças e adolescentes com altas habilidades; participe",
+      "link": "https://www.camara.leg.br/noticias/1325697-comissao-debate-atendimento-educacional-a-criancas-e-adolescentes-com-altas-habilidades-participe",
+      "resumo": "",
+      "publicado_em": "2026-12-04T08:07:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T11:00:04-03:00"
+    },
+    {
+      "id": "7bfb2739a8d3800a",
+      "fonte_id": "cade",
+      "fonte_nome": "Cade",
+      "titulo": "Em parceria com o PNUD, Cade selecionará consultor para o Guia H 10+",
+      "link": "https://www.gov.br/cade/pt-br/assuntos/noticias/em-parceria-com-o-pnud-cade-selecionara-consultor-para-o-guia-h-10",
+      "resumo": "",
+      "publicado_em": "2026-12-04T12:00:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": true,
+      "score": 50,
+      "tags": [
+        "cade"
+      ],
+      "coletado_em": "2026-12-04T11:00:04-03:00"
     },
     {
       "id": "e62edbf7d7b300ec",
@@ -1342,6 +1782,39 @@ window.DADOS = {
       "coletado_em": "2026-12-04T08:00:03-03:00"
     },
     {
+      "id": "6e14bfc495291b93",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Projeto do Governo Federal que regula concorrência das big techs é aprovado na Câmara",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/de-autoria-do-governo-federal-projeto-que-regulamenta-concorrencia-de-mercados-digitais-e-aprovado-na-camara-dos-deputados",
+      "resumo": "",
+      "publicado_em": "2026-12-03T22:21:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "aprovado",
+        "aprova"
+      ],
+      "coletado_em": "2026-12-04T11:00:04-03:00"
+    },
+    {
+      "id": "1da9cbcc78f6b24b",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Lula assina Medida Provisória com medidas de apoio ao setor aéreo e financiamento de até R$ 3 bilhões",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/presidente-lula-assina-mp-com-medidas-de-apoio-ao-setor-aereo-e-financiamento-de-ate-r-3-bilhoes",
+      "resumo": "",
+      "publicado_em": "2026-12-03T18:51:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 52,
+      "tags": [
+        "medida provisoria"
+      ],
+      "coletado_em": "2026-12-04T11:00:04-03:00"
+    },
+    {
       "id": "5512adfdcde28a01",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
@@ -1356,20 +1829,6 @@ window.DADOS = {
         "acao",
         "comemora"
       ],
-      "coletado_em": "2026-12-04T08:00:03-03:00"
-    },
-    {
-      "id": "79507fc0e0a72d60",
-      "fonte_id": "governo_federal",
-      "fonte_nome": "Governo Federal",
-      "titulo": "Com Central de Compras, Governo Federal faz economia de R$ 3,4 bi entre 2023 e 2026",
-      "link": "https://agenciagov.ebc.com.br/noticias/202612/central-de-compras-do-governo-federal-gera-economia-de-r-3-4-bilhoes-entre-2023-e-2026",
-      "resumo": "",
-      "publicado_em": "2026-12-03T16:46:00-03:00",
-      "dia": "2026-12-03",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
       "coletado_em": "2026-12-04T08:00:03-03:00"
     },
     {
@@ -2431,9 +2890,9 @@ window.DADOS = {
       "id": "c8805e7ccdce3f41",
       "fonte_id": "carf",
       "fonte_nome": "CARF",
-      "titulo": "CARF terá recesso de julgamentos entre 20 de dezembro e 20 de janeiro",
+      "titulo": "Recesso de julgamentos do CARF vai de 20 de dezembro a 20 de janeiro",
       "link": "https://www.gov.br/carf/pt-br/assuntos/noticias/2026/carf-tera-recesso-de-julgamentos-entre-20-de-dezembro-e-20-de-janeiro",
-      "resumo": "Durante o período, não serão realizadas sessões de julgamento e os prazos processuais ficarão suspensos, conforme estabelece a Lei Complementar nº 227/2026.",
+      "resumo": "Os prazos processuais voltam a correr em 21 de janeiro de 2027. As datas das sessões de cada turma constam do calendário de julgamentos do Conselho.",
       "publicado_em": "2026-12-03T12:36:24-03:00",
       "dia": "2026-12-03",
       "data_estimada": false,
