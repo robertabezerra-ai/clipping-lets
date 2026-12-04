@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-04T11:00:04-03:00",
+  "gerado_em": "2026-12-04T13:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -208,9 +208,9 @@
     },
     {
       "id": "coaf",
-      "status": "ok",
-      "itens": 20,
-      "erro": null
+      "status": "falhou",
+      "itens": 0,
+      "erro": "respondeu, mas 0 itens reconhecidos"
     },
     {
       "id": "cade",
@@ -331,6 +331,20 @@
       "coletado_em": "2026-12-04T11:00:04-03:00"
     },
     {
+      "id": "1d82a8fdb77cc712",
+      "fonte_id": "trt15",
+      "fonte_nome": "TRT-15",
+      "titulo": "Última sessão administrativa do Pleno do TRT-15 é marcada por balanço e agradecimentos da gestão 2024-2026",
+      "link": "https://trt15.jus.br/noticia/2026/ultima-sessao-administrativa-do-pleno-do-trt-15-e-marcada-por-balanco-e-agradecimentos",
+      "resumo": "Última sessão administrativa do Pleno do TRT-15 é marcada por balanço e agradecimentos da gestão 2024-2026 anasiqueira Sex, 04/12/2026 - 12:16 Última sessão administrativa do Pleno do TRT-15 é marcada por balanço e agradecimentos da gestão 2024-2026 Conteúdo da Notícia A última sessão ordinária admi",
+      "publicado_em": "2026-12-04T12:16:15-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T13:00:03-03:00"
+    },
+    {
       "id": "29e490c9de50ab78",
       "fonte_id": "tjsp",
       "fonte_nome": "TJSP",
@@ -343,6 +357,36 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-04T11:00:04-03:00"
+    },
+    {
+      "id": "cae757297c7e48ef",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "Escola não precisa custear auxiliar terapêutico para aluna com TEA",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116248&pagina=1",
+      "resumo": "Apoio pedagógico difere de tratamento de saúde.\n \n\tA 29ª Câmara de Direito Privado do Tribunal de Justiça de São Paulo manteve decisão da 2ª Vara",
+      "publicado_em": "2026-12-04T12:00:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": true,
+      "score": 52,
+      "tags": [
+        "decisao"
+      ],
+      "coletado_em": "2026-12-04T13:00:03-03:00"
+    },
+    {
+      "id": "68ce637125def68b",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Confira os destaques do Plenário Virtual desta semana",
+      "link": "https://noticias.stf.jus.br/postsnoticias/confira-os-destaques-do-plenario-virtual-desta-semana-11/",
+      "resumo": "Sessão começou às 11h desta sexta-feira (4) e vai até 15 de dezembro",
+      "publicado_em": "2026-12-04T11:02:57-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T13:00:03-03:00"
     },
     {
       "id": "544fc468e9219b53",
@@ -376,6 +420,64 @@
         "julga"
       ],
       "coletado_em": "2026-12-04T11:00:04-03:00"
+    },
+    {
+      "id": "002daa66badf6eb7",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Lei amplia número de servidores com direito a adicional de fronteira",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/lei-amplia-numero-de-servidores-com-direito-a-adicional-de-fronteira",
+      "resumo": "",
+      "publicado_em": "2026-12-04T12:31:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "adi"
+      ],
+      "coletado_em": "2026-12-04T13:00:03-03:00"
+    },
+    {
+      "id": "1eeafd290165b9b8",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Proposta amplia atendimento especializado para jovens com deficiência",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/proposta-amplia-atendimento-especializado-para-jovens-com-deficiencia",
+      "resumo": "",
+      "publicado_em": "2026-12-04T12:01:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T13:00:03-03:00"
+    },
+    {
+      "id": "923e7d61dc579ee0",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Comissão mantém texto original da Política Nacional de Economia Circular",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/comissao-mantem-texto-original-da-politica-nacional-de-economia-circular",
+      "resumo": "",
+      "publicado_em": "2026-12-04T11:20:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T13:00:03-03:00"
+    },
+    {
+      "id": "015dfad0d85366ca",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Brasil terá Dia Nacional da Música Instrumental Hermeto Pascoal",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/lei-cria-dia-nacional-da-musica-instrumental-hermeto-pascoal-1",
+      "resumo": "",
+      "publicado_em": "2026-12-04T11:06:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T13:00:03-03:00"
     },
     {
       "id": "d734f985ff31d886",
@@ -524,6 +626,34 @@
       "coletado_em": "2026-12-04T11:00:04-03:00"
     },
     {
+      "id": "53ea05438559bc49",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Observatório da Violência contra Jornalistas apresenta balanço de 2026 e debate prioridades para 2027",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/observatorio-da-violencia-contra-jornalistas-apresenta-balanco-de-2026-e-debate-prioridades-para-2027",
+      "resumo": "",
+      "publicado_em": "2026-12-04T12:00:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T13:00:03-03:00"
+    },
+    {
+      "id": "857312662fb87468",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Taxa de jovens que não estudam nem trabalham é a menor desde 2012",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/taxa-de-jovens-que-nao-estudam-nem-trabalham-e-a-menor-desde-2012",
+      "resumo": "",
+      "publicado_em": "2026-12-04T11:10:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T13:00:03-03:00"
+    },
+    {
       "id": "8d05c5da9bde09bb",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
@@ -581,6 +711,185 @@
         "premio"
       ],
       "coletado_em": "2026-12-04T11:00:04-03:00"
+    },
+    {
+      "id": "364fcb332178bd4b",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Lições do Caso Nvidia para governança e compliance",
+      "link": "https://www.congressoemfoco.com.br/artigo/132189/licoes-do-caso-nvidia-para-governanca-e-compliance",
+      "resumo": "Independência dos conselhos de administração e prevenção de conflitos de interesses são fundamentais para a gestão de riscos empresariais.",
+      "publicado_em": "2026-12-04T12:50:38-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "compliance",
+        "acao"
+      ],
+      "coletado_em": "2026-12-04T13:00:03-03:00"
+    },
+    {
+      "id": "2d94a2a23c9963ee",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Câmara aprova PEC da primeira infância como beneficiária de direitos",
+      "link": "https://www.congressoemfoco.com.br/noticia/132187/camara-aprova-pec-da-primeira-infancia-como-beneficiaria-de-direitos",
+      "resumo": "Proposta atribui ao poder público a responsabilidade constitucional pela oferta de creches e de programas de visitação domiciliar.",
+      "publicado_em": "2026-12-04T12:09:49-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 42,
+      "tags": [
+        "aprova",
+        "acao",
+        "visita"
+      ],
+      "coletado_em": "2026-12-04T13:00:03-03:00"
+    },
+    {
+      "id": "53fca995e824534f",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Trump volta a dizer que gosta de Lula, mas critica eleição: \"injusta\"",
+      "link": "https://www.congressoemfoco.com.br/noticia/132186/trump-volta-a-dizer-que-gosta-de-lula-mas-critica-eleicoes--injusta",
+      "resumo": "Declaração foi dada nesta sexta-feira (4), quando Trump conversava com jornalistas ao deixar a Casa Branca.",
+      "publicado_em": "2026-12-04T12:06:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-04T13:00:03-03:00"
+    },
+    {
+      "id": "2caf7f322d260aa6",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "O piso dos professores e a engenharia orçamentária dos municípios",
+      "link": "https://www.congressoemfoco.com.br/artigo/132184/o-piso-dos-professores-e-a-engenharia-orcamentaria-dos-municipios",
+      "resumo": "Recentes decisões do STF desafiam os municípios a compatibilizar a valorização permanente do magistério com o planejamento governamental e a sustentabilidade das finanças públicas.",
+      "publicado_em": "2026-12-04T11:43:54-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-04T13:00:03-03:00"
+    },
+    {
+      "id": "4113aa417cb4f283",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Toffoli acompanha Moraes pela constitucionalidade da Lei da Dosimetria",
+      "link": "https://www.congressoemfoco.com.br/noticia/132183/toffoli-acompanha-moraes-pela-constitucionalidade-da-lei-da-dosimetria",
+      "resumo": "Ministro respaldou o entendimento do relator de que cabe ao Congresso Nacional estabelecer critérios de punição aos crimes contra a democracia.",
+      "publicado_em": "2026-12-04T11:41:18-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T13:00:03-03:00"
+    },
+    {
+      "id": "d7c0d76efcdfcf94",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "\"Dialogar não ofende ninguém\", diz Efraim Filho sobre Valdemar e Lula",
+      "link": "https://www.congressoemfoco.com.br/noticia/132182/dialogar-nao-ofende-ninguem--diz-efraim-filho-sobre-valdemar-e-lula",
+      "resumo": "Senador defende a manutenção dos canais de negociação com o Executivo sem abrir mão da atuação do PL na oposição ao governo federal.",
+      "publicado_em": "2026-12-04T11:22:03-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-04T13:00:03-03:00"
+    },
+    {
+      "id": "4845a7653b7a2ff9",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Moraes vota pela constitucionalidade integral da Lei da Dosimetria",
+      "link": "https://www.congressoemfoco.com.br/noticia/132181/moraes-vota-pela-constitucionalidade-integral-da-lei-da-dosimetria",
+      "resumo": "Relator rejeita questionamentos sobre a tramitação no Congresso e considera constitucionais as mudanças nas penas dos condenados por crimes contra a democracia.",
+      "publicado_em": "2026-12-04T11:09:27-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "condenado",
+        "acao"
+      ],
+      "coletado_em": "2026-12-04T13:00:03-03:00"
+    },
+    {
+      "id": "9faed885f8ea1076",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Mercosul se desculpa por foto de IA que colocou bigode em Mauro Vieira",
+      "link": "https://www.congressoemfoco.com.br/noticia/132179/mercosul-se-desculpa-por-foto-de-ia-que-colocou-bigode-em-mauro-vieira",
+      "resumo": "Bloco reconheceu que imagem oficial de reunião de chanceleres foi alterada digitalmente e divulgada sem revisão da equipe de comunicação.",
+      "publicado_em": "2026-12-04T10:43:23-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-04T13:00:03-03:00"
+    },
+    {
+      "id": "b76b4b6ca79d9c1b",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "TSE analisa contas da campanha de Lula e Alckmin nesta sexta",
+      "link": "https://www.congressoemfoco.com.br/noticia/132178/tse-analisa-contas-da-campanha-de-lula-e-alckmin-nesta-sexta",
+      "resumo": "Placar está em 3 a 0 pela aprovação integral das contas; ministros têm até meia-noite desta sexta para votar.",
+      "publicado_em": "2026-12-04T10:42:22-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-04T13:00:03-03:00"
+    },
+    {
+      "id": "0ee215b49f2ab23b",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "O piso de quem trabalha nas escolas é justiça e tem como ser pago",
+      "link": "https://www.congressoemfoco.com.br/artigo/132176/o-piso-de-quem-trabalha-nas-escolas-e-justica-e-tem-como-ser-pago",
+      "resumo": "Projeto em análise no Senado busca valorizar 1,6 milhão de trabalhadores da educação, mas exige soluções para garantir seu financiamento.",
+      "publicado_em": "2026-12-04T10:33:36-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-04T13:00:03-03:00"
+    },
+    {
+      "id": "d8cfc4a1f933b5cb",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Zanin vota para extinguir ação e manter Douglas Ruas eleito no RJ",
+      "link": "https://www.congressoemfoco.com.br/noticia/132174/zanin-vota-para-extinguir-acao-e-manter-douglas-ruas-eleito-no-rj",
+      "resumo": "Ação está na pauta do plenário virtual do STF; ministros têm até 15 de dezembro para votar.",
+      "publicado_em": "2026-12-04T10:01:27-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-04T13:00:03-03:00"
     },
     {
       "id": "ca9f6947d56a2372",
@@ -664,6 +973,34 @@
       "coletado_em": "2026-12-04T08:00:03-03:00"
     },
     {
+      "id": "2e48a9f545a5b275",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Governo e setor privado propõem medidas para garantir abastecimento de diesel no Brasil",
+      "link": "https://www.camara.leg.br/noticias/1325840-governo-e-setor-privado-propoem-medidas-para-garantir-abastecimento-de-diesel-no-brasil",
+      "resumo": "",
+      "publicado_em": "2026-12-04T11:55:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T13:00:03-03:00"
+    },
+    {
+      "id": "c5fff345a83b6a1c",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Câmara inicia sessão de votações desta sexta-feira; acompanhe",
+      "link": "https://www.camara.leg.br/noticias/1326046-camara-inicia-sessao-de-votacoes-desta-sexta-feira-acompanhe",
+      "resumo": "",
+      "publicado_em": "2026-12-04T11:38:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-04T13:00:03-03:00"
+    },
+    {
       "id": "16536a89c71c8268",
       "fonte_id": "camara",
       "fonte_nome": "Câmara dos Deputados",
@@ -729,13 +1066,13 @@
       "fonte_nome": "TST",
       "titulo": "Colegiados - Comissões - Comissão Consultiva de Acessibilidade e Inclusão do TST e do CSJT",
       "link": "https://www.tst.jus.br/comissao-consultiva-de-acessibilidade-e-inclusao-do-tst-e-do-csjt",
-      "resumo": "Comissão Consultiva de Acessibilidade e Inclusão do TST e do CSJT Ato Instituidor Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque facilisis aliquet feugiat. Aliquam pharetra euismod dui, sit amet dapibus ligula posuere ut. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Qui",
+      "resumo": "Comissão Consultiva de Acessibilidade e Inclusão do TST e do CSJT Ato Instituidor Ato Conjunto n. 44/TST.CSJT.GP , de 14 de julho de 2023. Instrumento de Designação de Membros Ato Conjunto n. 69/TST.CSJT.GP , de 28 de outubro de 2025. Coordenação do Colegiado Lorem ipsum dolor sit amet, consectetur ",
       "publicado_em": "2026-12-03T16:34:00-03:00",
       "dia": "2026-12-03",
       "data_estimada": false,
-      "score": 50,
+      "score": 46,
       "tags": [
-        "adi"
+        "acao"
       ],
       "coletado_em": "2026-12-03T17:00:03-03:00"
     },
@@ -745,14 +1082,15 @@
       "fonte_nome": "TST",
       "titulo": "Colegiados - Comissões - Comissão de Jurisprudência e Precedentes Normativos",
       "link": "https://www.tst.jus.br/comissao-de-jurisprudencia-e-precedentes-normativos",
-      "resumo": "Comissão de Jurisprudência e Precedentes Normativos Ato Instituidor Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque facilisis aliquet feugiat. Aliquam pharetra euismod dui, sit amet dapibus ligula posuere ut. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque facilisis",
+      "resumo": "Comissão de Jurisprudência e Precedentes Normativos Ato Instituidor Regimento Interno do Tribunal Superior do Trabalho - Resolução Administrativa n. 1937 , de 20 de novembro de 2017, art. 55, II. Instrumento de Designação de Membros Resolução Administrativa n. 2796 , de 6 de outubro de 2025. Coorden",
       "publicado_em": "2026-12-03T16:33:00-03:00",
       "dia": "2026-12-03",
       "data_estimada": false,
-      "score": 64,
+      "score": 70,
       "tags": [
         "precedente",
-        "adi"
+        "resolucao",
+        "acao"
       ],
       "coletado_em": "2026-12-03T17:00:03-03:00"
     },
@@ -762,13 +1100,14 @@
       "fonte_nome": "TST",
       "titulo": "Colegiados - Comissões - Comissão de Seleção de Acervo",
       "link": "https://www.tst.jus.br/comissao-de-selecao-de-acervo",
-      "resumo": "Comissão de Seleção de Acervo Ato Instituidor Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque facilisis aliquet feugiat. Aliquam pharetra euismod dui, sit amet dapibus ligula posuere ut. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque facilisis aliquet feugiat. Aliq",
+      "resumo": "Comissão de Seleção de Acervo Ato Instituidor Ato n. 489/TST.GP , de 5 de setembro de 2024. Instrumento de Designação de Membros Ato n. 857/TST.GP , de 19 de dezembro de 2025. Coordenação do Colegiado Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque facilisis aliquet feugiat. Aliquam",
       "publicado_em": "2026-12-03T16:32:00-03:00",
       "dia": "2026-12-03",
       "data_estimada": false,
-      "score": 50,
+      "score": 56,
       "tags": [
-        "adi"
+        "adi",
+        "acao"
       ],
       "coletado_em": "2026-12-03T17:00:03-03:00"
     },
@@ -778,13 +1117,14 @@
       "fonte_nome": "TST",
       "titulo": "Colegiados - Comissões - Comissão de Regimento Interno",
       "link": "https://www.tst.jus.br/comissao-de-regimento-interno",
-      "resumo": "Comissão de Regimento Interno Ato Instituidor Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque facilisis aliquet feugiat. Aliquam pharetra euismod dui, sit amet dapibus ligula posuere ut. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque facilisis aliquet feugiat. Aliq",
+      "resumo": "Comissão de Regimento Interno Ato Instituidor Regimento Interno do Tribunal Superior do Trabalho - Resolução Administrativa n. 1937 , de 20 de novembro de 2017, art. 55, I. Instrumento de Designação de Membros Resolução Administrativa n. 2796 , de 6 de outubro de 2025. Coordenação do Colegiado Minis",
       "publicado_em": "2026-12-03T16:32:00-03:00",
       "dia": "2026-12-03",
       "data_estimada": false,
-      "score": 50,
+      "score": 56,
       "tags": [
-        "adi"
+        "resolucao",
+        "acao"
       ],
       "coletado_em": "2026-12-03T17:00:03-03:00"
     },
@@ -794,13 +1134,13 @@
       "fonte_nome": "TST",
       "titulo": "Colegiados - Comissões - Comissão de Documentação e Memória.",
       "link": "https://www.tst.jus.br/comissao-de-documentacao-e-memoria",
-      "resumo": "Comissão de Documentação e Memória Ato Instituidor Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque facilisis aliquet feugiat. Aliquam pharetra euismod dui, sit amet dapibus ligula posuere ut. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque facilisis aliquet feugiat.",
+      "resumo": "Comissão de Documentação e Memória Ato Instituidor Regimento Interno do Tribunal Superior do Trabalho - Resolução Administrativa n. 1937 , de 20 de novembro de 2017, art. 55, III. Instrumento de Designação de Membros Resolução Administrativa n. 2796 , de 6 de outubro de 2025. Coordenação do Colegiad",
       "publicado_em": "2026-12-03T16:31:00-03:00",
       "dia": "2026-12-03",
       "data_estimada": false,
       "score": 56,
       "tags": [
-        "adi",
+        "resolucao",
         "acao"
       ],
       "coletado_em": "2026-12-03T17:00:03-03:00"
@@ -2867,6 +3207,22 @@
         "premio"
       ],
       "coletado_em": "2026-12-04T08:00:03-03:00"
+    },
+    {
+      "id": "fbb6bb2db08f421a",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Magistrados e especialistas apontam caminhos para superar desigualdades no Judiciário",
+      "link": "https://www.cnj.jus.br/magistrados-e-especialistas-apontam-caminhos-para-superar-desigualdades-no-judiciario/",
+      "resumo": "​Ampliar a diversidade na magistratura brasileira exige mais do que políticas de ingresso na carreira. Garantir condições de permanência, pertencimento e ascensão profissional, investir em educação antirracista, superar barreiras econômicas e sociais e transformar práticas institucionais são alguns ",
+      "publicado_em": "2026-12-03T12:00:00-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-04T13:00:03-03:00"
     },
     {
       "id": "9525eec82e6f8256",
