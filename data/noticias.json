@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-05T08:00:03-03:00",
+  "gerado_em": "2026-12-05T11:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -179,7 +179,7 @@
     {
       "id": "fazenda",
       "status": "ok",
-      "itens": 29,
+      "itens": 30,
       "erro": null
     },
     {
@@ -208,9 +208,9 @@
     },
     {
       "id": "coaf",
-      "status": "falhou",
-      "itens": 0,
-      "erro": "respondeu, mas 0 itens reconhecidos"
+      "status": "ok",
+      "itens": 20,
+      "erro": null
     },
     {
       "id": "cade",
@@ -221,7 +221,7 @@
     {
       "id": "cnj",
       "status": "ok",
-      "itens": 10,
+      "itens": 9,
       "erro": null
     },
     {
@@ -250,6 +250,69 @@
     }
   ],
   "noticias": [
+    {
+      "id": "a8fdc9d7530ac940",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "Mantida demissão de professora por condutas agressivas contra alunos",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116234&pagina=1",
+      "resumo": "Colegiado reconheceu gravidade das infrações apuradas.\n \n\tA 3ª Câmara de Direito Público do Tribunal de Justiça de São Paulo ratificou decisão da 2ª Vara da",
+      "publicado_em": "2026-12-05T12:00:00-03:00",
+      "dia": "2026-12-05",
+      "data_estimada": true,
+      "score": 52,
+      "tags": [
+        "decisao"
+      ],
+      "coletado_em": "2026-12-05T11:00:03-03:00"
+    },
+    {
+      "id": "906dc1b16e250c75",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Prazo para pedir revisão de benefício previdenciário é único e de dez anos, define STJ",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/stj-define-prazo-unico-para-revisao-de-beneficios-previdenciarios",
+      "resumo": "",
+      "publicado_em": "2026-12-05T10:45:00-03:00",
+      "dia": "2026-12-05",
+      "data_estimada": false,
+      "score": 52,
+      "tags": [
+        "prazo"
+      ],
+      "coletado_em": "2026-12-05T11:00:03-03:00"
+    },
+    {
+      "id": "27a8400ca3ed06e9",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Semana Gov: Brasil sobe na escala IDH, defende Mercosul e reforça o combate ao crime",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/semana-gov-brasil-sobe-na-escala-idh-defende-mercosul-e-reforca-o-combate-ao-crime",
+      "resumo": "",
+      "publicado_em": "2026-12-05T10:15:00-03:00",
+      "dia": "2026-12-05",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-05T11:00:03-03:00"
+    },
+    {
+      "id": "3d59b0daec2f0de7",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Com voto de Nunes Marques, STF tem 5 a 0 pela Lei da Dosimetria",
+      "link": "https://www.congressoemfoco.com.br/noticia/132209/com-voto-de-nunes-marques-stf-tem-5-a-0-pela-lei-da-dosimetria",
+      "resumo": "Único ministro além do relator a apresentar voto escrito, Nunes Marques divergiu de Moraes sobre a possibilidade constitucional de anistia, tema que não é objeto do julgamento.",
+      "publicado_em": "2026-12-05T08:41:45-03:00",
+      "dia": "2026-12-05",
+      "data_estimada": false,
+      "score": 62,
+      "tags": [
+        "julgamento",
+        "julga"
+      ],
+      "coletado_em": "2026-12-05T11:00:03-03:00"
+    },
     {
       "id": "a99e7fb098beb8e1",
       "fonte_id": "tst",
@@ -1493,6 +1556,23 @@
       "coletado_em": "2026-12-05T08:00:03-03:00"
     },
     {
+      "id": "25b14111ccdfb80b",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Nota Técnica da Receita amplia flexibilidade para implementação da Reforma Tributária",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-da-receita-amplia-flexibilidade-para-implementacao-da-reforma-tributaria",
+      "resumo": "",
+      "publicado_em": "2026-12-04T12:00:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": true,
+      "score": 64,
+      "tags": [
+        "reforma tributaria",
+        "acao"
+      ],
+      "coletado_em": "2026-12-05T11:00:03-03:00"
+    },
+    {
       "id": "bb4f8e849bd77df9",
       "fonte_id": "cvm",
       "fonte_nome": "CVM",
@@ -1978,6 +2058,20 @@
       "coletado_em": "2026-12-04T13:00:03-03:00"
     },
     {
+      "id": "d0098a466e43950a",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Perguntas que o Brasil precisa responder",
+      "link": "https://www.congressoemfoco.com.br/coluna/132180/perguntas-que-o-brasil-precisa-responder",
+      "resumo": "O debate sobre as contas públicas precisa superar disputas ideológicas e conciliar crescimento econômico, responsabilidade fiscal e justiça social.",
+      "publicado_em": "2026-12-04T11:08:01-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-05T11:00:03-03:00"
+    },
+    {
       "id": "9faed885f8ea1076",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -2130,7 +2224,7 @@
       "titulo": "Brasil fica entre os três finalistas do prêmio de Melhor Caso do Gafilat",
       "link": "https://www.gov.br/coaf/pt-br/assuntos/noticias/ultimas-noticias/brasil-fica-entre-os-tres-finalistas-do-premio-de-melhor-caso-do-gafilat",
       "resumo": "",
-      "publicado_em": "2026-12-04T16:51:40-03:00",
+      "publicado_em": "2026-12-04T17:17:11-03:00",
       "dia": "2026-12-04",
       "data_estimada": false,
       "score": 28,
@@ -2188,6 +2282,53 @@
         "acao"
       ],
       "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "eef1e36b7fd7f037",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Grupo de trabalho atua para ampliar a desjudicialização de demandas tributárias",
+      "link": "https://www.cnj.jus.br/grupo-de-trabalho-atua-para-ampliar-a-desjudicializacao-de-demandas-tributarias/",
+      "resumo": "A ampliação de iniciativas de incentivo à cobrança da dívida ativa na esfera administrativa foi tema da primeira reunião do Grupo de Trabalho (GT)  instituído pelo Conselho Nacional de Justiça (CNJ) com essa finalidade. O encontro, realizado nesta sexta-feira (4/12), foi conduzido pelo conselheiro M",
+      "publicado_em": "2026-12-04T12:00:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": true,
+      "score": 54,
+      "tags": [
+        "judicial",
+        "acao"
+      ],
+      "coletado_em": "2026-12-05T11:00:03-03:00"
+    },
+    {
+      "id": "a45af8413f6c90b6",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "CNJ e Atricon firmam acordo para incluir Pena Justa na rotina dos tribunais de contas",
+      "link": "https://www.cnj.jus.br/cnj-e-atricon-firmam-acordo-para-incluir-pena-justa-na-rotina-dos-tribunais-de-contas/",
+      "resumo": "O presidente do Conselho Nacional de Justiça (CNJ) e do Supremo Tribunal Federal (STF), ministro Edson Fachin, assinou nesta sexta-feira (4) acordo de cooperação técnica com a Associação dos Membros dos Tribunais de Contas do Brasil (Atricon) para fortalecer a fiscalização do plano Pena Justa em tod",
+      "publicado_em": "2026-12-04T12:00:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-05T11:00:03-03:00"
+    },
+    {
+      "id": "2955e7b690de7a8d",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Convergências: programa fortalece parceria entre Corregedoria e tribunais",
+      "link": "https://www.cnj.jus.br/convergencias-programa-fortalece-parceria-entre-corregedoria-e-tribunais/",
+      "resumo": "Conhecer de perto como as políticas judiciárias funcionam nos estados, identificar as dificuldades e os caminhos que podem ajudar os tribunais a vencê-las e compartilhar as boas experiências entre as unidades de diferentes regiões fazem parte dos objetivos do Programa Convergências, da Corregedoria ",
+      "publicado_em": "2026-12-04T12:00:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-05T11:00:03-03:00"
     },
     {
       "id": "13507340b043f7fd",
@@ -12982,6 +13123,23 @@
         "medalha"
       ],
       "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "4f33eedd95441603",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Projeto proíbe atuação de profissionais da saúde condenados por abuso",
+      "link": "https://www.congressoemfoco.com.br/noticia/132005/projeto-proibe-atuacao-de-profissionais-da-saude-condenados-por-abuso",
+      "resumo": "Proposta prevê suspensão do registro durante o cumprimento da pena e proibição do exercício profissional por mais dez anos.",
+      "publicado_em": "2026-11-30T12:43:10-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "condenado",
+        "acao"
+      ],
+      "coletado_em": "2026-12-05T11:00:03-03:00"
     },
     {
       "id": "c238d8243cae028f",
