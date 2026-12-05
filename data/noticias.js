@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-12-05T13:00:03-03:00",
+  "gerado_em": "2026-12-05T17:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -221,7 +221,7 @@ window.DADOS = {
     {
       "id": "cnj",
       "status": "ok",
-      "itens": 10,
+      "itens": 9,
       "erro": null
     },
     {
@@ -283,6 +283,22 @@ window.DADOS = {
       "coletado_em": "2026-12-05T13:00:03-03:00"
     },
     {
+      "id": "bb449f02a3a1c017",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "População Yanomami ganha nova Unidade Básica de Saúde em Barcelos (AM)",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/populacao-yanomami-ganha-nova-unidade-basica-de-saude-em-barcelos-am",
+      "resumo": "",
+      "publicado_em": "2026-12-05T13:30:00-03:00",
+      "dia": "2026-12-05",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-05T17:00:03-03:00"
+    },
+    {
       "id": "906dc1b16e250c75",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
@@ -311,6 +327,23 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-05T11:00:03-03:00"
+    },
+    {
+      "id": "57f766f27792b72e",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Senado entra na reta final da definição da alíquota da CBS",
+      "link": "https://www.congressoemfoco.com.br/noticia/132212/senado-entra-na-reta-final-da-definicao-da-aliquota-da-cbs",
+      "resumo": "CAE analisa na terça-feira (8) o percentual de 11,3% calculado pelo TCU. Relator, Eduardo Braga defende mudanças no cálculo. Prazo para definição termina no dia 15.",
+      "publicado_em": "2026-12-05T15:51:30-03:00",
+      "dia": "2026-12-05",
+      "data_estimada": false,
+      "score": 64,
+      "tags": [
+        "prazo",
+        "cbs"
+      ],
+      "coletado_em": "2026-12-05T17:00:03-03:00"
     },
     {
       "id": "5f829c054b2c8fa3",
@@ -10595,6 +10628,20 @@ window.DADOS = {
       "coletado_em": "2026-12-01T17:00:03-03:00"
     },
     {
+      "id": "3ac6dc5f045178cb",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Celeguim propõe devolução de verba de campanha em caso de renúncia",
+      "link": "https://www.congressoemfoco.com.br/noticia/132044/celeguim-propoe-devolucao-de-verba-de-campanha-em-caso-de-renuncia",
+      "resumo": "Medida alcançaria tanto as eleições proporcionais quanto as majoritárias, salvo em casos de força maior.",
+      "publicado_em": "2026-12-01T13:21:00-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-05T17:00:03-03:00"
+    },
+    {
       "id": "c88be3efd61628bf",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -13197,6 +13244,22 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-11-30T17:00:03-03:00"
+    },
+    {
+      "id": "60886bf43d79b529",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Deputado quer incluir ensino de proteção animal na educação básica",
+      "link": "https://www.congressoemfoco.com.br/noticia/132010/deputado-quer-incluir-ensino-de-protecao-animal-na-educacao-basica",
+      "resumo": "Proposta de Matheus Laiola prevê a abordagem transversal dos direitos dos animais e da prevenção de maus-tratos nas escolas.",
+      "publicado_em": "2026-11-30T14:30:11-03:00",
+      "dia": "2026-11-30",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-05T17:00:03-03:00"
     },
     {
       "id": "1b82c6d4ec0e881a",
