@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-05T11:00:03-03:00",
+  "gerado_em": "2026-12-05T13:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -208,9 +208,9 @@
     },
     {
       "id": "coaf",
-      "status": "ok",
-      "itens": 20,
-      "erro": null
+      "status": "falhou",
+      "itens": 0,
+      "erro": "respondeu, mas 0 itens reconhecidos"
     },
     {
       "id": "cade",
@@ -221,7 +221,7 @@
     {
       "id": "cnj",
       "status": "ok",
-      "itens": 9,
+      "itens": 10,
       "erro": null
     },
     {
@@ -267,6 +267,22 @@
       "coletado_em": "2026-12-05T11:00:03-03:00"
     },
     {
+      "id": "9186a36a408f4d57",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Validação de regras da Lei de Liberdade Econômica é destaque no Supremo na Semana",
+      "link": "https://noticias.stf.jus.br/postsnoticias/validacao-de-regras-da-lei-de-liberdade-economica-e-destaque-no-supremo-na-semana/",
+      "resumo": "Episódio #213 está disponível nas principais plataformas de áudio e no YouTube",
+      "publicado_em": "2026-12-05T12:00:00-03:00",
+      "dia": "2026-12-05",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-05T13:00:03-03:00"
+    },
+    {
       "id": "906dc1b16e250c75",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
@@ -297,6 +313,20 @@
       "coletado_em": "2026-12-05T11:00:03-03:00"
     },
     {
+      "id": "5f829c054b2c8fa3",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Alckmin nomeia Wellington César ministro interino da Segurança",
+      "link": "https://www.congressoemfoco.com.br/noticia/132211/alckmin-nomeia-wellington-cesar-ministro-interino-da-seguranca",
+      "resumo": "Atual ministro da Justiça acumulará o comando das duas pastas até janeiro, quando está prevista a chegada de Geraldo Alckmin ao ministério criado nesta semana.",
+      "publicado_em": "2026-12-05T10:42:32-03:00",
+      "dia": "2026-12-05",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-05T13:00:03-03:00"
+    },
+    {
       "id": "3d59b0daec2f0de7",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -314,6 +344,36 @@
       "coletado_em": "2026-12-05T11:00:03-03:00"
     },
     {
+      "id": "3b6a3794d57313ee",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "21 Dias de Ativismo: Pena Justa Mulheres integra campanha de enfrentamento à violência",
+      "link": "https://www.cnj.jus.br/21-dias-de-ativismo-pena-justa-mulheres-integra-campanha-de-enfrentamento-a-violencia/",
+      "resumo": "A conselheira do Conselho Nacional de Justiça (CNJ) Jaceguara Dantas visitou nesta sexta-feira (4) a Penitenciária Feminina do Distrito Federal, conhecida como Colmeia, para acompanhar a implementação do Pena Justa Mulheres, estratégia que incorpora perspectiva de gênero ao enfrentamento da situação",
+      "publicado_em": "2026-12-05T12:00:00-03:00",
+      "dia": "2026-12-05",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-05T13:00:03-03:00"
+    },
+    {
+      "id": "90336bde2799b4f1",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Justiça Verde: CNJ defende fortalecimento dos NATs ambientais em evento",
+      "link": "https://www.cnj.jus.br/justica-verde-cnj-defende-fortalecimento-dos-nats-ambientais-em-evento/",
+      "resumo": "O Conselheiro do CNJ Ilan Presser, presidente do Fórum Ambiental do Poder Judiciário (Fonamb) e supervisor da Política Nacional do Poder Judiciário para o Clima e o Meio Ambiente, conduziu nesta sexta-feira (4), em Manaus, o Workshop Justiça Verde 2026, realizado em parceria com o Tribunal Regional ",
+      "publicado_em": "2026-12-05T12:00:00-03:00",
+      "dia": "2026-12-05",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-05T13:00:03-03:00"
+    },
+    {
       "id": "a99e7fb098beb8e1",
       "fonte_id": "tst",
       "fonte_nome": "TST",
@@ -328,6 +388,22 @@
         "acao"
       ],
       "coletado_em": "2026-12-05T08:00:03-03:00"
+    },
+    {
+      "id": "6ab8bdbfe25bc4f9",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "CLEP - Legislação por Temas - Saúde Ocupacional",
+      "link": "https://www.tst.jus.br/noticias?p_p_id=89Dk&p_p_lifecycle=0&refererPlid=10730&_89Dk_articleId=37665895&_89Dk_groupId=10157",
+      "resumo": "SAÚDE OCUPACIONAL",
+      "publicado_em": "2026-12-04T23:42:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-05T13:00:03-03:00"
     },
     {
       "id": "105a88e4bcb3303c",
@@ -2329,6 +2405,38 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-05T11:00:03-03:00"
+    },
+    {
+      "id": "935924e812a4488b",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Integração de ouvidorias judiciais amplia transparência e participação cidadã",
+      "link": "https://www.cnj.jus.br/integracao-de-ouvidorias-judiciais-amplia-transparencia-e-participacao-cidada/",
+      "resumo": "Comunicação mais ágil e segura entre as ouvidorias judiciais, integração de sistemas, maior transparência e fortalecimento da participação cidadã na gestão do Poder Judiciário. Esses são alguns dos benefícios do Sistema Nacional de Ouvidorias de Justiça (OuvJus) que será desenvolvido e implantado a ",
+      "publicado_em": "2026-12-04T12:00:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-05T13:00:03-03:00"
+    },
+    {
+      "id": "a13c9277590f4623",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Sistema de Precatórios e novas atribuições notariais são debatidos no Congresso Notarial Brasileiro",
+      "link": "https://www.cnj.jus.br/438787-2/",
+      "resumo": "A conselheira do Conselho Nacional de Justiça (CNJ) Andrea Cunha Esmeraldo, supervisora institucional da Política Judiciária de Gestão e Tratamento dos Precatórios, foi uma das palestrantes do XXVII Congresso Notarial Brasileiro, realizado nesta sexta-feira (4), em Recife (PE). O evento promoveu o i",
+      "publicado_em": "2026-12-04T12:00:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": true,
+      "score": 52,
+      "tags": [
+        "precatorio"
+      ],
+      "coletado_em": "2026-12-05T13:00:03-03:00"
     },
     {
       "id": "13507340b043f7fd",
@@ -10616,6 +10724,23 @@
         "acao"
       ],
       "coletado_em": "2026-12-01T13:00:03-03:00"
+    },
+    {
+      "id": "72128f1e12d54f6e",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Lindbergh quer igualar adicional de risco de terceirizado e servidor",
+      "link": "https://www.congressoemfoco.com.br/noticia/132034/lindbergh-quer-igualar-adicional-de-risco-de-terceirizado-e-servidor",
+      "resumo": "Texto busca corrigir diferenças de remuneração entre profissionais submetidos às mesmas condições de risco.",
+      "publicado_em": "2026-12-01T09:57:39-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "adi",
+        "acao"
+      ],
+      "coletado_em": "2026-12-05T13:00:03-03:00"
     },
     {
       "id": "9045f516a4d29edd",
