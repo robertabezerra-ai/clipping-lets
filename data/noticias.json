@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-04T17:00:03-03:00",
+  "gerado_em": "2026-12-05T08:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -161,7 +161,7 @@
     {
       "id": "senado",
       "status": "ok",
-      "itens": 19,
+      "itens": 18,
       "erro": null
     },
     {
@@ -179,7 +179,7 @@
     {
       "id": "fazenda",
       "status": "ok",
-      "itens": 30,
+      "itens": 29,
       "erro": null
     },
     {
@@ -208,9 +208,9 @@
     },
     {
       "id": "coaf",
-      "status": "ok",
-      "itens": 20,
-      "erro": null
+      "status": "falhou",
+      "itens": 0,
+      "erro": "respondeu, mas 0 itens reconhecidos"
     },
     {
       "id": "cade",
@@ -250,6 +250,36 @@
     }
   ],
   "noticias": [
+    {
+      "id": "a99e7fb098beb8e1",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "CLEP - Legislação por Temas - Saúde Ocupacional",
+      "link": "https://www.tst.jus.br/clep/legislacao-por-temas/saude-ocupacional",
+      "resumo": "SAÚDE OCUPACIONAL",
+      "publicado_em": "2026-12-04T23:42:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
+    },
+    {
+      "id": "105a88e4bcb3303c",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Ouvidoria - Aviso de Indisponibilidade",
+      "link": "https://www.tst.jus.br/formulario-de-atendimento",
+      "resumo": "PREZADO (A) USUÁRIO (A), Informamos que não haverá expediente no TST no período de 04/12/2026 a 09/12/2026, em conformidade com o art. 62, inciso IV, da Lei nº 5.010/1966 e Ato n. 829/GDGSET.GP, de 10 de dezembro de 2025. AGRADECEMOS A SUA ATENÇÃO.",
+      "publicado_em": "2026-12-04T19:00:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
+    },
     {
       "id": "2df77eb5af33fb0f",
       "fonte_id": "tst",
@@ -347,6 +377,72 @@
       "coletado_em": "2026-12-04T17:00:03-03:00"
     },
     {
+      "id": "27d65363b5cb6dc3",
+      "fonte_id": "trt2",
+      "fonte_nome": "TRT-2",
+      "titulo": "Comissão nacional apresenta balanço de ações de conciliação e alinha diretrizes para 2027",
+      "link": "https://ww2.trt2.jus.br/noticias/noticias/noticia/comissao-nacional-apresenta-balanco-de-acoes-de-conciliacao-e-alinha-diretrizes-para-2027",
+      "resumo": "",
+      "publicado_em": "2026-12-04T12:00:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
+    },
+    {
+      "id": "a5e5d8830e0d9a3a",
+      "fonte_id": "trt15",
+      "fonte_nome": "TRT-15",
+      "titulo": "TRT-15 divulga plantão de feriado do Dia da Padroeira e Dia da Justiça",
+      "link": "https://trt15.jus.br/noticia/2026/trt-15-divulga-plantao-de-feriado-do-dia-da-padroeira-e-dia-da-justica",
+      "resumo": "TRT-15 divulga plantão de feriado do Dia da Padroeira e Dia da Justiça anasiqueira Sex, 04/12/2026 - 18:36 TRT-15 divulga plantão de feriado do Dia da Padroeira e Dia da Justiça Conteúdo da Notícia Conforme a Portaria GP-CR nº 16/2025, da Presidência e da Corregedoria Regional, a Justiça do Trabalho",
+      "publicado_em": "2026-12-04T18:36:13-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "portaria"
+      ],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
+    },
+    {
+      "id": "d262d2fdac55a8ad",
+      "fonte_id": "trt15",
+      "fonte_nome": "TRT-15",
+      "titulo": "Nova Administração do TRT-15 para o biênio 2027-2028 toma posse na sexta-feira, 11/12",
+      "link": "https://trt15.jus.br/noticia/2026/nova-administracao-do-trt-15-para-o-bienio-2027-2028-toma-posse-na-sexta-feira-1112",
+      "resumo": "Nova Administração do TRT-15 para o biênio 2027-2028 toma posse na sexta-feira, 11/12 anasiqueira Sex, 04/12/2026 - 18:18 Nova Administração do TRT-15 para o biênio 2027-2028 toma posse na sexta-feira, 11/12 Conteúdo da Notícia O novo corpo diretivo do Tribunal Regional do Trabalho da 15ª Região tom",
+      "publicado_em": "2026-12-04T18:18:35-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 6,
+      "tags": [
+        "acao",
+        "posse",
+        "toma posse"
+      ],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
+    },
+    {
+      "id": "7ebcc633dea0eecb",
+      "fonte_id": "trt15",
+      "fonte_nome": "TRT-15",
+      "titulo": "De 5 de dezembro de 1986 aos dias de hoje: 40 anos de uma Justiça em constante transformação",
+      "link": "https://trt15.jus.br/noticia/2026/de-5-de-dezembro-de-1986-aos-dias-de-hoje-40-anos-de-uma-justica-em-constante",
+      "resumo": "De 5 de dezembro de 1986 aos dias de hoje: 40 anos de uma Justiça em constante transformação anasiqueira Sex, 04/12/2026 - 17:43 De 5 de dezembro de 1986 aos dias de hoje: 40 anos de uma Justiça em constante transformação Conteúdo da Notícia No final da tarde de uma sexta-feira, 5 de dezembro de 198",
+      "publicado_em": "2026-12-04T17:43:20-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
+    },
+    {
       "id": "1d82a8fdb77cc712",
       "fonte_id": "trt15",
       "fonte_nome": "TRT-15",
@@ -389,6 +485,162 @@
         "decisao"
       ],
       "coletado_em": "2026-12-04T13:00:03-03:00"
+    },
+    {
+      "id": "d31ea3489e0ce31e",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "TJSP instala 4ª Vara da Família e das Sucessões do Foro Regional de Itaquera",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116260&pagina=1",
+      "resumo": "Aprimoramento dos serviços a 1,5 milhão de jurisdicionados. \n \n\tO Tribunal de Justiça de São Paulo instalou, hoje (4), a 4ª Vara da Família e das",
+      "publicado_em": "2026-12-04T12:00:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
+    },
+    {
+      "id": "d3ea7f0abadf7af9",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "EPM abre Curso de Formação Inicial para juízes do 192º Concurso de Ingresso na Magistratura",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116259&pagina=1",
+      "resumo": "Integrantes do CSM participaram da aula inaugural.\n \n \n \n\tUm dia após tomarem posse no Tribunal de Justiça de São Paulo, os 99 juízes e",
+      "publicado_em": "2026-12-04T12:00:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": true,
+      "score": 28,
+      "tags": [
+        "acao",
+        "posse"
+      ],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
+    },
+    {
+      "id": "314621feaceec32a",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "Retrato do desembargador Fernando Antonio Torres Garcia passa a integrar a Galeria de Presidentes do TJSP",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116253&pagina=1",
+      "resumo": "Homenagem celebra presidente da Corte no biênio 2024/2025.\n \n\tA história do Tribunal de Justiça de São Paulo é construída por gerações de magistrados que dedicaram",
+      "publicado_em": "2026-12-04T12:00:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": true,
+      "score": 2,
+      "tags": [
+        "homenagem",
+        "galeria"
+      ],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
+    },
+    {
+      "id": "15a3ec10310fec3e",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "TJSP realiza última reunião da mesa de negociação do ano",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116255&pagina=1",
+      "resumo": "Diálogo permanente com representantes dos servidores.\n \n\tA Presidência do Tribunal de Justiça de São Paulo (TJSP) realizou, nesta sexta-feira (4), no Palácio da Justiça, a",
+      "publicado_em": "2026-12-04T12:00:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
+    },
+    {
+      "id": "94b20622f7219b11",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Presidente do STF encerra 2ª Semana da Cultura DEF com balanço de ações de acessibilidade na Corte",
+      "link": "https://noticias.stf.jus.br/postsnoticias/stf-lanca-nova-politica-de-acessibilidade-e-inclusao-de-pessoas-com-deficiencia/",
+      "resumo": "No evento, ministro Edson Fachin recebeu proposta de uma Política de Direitos das Pessoas com Deficiência do Tribunal",
+      "publicado_em": "2026-12-04T20:55:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
+    },
+    {
+      "id": "728aa2ff0454a574",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "STF invalida regras do Espírito Santo que restringiam benefícios de ICMS a produtos locais",
+      "link": "https://noticias.stf.jus.br/postsnoticias/stf-invalida-regras-do-espirito-santo-que-restringiam-beneficios-de-icms-a-produtos-locais/",
+      "resumo": "Para o Plenário, exigência de fabricação no estado gera discriminação tributária por procedência, proibida pela Constituição",
+      "publicado_em": "2026-12-04T20:27:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
+    },
+    {
+      "id": "2280129931ac5131",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "STF não terá expediente nos dias 7 e 8 de dezembro",
+      "link": "https://noticias.stf.jus.br/postsnoticias/stf-nao-tera-expediente-nos-dias-7-e-8-de-dezembro/",
+      "resumo": "Prazos processuais observarão as regras previstas no CPP e no CPC",
+      "publicado_em": "2026-12-04T19:59:52-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 52,
+      "tags": [
+        "prazo"
+      ],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
+    },
+    {
+      "id": "becb138606171bf6",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Ouvidoria do STF amplia acessibilidade e lança atendimento em Libras",
+      "link": "https://noticias.stf.jus.br/postsnoticias/ouvidoria-do-stf-amplia-acessibilidade-e-lanca-atendimento-em-libras/",
+      "resumo": "Novo serviço é voltado a pessoas surdas e com deficiência auditiva usuárias de Libras e será oferecido presencialmente, mediante agendamento",
+      "publicado_em": "2026-12-04T19:49:31-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
+    },
+    {
+      "id": "7888bc37d27e6e08",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Entidades do agronegócio questionam no STF competência da Justiça do Trabalho para julgar ações sobre agrotóxicos",
+      "link": "https://noticias.stf.jus.br/postsnoticias/entidades-do-agronegocio-questionam-no-stf-competencia-da-justica-do-trabalho-para-julgar-acoes-sobre-agrotoxicos/",
+      "resumo": "Associações afirmam que decisões trabalhistas podem comprometer a segurança jurídica e interferir na regulação federal de químicos autorizados na agricultura",
+      "publicado_em": "2026-12-04T19:20:27-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 66,
+      "tags": [
+        "julga",
+        "trabalhista",
+        "acao"
+      ],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
+    },
+    {
+      "id": "5df92e3a7313145a",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "STF Escuta reúne demandas por inclusão no Dia Internacional das Pessoas com Deficiência",
+      "link": "https://noticias.stf.jus.br/postsnoticias/stf-escuta-reune-demandas-por-inclusao-no-dia-internacional-das-pessoas-com-deficiencia/",
+      "resumo": "No evento, promovido pela Ouvidoria do STF em parceria com a Secretaria de Relações com a Sociedade (SRS), pessoas com deficiência compartilharam experiências e relataram desafios",
+      "publicado_em": "2026-12-04T17:09:44-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
     },
     {
       "id": "37aa54182e2b2ad6",
@@ -453,6 +705,64 @@
         "julga"
       ],
       "coletado_em": "2026-12-04T11:00:04-03:00"
+    },
+    {
+      "id": "4ed0fd92b98f0001",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Senado Cultural abre ao público na quinta com exposição sobre os 200 anos da Casa",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/senado-cultural-abre-ao-publico-na-quinta-com-exposicao-sobre-os-200-anos-da-casa",
+      "resumo": "",
+      "publicado_em": "2026-12-04T17:46:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 24,
+      "tags": [
+        "exposicao"
+      ],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
+    },
+    {
+      "id": "d8a1c51add0cf7a3",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Mês de abril pode ser dedicado à prevenção da cegueira, segundo projeto",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/mes-de-abril-pode-ser-dedicado-a-prevencao-da-cegueira-segundo-projeto",
+      "resumo": "",
+      "publicado_em": "2026-12-04T17:34:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
+    },
+    {
+      "id": "a99a795488177d78",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Senadores e prefeitos discutem pautas prioritárias para os municípios na terça",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/senadores-e-prefeitos-discutem-pautas-prioritarias-para-os-municipios-na-terca",
+      "resumo": "",
+      "publicado_em": "2026-12-04T17:05:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
+    },
+    {
+      "id": "76de78b88980a402",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Em sessão especial no Senado, delegados defendem autonomia para investigar",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/em-sessao-especial-no-senado-delegados-defendem-autonomia-para-investigar",
+      "resumo": "",
+      "publicado_em": "2026-12-04T16:59:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
     },
     {
       "id": "ed4baa771dda2a22",
@@ -771,6 +1081,37 @@
       "coletado_em": "2026-12-04T11:00:04-03:00"
     },
     {
+      "id": "a794c8672fc7b7ea",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Ambiente de produção (Beta) da DeRE passa a receber os eventos mensais nesta sexta-feira (04/12)",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12",
+      "resumo": "",
+      "publicado_em": "2026-12-04T18:01:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
+    },
+    {
+      "id": "dbd4948df16e3239",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Nota Técnica amplia flexibilidade para implementação da Reforma Tributária",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria",
+      "resumo": "",
+      "publicado_em": "2026-12-04T17:55:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 64,
+      "tags": [
+        "reforma tributaria",
+        "acao"
+      ],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
+    },
+    {
       "id": "d7cbb9b09f757a0b",
       "fonte_id": "receita_federal",
       "fonte_nome": "Receita Federal",
@@ -829,6 +1170,64 @@
       "coletado_em": "2026-12-04T17:00:03-03:00"
     },
     {
+      "id": "54276b38972d465a",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "MJSP lança livro que conta a história do Palácio da Justiça, projetado por Oscar Niemeyer",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/mjsp-lanca-livro-que-conta-a-historia-do-palacio-da-justica-projetado-por-oscar-niemeyer",
+      "resumo": "",
+      "publicado_em": "2026-12-04T12:00:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
+    },
+    {
+      "id": "8cb3482dd2d24b4c",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Operação 404 registra crescimento de 407,5% nos bloqueios de sites ilegais e alcança recordes históricos na nona fase",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/operacao-404-registra-crescimento-de-407-5-nos-bloqueios-de-sites-ilegais-e-alcanca-recordes-historicos-na-nona-fase",
+      "resumo": "",
+      "publicado_em": "2026-12-04T12:00:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
+    },
+    {
+      "id": "4407e5fb5b188ccc",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Governo reforça combate ao fogo e a assistência a populações atingidas na região Norte",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/governo-federal-reforca-acoes-de-assistencia-em-areas-de-mata-atingidas-por-incendios-na-regiao-norte-do-pais",
+      "resumo": "",
+      "publicado_em": "2026-12-04T18:30:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
+    },
+    {
+      "id": "b6d8b8e718163550",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Instituto divulga resultados e gabaritos do Revalida e do Enamed 2026",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/divulgados-resultados-gabaritos-enamed-revalida-2026",
+      "resumo": "",
+      "publicado_em": "2026-12-04T17:21:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
+    },
+    {
       "id": "308d2f7825b2dc34",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
@@ -877,15 +1276,15 @@
       "id": "c5fdf60a04c5b9d7",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
-      "titulo": "Quase 4 em cada 10 trabalhadores com ensino superior exercem ocupações que não exigem essa formação",
+      "titulo": "Quase 4 em cada 10 formados no ensino superior têm ocupações que não exigem esse diploma",
       "link": "https://agenciagov.ebc.com.br/noticias/202612/quase-4-em-cada-10-trabalhadores-com-ensino-superior-exercem-ocupacoes-que-nao-exigem-essa-formacao",
       "resumo": "",
       "publicado_em": "2026-12-04T15:01:00-03:00",
       "dia": "2026-12-04",
       "data_estimada": false,
-      "score": 46,
+      "score": 26,
       "tags": [
-        "acao"
+        "diploma"
       ],
       "coletado_em": "2026-12-04T17:00:03-03:00"
     },
@@ -1052,6 +1451,64 @@
       "coletado_em": "2026-12-04T17:00:03-03:00"
     },
     {
+      "id": "0e2ebaf94d137e91",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Ambiente de produção (Beta) da DeRE passou a receber nesta sexta-feira (4/12) os eventos mensais",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/ambiente-de-producao-beta-da-dere-passou-a-receber-nesta-sexta-feira-4-12-os-eventos-mensais",
+      "resumo": "",
+      "publicado_em": "2026-12-04T12:00:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
+    },
+    {
+      "id": "1dff9bef0ea10bd4",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Fazenda assina acordos e detalha infraestrutura do mercado regulado de carbono em evento na B3",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/fazenda-assina-acordos-e-detalha-infraestrutura-do-mercado-regulado-de-carbono-em-evento-na-b3",
+      "resumo": "",
+      "publicado_em": "2026-12-04T12:00:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
+    },
+    {
+      "id": "42c3de3766110858",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Sistema Brasileiro de Comércio de Emissões é política de Estado, diz secretária extraordinária do Mercado de Carbono",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/sistema-brasileiro-de-comercio-de-emissoes-e-politica-de-estado-diz-secretaria-extraordinaria-do-mercado-de-carbono",
+      "resumo": "",
+      "publicado_em": "2026-12-04T12:00:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
+    },
+    {
+      "id": "bb4f8e849bd77df9",
+      "fonte_id": "cvm",
+      "fonte_nome": "CVM",
+      "titulo": "CVM e Ministério da Fazenda assinam Protocolo de Intenções sobre mercado de carbono no Brasil",
+      "link": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/cvm-e-ministerio-da-fazenda-assinam-protocolo-de-intencoes-sobre-mercado-de-carbono-no-brasil",
+      "resumo": "Presidente Otto Lobo participa do encontro “Cooperação, regulação e infraestrutura de mercado para o SBCE” e diz que a Autarquia está criando uma superintendência de sustentabilidade",
+      "publicado_em": "2026-12-04T18:41:21-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
+    },
+    {
       "id": "eec3d6f25a8d3671",
       "fonte_id": "cvm",
       "fonte_nome": "CVM",
@@ -1069,6 +1526,53 @@
       "coletado_em": "2026-12-04T11:00:04-03:00"
     },
     {
+      "id": "31203b1e5a076dad",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Ex-prefeito agride vereador durante sessão em Tailândia (PA)",
+      "link": "https://www.congressoemfoco.com.br/noticia/132208/ex-prefeito-agride-vereador-durante-sessao-em-tailandia-pa",
+      "resumo": "Episódio ocorreu após um pedido de vista no processo de prestação de contas do município.",
+      "publicado_em": "2026-12-04T17:20:47-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 52,
+      "tags": [
+        "processo",
+        "acao"
+      ],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
+    },
+    {
+      "id": "295c1eb219060a25",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Nikolas deixa de seguir Eduardo, Carlos e Jair Renan após indiretas",
+      "link": "https://www.congressoemfoco.com.br/noticia/132207/nikolas-deixa-de-seguir-eduardo-carlos-e-jair-renan-apos-indiretas",
+      "resumo": "Deputado mantém entre os perfis que segue Jair Bolsonaro, Michelle Bolsonaro e o senador Flávio Bolsonaro.",
+      "publicado_em": "2026-12-04T16:42:49-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
+    },
+    {
+      "id": "7271c521eb32b9b6",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "PGR denuncia deputado e ex-presidente do INSS por esquema de descontos",
+      "link": "https://www.congressoemfoco.com.br/noticia/132206/pgr-denuncia-deputado-e-ex-presidente-do-inss-por-esquema-de-descontos",
+      "resumo": "Ao todo, acusação pede o indiciamento de 20 pessoas pelos crimes de organização criminosa e inserção de dados falsos em sistemas de informações da administração pública.",
+      "publicado_em": "2026-12-04T16:25:48-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
+    },
+    {
       "id": "fb799f7aefce93d1",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -1084,6 +1588,23 @@
         "posse"
       ],
       "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "b7a512c45b9e0e97",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Itaguaí e o Brasil: Desenvolvimento nacional passa pela infraestrutura",
+      "link": "https://www.congressoemfoco.com.br/artigo/132204/itaguai-e-o-brasil-desenvolvimento-nacional-passa-pela-infraestrutura",
+      "resumo": "A integração entre ferrovias, portos e cadeias produtivas é estratégica para a soberania econômica, a competitividade internacional e a geração de emprego e renda.",
+      "publicado_em": "2026-12-04T16:03:06-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "cade",
+        "acao"
+      ],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
     },
     {
       "id": "bf148aa97557306b",
@@ -1118,6 +1639,22 @@
         "premio"
       ],
       "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "94d0845188dc044a",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "A CPovos abriu um importante espaço de escuta nas decisões do país",
+      "link": "https://www.congressoemfoco.com.br/artigo/132200/a-cpovos-abriu-um-importante-espaco-de-escuta-nas-decisoes-do-pais",
+      "resumo": "Atuação da CPOVOS fortalece a participação das comunidades nas discussões legislativas sobre direitos territoriais, justiça climática e reparação.",
+      "publicado_em": "2026-12-04T15:45:43-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
     },
     {
       "id": "ab938b5c81d131f1",
@@ -1651,6 +2188,82 @@
         "acao"
       ],
       "coletado_em": "2026-12-04T17:00:03-03:00"
+    },
+    {
+      "id": "13507340b043f7fd",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Lei proíbe mamadeiras, bicos e chupetas com bisfenol-A na composição",
+      "link": "https://www.camara.leg.br/noticias/1326035-lei-proibe-mamadeiras-bicos-e-chupetas-com-bisfenol-a-na-composicao",
+      "resumo": "",
+      "publicado_em": "2026-12-04T18:46:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
+    },
+    {
+      "id": "50f4ceb64c34e9e4",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate impactos duradouros da pandemia sobre as mulheres",
+      "link": "https://www.camara.leg.br/noticias/1325975-comissao-debate-impactos-duradouros-da-pandemia-sobre-as-mulheres",
+      "resumo": "",
+      "publicado_em": "2026-12-04T18:38:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
+    },
+    {
+      "id": "2cc3e0dfb09b80b0",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova política permanente de combate ao feminicídio",
+      "link": "https://www.camara.leg.br/noticias/1326190-comissao-aprova-politica-permanente-de-combate-ao-feminicidio",
+      "resumo": "",
+      "publicado_em": "2026-12-04T18:22:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
+    },
+    {
+      "id": "41545f499c1e23c1",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova oferta de tecnologias pelo SUS para diagnóstico precoce do autismo",
+      "link": "https://www.camara.leg.br/noticias/1326243-comissao-aprova-oferta-de-tecnologias-pelo-sus-para-diagnostico-precoce-do-autismo",
+      "resumo": "",
+      "publicado_em": "2026-12-04T17:33:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
+    },
+    {
+      "id": "c9a07172d5111c16",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Conselho de Comunicação Social debate regras para grandes plataformas digitais; participe",
+      "link": "https://www.camara.leg.br/noticias/1325953-conselho-de-comunicacao-social-debate-regras-para-grandes-plataformas-digitais-participe",
+      "resumo": "",
+      "publicado_em": "2026-12-04T17:21:00-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
     },
     {
       "id": "66d8e38bb115b3a2",
@@ -130476,52 +131089,6 @@
       "resumo": "Ministro diz que crise no STF mistura \"problemas reais e graves\" com interesses eleitorais e econômicos e defende critérios legais para encerrar inquéritos.",
       "publicado_em": "2026-09-06T15:21:21-03:00",
       "dia": "2026-09-06",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-07T13:20:01-03:00"
-    },
-    {
-      "id": "6d3b36f486a267f9",
-      "fonte_id": "tst",
-      "fonte_nome": "TST",
-      "titulo": "TST restabelece inclusão de empregador doméstico na “lista suja” do trabalho escravo",
-      "link": "https://www.tst.jus.br/-/tst-restabelece-inclusao-de-empregador-domestico-na-lista-suja-do-trabalho-escravo",
-      "resumo": "Resgatada em 2023, mulher trabalhou por 40 anos na casa da família, em Florianópolis, sem direitos e sem contato com a família biológica, sob o pretexto de ser “da família” Imprimir 5/9/2026 - O presidente do Tribunal Superior do Trabalho (TST), ministro Vieira de Mello Filho, acolheu pedido da Advo",
-      "publicado_em": "2026-09-05T11:03:00-03:00",
-      "dia": "2026-09-05",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-08T11:12:24-03:00"
-    },
-    {
-      "id": "f6cc306731be50f6",
-      "fonte_id": "tjsp",
-      "fonte_nome": "TJSP",
-      "titulo": "Fórum de Piracicaba recebe exposição \"Cats & Company\"",
-      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=115177&pagina=1",
-      "resumo": "Visitação gratuita até 30 de setembro.\n \n\tO Fórum Dr. Francisco Morato, na Comarca de Piracicaba, recebe, até 30 de setembro, a exposição “Cats & Company”,",
-      "publicado_em": "2026-09-05T12:00:00-03:00",
-      "dia": "2026-09-05",
-      "data_estimada": true,
-      "score": 18,
-      "tags": [
-        "acao",
-        "visita",
-        "exposicao"
-      ],
-      "coletado_em": "2026-09-07T13:20:01-03:00"
-    },
-    {
-      "id": "13cd7ac086830df2",
-      "fonte_id": "stf",
-      "fonte_nome": "STF",
-      "titulo": "Supremo na Semana destaca definição de critérios para concessão da justiça gratuita",
-      "link": "https://noticias.stf.jus.br/postsnoticias/supremo-na-semana-destaca-definicao-de-criterios-para-concessao-da-justica-gratuita/",
-      "resumo": "O episódio #201 está disponível nas principais plataformas de áudio e no YouTube",
-      "publicado_em": "2026-09-05T12:00:00-03:00",
-      "dia": "2026-09-05",
       "data_estimada": false,
       "score": 40,
       "tags": [],
