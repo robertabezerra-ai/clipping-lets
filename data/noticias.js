@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-12-06T13:00:04-03:00",
+  "gerado_em": "2026-12-06T17:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -126,7 +126,7 @@ window.DADOS = {
       "id": "stj",
       "status": "falhou",
       "itens": 0,
-      "erro": "'padrao_link'"
+      "erro": "falhou após 3 tentativas: 400 Client Error: Bad Request for url: https://www.stj.jus.br/sites/portalp/Inicio"
     },
     {
       "id": "tst",
@@ -312,6 +312,34 @@ window.DADOS = {
       "coletado_em": "2026-12-06T08:00:02-03:00"
     },
     {
+      "id": "f24883bbd62403c5",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Lula promete ministros nesta semana e quer criar pasta para idosos",
+      "link": "https://www.congressoemfoco.com.br/noticia/132219/lula-promete-ministros-nesta-semana-e-quer-criar-pasta-para-idosos",
+      "resumo": "Em live com deputado, presidente elogia Alckmin, critica \"lambe-botas\" dos EUA, ironiza teoria da clonagem e diz que torcerá pelo Palmeiras no Mundial.",
+      "publicado_em": "2026-12-06T14:56:48-03:00",
+      "dia": "2026-12-06",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-06T17:00:03-03:00"
+    },
+    {
+      "id": "1d0d281dab08789c",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Lula diz ter retirado cinco manchas da pele e estar livre de câncer",
+      "link": "https://www.congressoemfoco.com.br/noticia/132218/lula-diz-ter-retirado-cinco-manchas-da-pele-e-estar-livre-de-cancer",
+      "resumo": "Em live com Janones, petista falou sobre os procedimentos médicos realizados no sábado e disse estar livre do câncer de pele.",
+      "publicado_em": "2026-12-06T12:48:55-03:00",
+      "dia": "2026-12-06",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-06T17:00:03-03:00"
+    },
+    {
       "id": "90ed9fea6762c5e4",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -448,6 +476,23 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-06T08:00:02-03:00"
+    },
+    {
+      "id": "57e2a55dbd21c344",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Lei da Dosimetria: O que muda para Bolsonaro e os demais condenados",
+      "link": "https://www.congressoemfoco.com.br/noticia/132213/lei-da-dosimetria-o-que-muda-para-bolsonaro-e-os-demais-condenados",
+      "resumo": "Maioria do STF votou pela constitucionalidade da Lei da Dosimetria, mas a interpretação do relator, Alexandre de Moraes, pode impedir a redução da pena de Bolsonaro.",
+      "publicado_em": "2026-12-05T18:04:48-03:00",
+      "dia": "2026-12-05",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "condenado",
+        "acao"
+      ],
+      "coletado_em": "2026-12-06T17:00:03-03:00"
     },
     {
       "id": "57f766f27792b72e",
@@ -4404,6 +4449,22 @@ window.DADOS = {
         "tributario"
       ],
       "coletado_em": "2026-12-04T08:00:03-03:00"
+    },
+    {
+      "id": "d77500347f0f5c80",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Pedro Lupion defende subsídios à cadeia produtiva de biodiesel",
+      "link": "https://www.congressoemfoco.com.br/noticia/132164/pedro-lupion-defende-subsidios-a-cadeia-produtiva-de-biodiesel",
+      "resumo": "Proposta prevê o uso de receitas federais do setor de petróleo e gás para financiar incentivos à indústria nacional de biodiesel.",
+      "publicado_em": "2026-12-03T18:56:11-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "cade"
+      ],
+      "coletado_em": "2026-12-06T17:00:03-03:00"
     },
     {
       "id": "3e4389243aba9a58",
@@ -8395,6 +8456,22 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-02T13:00:03-03:00"
+    },
+    {
+      "id": "9cbc3dccb12ef521",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Projeto cria regras para viagens com pets sob guarda compartilhada",
+      "link": "https://www.congressoemfoco.com.br/noticia/132077/projeto-cria-regras-para-viagens-com-pets-sob-guarda-compartilhada",
+      "resumo": "Proposta de Silvye Alves também prevê aviso prévio de 30 dias para mudanças de município e possibilidade de intervenção judicial em caso de discordância.",
+      "publicado_em": "2026-12-02T11:05:04-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "judicial"
+      ],
+      "coletado_em": "2026-12-06T17:00:03-03:00"
     },
     {
       "id": "93033cfa3e005720",
