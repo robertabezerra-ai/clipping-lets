@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-12-06T08:00:02-03:00",
+  "gerado_em": "2026-12-06T11:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -221,7 +221,7 @@ window.DADOS = {
     {
       "id": "cnj",
       "status": "ok",
-      "itens": 10,
+      "itens": 9,
       "erro": null
     },
     {
@@ -251,6 +251,22 @@ window.DADOS = {
   ],
   "noticias": [
     {
+      "id": "e338a14903c3b394",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "Gapri divulga nova edição do Repertório de Jurisprudência",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116228&pagina=1",
+      "resumo": "Julgados do Direito Privado e Empresarial.\n \n\tQuestões relacionadas ao Direito do Consumidor, à responsabilidade civil, aos contratos e à propriedade intelectual estão entre os temas",
+      "publicado_em": "2026-12-06T12:00:00-03:00",
+      "dia": "2026-12-06",
+      "data_estimada": true,
+      "score": 50,
+      "tags": [
+        "julga"
+      ],
+      "coletado_em": "2026-12-06T11:00:03-03:00"
+    },
+    {
       "id": "e0171713f0552729",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
@@ -263,6 +279,36 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-06T08:00:02-03:00"
+    },
+    {
+      "id": "e34d30d27cbe816e",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Deputado José Rocha é encontrado após desaparecer em trilha na Bahia",
+      "link": "https://www.congressoemfoco.com.br/noticia/132216/deputado-jose-rocha-e-encontrado-apos-desaparecer-em-trilha-na-bahia",
+      "resumo": "Parlamentar de 78 anos se perdeu durante passeio de quadriciclo na zona rural de sua cidade natal. Buscas mobilizaram forças de segurança, amigos e familiares.",
+      "publicado_em": "2026-12-06T08:57:35-03:00",
+      "dia": "2026-12-06",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-06T11:00:03-03:00"
+    },
+    {
+      "id": "c8fc7be8a75670ca",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Bolsonaro recebe alta após mais de duas semanas de internação",
+      "link": "https://www.congressoemfoco.com.br/noticia/132215/bolsonaro-recebe-alta-apos-mais-de-duas-semanas-de-internacao",
+      "resumo": "Ex-presidente continuará o tratamento de complicações intestinais e pulmonares em casa, com medicamentos e fisioterapia.",
+      "publicado_em": "2026-12-06T08:17:08-03:00",
+      "dia": "2026-12-06",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-06T11:00:03-03:00"
     },
     {
       "id": "a8fdc9d7530ac940",
@@ -8221,6 +8267,23 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-02T13:00:03-03:00"
+    },
+    {
+      "id": "84fe2ded7605497a",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Pedágio free flow: Kim propõe multa menor e fim dos pontos na CNH",
+      "link": "https://www.congressoemfoco.com.br/noticia/132081/pedagio-free-flow-kim-propoe-multa-menor-e-fim-dos-pontos-na-cnh",
+      "resumo": "Projeto prevê notificação obrigatória antes da autuação e estabelece regras para reforçar a sinalização das rodovias.",
+      "publicado_em": "2026-12-02T11:49:41-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "multa",
+        "acao"
+      ],
+      "coletado_em": "2026-12-06T11:00:03-03:00"
     },
     {
       "id": "68d0e3cdbe34b3ac",
