@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-06T11:00:03-03:00",
+  "gerado_em": "2026-12-06T13:00:04-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -221,7 +221,7 @@
     {
       "id": "cnj",
       "status": "ok",
-      "itens": 9,
+      "itens": 10,
       "erro": null
     },
     {
@@ -267,6 +267,37 @@
       "coletado_em": "2026-12-06T11:00:03-03:00"
     },
     {
+      "id": "fee3b652c0e19dbe",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "STF tem maioria para validar Lei da Dosimetria",
+      "link": "https://noticias.stf.jus.br/postsnoticias/stf-tem-maioria-para-validar-lei-da-dosimetria/",
+      "resumo": "Decisão considera que atuação do Congresso foi legítima, mas veda anistia ou perdão a crimes contra a democracia",
+      "publicado_em": "2026-12-06T12:16:01-03:00",
+      "dia": "2026-12-06",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "decisao",
+        "acao"
+      ],
+      "coletado_em": "2026-12-06T13:00:04-03:00"
+    },
+    {
+      "id": "a6d078d2864c20cd",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Após 12 anos e R$ 15 bi devolvidos à União, Lei Anticorrupção ganha reforço em 2026",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/apos-12-anos-e-r-15-bi-devolvidos-uniao-lei-anticorrupcao-ganha-reforco-em-2026",
+      "resumo": "",
+      "publicado_em": "2026-12-06T12:25:00-03:00",
+      "dia": "2026-12-06",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-06T13:00:04-03:00"
+    },
+    {
       "id": "e0171713f0552729",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
@@ -279,6 +310,22 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-06T08:00:02-03:00"
+    },
+    {
+      "id": "90ed9fea6762c5e4",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Gilmar propõe mudança que pode levar caso Master ao Plenário do STF",
+      "link": "https://www.congressoemfoco.com.br/noticia/132217/gilmar-propoe-mudanca-que-pode-levar-caso-master-ao-plenario-do-stf",
+      "resumo": "Proposta prevê a transferência de inquéritos e ações penais ao Plenário quando dois ou mais ministros de uma turma estiverem impedidos ou suspeitos. Medida alcançaria processos em andamento.",
+      "publicado_em": "2026-12-06T12:01:31-03:00",
+      "dia": "2026-12-06",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "processo"
+      ],
+      "coletado_em": "2026-12-06T13:00:04-03:00"
     },
     {
       "id": "e34d30d27cbe816e",
@@ -432,6 +479,22 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-05T13:00:03-03:00"
+    },
+    {
+      "id": "6e8074eff94ce3b4",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "STF forma maioria para validar lei que pode reduzir pena de Bolsonaro",
+      "link": "https://www.congressoemfoco.com.br/noticia/132210/stf-forma-maioria-para-validar-lei-que-pode-reduzir-pena-de-bolsonaro",
+      "resumo": "Com o voto de Flávio Dino, placar chega a 6 a 0 pela constitucionalidade da Lei da Dosimetria. Ministro aponta falhas, pede correções ao Congresso e admite novo exame da legislação pelo STF.",
+      "publicado_em": "2026-12-05T10:10:52-03:00",
+      "dia": "2026-12-05",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-06T13:00:04-03:00"
     },
     {
       "id": "3d59b0daec2f0de7",
@@ -7786,6 +7849,20 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-03T08:00:03-03:00"
+    },
+    {
+      "id": "290331beac6bb38b",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Erika Hilton propõe creche próxima a lotes do Minha Casa, Minha Vida",
+      "link": "https://www.congressoemfoco.com.br/noticia/132115/erika-hilton-propoe-creche-proxima-a-lotes-do-minha-casa-minha-vida",
+      "resumo": "Iniciativa busca beneficiar especialmente famílias chefiadas por mulheres, reduzindo a sobrecarga do trabalho doméstico e de cuidado não remunerado.",
+      "publicado_em": "2026-12-02T18:26:51-03:00",
+      "dia": "2026-12-02",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-06T13:00:04-03:00"
     },
     {
       "id": "fdada1224f9f7f54",
