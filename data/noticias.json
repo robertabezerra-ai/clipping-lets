@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-05T17:00:03-03:00",
+  "gerado_em": "2026-12-06T08:00:02-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -208,9 +208,9 @@
     },
     {
       "id": "coaf",
-      "status": "falhou",
-      "itens": 0,
-      "erro": "respondeu, mas 0 itens reconhecidos"
+      "status": "ok",
+      "itens": 20,
+      "erro": null
     },
     {
       "id": "cade",
@@ -221,7 +221,7 @@
     {
       "id": "cnj",
       "status": "ok",
-      "itens": 9,
+      "itens": 10,
       "erro": null
     },
     {
@@ -250,6 +250,20 @@
     }
   ],
   "noticias": [
+    {
+      "id": "e0171713f0552729",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Em simulado para a Copa Feminina, PF barra drones na final da Copa do Brasil",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/pf-realiza-simulado-de-protecao-antidrones-para-a-copa-do-mundo-feminina-fifa-2027",
+      "resumo": "",
+      "publicado_em": "2026-12-06T07:00:00-03:00",
+      "dia": "2026-12-06",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-06T08:00:02-03:00"
+    },
     {
       "id": "a8fdc9d7530ac940",
       "fonte_id": "tjsp",
@@ -329,6 +343,20 @@
       "coletado_em": "2026-12-05T11:00:03-03:00"
     },
     {
+      "id": "6c19746626fc252d",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Lula retira lesão na pele do braço e passa por cirurgia nas pálpebras",
+      "link": "https://www.congressoemfoco.com.br/noticia/132214/lula-retira-lesao-na-pele-do-braco-e-passa-por-cirurgia-nas-palpebras",
+      "resumo": "Procedimentos foram realizados neste sábado (5), no Hospital Sírio-Libanês, em São Paulo, sem intercorrências. Presidente deve retomar agenda na segunda-feira (7).",
+      "publicado_em": "2026-12-05T18:48:37-03:00",
+      "dia": "2026-12-05",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-06T08:00:02-03:00"
+    },
+    {
       "id": "57f766f27792b72e",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -405,6 +433,22 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-05T13:00:03-03:00"
+    },
+    {
+      "id": "73f322880d5d69f0",
+      "fonte_id": "anpd",
+      "fonte_nome": "ANPD",
+      "titulo": "ANPD recebe visita técnica de encarregados de dados e gerentes de Integridade do Sebrae",
+      "link": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-recebe-visita-tecnica-de-encarregados-de-dados-e-gerentes-de-integridade-do-sebrae-1",
+      "resumo": "Na ocasião, gestores de quatro superintendências da Agência e do Escritório do Encarregado apresentaram competências, projetos, resultados e perspectivas para 2027",
+      "publicado_em": "2026-12-05T18:56:27-03:00",
+      "dia": "2026-12-05",
+      "data_estimada": false,
+      "score": 28,
+      "tags": [
+        "visita"
+      ],
+      "coletado_em": "2026-12-06T08:00:02-03:00"
     },
     {
       "id": "a99e7fb098beb8e1",
@@ -2214,6 +2258,22 @@
       "coletado_em": "2026-12-04T13:00:03-03:00"
     },
     {
+      "id": "9dff5974b037f353",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Com reforma parada, 58 normas alteraram Código Penal em 14 anos",
+      "link": "https://www.congressoemfoco.com.br/noticia/132177/com-reforma-parada-58-normas-alteraram-codigo-penal-em-14-anos",
+      "resumo": "Sem relator no Senado desde 2022, proposta de um novo Código Penal segue sem previsão de votação. Enquanto isso, o Congresso acelerou as mudanças na legislação em vigor, com número recorde em 2026.",
+      "publicado_em": "2026-12-04T10:34:51-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-06T08:00:02-03:00"
+    },
+    {
       "id": "0ee215b49f2ab23b",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -2230,6 +2290,22 @@
       "coletado_em": "2026-12-04T13:00:03-03:00"
     },
     {
+      "id": "9c64c415577d666a",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Do adultério aos golpes digitais: Como o Código Penal mudou com o país",
+      "link": "https://www.congressoemfoco.com.br/noticia/132175/do-adulterio-aos-golpes-digitais-como-o-codigo-penal-mudou-com-o-pais",
+      "resumo": "Em 86 anos, a legislação deixou de punir o adultério, ampliou a proteção às mulheres e incorporou crimes contra a democracia e delitos da era digital.",
+      "publicado_em": "2026-12-04T10:20:17-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-06T08:00:02-03:00"
+    },
+    {
       "id": "d8cfc4a1f933b5cb",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -2244,6 +2320,20 @@
         "acao"
       ],
       "coletado_em": "2026-12-04T13:00:03-03:00"
+    },
+    {
+      "id": "4c8dc0d0388185dd",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Código Penal completa 86 anos; veja o que resiste desde Vargas",
+      "link": "https://www.congressoemfoco.com.br/noticia/132173/codigo-penal-completa-86-anos-veja-o-que-resiste-desde-vargas",
+      "resumo": "Levantamento exclusivo do Congresso em Foco mostra que cerca de seis em cada dez artigos originais sobre crimes e penas mantêm a definição da conduta criminosa e a pena básica de prisão previstas em 1940.",
+      "publicado_em": "2026-12-04T09:58:54-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-06T08:00:02-03:00"
     },
     {
       "id": "ca9f6947d56a2372",
@@ -10771,6 +10861,20 @@
         "acao"
       ],
       "coletado_em": "2026-12-01T13:00:03-03:00"
+    },
+    {
+      "id": "b7dd9b651c18400b",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Proposta torna biometria obrigatória para ativar chips pré-pagos",
+      "link": "https://www.congressoemfoco.com.br/noticia/132035/proposta-torna-biometria-obrigatoria-para-ativar-chips-pre-pagos",
+      "resumo": "Projeto de lei de Cezinha de Madureira busca dificultar cadastros fraudulentos e o uso de dados de terceiros.",
+      "publicado_em": "2026-12-01T10:04:57-03:00",
+      "dia": "2026-12-01",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-06T08:00:02-03:00"
     },
     {
       "id": "72128f1e12d54f6e",
@@ -131318,126 +131422,6 @@
         "resolucao",
         "precatorio"
       ],
-      "coletado_em": "2026-09-07T13:20:01-03:00"
-    },
-    {
-      "id": "e081ea703cf2c089",
-      "fonte_id": "tjsp",
-      "fonte_nome": "TJSP",
-      "titulo": "Município de Santos deve nomear candidata preterida em lista de cotas raciais",
-      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=115184&pagina=1",
-      "resumo": "Desrespeito à proporção mínima prevista no edital.\n \n\tA 7ª Câmara de Direito Público do Tribunal de Justiça de São Paulo manteve decisão da 1ª Vara",
-      "publicado_em": "2026-09-06T12:00:00-03:00",
-      "dia": "2026-09-06",
-      "data_estimada": true,
-      "score": 52,
-      "tags": [
-        "decisao"
-      ],
-      "coletado_em": "2026-09-07T13:20:01-03:00"
-    },
-    {
-      "id": "db5d524ccb260eab",
-      "fonte_id": "governo_federal",
-      "fonte_nome": "Governo Federal",
-      "titulo": "Caminhos da Reportagem desta segunda (7) analisa a convivência entre cidade e vida selvagem em São Paulo",
-      "link": "https://agenciagov.ebc.com.br/noticias/202609/caminhos-da-reportagem-desta-segunda-7-analisa-a-convivencia-entre-cidade-e-vida-selvagem-em-sao-paulo",
-      "resumo": "",
-      "publicado_em": "2026-09-06T15:15:00-03:00",
-      "dia": "2026-09-06",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-07T13:20:01-03:00"
-    },
-    {
-      "id": "78c4eae6170beef7",
-      "fonte_id": "governo_federal",
-      "fonte_nome": "Governo Federal",
-      "titulo": "Panteão da Pátria reúne histórias de personagens que marcaram a Independência do Brasil",
-      "link": "https://agenciagov.ebc.com.br/noticias/202609/panteao-da-patria-reune-historias-de-personagens-que-marcaram-a-independencia-do-brasil",
-      "resumo": "",
-      "publicado_em": "2026-09-06T09:00:00-03:00",
-      "dia": "2026-09-06",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-07T13:20:01-03:00"
-    },
-    {
-      "id": "2f2266159ea04e9a",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Lula defende soberania e diz que Brasil \"não será colônia de ninguém\"",
-      "link": "https://www.congressoemfoco.com.br/noticia/122019/lula-defende-soberania-e-diz-que-brasil-nao-sera-colonia-de-ninguem",
-      "resumo": "Em pronunciamento autorizado pelo TSE, presidente critica pressões externas, defende autonomia comercial e diz que riquezas naturais devem servir ao desenvolvimento do Brasil. Assista ao vídeo.",
-      "publicado_em": "2026-09-06T21:11:49-03:00",
-      "dia": "2026-09-06",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-07T13:20:01-03:00"
-    },
-    {
-      "id": "669d7c2677e626c2",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Mendonça libera ao plenário caso das mensagens de Moraes e Vorcaro",
-      "link": "https://www.congressoemfoco.com.br/noticia/122018/mendonca-libera-ao-plenario-caso-das-mensagens-de-moraes-e-vorcaro",
-      "resumo": "Presidente do STF decidirá se leva relatório da PF ao plenário e se análise será pública ou reservada. PGR aponta nulidades na apuração determinada por Mendonça.",
-      "publicado_em": "2026-09-06T18:00:43-03:00",
-      "dia": "2026-09-06",
-      "data_estimada": false,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-09-07T13:20:01-03:00"
-    },
-    {
-      "id": "7777c83c88e5402e",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "TRE manda ICL retirar publicações sobre \"lindão\" de Nikolas a Vorcaro",
-      "link": "https://www.congressoemfoco.com.br/noticia/122017/tre-manda-icl-retirar-conteudos-sobre-lindao-de-nikolas-a-vorcaro",
-      "resumo": "Juiz viu informação falsa no uso de \"lindão\", mas manteve conteúdos sobre atuação do deputado em caso envolvendo ativo minerário. Decisão é liminar.",
-      "publicado_em": "2026-09-06T17:10:30-03:00",
-      "dia": "2026-09-06",
-      "data_estimada": false,
-      "score": 70,
-      "tags": [
-        "decisao",
-        "liminar",
-        "acao"
-      ],
-      "coletado_em": "2026-09-07T13:20:01-03:00"
-    },
-    {
-      "id": "bdbf44f240aa17f5",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Presidenciáveis vão às ruas em 7 de Setembro marcado por crise no STF",
-      "link": "https://www.congressoemfoco.com.br/noticia/122016/presidenciaveis-vao-as-ruas-em-7-de-setembro-marcado-por-crise-no-stf",
-      "resumo": "Crise entre Moraes e Mendonça ganha espaço nos atos de Flávio, Zema e Renan; Cury faz caminhada, enquanto Lula e Caiado acompanham desfiles.",
-      "publicado_em": "2026-09-06T16:19:57-03:00",
-      "dia": "2026-09-06",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-07T13:20:01-03:00"
-    },
-    {
-      "id": "0c37a5eb22ff64e9",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Após fala de Fachin, Dino questiona \"promessa\" de fim de inquérito",
-      "link": "https://www.congressoemfoco.com.br/noticia/122015/apos-fala-de-fachin-dino-questiona-promessa-de-fim-de-inquerito",
-      "resumo": "Ministro diz que crise no STF mistura \"problemas reais e graves\" com interesses eleitorais e econômicos e defende critérios legais para encerrar inquéritos.",
-      "publicado_em": "2026-09-06T15:21:21-03:00",
-      "dia": "2026-09-06",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
       "coletado_em": "2026-09-07T13:20:01-03:00"
     }
   ]
