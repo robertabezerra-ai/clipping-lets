@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-12-07T13:00:03-03:00",
+  "gerado_em": "2026-12-07T17:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -161,7 +161,7 @@ window.DADOS = {
     {
       "id": "senado",
       "status": "ok",
-      "itens": 19,
+      "itens": 20,
       "erro": null
     },
     {
@@ -208,9 +208,9 @@ window.DADOS = {
     },
     {
       "id": "coaf",
-      "status": "ok",
-      "itens": 20,
-      "erro": null
+      "status": "falhou",
+      "itens": 0,
+      "erro": "respondeu, mas 0 itens reconhecidos"
     },
     {
       "id": "cade",
@@ -283,6 +283,168 @@ window.DADOS = {
       "coletado_em": "2026-12-07T13:00:03-03:00"
     },
     {
+      "id": "9186e32539262f6f",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Pessoas com doença de Huntington lutam por tratamento e acesso a remédios",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/pessoas-com-doenca-de-huntington-lutam-por-tratamento-e-acesso-a-remedios",
+      "resumo": "",
+      "publicado_em": "2026-12-07T16:49:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "aa45c712e16b2ce0",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Nova lei libera R$ 924,9 milhões para abastecimento e segurança alimentar",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/nova-lei-libera-r-924-9-milhoes-para-abastecimento-e-seguranca-alimentar",
+      "resumo": "",
+      "publicado_em": "2026-12-07T16:34:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "625b751b1f638610",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Lei antecipa R$ 6,49 bilhões para exportadores afetados por tarifas dos EUA",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/lei-antecipa-r-6-49-bilhoes-para-exportadores-afetados-por-tarifas-dos-eua",
+      "resumo": "",
+      "publicado_em": "2026-12-07T16:23:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "7f09382d8363017d",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Política de preços para livros está na pauta do Plenário desta quarta-feira",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/politica-de-precos-para-livros-esta-na-pauta-do-plenario-desta-quarta-feira",
+      "resumo": "",
+      "publicado_em": "2026-12-07T15:56:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "47d308bdc3e10ca7",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Projeto impõe novas regras a plataformas digitais",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-impoe-novas-regras-a-plataformas-digitais",
+      "resumo": "",
+      "publicado_em": "2026-12-07T15:12:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "novas regras"
+      ],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "6ffe9a2b70b7d1b3",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Promulgada lei que liberou R$ 360 milhões para socorro a desastres",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/promulgada-lei-que-liberou-r-360-milhoes-para-socorro-a-desastres",
+      "resumo": "",
+      "publicado_em": "2026-12-07T15:05:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "d2dfe0e09b1fdaad",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Prorrogada MP sobre bloqueio de chamadas; outras duas medidas perdem vigência",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/prorrogada-mp-sobre-bloqueio-de-chamadas-outras-duas-medidas-perdem-vigencia",
+      "resumo": "",
+      "publicado_em": "2026-12-07T14:59:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "prorrogad",
+        "vigencia"
+      ],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "d78847ff98bb1d57",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Senado fará debate sobre projeto de parceria entre unidades penais e setor privado",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-fara-debate-sobre-projeto-de-parceria-entre-unidades-penais-e-setor-privado",
+      "resumo": "",
+      "publicado_em": "2026-12-07T14:13:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "7c0184744fe42841",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Leucodistrofias: especialistas defendem rede de cuidado integral",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/leucodistrofias-especialistas-defendem-rede-de-cuidado-integral",
+      "resumo": "",
+      "publicado_em": "2026-12-07T13:58:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "5af757449646667a",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Atualização de regras do Fust é sancionada com vetos",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/atualizacao-de-regras-do-fust-e-sancionada-com-vetos",
+      "resumo": "",
+      "publicado_em": "2026-12-07T13:36:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "sancionada",
+        "acao"
+      ],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "71c6a8a1df7ad2b5",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Debatedores pedem mudanças em projeto que regula mercados digitais",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/debatedores-pedem-mudancas-em-projeto-que-regula-mercados-digitais",
+      "resumo": "",
+      "publicado_em": "2026-12-07T13:11:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
       "id": "9c38edbc2c75f0f3",
       "fonte_id": "senado",
       "fonte_nome": "Senado",
@@ -314,7 +476,7 @@ window.DADOS = {
       "id": "73e401f14dfca73a",
       "fonte_id": "senado",
       "fonte_nome": "Senado",
-      "titulo": "Lei estabelece novas regras para compartilhamento de postes",
+      "titulo": "Compartilhamento de postes ganha novas regras",
       "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/lei-estabelece-novas-regras-para-compartilhamento-de-postes",
       "resumo": "",
       "publicado_em": "2026-12-07T11:53:00-03:00",
@@ -458,6 +620,54 @@ window.DADOS = {
       "coletado_em": "2026-12-07T11:00:03-03:00"
     },
     {
+      "id": "1ae4d5db7e7e9df1",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Nota fiscal de serviço nacional ganha novo modelo em dezembro com regras da reforma tributária",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria",
+      "resumo": "",
+      "publicado_em": "2026-12-07T16:15:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "reforma tributaria"
+      ],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "e667a1d9543dcf92",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "COMUNICADO: Receita Federal formaliza contratação da FGV para realização do concurso da Carreira Tributária e Aduaneira",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-receita-federal-formaliza-contratacao-da-fgv-para-realizacao-do-concurso-da-carreira-tributaria-e-aduaneira",
+      "resumo": "",
+      "publicado_em": "2026-12-07T14:37:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "dbe1902d0129249d",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Receita Federal atualiza o Perguntas e Respostas do Adicional da CSLL",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-atualiza-o-perguntas-e-respostas-do-adicional-da-csll",
+      "resumo": "",
+      "publicado_em": "2026-12-07T13:26:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "adi"
+      ],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
       "id": "e154d092209e0fb5",
       "fonte_id": "receita_federal",
       "fonte_nome": "Receita Federal",
@@ -474,6 +684,164 @@ window.DADOS = {
         "processo"
       ],
       "coletado_em": "2026-12-07T08:00:03-03:00"
+    },
+    {
+      "id": "9f35efaa19d183d5",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "ECA Digital ganha Guia de Segurança por Design: referência inédita sobre padrões obscuros da arquitetura de redes sociais, jogos e plataformas",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/eca-digital-ganha-guia-de-seguranca-por-design-referencia-inedita-sobre-padroes-obscuros-da-arquitetura-de-redes-sociais-jogos-e-plataformas",
+      "resumo": "",
+      "publicado_em": "2026-12-07T12:00:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "5dd1aa2c29dc5ffe",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "MJSP investe em ações integradas e tecnologia para reforçar a segurança na Copa do Mundo Feminina de 2027",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/mjsp-investe-em-acoes-integradas-e-tecnologia-para-reforcar-a-seguranca-na-copa-do-mundo-feminina-de-2027",
+      "resumo": "",
+      "publicado_em": "2026-12-07T12:00:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "60eb191b791b42ec",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Força Nacional do SUS chega ao Pará para atender áreas indígenas próximas a incêndios",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/profissionais-da-forca-nacional-do-sus-desembarcam-no-para-para-reforcar-o-atendimento-em-areas-indigenas-afetadas-pelos-incendios-florestais-1",
+      "resumo": "",
+      "publicado_em": "2026-12-07T16:30:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "57c607251bda1fbd",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Reconhecida emergência em 52 cidades afetadas por desastres",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/reconhecida-emergencia-em-52-cidades-afetadas-por-desastres",
+      "resumo": "",
+      "publicado_em": "2026-12-07T15:58:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "eac1e38bca2221bb",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Força Nacional do SUS chega ao PA para atendimento em áreas afetadas por incêndios",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/profissionais-da-forca-nacional-do-sus-desembarcam-no-para-para-reforcar-o-atendimento-em-areas-indigenas-afetadas-pelos-incendios-florestais",
+      "resumo": "",
+      "publicado_em": "2026-12-07T15:57:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "f8306cf3bf5aa443",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Nova etapa de plano fiscal equilibra contas e amplia investimentos sem cortar direitos",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/nova-etapa-de-plano-fiscal-equilibra-contas-e-amplia-investimentos-sem-cortar-direitos",
+      "resumo": "",
+      "publicado_em": "2026-12-07T15:52:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "2613f7bd3543eb3b",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "INSS amplia atendimentos de avaliação social e perícia médica conectadas no estado do RJ",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/inss-amplia-atendimentos-de-avaliacao-social-e-pericia-medica-conectadas-no-estado-do-rj",
+      "resumo": "",
+      "publicado_em": "2026-12-07T15:15:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "8a2631648ee79506",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "MinC e EBC lançam trilha de cursos \"Comunicação Pública e Audiovisual\" durante o II Encontro da RNCP",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/ministerio-da-cultura-e-ebc-lancam-trilha-de-cursos-comunicacao-publica-e-audiovisual-durante-o-ii-encontro-da-rncp",
+      "resumo": "",
+      "publicado_em": "2026-12-07T13:49:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "5db92a4217e6b7ee",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Sinais pouco conhecidos do câncer de pele exigem atenção",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/sinais-pouco-conhecidos-do-cancer-de-pele-exigem-atencao",
+      "resumo": "",
+      "publicado_em": "2026-12-07T13:42:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "54f547cea9767043",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Padre Júlio Lancellotti e ministra Janine Mello estão entre convidados do Sem Censura nesta semana",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/padre-julio-lancellotti-e-ministra-janine-mello-estao-entre-convidados-do-sem-censura-nesta-semana",
+      "resumo": "",
+      "publicado_em": "2026-12-07T13:30:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "4d9d9a47519daf37",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Em três anos, Nova Indústria Brasil atinge ou supera 80% das metas que miram 2033",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/em-tres-anos-nib-supera-maioria-das-metas-previstas-para-2026",
+      "resumo": "",
+      "publicado_em": "2026-12-07T12:44:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
     },
     {
       "id": "eab222e6aba849cb",
@@ -534,6 +902,22 @@ window.DADOS = {
       "coletado_em": "2026-12-07T11:00:03-03:00"
     },
     {
+      "id": "acc05ecf226538ac",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Anvisa aprova primeiro medicamento contra obesidade produzido no Brasil",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/anvisa-aprova-duas-novas-canetas-de-semaglutida",
+      "resumo": "",
+      "publicado_em": "2026-12-07T09:19:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
       "id": "c6a757d3c6a5a066",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
@@ -564,6 +948,101 @@ window.DADOS = {
       "coletado_em": "2026-12-07T13:00:03-03:00"
     },
     {
+      "id": "fd58ae2e0b77e4b4",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Nota fiscal de serviço nacional passa a ter novo modelo com regras da reforma tributária",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-passa-a-ter-novo-modelo-com-regras-da-reforma-tributaria",
+      "resumo": "",
+      "publicado_em": "2026-12-07T12:00:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": true,
+      "score": 58,
+      "tags": [
+        "reforma tributaria"
+      ],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "385e359dd58e1cac",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Receita Federal formaliza contratação da FGV para realização do concurso da Carreira Tributária e Aduaneira",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-formaliza-contratacao-da-fgv-para-realizacao-do-concurso-da-carreira-tributaria-e-aduaneira",
+      "resumo": "",
+      "publicado_em": "2026-12-07T12:00:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "f01e389f7512f0d0",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Nova etapa de plano fiscal equilibra contas e amplia investimentos sem cortar direitos",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nova-etapa-de-plano-fiscal-equilibra-contas-e-amplia-investimentos-sem-cortar-direitos",
+      "resumo": "",
+      "publicado_em": "2026-12-07T12:00:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "2cfa82fe9d4c9212",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Receita orienta contribuintes sobre direitos de sustentação oral ou retirada de pauta de processos em julgamento",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-orienta-contribuintes-sobre-direitos-de-sustentacao-oral-ou-retirada-de-pauta-de-processos-em-julgamento",
+      "resumo": "",
+      "publicado_em": "2026-12-07T12:00:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": true,
+      "score": 74,
+      "tags": [
+        "julgamento",
+        "julga",
+        "processo",
+        "acao"
+      ],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "eb4fc6f57e437b5f",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Receita Federal atualiza o Perguntas e Respostas do Adicional da Contribuição Social sobre o Lucro Líquido",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-atualiza-o-perguntas-e-respostas-do-adicional-da-contribuicao-social-sobre-o-lucro-liquido",
+      "resumo": "",
+      "publicado_em": "2026-12-07T12:00:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": true,
+      "score": 50,
+      "tags": [
+        "adi"
+      ],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "ed84d37f36199e23",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Ministério da Fazenda abre consultas públicas sobre regras do mercado regulado de carbono",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-abre-consultas-publicas-sobre-regras-do-mercado-regulado-de-carbono",
+      "resumo": "",
+      "publicado_em": "2026-12-07T12:00:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
       "id": "2ec5ce7e34554031",
       "fonte_id": "cvm",
       "fonte_nome": "CVM",
@@ -578,6 +1057,143 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-07T11:00:03-03:00"
+    },
+    {
+      "id": "038baff9f9229e2a",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Eduardo Bolsonaro critica influência de Nikolas: \"joga só pra ele\"",
+      "link": "https://www.congressoemfoco.com.br/noticia/132246/eduardo-bolsonaro-critica-influencia-de-nikolas--joga-so-pra-ele",
+      "resumo": "Ex-deputado retomou as críticas à atuação digital de Nikolas após o afastamento do parlamentar mineiro dos irmãos Bolsonaro nas redes sociais.",
+      "publicado_em": "2026-12-07T16:38:51-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "03f9c8c1f1542a74",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "AO VIVO: Trabuco, Durigan e Moretti explicam novas medidas fiscais",
+      "link": "https://www.congressoemfoco.com.br/noticia/132243/ao-vivo-trabuco-durigan-e-moretti-explicam-novas-medidas-fiscais",
+      "resumo": "Coletiva ocorre em meio à transição no comando da equipe econômica do governo federal, às vésperas do início do quarto mandato de Lula.",
+      "publicado_em": "2026-12-07T15:22:41-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "9ef735f72880b03b",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Autismo: O direito de trabalhar e de cuidar",
+      "link": "https://www.congressoemfoco.com.br/artigo/132242/autismo-o-direito-de-trabalhar-e-de-cuidar",
+      "resumo": "Negociação coletiva deve garantir condições para que trabalhadores acompanhem o tratamento de filhos e dependentes com autismo.",
+      "publicado_em": "2026-12-07T15:07:44-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "054d17812f08f21e",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Soberania digital e protagonismo social",
+      "link": "https://www.congressoemfoco.com.br/artigo/132241/soberania-digital-e-protagonismo-social",
+      "resumo": "Entre a promessa de Lula e um Congresso refratário ao tema, a regulação das redes só sairá do papel se a sociedade assumir a discussão como sua.",
+      "publicado_em": "2026-12-07T14:52:54-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "d8d74f12524b7c58",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Projeto prevê fiscalização do uso de recursos nas polícias municipais",
+      "link": "https://www.congressoemfoco.com.br/noticia/132238/projeto-preve-fiscalizacao-do-uso-de-recursos-nas-policias-municipais",
+      "resumo": "Proposta estabelece indicadores de desempenho, relatórios anuais e regras de transparência e fiscalização das corporações.",
+      "publicado_em": "2026-12-07T14:10:23-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "recurso",
+        "acao"
+      ],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "6d099c13fc2f4bee",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Eduardo chama Ana Campagnolo de \"traíra\" e cobra hierarquia no PL",
+      "link": "https://www.congressoemfoco.com.br/noticia/132237/eduardo-chama-ana-campagnolo-de-traira-e-cobra-hierarquia-no-pl",
+      "resumo": "Ex-deputado retoma divergências eleitorais com a parlamentar catarinense e cobra maior obediência de aliados à liderança de seu pai.",
+      "publicado_em": "2026-12-07T14:05:12-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "4de7fa94ed413916",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Proposta protege recursos para prevenção da violência contra mulheres",
+      "link": "https://www.congressoemfoco.com.br/noticia/132235/proposta-protege-recursos-para-prevencao-da-violencia-contra-mulheres",
+      "resumo": "Projeto impede contingenciamento e bloqueio de verbas destinadas a políticas de prevenção à violência de gênero e ao feminicídio.",
+      "publicado_em": "2026-12-07T13:45:56-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "recurso"
+      ],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "1967478f9e7c63ab",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "O maior partido do Brasil pode ficar sem poder",
+      "link": "https://www.congressoemfoco.com.br/artigo/132234/o-maior-partido-do-brasil-pode-ficar-sem-poder",
+      "resumo": "Flávio tem a base, Valdemar tem a máquina, ninguém controla a audiência.",
+      "publicado_em": "2026-12-07T12:53:31-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "600891c973112c58",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Slopaganda: Palavra do ano de Oxford expõe IA no governo Trump",
+      "link": "https://www.congressoemfoco.com.br/artigo/132233/slopaganda-palavra-do-ano-de-oxford-expoe-ia-no-governo-trump",
+      "resumo": "O Donald Trump com uma águia-careca atrás e várias explosões atrás não é uma montagem \"0800\" assinada por um fã da extrema-direita em um bunker. É uma propaganda bilionária.",
+      "publicado_em": "2026-12-07T12:20:40-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
     },
     {
       "id": "c1936e6e09758565",
@@ -695,7 +1311,7 @@ window.DADOS = {
       "fonte_nome": "Congresso em Foco",
       "titulo": "Hang ataca o Bolsa Família e diz que não compensa investir no Maranhão",
       "link": "https://www.congressoemfoco.com.br/noticia/132225/hang-ataca-o-bolsa-familia-e-diz-que-nao-compensa-investir-no-maranhao",
-      "resumo": "Empresário chamou o benefício de \"bolsa esmola\" e ameaçou fechar a filial da Havan em São Luís após ação judicial contra réplica da Estátua da Liberdade",
+      "resumo": "Empresário chamou o benefício de \"bolsa esmola\" e ameaçou fechar a filial da Havan em São Luís após ação judicial contra réplica da Estátua da Liberdade.",
       "publicado_em": "2026-12-07T08:17:57-03:00",
       "dia": "2026-12-07",
       "data_estimada": false,
@@ -753,6 +1369,160 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-07T08:00:03-03:00"
+    },
+    {
+      "id": "f634fdff3fb9edd0",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate impactos de fiscalização na fronteira entre Roraima e Venezuela",
+      "link": "https://www.camara.leg.br/noticias/1326456-comissao-debate-impactos-de-fiscalizacao-na-fronteira-entre-roraima-e-venezuela",
+      "resumo": "",
+      "publicado_em": "2026-12-07T16:55:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "4450274e2b008423",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate impactos da inteligência artificial no trabalho",
+      "link": "https://www.camara.leg.br/noticias/1326542-comissao-debate-impactos-da-inteligencia-artificial-no-trabalho",
+      "resumo": "",
+      "publicado_em": "2026-12-07T16:33:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "14b59656b2d65d06",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate criação de programa de financiamento estudantil na área de saúde mental",
+      "link": "https://www.camara.leg.br/noticias/1326550-comissao-debate-criacao-de-programa-de-financiamento-estudantil-na-area-de-saude-mental",
+      "resumo": "",
+      "publicado_em": "2026-12-07T16:23:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "b2447a6a6bf773c6",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate providências diante de ameaças à importação de carne brasileira",
+      "link": "https://www.camara.leg.br/noticias/1326449-comissao-debate-providencias-diante-de-ameacas-a-importacao-de-carne-brasileira",
+      "resumo": "",
+      "publicado_em": "2026-12-07T16:00:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "a6e05c4105476cbb",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão ouve ministro da Justiça sobre mudanças na PF e investigação do Banco Master",
+      "link": "https://www.camara.leg.br/noticias/1326683-comissao-ouve-ministro-da-justica-sobre-mudancas-na-pf-e-investigacao-do-banco-master",
+      "resumo": "",
+      "publicado_em": "2026-12-07T15:47:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "488b0b70de1a0df9",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate projeto que prevê saídas para animais silvestres em canais artificiais",
+      "link": "https://www.camara.leg.br/noticias/1326434-comissao-debate-projeto-que-preve-saidas-para-animais-silvestres-em-canais-artificiais",
+      "resumo": "",
+      "publicado_em": "2026-12-07T15:21:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "791c3054dfb84656",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova prioridade para mulheres do CadÚnico em caso de empate na seleção para o ensino superior",
+      "link": "https://www.camara.leg.br/noticias/1326184-comissao-aprova-prioridade-para-mulheres-do-cadunico-em-caso-de-empate-na-selecao-para-o-ensino-superior",
+      "resumo": "",
+      "publicado_em": "2026-12-07T15:08:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "54e0b8300b596225",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate regulação da inteligência artificial no Brasil",
+      "link": "https://www.camara.leg.br/noticias/1326530-comissao-debate-regulacao-da-inteligencia-artificial-no-brasil",
+      "resumo": "",
+      "publicado_em": "2026-12-07T14:54:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "d70616ec7a2056bd",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate papel do terceiro setor na promoção de direitos e na execução de políticas públicas",
+      "link": "https://www.camara.leg.br/noticias/1326419-comissao-debate-papel-do-terceiro-setor-na-promocao-de-direitos-e-na-execucao-de-politicas-publicas",
+      "resumo": "",
+      "publicado_em": "2026-12-07T14:52:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
+    },
+    {
+      "id": "11b6cf7e8fd6f7ab",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova incentivo a feiras livres para agricultores familiares e pequenos produtores rurais",
+      "link": "https://www.camara.leg.br/noticias/1326485-comissao-aprova-incentivo-a-feiras-livres-para-agricultores-familiares-e-pequenos-produtores-rurais",
+      "resumo": "",
+      "publicado_em": "2026-12-07T14:41:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
     },
     {
       "id": "4eb1fb3a94bd76aa",
@@ -897,6 +1667,24 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-07T11:00:03-03:00"
+    },
+    {
+      "id": "8ca1dbfc2e0fea4b",
+      "fonte_id": "cade",
+      "fonte_nome": "Cade",
+      "titulo": "Presidente do Cade defende regulação das big techs e destaca urgência de novas regras",
+      "link": "https://www.gov.br/cade/pt-br/assuntos/noticias/presidente-do-cade-defende-regulacao-das-big-techs-e-destaca-urgencia-de-novas-regras",
+      "resumo": "",
+      "publicado_em": "2026-12-07T12:00:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": true,
+      "score": 70,
+      "tags": [
+        "novas regras",
+        "cade",
+        "acao"
+      ],
+      "coletado_em": "2026-12-07T17:00:03-03:00"
     },
     {
       "id": "cb231b17735b5362",
