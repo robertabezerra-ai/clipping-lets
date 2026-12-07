@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-12-07T08:00:03-03:00",
+  "gerado_em": "2026-12-07T11:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -208,9 +208,9 @@ window.DADOS = {
     },
     {
       "id": "coaf",
-      "status": "falhou",
-      "itens": 0,
-      "erro": "respondeu, mas 0 itens reconhecidos"
+      "status": "ok",
+      "itens": 20,
+      "erro": null
     },
     {
       "id": "cade",
@@ -251,6 +251,127 @@ window.DADOS = {
   ],
   "noticias": [
     {
+      "id": "973002b47de971d8",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "Mantida condenação por tentativa de homicídio e injúria racial",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116256&pagina=1",
+      "resumo": "Agressão com faca e ofensas preconceituosas.\n \n\tA 12ª Câmara de Direito Criminal manteve, em parte, a decisão da 3ª Vara do Júri da Capital que",
+      "publicado_em": "2026-12-07T12:00:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": true,
+      "score": 68,
+      "tags": [
+        "decisao",
+        "condenacao",
+        "acao"
+      ],
+      "coletado_em": "2026-12-07T11:00:03-03:00"
+    },
+    {
+      "id": "81fe4b264fe08c77",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Estoques de medicamentos do SUS terão monitoramento em tempo real",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/estoques-de-medicamentos-do-sus-terao-monitoramento-em-tempo-real",
+      "resumo": "",
+      "publicado_em": "2026-12-07T10:52:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T11:00:03-03:00"
+    },
+    {
+      "id": "a83466f6691985ee",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Conheça o perfil profissional dos senadores eleitos em 2026",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/conheca-o-perfil-profissional-dos-senadores-eleitos",
+      "resumo": "",
+      "publicado_em": "2026-12-07T10:30:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T11:00:03-03:00"
+    },
+    {
+      "id": "ee3f1510f25b465d",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Plenário vota na terça projeto que pune discriminação bancária contra políticos",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/plenario-vota-na-terca-projeto-que-pune-discriminacao-bancaria-contra-politicos",
+      "resumo": "",
+      "publicado_em": "2026-12-07T10:21:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-07T11:00:03-03:00"
+    },
+    {
+      "id": "fae75f8aa3d9f7ce",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Projeto prevê biometria facial para proteção de crianças no ambiente digital",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-preve-biometria-facial-para-protecao-de-criancas-no-ambiente-digital",
+      "resumo": "",
+      "publicado_em": "2026-12-07T09:12:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T11:00:03-03:00"
+    },
+    {
+      "id": "c49618fe80cf38a3",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Sessão especial celebra o Dia Nacional do Delegado de Polícia",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/sessao-especial-celebra-o-dia-nacional-do-delegado-de-policia",
+      "resumo": "",
+      "publicado_em": "2026-12-07T09:00:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T11:00:03-03:00"
+    },
+    {
+      "id": "8a354d05de3dc34f",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Sancionada lei que cria a Semana Nacional da Educação Cidadã",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/sancionada-a-lei-que-cria-a-semana-nacional-da-educacao-cidada",
+      "resumo": "",
+      "publicado_em": "2026-12-07T08:31:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "sancionada",
+        "acao"
+      ],
+      "coletado_em": "2026-12-07T11:00:03-03:00"
+    },
+    {
+      "id": "33d1b429940f2cac",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "CDH envia ao governo sugestões sobre salários e auxílio-saúde de servidores",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/cdh-envia-ao-governo-sugestoes-sobre-salarios-e-auxilio-saude-de-servidores",
+      "resumo": "",
+      "publicado_em": "2026-12-07T08:21:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T11:00:03-03:00"
+    },
+    {
       "id": "e154d092209e0fb5",
       "fonte_id": "receita_federal",
       "fonte_nome": "Receita Federal",
@@ -269,6 +390,149 @@ window.DADOS = {
       "coletado_em": "2026-12-07T08:00:03-03:00"
     },
     {
+      "id": "b0ec92c18c5c8f60",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Turismo de negócios dispara no Brasil e bate recorde de R$ 12,4 bilhões em receitas",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/com-melhor-ano-da-historia-turismo-de-negocios-dispara-no-brasil-e-rompe-marca-de-r-12-4-bilhoes-em-receitas",
+      "resumo": "",
+      "publicado_em": "2026-12-07T09:53:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T11:00:03-03:00"
+    },
+    {
+      "id": "2ec5ce7e34554031",
+      "fonte_id": "cvm",
+      "fonte_nome": "CVM",
+      "titulo": "Por uma nova CVM: passado, presente e futuro. O que esperar do mercado de capitais brasileiro?",
+      "link": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/50-anos-cvm-passado-presente-e-futuro-o-que-esperar-do-mercado-de-capitais-brasileiro",
+      "resumo": "Como a atuação da Autarquia se conecta à evolução do mercado e à vida dos cidadãos no Brasil desde 1976",
+      "publicado_em": "2026-12-07T10:08:12-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-07T11:00:03-03:00"
+    },
+    {
+      "id": "a2c69d5268597f0b",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Jandira Feghali canta clássico de Alcione em roda de samba no Rio",
+      "link": "https://www.congressoemfoco.com.br/noticia/132229/jandira-feghali-canta-classico-de-alcione-em-roda-de-samba-no-rio",
+      "resumo": "Deputada participou de encontro em Nova Iguaçu que reuniu militantes e artistas para celebrar a democracia e a reeleição de Lula.",
+      "publicado_em": "2026-12-07T09:39:37-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T11:00:03-03:00"
+    },
+    {
+      "id": "944c5ae8483eec9a",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Senado analisa punir bancos por discriminar políticos e investigados",
+      "link": "https://www.congressoemfoco.com.br/noticia/132228/senado-analisa-punir-bancos-por-discriminar-politicos-e-investigados",
+      "resumo": "Parado há quase três anos e meio, projeto está na pauta do plenário do Senado desta terça-feira (8). Proposta prevê até quatro anos de prisão e, segundo entidades, pode enfraquecer o combate à lavagem de dinheiro e expor bancários à responsabilização criminal no exercício de suas funções.",
+      "publicado_em": "2026-12-07T09:21:12-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-07T11:00:03-03:00"
+    },
+    {
+      "id": "fad56f5617f23714",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Prefeitura de São Luís pede fim de ação contra estátua da Havan",
+      "link": "https://www.congressoemfoco.com.br/noticia/132227/prefeitura-de-sao-luis-pede-fim-de-acao-contra-estatua-da-havan",
+      "resumo": "Prefeitura afirma que o licenciamento da estrutura está em andamento; governador eleito Eduardo Braide anuncia negociação para abertura de outras duas lojas da rede.",
+      "publicado_em": "2026-12-07T08:57:33-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-07T11:00:03-03:00"
+    },
+    {
+      "id": "03aba75dd3bb04cb",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Em ação da OAB, STF restringe multa por distribuição de lucros",
+      "link": "https://www.congressoemfoco.com.br/noticia/132226/em-acao-da-oab-stf-restringe-multa-por-distribuicao-de-lucros",
+      "resumo": "Supremo acolhe pedido da entidade e estabelece três condições para aplicar a penalidade a empresas com dívidas tributárias com a União por distribuição de lucros e dividendos.",
+      "publicado_em": "2026-12-07T08:30:06-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 66,
+      "tags": [
+        "multa",
+        "acao",
+        "oab"
+      ],
+      "coletado_em": "2026-12-07T11:00:03-03:00"
+    },
+    {
+      "id": "88ac89bd6992b607",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Hang ataca o Bolsa Família e diz que não compensa investir no Maranhão",
+      "link": "https://www.congressoemfoco.com.br/noticia/132225/hang-ataca-o-bolsa-familia-e-diz-que-nao-compensa-investir-no-maranhao",
+      "resumo": "Empresário chamou o benefício de \"bolsa esmola\" e ameaçou fechar a filial da Havan em São Luís após ação judicial contra réplica da Estátua da Liberdade",
+      "publicado_em": "2026-12-07T08:17:57-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "judicial",
+        "acao"
+      ],
+      "coletado_em": "2026-12-07T11:00:03-03:00"
+    },
+    {
+      "id": "fa4c721889ec799a",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "MP que modificava Desenrola e Minha Casa, Minha Vida perde validade",
+      "link": "https://www.congressoemfoco.com.br/noticia/132224/mp-que-modificava-desenrola-e-minha-casa-minha-vida-perde-validade",
+      "resumo": "Medida autorizava aportes de R$ 3,5 bilhões em fundos garantidores de crédito. Mudanças no financiamento habitacional poderão ser recuperadas em outra MP, com votação prevista em comissão mista para esta terça.",
+      "publicado_em": "2026-12-07T07:53:16-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-07T11:00:03-03:00"
+    },
+    {
+      "id": "76a72d829e868cac",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Militante do Psol acaba detido após oferecer água da Sabesp a Tarcísio",
+      "link": "https://www.congressoemfoco.com.br/noticia/132223/militante-do-psol-acaba-detido-apos-oferecer-agua-da-sabesp-a-tarcisio",
+      "resumo": "Protesto ocorre em meio a queixas de moradores do litoral paulista sobre a coloração da água e falhas no abastecimento.",
+      "publicado_em": "2026-12-07T07:50:59-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-07T11:00:03-03:00"
+    },
+    {
       "id": "b1fa5d166bf52f74",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -283,6 +547,150 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-07T08:00:03-03:00"
+    },
+    {
+      "id": "9b3aeddb8fea8c9d",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova inclusão de pessoas com deficiência na gestão de desastres",
+      "link": "https://www.camara.leg.br/noticias/1326195-comissao-aprova-inclusao-de-pessoas-com-deficiencia-na-gestao-de-desastres",
+      "resumo": "",
+      "publicado_em": "2026-12-07T10:21:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-07T11:00:03-03:00"
+    },
+    {
+      "id": "23d791ddc82fcdb1",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate financiamento do Programa Nacional de Infraestrutura Escolar",
+      "link": "https://www.camara.leg.br/noticias/1326396-comissao-debate-financiamento-do-programa-nacional-de-infraestrutura-escolar",
+      "resumo": "",
+      "publicado_em": "2026-12-07T10:19:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T11:00:03-03:00"
+    },
+    {
+      "id": "24ac253de6079a6c",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova projeto que determina a proteção de Agentes Comunitários de Saúde e de Combate a Endemias",
+      "link": "https://www.camara.leg.br/noticias/1325900-comissao-aprova-projeto-que-determina-a-protecao-de-agentes-comunitarios-de-saude-e-de-combate-a-endemias",
+      "resumo": "",
+      "publicado_em": "2026-12-07T09:57:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-07T11:00:03-03:00"
+    },
+    {
+      "id": "157481ba8fc1c2e5",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova atualização de normas sobre atendimento educacional especializado",
+      "link": "https://www.camara.leg.br/noticias/1326291-comissao-aprova-atualizacao-de-normas-sobre-atendimento-educacional-especializado",
+      "resumo": "",
+      "publicado_em": "2026-12-07T09:43:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-07T11:00:03-03:00"
+    },
+    {
+      "id": "50b7d4cf6411d635",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova suspensão de registro profissional de condenado por violência contra mulher",
+      "link": "https://www.camara.leg.br/noticias/1326178-comissao-aprova-suspensao-de-registro-profissional-de-condenado-por-violencia-contra-mulher",
+      "resumo": "",
+      "publicado_em": "2026-12-07T09:00:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "condenado",
+        "aprova"
+      ],
+      "coletado_em": "2026-12-07T11:00:03-03:00"
+    },
+    {
+      "id": "c9a07172d5111c16",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Conselho de Comunicação Social debate regras para grandes plataformas digitais; participe",
+      "link": "https://www.camara.leg.br/noticias/1325953-conselho-de-comunicacao-social-debate-regras-para-grandes-plataformas-digitais-participe",
+      "resumo": "",
+      "publicado_em": "2026-12-07T08:30:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
+    },
+    {
+      "id": "50f4ceb64c34e9e4",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate impactos duradouros da pandemia sobre as mulheres",
+      "link": "https://www.camara.leg.br/noticias/1325975-comissao-debate-impactos-duradouros-da-pandemia-sobre-as-mulheres",
+      "resumo": "",
+      "publicado_em": "2026-12-07T08:26:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
+    },
+    {
+      "id": "28d53c37f9d44037",
+      "fonte_id": "cade",
+      "fonte_nome": "Cade",
+      "titulo": "Cade abre processo seletivo para dois servidores públicos federais atuarem na  Diretoria de Administração e Planejamento",
+      "link": "https://www.gov.br/cade/pt-br/assuntos/noticias/cade-abre-processo-seletivo-para-dois-servidores-publicos-federais-atuarem-na-diretoria-de-administracao-e-planejamento",
+      "resumo": "",
+      "publicado_em": "2026-12-07T12:00:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": true,
+      "score": 62,
+      "tags": [
+        "cade",
+        "processo",
+        "acao"
+      ],
+      "coletado_em": "2026-12-07T11:00:03-03:00"
+    },
+    {
+      "id": "cb231b17735b5362",
+      "fonte_id": "anpd",
+      "fonte_nome": "ANPD",
+      "titulo": "ANPD lidera iniciativas visando a cooperação ibero-americana em reunião da RIPD na Argentina",
+      "link": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-lidera-iniciativas-visando-a-cooperacao-ibero-americana-em-reuniao-da-ripd-na-argentina",
+      "resumo": "À frente da presidência da Rede, Agência apresentou resultados do Sandbox de IA e compartilhou experiência brasileira em acordo de adequação com a União Europeia",
+      "publicado_em": "2026-12-07T10:42:26-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-07T11:00:03-03:00"
     },
     {
       "id": "e338a14903c3b394",
@@ -316,6 +724,20 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-06T13:00:04-03:00"
+    },
+    {
+      "id": "39d1c1596c07cea7",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Lula cobra punição a incêndios criminosos. Equipes do Governo intensificam ações no Norte",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/em-reuniao-em-santarem-pa-neste-domingo-6-12-representantes-do-governo-federal-alinham-as-proximas-acoes-de-apoio-ao-para-1",
+      "resumo": "",
+      "publicado_em": "2026-12-06T19:17:00-03:00",
+      "dia": "2026-12-06",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T11:00:03-03:00"
     },
     {
       "id": "a6d078d2864c20cd",
@@ -2780,20 +3202,6 @@ window.DADOS = {
       "coletado_em": "2026-12-05T08:00:03-03:00"
     },
     {
-      "id": "50f4ceb64c34e9e4",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Comissão debate impactos duradouros da pandemia sobre as mulheres",
-      "link": "https://www.camara.leg.br/noticias/1325975-comissao-debate-impactos-duradouros-da-pandemia-sobre-as-mulheres",
-      "resumo": "",
-      "publicado_em": "2026-12-04T18:38:00-03:00",
-      "dia": "2026-12-04",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-12-05T08:00:03-03:00"
-    },
-    {
       "id": "2cc3e0dfb09b80b0",
       "fonte_id": "camara",
       "fonte_nome": "Câmara dos Deputados",
@@ -2822,22 +3230,6 @@ window.DADOS = {
       "score": 48,
       "tags": [
         "aprova"
-      ],
-      "coletado_em": "2026-12-05T08:00:03-03:00"
-    },
-    {
-      "id": "c9a07172d5111c16",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Conselho de Comunicação Social debate regras para grandes plataformas digitais; participe",
-      "link": "https://www.camara.leg.br/noticias/1325953-conselho-de-comunicacao-social-debate-regras-para-grandes-plataformas-digitais-participe",
-      "resumo": "",
-      "publicado_em": "2026-12-04T17:21:00-03:00",
-      "dia": "2026-12-04",
-      "data_estimada": false,
-      "score": 46,
-      "tags": [
-        "acao"
       ],
       "coletado_em": "2026-12-05T08:00:03-03:00"
     },
