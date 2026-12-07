@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-07T11:00:03-03:00",
+  "gerado_em": "2026-12-07T13:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -161,7 +161,7 @@
     {
       "id": "senado",
       "status": "ok",
-      "itens": 18,
+      "itens": 19,
       "erro": null
     },
     {
@@ -221,7 +221,7 @@
     {
       "id": "cnj",
       "status": "ok",
-      "itens": 9,
+      "itens": 10,
       "erro": null
     },
     {
@@ -267,6 +267,92 @@
         "acao"
       ],
       "coletado_em": "2026-12-07T11:00:03-03:00"
+    },
+    {
+      "id": "aeec8a2574a187e6",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "STF Dados: cartas ainda são um caminho de acesso à Suprema Corte",
+      "link": "https://noticias.stf.jus.br/postsnoticias/stf-dados-as-cartas-ainda-sao-um-caminho-de-acesso-a-suprema-corte/",
+      "resumo": "Mesmo com o avanço da Justiça digital, correspondências continuam sendo utilizadas para buscar informações, assistência jurídica e apresentar pedidos",
+      "publicado_em": "2026-12-07T10:00:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T13:00:03-03:00"
+    },
+    {
+      "id": "9c38edbc2c75f0f3",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Pais relatam dificuldades para garantir diagnóstico e tratamento de síndrome rara",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/pais-relatam-dificuldades-para-garantir-diagnostico-e-tratamento-de-sindrome-rara",
+      "resumo": "",
+      "publicado_em": "2026-12-07T12:52:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T13:00:03-03:00"
+    },
+    {
+      "id": "c357b6a4951f48de",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Lei estabelece regras de segurança para implantes cirúrgicos",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/lei-estabelece-regras-de-seguranca-para-implantes-cirurgicos",
+      "resumo": "",
+      "publicado_em": "2026-12-07T12:20:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T13:00:03-03:00"
+    },
+    {
+      "id": "73e401f14dfca73a",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Lei estabelece novas regras para compartilhamento de postes",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/lei-estabelece-novas-regras-para-compartilhamento-de-postes",
+      "resumo": "",
+      "publicado_em": "2026-12-07T11:53:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "novas regras"
+      ],
+      "coletado_em": "2026-12-07T13:00:03-03:00"
+    },
+    {
+      "id": "f1ef48352712c119",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Nome de Betinho poderá ser incluído no 'Livro dos Heróis e Heroínas da Pátria'",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/nome-de-betinho-podera-ser-incluido-no-livro-dos-herois-e-heroinas-da-patria",
+      "resumo": "",
+      "publicado_em": "2026-12-07T11:43:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T13:00:03-03:00"
+    },
+    {
+      "id": "e178941d882837d3",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Dia Nacional do Autocuidado será celebrado em 24 de julho",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/dia-nacional-do-autocuidado-sera-celebrado-em-24-de-julho",
+      "resumo": "",
+      "publicado_em": "2026-12-07T11:04:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T13:00:03-03:00"
     },
     {
       "id": "81fe4b264fe08c77",
@@ -390,6 +476,50 @@
       "coletado_em": "2026-12-07T08:00:03-03:00"
     },
     {
+      "id": "eab222e6aba849cb",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Minha Casa, Minha Vida Rural prevê mais 2.080 moradias em oito estados",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/minha-casa-minha-vida-rural-preve-mais-2-080-moradias-em-oito-estados",
+      "resumo": "",
+      "publicado_em": "2026-12-07T11:17:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "adi"
+      ],
+      "coletado_em": "2026-12-07T13:00:03-03:00"
+    },
+    {
+      "id": "26324c517eef0042",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Governo vai instalar 150 mini estações de tratamento de água para enfrentar El Niño",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/governo-federal-contrata-a-instalacao-de-150-mini-estacoes-de-tratamento-de-agua-para-enfrentar-seca-do-el-nino",
+      "resumo": "",
+      "publicado_em": "2026-12-07T11:08:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T13:00:03-03:00"
+    },
+    {
+      "id": "20a181a992a5595d",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Testes do foguete sul-coreano são concluídos em Alcântara com resultados positivos",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/campanha-de-testes-do-foguete-sul-coreano-sebit-e-concluida-em-alcantara-com-resultados-positivos",
+      "resumo": "",
+      "publicado_em": "2026-12-07T10:27:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T13:00:03-03:00"
+    },
+    {
       "id": "b0ec92c18c5c8f60",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
@@ -402,6 +532,36 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-07T11:00:03-03:00"
+    },
+    {
+      "id": "c6a757d3c6a5a066",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Feirão Serasa Limpa Nome é prorrogado até 18 de dezembro nas agências dos Correios",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/feirao-serasa-limpa-nome-e-prorrogado-ate-18-de-dezembro-nas-agencias-dos-correios",
+      "resumo": "",
+      "publicado_em": "2026-12-07T00:00:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "prorrogad"
+      ],
+      "coletado_em": "2026-12-07T13:00:03-03:00"
+    },
+    {
+      "id": "41f220e52f1c73cb",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Tesouro Nacional apresenta avanços na promoção da equidade de gênero",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-nacional-apresenta-avancos-na-promocao-da-equidade-de-genero",
+      "resumo": "",
+      "publicado_em": "2026-12-07T12:00:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T13:00:03-03:00"
     },
     {
       "id": "2ec5ce7e34554031",
@@ -418,6 +578,52 @@
         "acao"
       ],
       "coletado_em": "2026-12-07T11:00:03-03:00"
+    },
+    {
+      "id": "c1936e6e09758565",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Entre carimbos e algoritmos: o futuro da gestão pública",
+      "link": "https://www.congressoemfoco.com.br/artigo/132232/entre-carimbos-e-algoritmos-o-futuro-da-gestao-publica",
+      "resumo": "A inteligência artificial pode transformar a administração pública brasileira, mas sua contribuição depende da superação da burocracia, da qualificação humana e da responsabilidade institucional.",
+      "publicado_em": "2026-12-07T11:35:13-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-07T13:00:03-03:00"
+    },
+    {
+      "id": "6e165f12aa749138",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "O que a conversa entre Macron e Burnham revela sobre a guerra",
+      "link": "https://www.congressoemfoco.com.br/artigo/132231/o-que-a-conversa-entre-macron-e-burnham-revela-sobre-a-guerra",
+      "resumo": "A suposta conversa entre Macron e Burnham expõe o plano europeu de prolongar a guerra na Ucrânia até 2029 para se rearmar e justificar altos gastos militares, arriscando um conflito nuclear.",
+      "publicado_em": "2026-12-07T11:01:28-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T13:00:03-03:00"
+    },
+    {
+      "id": "5676efb2dce3941e",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Às vésperas de votação, redução da maioridade penal divide governistas",
+      "link": "https://www.congressoemfoco.com.br/noticia/132230/as-vesperas-de-votacao-reducao-da-maioridade-penal-divide-governistas",
+      "resumo": "Comissão especial analisa parecer nesta terça-feira (8). Governo ainda não definiu orientação de voto, e petistas discutem ampliação do tempo de internação como alternativa à redução. PEC pode ir ao Plenário nesta semana.",
+      "publicado_em": "2026-12-07T10:59:15-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-07T13:00:03-03:00"
     },
     {
       "id": "a2c69d5268597f0b",
@@ -547,6 +753,22 @@
         "acao"
       ],
       "coletado_em": "2026-12-07T08:00:03-03:00"
+    },
+    {
+      "id": "4eb1fb3a94bd76aa",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Lei cria Semana Nacional de Educação Cidadã, a ser celebrada em agosto",
+      "link": "https://www.camara.leg.br/noticias/1325862-lei-cria-semana-nacional-de-educacao-cidada-a-ser-celebrada-em-agosto",
+      "resumo": "",
+      "publicado_em": "2026-12-07T12:06:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-07T13:00:03-03:00"
     },
     {
       "id": "9b3aeddb8fea8c9d",
@@ -752,6 +974,20 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-06T13:00:04-03:00"
+    },
+    {
+      "id": "c18d11e8708d9b95",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Governo e ONU lançam cartilha para engajar homens no combate à violência contra mulheres",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/ministerio-das-mulheres-e-onu-mulheres-lancam-cartilha-para-engajar-homens-no-enfrentamento-a-violencia-contra-as-mulheres",
+      "resumo": "",
+      "publicado_em": "2026-12-06T12:13:00-03:00",
+      "dia": "2026-12-06",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-07T13:00:03-03:00"
     },
     {
       "id": "e0171713f0552729",
@@ -16992,6 +17228,54 @@
         "acao"
       ],
       "coletado_em": "2026-11-28T08:00:03-03:00"
+    },
+    {
+      "id": "1d9800b61b053763",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Guerra no delivery pode afetar segurança alimentícia, diz economista",
+      "link": "https://www.congressoemfoco.com.br/noticia/131969/guerra-no-delivery-pode-afetar-seguranca-alimenticia-diz-economista",
+      "resumo": "Fernando Meneguin, diretor acadêmico do Instituto Esfera, analisa os impactos dos subsídios sobre restaurantes e apresenta experiências da China e de Hong Kong.",
+      "publicado_em": "2026-11-27T16:51:41-03:00",
+      "dia": "2026-11-27",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "cade"
+      ],
+      "coletado_em": "2026-12-07T13:00:03-03:00"
+    },
+    {
+      "id": "9a6ed0f51ff4bb75",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Descontos no delivery ameaçam restaurantes, alerta conselheiro da ANR",
+      "link": "https://www.congressoemfoco.com.br/noticia/131967/descontos-no-delivery-ameacam-restaurantes-alerta-conselheiro-da-anr",
+      "resumo": "Fernando de Paula afirma que promoções agressivas podem criar falsa fidelização dos consumidores e expor estabelecimentos a riscos operacionais.",
+      "publicado_em": "2026-11-27T16:44:46-03:00",
+      "dia": "2026-11-27",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-07T13:00:03-03:00"
+    },
+    {
+      "id": "8aa15fc41b6d323d",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Ex-procuradora do Cade aponta risco de preços predatórios no delivery",
+      "link": "https://www.congressoemfoco.com.br/noticia/131966/ex-procuradora-do-cade-aponta-risco-de-precos-predatorios-no-delivery",
+      "resumo": "Juliana Domingues explica, no Mesacast Congresso em Foco, como descontos artificialmente baixos podem afetar a concorrência.",
+      "publicado_em": "2026-11-27T16:37:30-03:00",
+      "dia": "2026-11-27",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "cade"
+      ],
+      "coletado_em": "2026-12-07T13:00:03-03:00"
     },
     {
       "id": "89f8888958ff4078",
