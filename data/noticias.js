@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-12-06T17:00:03-03:00",
+  "gerado_em": "2026-12-07T08:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -126,7 +126,7 @@ window.DADOS = {
       "id": "stj",
       "status": "falhou",
       "itens": 0,
-      "erro": "falhou após 3 tentativas: 400 Client Error: Bad Request for url: https://www.stj.jus.br/sites/portalp/Inicio"
+      "erro": "'padrao_link'"
     },
     {
       "id": "tst",
@@ -173,7 +173,7 @@ window.DADOS = {
     {
       "id": "receita_federal",
       "status": "ok",
-      "itens": 28,
+      "itens": 29,
       "erro": null
     },
     {
@@ -208,9 +208,9 @@ window.DADOS = {
     },
     {
       "id": "coaf",
-      "status": "ok",
-      "itens": 20,
-      "erro": null
+      "status": "falhou",
+      "itens": 0,
+      "erro": "respondeu, mas 0 itens reconhecidos"
     },
     {
       "id": "cade",
@@ -221,7 +221,7 @@ window.DADOS = {
     {
       "id": "cnj",
       "status": "ok",
-      "itens": 10,
+      "itens": 9,
       "erro": null
     },
     {
@@ -250,6 +250,40 @@ window.DADOS = {
     }
   ],
   "noticias": [
+    {
+      "id": "e154d092209e0fb5",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Contribuinte poderá solicitar retirada de pauta de processo incluído em sessão de  julgamento para o período entre 20 de dezembro e 20 de janeiro",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/contribuinte-podera-solicitar-retirada-de-pauta-de-processo-incluido-em-sessao-de-julgamento-para-o-periodo-entre-20-de-dezembro-e-20-de-janeiro",
+      "resumo": "",
+      "publicado_em": "2026-12-07T07:49:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 68,
+      "tags": [
+        "julgamento",
+        "julga",
+        "processo"
+      ],
+      "coletado_em": "2026-12-07T08:00:03-03:00"
+    },
+    {
+      "id": "b1fa5d166bf52f74",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "De olho em vaga no TCE, Paulo Dantas renuncia ao governo de Alagoas",
+      "link": "https://www.congressoemfoco.com.br/noticia/132221/de-olho-em-vaga-no-tce-paulo-dantas-renuncia-ao-governo-de-alagoas",
+      "resumo": "Emedebista deixa o cargo a um mês do fim do mandato. Governador eleito, JHC vê manobra política e promete tomar medidas para impedir a eventual indicação ao tribunal.",
+      "publicado_em": "2026-12-07T07:20:48-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-07T08:00:03-03:00"
+    },
     {
       "id": "e338a14903c3b394",
       "fonte_id": "tjsp",
@@ -310,6 +344,22 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-06T08:00:02-03:00"
+    },
+    {
+      "id": "f0834045d4edf9da",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Senado pode votar regras para streaming e discriminação de políticos",
+      "link": "https://www.congressoemfoco.com.br/noticia/132220/senado-pode-votar-regras-para-streaming-e-discriminacao-de-politicos",
+      "resumo": "Proposta criminaliza a discriminação contra políticos, investigados e réus. Pauta inclui ainda projetos sobre crimes sexuais, celulares em presídios e falsificação de bebidas e alimentos.",
+      "publicado_em": "2026-12-06T16:51:49-03:00",
+      "dia": "2026-12-06",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-07T08:00:03-03:00"
     },
     {
       "id": "f24883bbd62403c5",
@@ -4739,6 +4789,22 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-03T17:00:03-03:00"
+    },
+    {
+      "id": "4c25ebdb004fc0af",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Projeto prevê avaliação psicológica periódica de policiais municipais",
+      "link": "https://www.congressoemfoco.com.br/noticia/132144/projeto-preve-avaliacao-psicologica-periodica-de-policiais-municipais",
+      "resumo": "Texto estabelece critérios para avaliação psicológica, investigação social e acompanhamento da aptidão profissional dos integrantes das Polícias Municipais.",
+      "publicado_em": "2026-12-03T13:19:42-03:00",
+      "dia": "2026-12-03",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-07T08:00:03-03:00"
     },
     {
       "id": "f2f7844fea09f157",
@@ -131394,252 +131460,6 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-09-08T11:12:24-03:00"
-    },
-    {
-      "id": "172de88f0ebed7dd",
-      "fonte_id": "trt15",
-      "fonte_nome": "TRT-15",
-      "titulo": "Presidência do TRT-15 recebe visita da Fetcesp",
-      "link": "https://trt15.jus.br/noticia/2026/presidencia-do-trt-15-recebe-visita-da-fetcesp",
-      "resumo": "Presidência do TRT-15 recebe visita da Fetcesp anagatto Seg, 07/09/2026 - 14:19 Presidência do TRT-15 recebe visita da Fetcesp Conteúdo da Notícia A presidente do Tribunal Regional do Trabalho da 15ª Região, desembargadora Ana Paula Pellegrina Lockmann, recebeu nesta terça-feira, 8/9, a visita de re",
-      "publicado_em": "2026-09-07T14:19:57-03:00",
-      "dia": "2026-09-07",
-      "data_estimada": false,
-      "score": 28,
-      "tags": [
-        "visita"
-      ],
-      "coletado_em": "2026-09-08T16:15:22-03:00"
-    },
-    {
-      "id": "439e95083cc3e421",
-      "fonte_id": "tjsp",
-      "fonte_nome": "TJSP",
-      "titulo": "Cadip lança edição atualizada sobre as alterações na Lei de Improbidade Administrativa",
-      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=115239&pagina=1",
-      "resumo": "Inovações e consolidação jurisprudencial.\n \n\tO Centro de Apoio ao Direito Público da Seção de Direito Público do Tribunal de Justiça de São Paulo (Cadip) disponibilizou",
-      "publicado_em": "2026-09-07T12:00:00-03:00",
-      "dia": "2026-09-07",
-      "data_estimada": true,
-      "score": 68,
-      "tags": [
-        "adi",
-        "improbidade",
-        "acao"
-      ],
-      "coletado_em": "2026-09-07T13:20:01-03:00"
-    },
-    {
-      "id": "3f5a8e49698c8f7d",
-      "fonte_id": "stf",
-      "fonte_nome": "STF",
-      "titulo": "Nota de pesar",
-      "link": "https://noticias.stf.jus.br/postsnoticias/nota-de-pesar-22/",
-      "resumo": "STF lamenta morte do jurista alemão Robert Alexy",
-      "publicado_em": "2026-09-07T13:34:23-03:00",
-      "dia": "2026-09-07",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-07T16:04:32-03:00"
-    },
-    {
-      "id": "3e757099f4a68055",
-      "fonte_id": "mjsp",
-      "fonte_nome": "MJSP",
-      "titulo": "Soberania nacional dá o tom do desfile de 7 de Setembro em Brasília",
-      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias-1/soberania-nacional-da-o-tom-do-desfile-de-7-de-setembro-em-brasilia-1",
-      "resumo": "",
-      "publicado_em": "2026-09-07T12:00:00-03:00",
-      "dia": "2026-09-07",
-      "data_estimada": true,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-07T13:20:01-03:00"
-    },
-    {
-      "id": "1b1b17c0ca497bfd",
-      "fonte_id": "governo_federal",
-      "fonte_nome": "Governo Federal",
-      "titulo": "Desfile cívico-militar marca os 204 anos da Independência do Brasil",
-      "link": "https://agenciagov.ebc.com.br/noticias/202609/desfile-civico-militar-marca-os-204-anos-da-independencia-do-brasil",
-      "resumo": "",
-      "publicado_em": "2026-09-07T16:18:00-03:00",
-      "dia": "2026-09-07",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-07T17:52:19-03:00"
-    },
-    {
-      "id": "99de22303494c36c",
-      "fonte_id": "governo_federal",
-      "fonte_nome": "Governo Federal",
-      "titulo": "Sem Censura, da TV Brasil, destaca legado de Cauby Peixoto com especial sobre o astro",
-      "link": "https://agenciagov.ebc.com.br/noticias/202609/sem-censura-da-tv-brasil-destaca-legado-de-cauby-peixoto-com-especial-sobre-o-astro",
-      "resumo": "",
-      "publicado_em": "2026-09-07T09:30:00-03:00",
-      "dia": "2026-09-07",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-07T13:20:01-03:00"
-    },
-    {
-      "id": "ca3da86f61d1cd7c",
-      "fonte_id": "governo_federal",
-      "fonte_nome": "Governo Federal",
-      "titulo": "Conheça a história da Independência do Brasil",
-      "link": "https://agenciagov.ebc.com.br/noticias/202609/conheca-a-historia-da-independencia-do-brasil",
-      "resumo": "",
-      "publicado_em": "2026-09-07T08:00:00-03:00",
-      "dia": "2026-09-07",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-07T13:20:01-03:00"
-    },
-    {
-      "id": "628b6daca0cc2218",
-      "fonte_id": "governo_federal",
-      "fonte_nome": "Governo Federal",
-      "titulo": "PF apreende mais de meia tonelada de cocaína e realiza duas prisões",
-      "link": "https://agenciagov.ebc.com.br/noticias/202609/pf-apreende-mais-de-meia-tonelada-de-cocaina-e-realiza-duas-prisoes",
-      "resumo": "",
-      "publicado_em": "2026-09-07T07:15:00-03:00",
-      "dia": "2026-09-07",
-      "data_estimada": false,
-      "score": 4,
-      "tags": [
-        "apreende",
-        "cocaina"
-      ],
-      "coletado_em": "2026-09-07T13:20:01-03:00"
-    },
-    {
-      "id": "64174d7fb82e7985",
-      "fonte_id": "governo_federal",
-      "fonte_nome": "Governo Federal",
-      "titulo": "Nesta segunda (7), Vasco e Atlético-PI decidem vaga na final do Brasileirão Feminino A2 na tela da TV Brasil",
-      "link": "https://agenciagov.ebc.com.br/noticias/202609/nesta-segunda-7-vasco-e-atletico-pi-decidem-vaga-na-final-do-brasileirao-feminino-a2-na-tela-da-tv-brasil",
-      "resumo": "",
-      "publicado_em": "2026-09-07T06:15:00-03:00",
-      "dia": "2026-09-07",
-      "data_estimada": false,
-      "score": 52,
-      "tags": [
-        "decide"
-      ],
-      "coletado_em": "2026-09-07T16:04:32-03:00"
-    },
-    {
-      "id": "e515e0d55e4e6315",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Flávio na Paulista: \"quem vota em Lula está votando em Moraes\"",
-      "link": "https://www.congressoemfoco.com.br/noticia/122026/flavio-na-paulista--quem-vota-em-lula-esta-votando-em-moraes",
-      "resumo": "Em ato na Avenida Paulista, candidato do PL associa o presidente ao ministro do STF, chama Moraes de \"laranja podre\" e diz que ele \"vai cair\".",
-      "publicado_em": "2026-09-07T17:21:28-03:00",
-      "dia": "2026-09-07",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-07T19:25:15-03:00"
-    },
-    {
-      "id": "5fb51f8c36d44922",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Atos de 7 de Setembro miram Moraes e Lula em diferentes cidades",
-      "link": "https://www.congressoemfoco.com.br/noticia/122025/atos-de-7-de-setembro-miram-moraes-e-lula-em-diferentes-cidades",
-      "resumo": "Protestos foram registrados em ao menos sete capitais; impeachment de Moraes, críticas ao governo e apoio a André Mendonça estiveram entre as principais bandeiras.",
-      "publicado_em": "2026-09-07T16:03:01-03:00",
-      "dia": "2026-09-07",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-07T17:52:19-03:00"
-    },
-    {
-      "id": "b5f6301493b5de44",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Messias rebate relatório da PF e recebe apoio de entidades da AGU",
-      "link": "https://www.congressoemfoco.com.br/noticia/122024/messias-rebate-relatorio-da-pf-e-recebe-apoio-de-entidades-da-agu",
-      "resumo": "Advogado-geral nega influência de amizades em decisões institucionais. Associações dizem que divergência jurídica não pode ser transformada em suspeição.",
-      "publicado_em": "2026-09-07T14:17:46-03:00",
-      "dia": "2026-09-07",
-      "data_estimada": false,
-      "score": 50,
-      "tags": [
-        "advogado"
-      ],
-      "coletado_em": "2026-09-07T16:04:32-03:00"
-    },
-    {
-      "id": "50e8afcc4f5cec65",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Sem sessões no Congresso, STF e eleições movimentam semana política",
-      "link": "https://www.congressoemfoco.com.br/noticia/122022/sem-sessoes-no-congresso-stf-e-eleicoes-movimentam-semana-politica",
-      "resumo": "Fachin aguarda esclarecimentos sobre embate na Corte, enquanto candidatos entram no prazo para entregar prestação parcial de contas.",
-      "publicado_em": "2026-09-07T12:22:49-03:00",
-      "dia": "2026-09-07",
-      "data_estimada": false,
-      "score": 58,
-      "tags": [
-        "prazo",
-        "acao"
-      ],
-      "coletado_em": "2026-09-08T11:12:24-03:00"
-    },
-    {
-      "id": "7b7993717fb7d715",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Lula reúne Fachin, Motta e Alcolumbre no desfile de 7 de Setembro",
-      "link": "https://www.congressoemfoco.com.br/noticia/122021/lula-reune-fachin-motta-e-alcolumbre-no-desfile-de-7-de-setembro",
-      "resumo": "Presidente da Corte dividiu a tribuna com os chefes dos demais Poderes em meio ao embate entre Moraes e Mendonça no caso Master.",
-      "publicado_em": "2026-09-07T10:21:11-03:00",
-      "dia": "2026-09-07",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-07T13:20:01-03:00"
-    },
-    {
-      "id": "304726adeaedfe4e",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Presidente da OAB cobra respostas \"rápidas e claras\" do STF",
-      "link": "https://www.congressoemfoco.com.br/noticia/122020/presidente-da-oab-cobra-respostas-rapidas-e-claras-do-stf",
-      "resumo": "Em vídeo neste 7 de Setembro, Beto Simonetti diz que uma nação independente precisa mais do que soberania. \"O Brasil precisa confiar novamente em suas instituições\".",
-      "publicado_em": "2026-09-07T09:08:19-03:00",
-      "dia": "2026-09-07",
-      "data_estimada": false,
-      "score": 56,
-      "tags": [
-        "acao",
-        "oab"
-      ],
-      "coletado_em": "2026-09-07T13:20:01-03:00"
-    },
-    {
-      "id": "d0a7544c5dd03c7b",
-      "fonte_id": "cnj",
-      "fonte_nome": "CNJ",
-      "titulo": "Normas e políticas de gestão de precatórios serão tema de audiência pública no CNJ",
-      "link": "https://www.cnj.jus.br/normas-e-politicas-de-gestao-de-precatorios-serao-tema-de-audiencia-publica-no-cnj/",
-      "resumo": "O Conselho Nacional de Justiça (CNJ) realiza, no próximo dia 9, das 10h às 18h, uma audiência pública para debater temas relacionados ao sistema de precatórios. O encontro vai debater três eixos: a Nova Resolução Geral de Precatórios, a Política Judiciária Nacional para o Tratamento Adequado dos Pre",
-      "publicado_em": "2026-09-07T12:00:00-03:00",
-      "dia": "2026-09-07",
-      "data_estimada": true,
-      "score": 62,
-      "tags": [
-        "resolucao",
-        "precatorio"
-      ],
-      "coletado_em": "2026-09-07T13:20:01-03:00"
     }
   ]
 };
