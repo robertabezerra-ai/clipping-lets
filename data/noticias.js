@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-12-08T11:00:03-03:00",
+  "gerado_em": "2026-12-08T13:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -126,7 +126,7 @@ window.DADOS = {
       "id": "stj",
       "status": "falhou",
       "itens": 0,
-      "erro": "'padrao_link'"
+      "erro": "falhou após 3 tentativas: 400 Client Error: Bad Request for url: https://www.stj.jus.br/sites/portalp/Inicio"
     },
     {
       "id": "tst",
@@ -161,7 +161,7 @@ window.DADOS = {
     {
       "id": "senado",
       "status": "ok",
-      "itens": 19,
+      "itens": 20,
       "erro": null
     },
     {
@@ -251,6 +251,36 @@ window.DADOS = {
   ],
   "noticias": [
     {
+      "id": "8fdd076d3b6e166f",
+      "fonte_id": "trt2",
+      "fonte_nome": "TRT-2",
+      "titulo": "Pesquisadores(as) podem se inscrever para utilizar sala especializada da biblioteca do Fórum Ruy Barbosa em 2027",
+      "link": "https://ww2.trt2.jus.br/noticias/noticias/noticia/pesquisadoresas-podem-se-inscrever-para-utilizar-sala-especializada-da-biblioteca-do-forum-ruy-barbosa-em-2027",
+      "resumo": "",
+      "publicado_em": "2026-12-08T12:00:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T13:00:03-03:00"
+    },
+    {
+      "id": "a5fa8e26b65e8e4e",
+      "fonte_id": "trt2",
+      "fonte_nome": "TRT-2",
+      "titulo": "Inserção de comando oculto em contrarrazões gera multa por ato atentatório à dignidade da justiça",
+      "link": "https://ww2.trt2.jus.br/noticias/noticias/noticia/insercao-de-comando-oculto-em-contrarrazoes-gera-multa-por-ato-atentatorio-a-dignidade-da-justica",
+      "resumo": "",
+      "publicado_em": "2026-12-08T12:00:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": true,
+      "score": 50,
+      "tags": [
+        "multa"
+      ],
+      "coletado_em": "2026-12-08T13:00:03-03:00"
+    },
+    {
       "id": "eee35acbc953fdc5",
       "fonte_id": "tjsp",
       "fonte_nome": "TJSP",
@@ -265,6 +295,179 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
+      "id": "ec2362fb42060a31",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Regulação de investimentos em pesquisa na Amazônia vai à Câmara",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/regulacao-de-investimentos-em-pesquisa-na-amazonia-vai-a-camara",
+      "resumo": "",
+      "publicado_em": "2026-12-08T12:36:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T13:00:03-03:00"
+    },
+    {
+      "id": "60ab862c01235f4c",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "CAE autoriza empréstimo de 200 milhões de euros para mobilidade sustentável",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/cae-autoriza-emprestimo-de-200-milhoes-de-euros-para-mobilidade-sustentavel",
+      "resumo": "",
+      "publicado_em": "2026-12-08T12:17:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T13:00:03-03:00"
+    },
+    {
+      "id": "e529b92778bf943c",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Debatedores divergem sobre flexibilização de regras na faixa de fronteira",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/debatedores-divergem-sobre-flexibilizacao-de-regras-na-faixa-de-fronteira",
+      "resumo": "",
+      "publicado_em": "2026-12-08T12:11:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T13:00:03-03:00"
+    },
+    {
+      "id": "837f273fc890d9df",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Boa Vista fica mais perto de recuperar a Zona de Processamento de Exportação",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/boa-vista-fica-mais-perto-de-recuperar-a-zona-de-processamento-de-exportacao",
+      "resumo": "",
+      "publicado_em": "2026-12-08T12:11:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T13:00:03-03:00"
+    },
+    {
+      "id": "0f022fa7a36c11fa",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Plano Brasil Soberano terá mais R$ 13,5 bilhões para financiar exportadores",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/plano-brasil-soberano-tera-mais-r-13-5-bilhoes-para-financiar-exportadores",
+      "resumo": "",
+      "publicado_em": "2026-12-08T11:52:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T13:00:03-03:00"
+    },
+    {
+      "id": "89570533b0b7e5f1",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Rota Turística Religiosa do Cariri (CE) vai à sanção presidencial",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/rota-turistica-religiosa-do-cariri-ce-vai-a-sancao-presidencial",
+      "resumo": "",
+      "publicado_em": "2026-12-08T11:42:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 62,
+      "tags": [
+        "sancao",
+        "vai a sancao"
+      ],
+      "coletado_em": "2026-12-08T13:00:03-03:00"
+    },
+    {
+      "id": "3644be97748f0d0b",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Reforma tributária: CAE adia análise da alíquota da CBS para quarta",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/reforma-tributaria-cae-adia-analise-da-aliquota-da-cbs-para-quarta",
+      "resumo": "",
+      "publicado_em": "2026-12-08T11:41:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 80,
+      "tags": [
+        "adi",
+        "reforma tributaria",
+        "cbs"
+      ],
+      "coletado_em": "2026-12-08T13:00:03-03:00"
+    },
+    {
+      "id": "c46a66d8bf819f3c",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Cadastro de motéis como prestadores de serviços turísticos vai a Plenário",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/cadastro-de-moteis-como-prestadores-de-servicos-turisticos-vai-a-plenario",
+      "resumo": "",
+      "publicado_em": "2026-12-08T11:21:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T13:00:03-03:00"
+    },
+    {
+      "id": "3cd2a67b95ea6398",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Brasil ganha data em homenagem à música instrumental e a Hermeto Pascoal",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/brasil-ganha-data-em-homenagem-a-musica-instrumental-e-a-hermeto-pascoal",
+      "resumo": "",
+      "publicado_em": "2026-12-08T11:07:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 20,
+      "tags": [
+        "homenagem"
+      ],
+      "coletado_em": "2026-12-08T13:00:03-03:00"
+    },
+    {
+      "id": "254eead336898baa",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Formação para turismólogo passa na CDR",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/formacao-para-turismologo-passa-na-cdr",
+      "resumo": "",
+      "publicado_em": "2026-12-08T11:06:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T13:00:03-03:00"
+    },
+    {
+      "id": "ef34d5907af5faf0",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Senado vai analisar mudanças em projeto sobre profissionais da radiologia",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-vai-analisar-mudancas-em-projeto-sobre-profissionais-da-radiologia",
+      "resumo": "",
+      "publicado_em": "2026-12-08T11:04:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "adi"
+      ],
+      "coletado_em": "2026-12-08T13:00:03-03:00"
     },
     {
       "id": "062aa98934639bb4",
@@ -468,6 +671,38 @@ window.DADOS = {
       "coletado_em": "2026-12-08T11:00:03-03:00"
     },
     {
+      "id": "4346f976ccf9680b",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Brasil e Japão avançam na cooperação aduaneira para reconhecimento mútuo dos programas Operador Econômico Autorizado (OEA)",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/brasil-e-japao-avancam-na-cooperacao-aduaneira-para-reconhecimento-mutuo-dos-programas-operador-economico-autorizado-oea",
+      "resumo": "",
+      "publicado_em": "2026-12-08T11:37:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T13:00:03-03:00"
+    },
+    {
+      "id": "a8788858daf69a46",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Do contrabando ao campo: Receita Federal inaugura projeto pioneiro de sustentabilidade no Espírito Santo",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/do-contrabando-ao-campo-receita-federal-inaugura-projeto-pioneiro-de-sustentabilidade-no-espirito-santo",
+      "resumo": "",
+      "publicado_em": "2026-12-08T10:33:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 28,
+      "tags": [
+        "contrabando"
+      ],
+      "coletado_em": "2026-12-08T13:00:03-03:00"
+    },
+    {
       "id": "eb3af221a5822cfe",
       "fonte_id": "receita_federal",
       "fonte_nome": "Receita Federal",
@@ -480,6 +715,50 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-08T08:00:03-03:00"
+    },
+    {
+      "id": "f730ad1c78d00700",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Chegada de força-tarefa de bombeiros ao Pará intensifica ações de combate aos incêndios",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/chegada-de-forca-tarefa-de-bombeiros-ao-para-intensifica-acoes-de-combate-aos-incendios-no-estado",
+      "resumo": "",
+      "publicado_em": "2026-12-08T11:13:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T13:00:03-03:00"
+    },
+    {
+      "id": "0dfaf510976ae362",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Inteligência artificial para reforça controle de qualidade da Carteira de Identidade Nacional",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/inteligencia-artificial-para-reforca-controle-de-qualidade-da-carteira-de-identidade-nacional",
+      "resumo": "",
+      "publicado_em": "2026-12-08T11:10:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T13:00:03-03:00"
+    },
+    {
+      "id": "3522bbeacd72e436",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Divulgados locais de reaplicação das provas do Enem 2026",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/inep-divulga-locais-de-prova-da-reaplicacao-do-enem-2026",
+      "resumo": "",
+      "publicado_em": "2026-12-08T11:10:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T13:00:03-03:00"
     },
     {
       "id": "30271df77f04e7f7",
@@ -536,6 +815,101 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
+      "id": "abaaa7be61aa72c1",
+      "fonte_id": "cvm",
+      "fonte_nome": "CVM",
+      "titulo": "Sessão de Julgamento em 8/12",
+      "link": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/sessao-de-julgamento-em-8-12",
+      "resumo": "Processos serão julgados a partir das 14h, com transmissão ao vivo no Youtube da CVM",
+      "publicado_em": "2026-12-08T11:02:50-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 68,
+      "tags": [
+        "julgamento",
+        "julga",
+        "processo"
+      ],
+      "coletado_em": "2026-12-08T13:00:03-03:00"
+    },
+    {
+      "id": "0efd5d47ab0f71d0",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Moraes autoriza Vitor Hugo na defesa de Bolsonaro, mas proíbe visitas",
+      "link": "https://www.congressoemfoco.com.br/noticia/132272/moraes-autoriza-vitor-hugo-na-defesa-de-bolsonaro-mas-proibe-visitas",
+      "resumo": "Deputado eleito pelo PL está proibido de visitar o ex-presidente durante o cumprimento da prisão domiciliar humanitária.",
+      "publicado_em": "2026-12-08T12:22:18-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 28,
+      "tags": [
+        "visita"
+      ],
+      "coletado_em": "2026-12-08T13:00:03-03:00"
+    },
+    {
+      "id": "ddc7c8393d0be785",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Homem ameaça explodir veículo nas proximidades do Congresso Nacional",
+      "link": "https://www.congressoemfoco.com.br/noticia/132269/homem-ameaca-explodir-veiculo-nas-proximidades-do-congresso-nacional",
+      "resumo": "Em razão da ocorrência, parte da Esplanada dos Ministérios foi interditada.",
+      "publicado_em": "2026-12-08T11:38:37-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T13:00:03-03:00"
+    },
+    {
+      "id": "f8e5122664e1f00d",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Supersalários: Entre a regulamentação do teto e a sua reinvenção",
+      "link": "https://www.congressoemfoco.com.br/artigo/132266/supersalarios-entre-a-regulamentacao-do-teto-e-a-sua-reinvencao",
+      "resumo": "O Congresso tem a oportunidade de restabelecer a autoridade da Constituição, superar o sistema de penduricalhos e promover maior transparência remuneratória e justiça tributária.",
+      "publicado_em": "2026-12-08T11:17:55-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 60,
+      "tags": [
+        "regulamenta",
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T13:00:03-03:00"
+    },
+    {
+      "id": "d0f01053f8d44d69",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Governo apresenta PEC e projeto do ajuste fiscal; leia a íntegra",
+      "link": "https://www.congressoemfoco.com.br/noticia/132265/governo-apresenta-pec-e-projeto-do-ajuste-fiscal-leia-a-integra",
+      "resumo": "Propostas detalham cortes nas emendas parlamentares, mudanças na concessão de benefícios sociais e aumento da tributação de bancos, grandes plataformas digitais e altas rendas.",
+      "publicado_em": "2026-12-08T11:01:37-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T13:00:03-03:00"
+    },
+    {
+      "id": "4acf7a4816fc8095",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Entre Washington e Pequim, o Brasil precisa de estratégia própria",
+      "link": "https://www.congressoemfoco.com.br/artigo/132264/entre-washington-e-pequim-o-brasil-precisa-de-estrategia-propria",
+      "resumo": "A rivalidade entre Estados Unidos e China abre oportunidades para o Brasil, mas exige uma política econômica capaz de conciliar comércio, desenvolvimento tecnológico e autonomia estratégica.",
+      "publicado_em": "2026-12-08T10:55:36-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T13:00:03-03:00"
     },
     {
       "id": "1b99644bdddee892",
@@ -688,6 +1062,34 @@ window.DADOS = {
         "premio"
       ],
       "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
+      "id": "7eed2cdef31f10ea",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão especial pode votar nesta quarta-feira parecer sobre mudanças no Código de Trânsito",
+      "link": "https://www.camara.leg.br/noticias/1326953-comissao-especial-pode-votar-nesta-quarta-feira-parecer-sobre-mudancas-no-codigo-de-transito",
+      "resumo": "",
+      "publicado_em": "2026-12-08T12:58:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T13:00:03-03:00"
+    },
+    {
+      "id": "96f4f4b5d0ed429f",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate Plano Nacional de Políticas Culturais para os Povos Indígenas",
+      "link": "https://www.camara.leg.br/noticias/1326978-comissao-debate-plano-nacional-de-politicas-culturais-para-os-povos-indigenas",
+      "resumo": "",
+      "publicado_em": "2026-12-08T11:30:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T13:00:03-03:00"
     },
     {
       "id": "7f1894be0e090277",
@@ -997,6 +1399,23 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-08T08:00:03-03:00"
+    },
+    {
+      "id": "524855d251d82fa5",
+      "fonte_id": "cade",
+      "fonte_nome": "Cade",
+      "titulo": "Cade abre seleção para consultoria que vai subsidiar atualização do Guia de TCC",
+      "link": "https://www.gov.br/cade/pt-br/assuntos/noticias/cade-abre-selecao-para-consultoria-que-vai-subsidiar-atualizacao-do-guia-de-tcc",
+      "resumo": "",
+      "publicado_em": "2026-12-08T12:00:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": true,
+      "score": 56,
+      "tags": [
+        "cade",
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T13:00:03-03:00"
     },
     {
       "id": "ab50b9cf3d693559",
