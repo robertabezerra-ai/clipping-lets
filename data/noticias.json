@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-08T08:00:03-03:00",
+  "gerado_em": "2026-12-08T11:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -251,6 +251,223 @@
   ],
   "noticias": [
     {
+      "id": "eee35acbc953fdc5",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "Dia da Justiça: compromisso com a cidadania e a efetivação de direitos",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116231&pagina=1",
+      "resumo": "Data reforça importância do Poder Judiciário.\n \n\tCelebrado em 8 de dezembro, o Dia da Justiça é uma oportunidade para refletir sobre a importância do Poder",
+      "publicado_em": "2026-12-08T12:00:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
+      "id": "062aa98934639bb4",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Lei autoriza ANP a usar notas fiscais no combate a fraudes em combustíveis",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/lei-autoriza-anp-a-usar-notas-fiscais-no-combate-a-fraudes-em-combustiveis",
+      "resumo": "",
+      "publicado_em": "2026-12-08T10:45:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
+      "id": "c2a82dd1118371ae",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Lei cria incentivo à contratação de mulheres com câncer de mama",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/lei-cria-incentivo-a-contratacao-de-mulheres-com-cancer-de-mama",
+      "resumo": "",
+      "publicado_em": "2026-12-08T10:33:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
+      "id": "2f863d2364140d97",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Lei altera cálculo do ITR para imóveis rurais atingidos por calamidade pública",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/lei-altera-calculo-do-itr-para-imoveis-rurais-atingidos-por-calamidade-publica",
+      "resumo": "",
+      "publicado_em": "2026-12-08T10:29:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "itr"
+      ],
+      "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
+      "id": "3d0393d55aad683e",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Vetado reconhecimento automático de síndrome de Tourette como deficiência",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/vetado-reconhecimento-automatico-de-sindrome-de-tourette-como-deficiencia",
+      "resumo": "",
+      "publicado_em": "2026-12-08T09:48:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
+      "id": "adf6c1dba8714950",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Proposta de cidadã obriga divulgação de salário em vaga de emprego",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/proposta-de-cidada-obriga-divulgacao-de-salario-em-vaga-de-emprego",
+      "resumo": "",
+      "publicado_em": "2026-12-08T09:32:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
+      "id": "eae718eb5829e010",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Conselho de Comunicação Social debate a regulamentação das \"big techs\" no Brasil",
+      "link": "https://www12.senado.leg.br/noticias/videos/2026/12/conselho-de-comunicacao-social-debate-a-regulamentacao-das-big-techs-no-brasil",
+      "resumo": "",
+      "publicado_em": "2026-12-08T09:25:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 60,
+      "tags": [
+        "regulamenta",
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
+      "id": "ed94ad96cac5fb09",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Sancionada a lei que proíbe bisfenol-A na composição de mamadeiras e chupetas",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/sancionada-a-lei-que-proibe-bisfenol-a-na-composicao-de-mamadeiras-e-chupetas",
+      "resumo": "",
+      "publicado_em": "2026-12-08T08:58:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 52,
+      "tags": [
+        "sancionada"
+      ],
+      "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
+      "id": "8a56b69b9dea0b9b",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Debatedores cobram políticas públicas voltadas a crianças com doenças raras",
+      "link": "https://www12.senado.leg.br/noticias/videos/2026/12/debatedores-cobram-politicas-publicas-voltadas-a-criancas-com-doencas-raras",
+      "resumo": "",
+      "publicado_em": "2026-12-08T08:55:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
+      "id": "da8b20798bd7cb1b",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "CE aprova Capital Moto Week no Calendário Turístico Oficial do Brasil",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/ce-aprova-capital-moto-week-no-calendario-turistico-oficial-do-brasil",
+      "resumo": "",
+      "publicado_em": "2026-12-08T08:51:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
+      "id": "fc5ca2d5dcacf45c",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Paulo Paim se despede do Senado em sessão pelo Dia dos Direitos Humanos",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/paulo-paim-se-despede-do-senado-em-sessao-pelo-dia-dos-direitos-humanos",
+      "resumo": "",
+      "publicado_em": "2026-12-08T08:48:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
+      "id": "23caa3ff4fa185ce",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Discriminação bancária e streaming estão na pauta da semana",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/discriminacao-bancaria-e-streaming-estao-na-pauta-da-semana",
+      "resumo": "",
+      "publicado_em": "2026-12-08T08:48:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
+      "id": "eaefdbedc917eade",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Agosto poderá ser dedicado à conscientização sobre altas habilidades",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/agosto-podera-ser-dedicado-a-conscientizacao-sobre-altas-habilidades",
+      "resumo": "",
+      "publicado_em": "2026-12-08T08:47:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
+      "id": "a14cde3bb4e0c803",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Proposta aumenta penas para furto, roubo e receptação contra patrimônio público",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/proposta-aumenta-penas-para-furto-roubo-e-receptacao-contra-patrimonio-publico",
+      "resumo": "",
+      "publicado_em": "2026-12-08T08:33:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
       "id": "eb3af221a5822cfe",
       "fonte_id": "receita_federal",
       "fonte_nome": "Receita Federal",
@@ -263,6 +480,179 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-08T08:00:03-03:00"
+    },
+    {
+      "id": "30271df77f04e7f7",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Ministro explica como governo quer bloquear acesso de empresas do crime organizado ao dinheiro público",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/ministro-explica-como-governo-quer-bloquear-acesso-de-empresas-do-crime-organizado-a-dinheiro-publico",
+      "resumo": "",
+      "publicado_em": "2026-12-08T10:45:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
+      "id": "37c4d21d1c6180c7",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "BPC faz 30 anos com recorde de beneficiados e menor tempo entre pedido e concessão",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/bpc-completa-30-anos-e-tempo-medio-de-decisao-cai-para-37-dias",
+      "resumo": "",
+      "publicado_em": "2026-12-08T09:30:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
+      "id": "95c60c0f397ba99e",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Vendas no comércio avançam 1,7% no acumulado até o mês de outubro",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/com-aumento-de-0-1-em-outubro-vendas-no-comercio-avancam-1-7-no-acumulado-de-2026",
+      "resumo": "",
+      "publicado_em": "2026-12-08T09:20:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
+      "id": "b265d46feee1a766",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Brasil anuncia emissão de títulos no mercado doméstico chinês",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/brasil-anuncia-emissao-de-titulos-no-mercado-domestico-chines",
+      "resumo": "",
+      "publicado_em": "2026-12-08T12:00:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
+      "id": "1b99644bdddee892",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "PT apresenta relatório paralelo contra redução da maioridade penal",
+      "link": "https://www.congressoemfoco.com.br/noticia/132262/pt-apresenta-relatorio-paralelo-contra-reducao-da-maioridade-penal",
+      "resumo": "Bancada petista pede adiamento da votação prevista para hoje, questiona a constitucionalidade da PEC e sugere a revisão do tempo de internação de adolescentes como alternativa à mudança na Constituição.",
+      "publicado_em": "2026-12-08T09:58:16-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "adi",
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
+      "id": "af189c21b56b3eb4",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "TRE rejeita contas de irmão de Bolsonaro por omissão de R$ 1,1 milhão",
+      "link": "https://www.congressoemfoco.com.br/noticia/132260/tre-rejeita-contas-de-irmao-de-bolsonaro-por-omissao-de-r-1-1-milhao",
+      "resumo": "Eleito deputado federal, Renato Bolsonaro deixou de declarar gastos na prestação de contas parcial da campanha. Defesa recorre ao TSE.",
+      "publicado_em": "2026-12-08T08:55:27-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
+      "id": "a58f5dfacd430cc3",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Sancionada lei que amplia crédito para empresas afetadas pelo tarifaço",
+      "link": "https://www.congressoemfoco.com.br/noticia/132259/sancionada-lei-que-amplia-credito-para-empresas-afetadas-pelo-tarifaco",
+      "resumo": "Plano Brasil Soberano poderá receber até R$ 13,5 bilhões adicionais, elevando o limite de recursos da União para R$ 28,5 bilhões.",
+      "publicado_em": "2026-12-08T08:34:43-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 70,
+      "tags": [
+        "adi",
+        "sancionada",
+        "recurso"
+      ],
+      "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
+      "id": "478ff67f066c5ad5",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Flávio elogia Nikolas após Eduardo defender que deputado saia do PL",
+      "link": "https://www.congressoemfoco.com.br/noticia/132258/flavio-elogia-nikolas-apos-eduardo-defender-que-deputado-saia-do-pl",
+      "resumo": "Na contramão dos irmãos Eduardo e Carlos, senador nega que publicação sobre ingratidão e lealdade política tivesse o parlamentar mineiro como alvo.",
+      "publicado_em": "2026-12-08T08:16:01-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
+      "id": "00237ab8dc9ecfde",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Nova lei garante à ANP acesso a dados fiscais do setor de combustíveis",
+      "link": "https://www.congressoemfoco.com.br/noticia/132257/nova-lei-garante-a-anp-acesso-a-dados-fiscais-do-setor-de-combustiveis",
+      "resumo": "Postos e distribuidoras terão de liberar informações sobre suas operações comerciais para continuar atuando no mercado.",
+      "publicado_em": "2026-12-08T08:11:05-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
+      "id": "8b46b63ecc7f05ff",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Entra em vigor lei que protege produtor de alta do ITR após calamidade",
+      "link": "https://www.congressoemfoco.com.br/noticia/132256/entra-em-vigor-lei-que-protege-produtor-de-alta-do-itr-apos-calamidade",
+      "resumo": "Sancionada por Lula após 16 anos de tramitação no Congresso, legislação evita que perdas de safras e destruição de pastagens resultem em aumento do imposto.",
+      "publicado_em": "2026-12-08T07:49:19-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 92,
+      "tags": [
+        "sancionada",
+        "entra em vigor",
+        "imposto",
+        "itr",
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
+      "id": "e46f5ab333fb1f12",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Eduardo Bolsonaro diz que Nikolas sairia do PL \"se tivesse dignidade\"",
+      "link": "https://www.congressoemfoco.com.br/noticia/132255/eduardo-bolsonaro-diz-que-nikolas-sairia-do-pl-se-tivesse-dignidade",
+      "resumo": "Manifestação ocorre em meio à troca de ataques entre a família do ex-presidente e parlamentares conservadores após as eleições.",
+      "publicado_em": "2026-12-08T07:34:56-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T11:00:03-03:00"
     },
     {
       "id": "72cc2248e8394d68",
@@ -281,6 +671,185 @@
         "acao"
       ],
       "coletado_em": "2026-12-08T08:00:03-03:00"
+    },
+    {
+      "id": "817e614448b12f6b",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "CNJ premia nesta quarta (9/12) produções sobre o sistema penal brasileiro",
+      "link": "https://www.cnj.jus.br/cnj-premia-nesta-quarta-9-12-producoes-sobre-o-sistema-penal-brasileiro/",
+      "resumo": "O Conselho Nacional de Justiça (CNJ) realiza, nesta quarta-feira (9/12), em Brasília, a cerimônia de entrega do Prêmio Pena Justa/CNJ de Jornalismo e Comunicação. O evento restrito a convidados será realizado na sede do CNJ, em Brasília, com transmissão ao vivo pelo canal do Conselho no YouTube, a p",
+      "publicado_em": "2026-12-08T12:00:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": true,
+      "score": 34,
+      "tags": [
+        "acao",
+        "premio"
+      ],
+      "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
+      "id": "7f1894be0e090277",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão de Orçamento debate obras públicas com indícios de irregularidades graves",
+      "link": "https://www.camara.leg.br/noticias/1326906-comissao-de-orcamento-debate-obras-publicas-com-indicios-de-irregularidades-graves",
+      "resumo": "",
+      "publicado_em": "2026-12-08T10:51:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
+      "id": "117a4fdc86143b05",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova política para monitorar e recuperar áreas contaminadas após eventos climáticos extremos",
+      "link": "https://www.camara.leg.br/noticias/1326538-comissao-aprova-politica-para-monitorar-e-recuperar-areas-contaminadas-apos-eventos-climaticos-extremos",
+      "resumo": "",
+      "publicado_em": "2026-12-08T10:50:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
+      "id": "20016cf05b13c8e4",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova exigência de mecanismos de proteção para mulheres em aplicativos de transporte",
+      "link": "https://www.camara.leg.br/noticias/1326609-comissao-aprova-exigencia-de-mecanismos-de-protecao-para-mulheres-em-aplicativos-de-transporte",
+      "resumo": "",
+      "publicado_em": "2026-12-08T10:21:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
+      "id": "88eac4ad1b821128",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova projeto que explicita em lei exigência de sinalização para aplicação de multa por excesso de velocidade",
+      "link": "https://www.camara.leg.br/noticias/1326515-comissao-aprova-projeto-que-explicita-em-lei-exigencia-de-sinalizacao-para-aplicacao-de-multa-por-excesso-de-velocidade",
+      "resumo": "",
+      "publicado_em": "2026-12-08T10:19:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 64,
+      "tags": [
+        "multa",
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
+      "id": "3854033a2a3eb9b0",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Lei institui 24 de julho como Dia Nacional do Autocuidado",
+      "link": "https://www.camara.leg.br/noticias/1326557-lei-institui-24-de-julho-como-dia-nacional-do-autocuidado",
+      "resumo": "",
+      "publicado_em": "2026-12-08T10:15:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
+      "id": "33e75103e27469bc",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova regras de estacionamento para veículos de socorro animal e humanitário",
+      "link": "https://www.camara.leg.br/noticias/1326492-comissao-aprova-regras-de-estacionamento-para-veiculos-de-socorro-animal-e-humanitario",
+      "resumo": "",
+      "publicado_em": "2026-12-08T09:44:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
+      "id": "ef1784969dff4851",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova assento adicional sem custo para pessoas com obesidade mórbida em aeronaves",
+      "link": "https://www.camara.leg.br/noticias/1326470-comissao-aprova-assento-adicional-sem-custo-para-pessoas-com-obesidade-morbida-em-aeronaves",
+      "resumo": "",
+      "publicado_em": "2026-12-08T09:37:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "adi",
+        "aprova"
+      ],
+      "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
+      "id": "544599fb6cd42fb6",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova projeto que criminaliza organização de rachas em vias públicas",
+      "link": "https://www.camara.leg.br/noticias/1326489-comissao-aprova-projeto-que-criminaliza-organizacao-de-rachas-em-vias-publicas",
+      "resumo": "",
+      "publicado_em": "2026-12-08T09:14:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
+      "id": "bbfc292e50b53771",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova regras para identificação de clientes de telefonia",
+      "link": "https://www.camara.leg.br/noticias/1325688-comissao-aprova-regras-para-identificacao-de-clientes-de-telefonia",
+      "resumo": "",
+      "publicado_em": "2026-12-08T09:06:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
+      "id": "783d18e39d2479bd",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate regulamentação da enfermagem na atenção domiciliar",
+      "link": "https://www.camara.leg.br/noticias/1326545-comissao-debate-regulamentacao-da-enfermagem-na-atencao-domiciliar",
+      "resumo": "",
+      "publicado_em": "2026-12-08T08:30:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 60,
+      "tags": [
+        "regulamenta",
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T11:00:03-03:00"
     },
     {
       "id": "ecf71c6c83d4650a",
@@ -428,6 +997,23 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-08T08:00:03-03:00"
+    },
+    {
+      "id": "ab50b9cf3d693559",
+      "fonte_id": "anpd",
+      "fonte_nome": "ANPD",
+      "titulo": "Sob presidência do Brasil, Rede Lusófona de Proteção de Dados amplia inserção em fóruns globais",
+      "link": "https://www.gov.br/anpd/pt-br/assuntos/noticias/sob-presidencia-do-brasil-rede-lusofona-de-protecao-de-dados-amplia-insercao-em-foruns-globais",
+      "resumo": "Organização que reúne autoridades de países de língua portuguesa passa a integrar a Rede Ibero-Americana, a Assembleia Global de Privacidade e a rede de cooperação da GPEN",
+      "publicado_em": "2026-12-08T09:43:38-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 60,
+      "tags": [
+        "protecao de dados",
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T11:00:03-03:00"
     },
     {
       "id": "973002b47de971d8",
@@ -1105,6 +1691,20 @@
         "acao"
       ],
       "coletado_em": "2026-12-08T08:00:03-03:00"
+    },
+    {
+      "id": "522114acf597c70b",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "A partir de sábado, Palácio da Alvorada recebe público para apresentações natalinas",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/programacao-musical-do-natal-alvorada-preve-apresentacoes-gratuitas-de-arte-e-musica-em-brasilia",
+      "resumo": "",
+      "publicado_em": "2026-12-07T19:29:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T11:00:03-03:00"
     },
     {
       "id": "281214950116d799",
@@ -2060,6 +2660,23 @@
         "acao"
       ],
       "coletado_em": "2026-12-07T08:00:03-03:00"
+    },
+    {
+      "id": "29aee821230c0b1b",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Presidente do CNJ apresenta Pena Justa em evento com Corte Constitucional da Colômbia",
+      "link": "https://www.cnj.jus.br/presidente-do-cnj-apresenta-pena-justa-em-evento-com-corte-constitucional-da-colombia/",
+      "resumo": "O presidente do Supremo Tribunal Federal (STF) e do Conselho Nacional de Justiça (CNJ), ministro Edson Fachin, apresentou, nesta segunda-feira (7), em Bogotá, na Colômbia, o Plano Pena Justa, elaborado a partir da decisão do STF que reconheceu o estado de coisas inconstitucional no sistema prisional",
+      "publicado_em": "2026-12-07T12:00:00-03:00",
+      "dia": "2026-12-07",
+      "data_estimada": true,
+      "score": 68,
+      "tags": [
+        "decisao",
+        "inconstitucional"
+      ],
+      "coletado_em": "2026-12-08T11:00:03-03:00"
     },
     {
       "id": "f634fdff3fb9edd0",
