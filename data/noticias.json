@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-08T13:00:03-03:00",
+  "gerado_em": "2026-12-08T17:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -126,7 +126,7 @@
       "id": "stj",
       "status": "falhou",
       "itens": 0,
-      "erro": "falhou após 3 tentativas: 400 Client Error: Bad Request for url: https://www.stj.jus.br/sites/portalp/Inicio"
+      "erro": "'padrao_link'"
     },
     {
       "id": "tst",
@@ -221,7 +221,7 @@
     {
       "id": "cnj",
       "status": "ok",
-      "itens": 10,
+      "itens": 9,
       "erro": null
     },
     {
@@ -239,7 +239,7 @@
     {
       "id": "governo_federal",
       "status": "ok",
-      "itens": 20,
+      "itens": 19,
       "erro": null
     },
     {
@@ -295,6 +295,302 @@
         "acao"
       ],
       "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
+      "id": "026226944b448256",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Comissão autoriza empréstimo de US$ 53 milhões do BID para o Piauí",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/comissao-autoriza-emprestimo-de-us-53-milhoes-do-bid-para-o-piaui",
+      "resumo": "",
+      "publicado_em": "2026-12-08T16:39:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "7cf1bdc08fab1ebc",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Camaragibe (PE) poderá ter crédito de US$ 50 milhões para obras de infraestrutura",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/camaragibe-pe-podera-ter-credito-de-us-50-milhoes-para-obras-de-infraestrutura",
+      "resumo": "",
+      "publicado_em": "2026-12-08T16:39:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "783f5b0f16639507",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Avança incentivo fiscal a empresa que capacita empregados jovens em TI",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/avanca-incentivo-fiscal-a-empresa-que-capacita-empregados-jovens-em-ti",
+      "resumo": "",
+      "publicado_em": "2026-12-08T16:20:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "4341970f4e70a04c",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Permissão para divulgar vídeos de flagrantes de roubos em lojas está na pauta da CCJ",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/permissao-para-divulgar-videos-de-flagrantes-de-roubos-em-lojas-esta-na-pauta-da-ccj",
+      "resumo": "",
+      "publicado_em": "2026-12-08T15:48:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "9b39a084e16681fd",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Após 40 anos no Congresso, Paim é elogiado por firmeza, cortesia e boa política",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/apos-40-anos-no-congresso-paim-e-elogiado-por-firmeza-cortesia-e-boa-politica",
+      "resumo": "",
+      "publicado_em": "2026-12-08T15:36:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "aab66ef4bdf6c020",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Rota turística da Imaculada Conceição, em Goiás, é aprovada em comissão",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/rota-turistica-da-imaculada-conceicao-em-goias-e-aprovada-em-comissao",
+      "resumo": "",
+      "publicado_em": "2026-12-08T15:27:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "c908961cbc6c2624",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Em despedida emocionada, senador Paulo Paim relembra 40 anos como parlamentar",
+      "link": "https://www12.senado.leg.br/noticias/videos/2026/12/em-despedida-emocionada-senador-paulo-paim-relembra-40-anos-como-parlamentar",
+      "resumo": "",
+      "publicado_em": "2026-12-08T15:17:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "575b2d0ccc2e6538",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Motéis poderão integrar cadastro oficial do turismo brasileiro",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/moteis-poderao-integrar-cadastro-oficial-do-turismo-brasileiro",
+      "resumo": "",
+      "publicado_em": "2026-12-08T15:17:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "38f07e1276a7fa33",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Empréstimo de US$ 117,1 mi para obras em comunidades de Niterói vai a Plenário",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/emprestimo-de-us-117-1-mi-para-obras-em-comunidades-de-niteroi-vai-a-plenario",
+      "resumo": "",
+      "publicado_em": "2026-12-08T15:13:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "253d3b72b1bb5c09",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Crédito de US$ 500 milhões para transição energética avança no Senado",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/credito-de-us-500-milhoes-para-transicao-energetica-avanca-no-senado",
+      "resumo": "",
+      "publicado_em": "2026-12-08T15:01:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "74dab61229dd4dc8",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Maranhão pode obter US$ 52,9 milhões do BID para modernizar arrecadação",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/maranhao-pode-obter-us-52-9-milhoes-do-bid-para-modernizar-arrecadacao",
+      "resumo": "",
+      "publicado_em": "2026-12-08T14:55:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "ee2842147bcd75e7",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Jornalistas conhecem Senado Cultural na véspera da inauguração",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/jornalistas-conhecem-senado-cultural-na-vespera-da-inauguracao",
+      "resumo": "",
+      "publicado_em": "2026-12-08T14:49:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "2fe09c624b4b899f",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "CAE autoriza US$ 120 milhões em empréstimo para Florianópolis",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/cae-autoriza-us-120-milhoes-em-emprestimo-para-florianopolis",
+      "resumo": "",
+      "publicado_em": "2026-12-08T14:33:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "0c102f9796573554",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Lula sanciona lei de renegociação de dívidas rurais com três vetos",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/lula-sanciona-lei-de-renegociacao-de-dividas-rurais-com-tres-vetos",
+      "resumo": "",
+      "publicado_em": "2026-12-08T14:32:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "acff969079fe02e7",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Vai a Plenário empréstimo de US$ 99,2 mi para Joinville (SC) investir na educação",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/vai-a-plenario-emprestimo-de-us-99-2-mi-para-joinville-sc-investir-na-educacao",
+      "resumo": "",
+      "publicado_em": "2026-12-08T14:06:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "5b3a825f3e13d407",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Vai a Plenário empréstimo de US$ 90 mi para Goiás modernizar gestão fiscal",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/vai-a-plenario-emprestimo-de-us-90-mi-para-goias-modernizar-gestao-fiscal",
+      "resumo": "",
+      "publicado_em": "2026-12-08T13:57:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "70fb1988c9596f2e",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Vai ao Plenário criação da Rota Turística da Fé Jardim da Imaculada",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/vai-ao-plenario-criacao-da-rota-turistica-da-fe-jardim-da-imaculada",
+      "resumo": "",
+      "publicado_em": "2026-12-08T13:55:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "18285d57fc2f05b0",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "CEsp encerra biênio com 70 proposições aprovadas em 42 reuniões",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/cesp-encerra-bienio-com-70-proposicoes-aprovadas-em-42-reunioes",
+      "resumo": "",
+      "publicado_em": "2026-12-08T13:50:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "dbf8412a02f90799",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Vai a Plenário empréstimo de US$ 585 milhões para Amazonas pagar dívidas",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/vai-a-plenario-emprestimo-de-us-585-milhoes-para-amazonas-pagar-dividas",
+      "resumo": "",
+      "publicado_em": "2026-12-08T13:45:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "98c200c18ca4a506",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "CAE autoriza novo prazo para Gana quitar dívida com Brasil",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/cae-autoriza-novo-prazo-para-gana-quitar-divida-com-brasil",
+      "resumo": "",
+      "publicado_em": "2026-12-08T13:32:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 52,
+      "tags": [
+        "prazo"
+      ],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
     },
     {
       "id": "ec2362fb42060a31",
@@ -671,6 +967,40 @@
       "coletado_em": "2026-12-08T11:00:03-03:00"
     },
     {
+      "id": "bdfa3b734997eb39",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Receita Federal prorroga prazo da consulta pública sobre a regulamentação da tributação das altas rendas e dos lucros e dividendos",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-prazo-da-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos",
+      "resumo": "",
+      "publicado_em": "2026-12-08T16:00:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 72,
+      "tags": [
+        "regulamenta",
+        "prazo",
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "2d82e415ca8bc52a",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Transação Tributária - Receita Federal amplia opções de negociação de débitos e simplifica procedimentos",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/transacao-tributaria-receita-federal-amplia-opcoes-de-negociacao-de-debitos-e-simplifica-procedimentos",
+      "resumo": "",
+      "publicado_em": "2026-12-08T13:04:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
       "id": "4346f976ccf9680b",
       "fonte_id": "receita_federal",
       "fonte_nome": "Receita Federal",
@@ -717,6 +1047,141 @@
       "coletado_em": "2026-12-08T08:00:03-03:00"
     },
     {
+      "id": "5d8a730ee0118bb2",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Projeto Captura completa um ano e chega a 50 prisões de pessoas de alta periculosidade",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/projeto-captura-completa-um-ano-e-chega-a-50-prisoes-de-pessoas-de-alta-periculosidade",
+      "resumo": "",
+      "publicado_em": "2026-12-08T12:00:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "2f91e55377fec3e5",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Respad mobiliza mais de 150 bombeiros de 10 unidades da Federação para combater incêndios florestais no Pará",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/respad-mobiliza-mais-de-150-bombeiros-de-10-unidades-da-federacao-para-combater-incendios-florestais-no-para",
+      "resumo": "",
+      "publicado_em": "2026-12-08T12:00:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "3bf24c1e3019cfc3",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "MEC divulga locais de prova da reaplicação do Enem 2026",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/mec-divulga-locais-de-prova-da-reaplicacao-do-enem-2026",
+      "resumo": "",
+      "publicado_em": "2026-12-08T16:16:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "7bb4e28229d8daa2",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Ideias para regulamentar imposto das altas rendas e dos lucros? Receita quer saber",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/receita-federal-prorroga-prazo-da-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos",
+      "resumo": "",
+      "publicado_em": "2026-12-08T16:00:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 64,
+      "tags": [
+        "regulamenta",
+        "imposto"
+      ],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "9351e478287cc655",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Forças Armadas unificam comando para reforçar o combate a incêndios florestais no Pará",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/fab-anuncia-reforco-as-acoes-de-combate-contra-incendios-no-para",
+      "resumo": "",
+      "publicado_em": "2026-12-08T15:18:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "61e0d495fcced149",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "No Semiárido, comunidade ganha central de dessalinização de água para agricultura",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/sal-da-terra-mcti-e-embrapa-entregam-primeira-unidade-de-agricultura-biossalina",
+      "resumo": "",
+      "publicado_em": "2026-12-08T14:31:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "3908bb36a6c8d302",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Lagosta lidera exportações de pesca e aquicultura brasileiras, que somam US$ 449 milhões",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/pesca-e-aquicultura-brasileiras-movimentam-us-448-79-milhoes-em-exportacoes",
+      "resumo": "",
+      "publicado_em": "2026-12-08T14:08:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "c75803b06c258739",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "'Enfrentamento à corrupção é uma atividade que nunca vai cessar', afirma Vinicius de Carvalho",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/201cenfrentamento-a-corrupcao-e-uma-atividade-que-nunca-vai-cessar201d-afirma-ministro-da-cgu-vinicius-marques-de-carvalho",
+      "resumo": "",
+      "publicado_em": "2026-12-08T13:47:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "6722b3d33a7fa243",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Brasileiros estão lendo mais: venda de livros cresce 12,6% e movimenta mais de R$ 2,6 bilhões em 2026",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/o-brasileiro-esta-lendo-mais-varejo-de-livros-cresce-12-6-em-2026",
+      "resumo": "",
+      "publicado_em": "2026-12-08T12:44:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
       "id": "f730ad1c78d00700",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
@@ -734,7 +1199,7 @@
       "id": "0dfaf510976ae362",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
-      "titulo": "Inteligência artificial para reforça controle de qualidade da Carteira de Identidade Nacional",
+      "titulo": "Inteligência artificial reforça controle de qualidade da Carteira de Identidade Nacional",
       "link": "https://agenciagov.ebc.com.br/noticias/202612/inteligencia-artificial-para-reforca-controle-de-qualidade-da-carteira-de-identidade-nacional",
       "resumo": "",
       "publicado_em": "2026-12-08T11:10:00-03:00",
@@ -817,6 +1282,72 @@
       "coletado_em": "2026-12-08T11:00:03-03:00"
     },
     {
+      "id": "4c0c4363c3603060",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Receita Federal amplia opções de negociação e simplifica procedimentos da transação tributária",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-opcoes-de-negociacao-e-simplifica-procedimentos-da-transacao-tributaria",
+      "resumo": "",
+      "publicado_em": "2026-12-08T12:00:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "85e6b3bf4c063926",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Brasil e Japão avançam na cooperação aduaneira para reconhecimento mútuo do programa Operador Econômico Autorizado (OEA) dos dois países",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/brasil-e-japao-avancam-na-cooperacao-aduaneira-para-reconhecimento-mutuo-do-programa-operador-economico-autorizado-oea-dos-dois-paises",
+      "resumo": "",
+      "publicado_em": "2026-12-08T12:00:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "01a27fd4f4a2cc65",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Receita Federal reúne influenciadores digitais para esclarecer a Reforma Tributária",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-reune-influenciadores-digitais-para-esclarecer-a-reforma-tributaria",
+      "resumo": "",
+      "publicado_em": "2026-12-08T12:00:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": true,
+      "score": 58,
+      "tags": [
+        "reforma tributaria"
+      ],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "f7a34c7cb92fdc0a",
+      "fonte_id": "cvm",
+      "fonte_nome": "CVM",
+      "titulo": "Galeria de fotos: ex-presidentes da CVM",
+      "link": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/galeria-de-fotos-ex-presidentes-da-cvm",
+      "resumo": "Em comemoração ao meio século de história da Comissão de Valores Mobiliários, veja quem ajudou a construir a Autarquia",
+      "publicado_em": "2026-12-08T13:15:16-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 12,
+      "tags": [
+        "acao",
+        "comemora",
+        "galeria"
+      ],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
       "id": "abaaa7be61aa72c1",
       "fonte_id": "cvm",
       "fonte_nome": "CVM",
@@ -835,6 +1366,187 @@
       "coletado_em": "2026-12-08T13:00:03-03:00"
     },
     {
+      "id": "20159adceb2a9030",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Lobista: Um pilar da representatividade democrática",
+      "link": "https://www.congressoemfoco.com.br/artigo/132284/lobista-um-pilar-da-representatividade-democratica",
+      "resumo": "A importância da representação de interesses e da regulamentação do lobby para o fortalecimento da democracia brasileira.",
+      "publicado_em": "2026-12-08T16:14:28-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 60,
+      "tags": [
+        "regulamenta",
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "187b208e31f8a04a",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "CCJ aprova última etapa para revogar a Lei de Alienação Parental",
+      "link": "https://www.congressoemfoco.com.br/noticia/132283/ccj-aprova-ultima-etapa-para-revogar-a-lei-de-alienacao-parental",
+      "resumo": "Em vigor desde 2010, legislação é criticada por entidades de defesa dos direitos das mulheres e das crianças.",
+      "publicado_em": "2026-12-08T16:09:25-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "0e61c58caa2a4cb3",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Vai ao Senado projeto que prevê multas por atos machistas nos estádios",
+      "link": "https://www.congressoemfoco.com.br/noticia/132282/vai-ao-senado-projeto-que-preve-multas-por-atos-machistas-nos-estadios",
+      "resumo": "Além das sanções financeiras, texto estabelece a obrigatoriedade de mensagens de conscientização em estádios e ginásios.",
+      "publicado_em": "2026-12-08T15:48:43-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 80,
+      "tags": [
+        "adi",
+        "obrigatoriedade",
+        "multa",
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "cb8bb18be1ff8487",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "CCJ aprova tornar hediondos o abandono e os maus-tratos contra idosos",
+      "link": "https://www.congressoemfoco.com.br/noticia/132281/ccj-aprova-tornar-hediondos-o-abandono-e-os-maus-tratos-contra-idosos",
+      "resumo": "Texto amplia a pena por abandono e estabelece punições mais rigorosas para crimes cometidos por familiares.",
+      "publicado_em": "2026-12-08T15:38:52-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "f55cc0c4287d1ed8",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Ana Elisa critica redução da maioridade: \"sabemos quem é o alvo\"",
+      "link": "https://www.congressoemfoco.com.br/noticia/132280/ana-elisa-critica-reducao-da-maioridade--sabemos-quem-e-o-alvo",
+      "resumo": "Parlamentar eleita questiona a eficácia do encarceramento de adolescentes como instrumento de combate ao crime organizado.",
+      "publicado_em": "2026-12-08T15:24:20-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "18c6250a25fe23db",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Maioridade penal: Fahur é cercado e bate boca com manifestantes",
+      "link": "https://www.congressoemfoco.com.br/noticia/132279/maioridade-penal-fahur-e-cercado-e-bate-boca-com-manifestantes",
+      "resumo": "Polícia Legislativa interveio após discussão entre o deputado e manifestantes contrários à redução da maioridade penal de 18 para 16 anos. Protesto foi feito no corredor de acesso à comissão especial da PEC.",
+      "publicado_em": "2026-12-08T14:46:46-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "1b605a88102e6897",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "A Suprema Corte de joelhos",
+      "link": "https://www.congressoemfoco.com.br/artigo/132278/a-suprema-corte-de-joelhos",
+      "resumo": "STF formou maioria a favor da Dosimetria, que pode beneficiar Bolsonaro.",
+      "publicado_em": "2026-12-08T14:43:15-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "7f985fd35d3fe2d0",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Proposta para formalizar direitos LGBTQIA+ alcança 60 mil assinaturas",
+      "link": "https://www.congressoemfoco.com.br/noticia/132277/proposta-para-formalizar-direitos-lgbtqia-alcanca-60-mil-assinaturas",
+      "resumo": "Iniciativa popular prevê alterações na Constituição para proteger direitos familiares, sucessórios e previdenciários de casais homoafetivos.",
+      "publicado_em": "2026-12-08T13:52:06-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "f99aaca7f3b9d910",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Cleitinho rebate críticas após encontro com Lula: \"traidor de quê?\"",
+      "link": "https://www.congressoemfoco.com.br/noticia/132276/cleitinho-rebate-criticas-apos-encontro-com-lula--traidor-de-que",
+      "resumo": "Governador eleito afirmou que o encontro teve como objetivo discutir a dívida de aproximadamente R$ 200 bilhões do Estado com a União.",
+      "publicado_em": "2026-12-08T13:23:46-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "ba57429148f63fdc",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Cleitinho cita ajuda de Renan na futura gestão: \"vai me fazer maior\"",
+      "link": "https://www.congressoemfoco.com.br/noticia/132275/cleitinho-cita-ajuda-de-renan-na-futura-gestao--vai-me-fazer-maior",
+      "resumo": "Governador eleito afirma conversar quase diariamente com o presidente do Missão e promete dar crédito ao dirigente pelas propostas adotadas em sua gestão.",
+      "publicado_em": "2026-12-08T13:11:21-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "863a0c57b35bc3ba",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Homem que ameaçou explodir carro próximo ao Congresso se entrega",
+      "link": "https://www.congressoemfoco.com.br/noticia/132274/homem-que-ameacou-explodir-carro-proximo-ao-congresso-se-entrega",
+      "resumo": "Ocorrência mobilizou equipes da Polícia Militar do Distrito Federal e do Corpo de Bombeiros.",
+      "publicado_em": "2026-12-08T13:01:26-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "cf84b12b50d5132b",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Cleitinho sugere \"camisa de força\" para acabar com divisão da direita",
+      "link": "https://www.congressoemfoco.com.br/noticia/132273/cleitinho-sugere-camisa-de-forca-para-acabar-com-divisao-da-direita",
+      "resumo": "Governador eleito de MG avaliou que as divergências entre as lideranças podem comprometer as chances de a direita voltar ao poder nas eleições de 2030.",
+      "publicado_em": "2026-12-08T12:50:06-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
       "id": "0efd5d47ab0f71d0",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -851,6 +1563,38 @@
       "coletado_em": "2026-12-08T13:00:03-03:00"
     },
     {
+      "id": "f51d711337b5592c",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Transação tributária no Rio de Janeiro",
+      "link": "https://www.congressoemfoco.com.br/artigo/132271/transacao-tributaria-no-rio-de-janeiro",
+      "resumo": "A LC 233/2026 repete os limites da transação federal, mas acrescenta condições que alteram o cálculo de quem pretende aderir.",
+      "publicado_em": "2026-12-08T12:09:01-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "cc7eebc8d913dcc7",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Lula sanciona lei de incentivo à contratação de mulheres com câncer",
+      "link": "https://www.congressoemfoco.com.br/noticia/132270/lula-sanciona-lei-de-incentivo-a-contratacao-de-mulheres-com-cancer",
+      "resumo": "Programa busca incentivar a contratação, a permanência e a reinserção de mulheres com câncer de mama no mercado de trabalho.",
+      "publicado_em": "2026-12-08T12:06:17-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
       "id": "ddc7c8393d0be785",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -863,6 +1607,38 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-08T13:00:03-03:00"
+    },
+    {
+      "id": "54c01312fae3a333",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Paulo Paim recebe maior honraria do Congresso e se emociona no Senado",
+      "link": "https://www.congressoemfoco.com.br/noticia/132268/paulo-paim-recebe-maior-honraria-do-congresso-e-se-emociona-no-senado",
+      "resumo": "Prestes a encerrar 40 anos de atuação parlamentar, petista recebeu homenagens de colegas de diferentes partidos e representantes dos movimentos sociais.",
+      "publicado_em": "2026-12-08T11:33:46-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "f762c71ba5760092",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "O futuro das instituições não admite meros espectadores",
+      "link": "https://www.congressoemfoco.com.br/artigo/132267/o-futuro-das-instituicoes-nao-admite-meros-espectadores",
+      "resumo": "Independência intelectual, integridade e compromisso com o interesse público são pilares da atuação do associativismo jurídico.",
+      "publicado_em": "2026-12-08T11:28:44-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
     },
     {
       "id": "f8e5122664e1f00d",
@@ -927,6 +1703,23 @@
         "acao"
       ],
       "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
+      "id": "aae900015a3749c8",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "AO VIVO: Comissão vota redução da maioridade penal para 16 anos",
+      "link": "https://www.congressoemfoco.com.br/noticia/132261/ao-vivo-comissao-vota-reducao-da-maioridade-penal-para-16-anos",
+      "resumo": "Relator propõe redução da maioridade penal para todos os crimes. Parlamentares contrários à PEC tentam adiar a votação em meio a divergências na base governista.",
+      "publicado_em": "2026-12-08T09:24:20-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "adi",
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
     },
     {
       "id": "af189c21b56b3eb4",
@@ -1062,6 +1855,152 @@
         "premio"
       ],
       "coletado_em": "2026-12-08T11:00:03-03:00"
+    },
+    {
+      "id": "cc62c68cac6ecffe",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova ingresso sem vestibular em cursos de menor procura nas universidades federais",
+      "link": "https://www.camara.leg.br/noticias/1326682-comissao-aprova-ingresso-sem-vestibular-em-cursos-de-menor-procura-nas-universidades-federais",
+      "resumo": "",
+      "publicado_em": "2026-12-08T16:23:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "c7fc572815405f96",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Nova lei estabelece regras de segurança para implantes cirúrgicos",
+      "link": "https://www.camara.leg.br/noticias/1326584-nova-lei-estabelece-regras-de-seguranca-para-implantes-cirurgicos",
+      "resumo": "",
+      "publicado_em": "2026-12-08T16:21:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "cf6eacb04e604ca7",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Motta diz que novo pacote fiscal terá prioridade na Câmara e pode ser votado nesta quarta-feira",
+      "link": "https://www.camara.leg.br/noticias/1327276-motta-diz-que-novo-pacote-fiscal-tera-prioridade-na-camara-e-pode-ser-votado-nesta-quarta-feira",
+      "resumo": "",
+      "publicado_em": "2026-12-08T16:05:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "9bc4d0084796ff6d",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Terceiro setor pede apoio na Câmara para participar da elaboração de políticas públicas",
+      "link": "https://www.camara.leg.br/noticias/1327123-terceiro-setor-pede-apoio-na-camara-para-participar-da-elaboracao-de-politicas-publicas",
+      "resumo": "",
+      "publicado_em": "2026-12-08T15:36:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "673b42b1ff029ccc",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate impactos das enchentes no Rio Grande do Sul e balanço dos trabalhos",
+      "link": "https://www.camara.leg.br/noticias/1326999-comissao-debate-impactos-das-enchentes-no-rio-grande-do-sul-e-balanco-dos-trabalhos",
+      "resumo": "",
+      "publicado_em": "2026-12-08T15:23:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "20f596ef81ee2de2",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão mista debate uso de tecnologias no combate à violência contra a mulher; participe",
+      "link": "https://www.camara.leg.br/noticias/1327159-comissao-mista-debate-uso-de-tecnologias-no-combate-a-violencia-contra-a-mulher-participe",
+      "resumo": "",
+      "publicado_em": "2026-12-08T15:11:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "e16589bd06d8232a",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate avanço do domínio de facções criminosas em Pernambuco",
+      "link": "https://www.camara.leg.br/noticias/1326986-comissao-debate-avanco-do-dominio-de-faccoes-criminosas-em-pernambuco",
+      "resumo": "",
+      "publicado_em": "2026-12-08T15:09:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "8ee1b2c006af0985",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate implementação do Pacto Nacional de Prevenção aos Feminicídios",
+      "link": "https://www.camara.leg.br/noticias/1326973-comissao-debate-implementacao-do-pacto-nacional-de-prevencao-aos-feminicidios",
+      "resumo": "",
+      "publicado_em": "2026-12-08T14:59:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "072994f40494a692",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Projeto de lei do novo pacote fiscal do governo começa a tramitar na Câmara",
+      "link": "https://www.camara.leg.br/noticias/1327171-projeto-de-lei-do-novo-pacote-fiscal-do-governo-comeca-a-tramitar-na-camara",
+      "resumo": "",
+      "publicado_em": "2026-12-08T14:50:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "6188b69ca331b5fc",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate desafios estruturais que compõem o Custo Brasil",
+      "link": "https://www.camara.leg.br/noticias/1326940-comissao-debate-desafios-estruturais-que-compoem-o-custo-brasil",
+      "resumo": "",
+      "publicado_em": "2026-12-08T14:47:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
     },
     {
       "id": "7eed2cdef31f10ea",
@@ -1416,6 +2355,40 @@
         "acao"
       ],
       "coletado_em": "2026-12-08T13:00:03-03:00"
+    },
+    {
+      "id": "ce0d13bb6249db50",
+      "fonte_id": "cade",
+      "fonte_nome": "Cade",
+      "titulo": "Cade registra avanços em integridade, transparência e cooperação em 2026",
+      "link": "https://www.gov.br/cade/pt-br/assuntos/noticias/cade-registra-avancos-em-integridade-transparencia-e-cooperacao-em-2026",
+      "resumo": "",
+      "publicado_em": "2026-12-08T12:00:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": true,
+      "score": 56,
+      "tags": [
+        "cade",
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "568598e655cf45be",
+      "fonte_id": "anpd",
+      "fonte_nome": "ANPD",
+      "titulo": "ANPD promove edição especial dos Estudos Técnicos para apresentar pesquisas sobre IA e proteção infantojuvenil",
+      "link": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-promove-edicao-especial-dos-estudos-tecnicos-para-apresentar-pesquisas-sobre-ia-e-protecao-infantojuvenil",
+      "resumo": "Iniciativa desenvolvida em parceria com o PNUD reuniu consultores especializados para compartilhar resultados preliminares que vão subsidiar a atuação regulatória e fiscalizatória da Agência",
+      "publicado_em": "2026-12-08T14:01:42-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "liminar",
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
     },
     {
       "id": "ab50b9cf3d693559",
