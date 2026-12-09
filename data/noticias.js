@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-12-09T11:00:02-03:00",
+  "gerado_em": "2026-12-09T13:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -126,7 +126,7 @@ window.DADOS = {
       "id": "stj",
       "status": "falhou",
       "itens": 0,
-      "erro": "'padrao_link'"
+      "erro": "falhou após 3 tentativas: 400 Client Error: Bad Request for url: https://www.stj.jus.br/sites/portalp/Inicio"
     },
     {
       "id": "tst",
@@ -173,7 +173,7 @@ window.DADOS = {
     {
       "id": "receita_federal",
       "status": "ok",
-      "itens": 29,
+      "itens": 30,
       "erro": null
     },
     {
@@ -208,9 +208,9 @@ window.DADOS = {
     },
     {
       "id": "coaf",
-      "status": "ok",
-      "itens": 20,
-      "erro": null
+      "status": "falhou",
+      "itens": 0,
+      "erro": "respondeu, mas 0 itens reconhecidos"
     },
     {
       "id": "cade",
@@ -251,6 +251,132 @@ window.DADOS = {
   ],
   "noticias": [
     {
+      "id": "5ddd8ae840abb103",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "TRT-16, por meio do CEJUSC de 2º Grau, homologa acordo de mais de R$ 6 milhões em benefício de 436 trabalhadores(as)",
+      "link": "https://www.tst.jus.br/noticias?p_p_id=89Dk&p_p_lifecycle=0&refererPlid=10730&_89Dk_articleId=37697330&_89Dk_groupId=10157",
+      "resumo": "Baixe o áudio Reproduzir o áudio Pausar o áudio Aumentar o volume Diminuir o volume O Tribunal Regional do Trabalho da 16ª Região (Maranhão), por meio do Centro Judiciário de Métodos Consensuais de Solução de Disputas de 2º Grau (CEJUSC), homologou, nesta sexta-feira (4/12), um acordo em ação coleti",
+      "publicado_em": "2026-12-09T11:55:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "e2147c630173b06f",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Operador tem estabilidade mesmo sendo o único culpado pelo acidente de trabalho",
+      "link": "https://www.tst.jus.br/-/operador-tem-estabilidade-mesmo-sendo-o-unico-culpado-pelo-acidente-de-trabalho-1",
+      "resumo": "Baixe o áudio Reproduzir o áudio Pausar o áudio Aumentar o volume Diminuir o volume 09/12/2026 -  A Sexta Turma do Tribunal Superior do Trabalho manteve a estabilidade acidentária de um operador eletromecânico da Gomes e Veloso Serviços Ltda., de Garanhuns (PE), que se machucou ao se pendurar e se b",
+      "publicado_em": "2026-12-09T11:47:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "dd9d2cc041be162a",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Justiça do Trabalho reconhece trabalho doméstico análogo à escravidão de mulher explorada por mais de 70 anos",
+      "link": "https://www.tst.jus.br/-/justica-do-trabalho-reconhece-trabalho-domestico-analogo-a-escravidao-de-mulher-explorada-por-mais-de-70-anos",
+      "resumo": "Baixe o áudio Reproduzir o áudio Pausar o áudio Aumentar o volume Diminuir o volume 09/12/2026 - Por unanimidade, a 8ª Turma do Tribunal Regional do Trabalho da 1ª Região (TRT-RJ) reconheceu que uma trabalhadora doméstica viveu em condições análogas à escravidão por mais de 70 anos. O colegiado mant",
+      "publicado_em": "2026-12-09T11:38:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "78da3d72926e919b",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Empregada com deficiência física que passou mal no banheiro e ficou sem assistência será indenizada",
+      "link": "https://www.tst.jus.br/noticias?p_p_id=89Dk&p_p_lifecycle=0&refererPlid=10730&_89Dk_articleId=37697181&_89Dk_groupId=10157",
+      "resumo": "Baixe o áudio Reproduzir o áudio Pausar o áudio Aumentar o volume Diminuir o volume 09/12/2026 - O TRT-MG manteve a indenização de R$ 6 mil por danos morais a uma empregada com deficiência que trabalhava em um supermercado em Uberaba, no Triângulo Mineiro. Ela passou mal no banheiro durante o expedi",
+      "publicado_em": "2026-12-09T11:36:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "indenizacao",
+        "acao"
+      ],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "203ca67e6d2826c7",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Trabalhador que foi submetido a condições semelhantes à  escravidão quando tinha apenas 16 anos de idade vai receber indenização",
+      "link": "https://www.tst.jus.br/-/trabalhador-que-foi-submetido-a-condicoes-semelhantes-a-escravidao-quando-tinha-apenas-16-anos-de-idade-vai-receber-indenizacao",
+      "resumo": "Baixe o áudio Reproduzir o áudio Pausar o áudio Aumentar o volume Diminuir o volume 03/12/2026 -  A 2ª Turma do Tribunal Regional do Trabalho da 8ª Região (PA/AP) manteve a condenação da Volkswagen em ação individual por trabalho análogo à escravidão. A sessão de julgamento foi realizada em 2 de dez",
+      "publicado_em": "2026-12-09T11:26:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 88,
+      "tags": [
+        "julgamento",
+        "julga",
+        "condenacao",
+        "indenizacao",
+        "acao"
+      ],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "8b12abe838b0c904",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Jogadora do Flamengo será indenizada por lesões sofridas em 2021",
+      "link": "https://www.tst.jus.br/noticias?p_p_id=89Dk&p_p_lifecycle=0&refererPlid=10730&_89Dk_articleId=37696926&_89Dk_groupId=10157",
+      "resumo": "Baixe o áudio Reproduzir o áudio Pausar o áudio Aumentar o volume Diminuir o volume 09/12/2026 - A Sétima Turma do TST não admitiu recurso do Clube de Regatas do Flamengo, do Rio de Janeiro, contra decisão que o condenou por não ter contratado seguro de acidentes pessoais para uma atleta profissiona",
+      "publicado_em": "2026-12-09T11:20:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 60,
+      "tags": [
+        "decisao",
+        "recurso"
+      ],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "e7605ab1d6a376cb",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "13º salário: tudo que você precisa saber",
+      "link": "https://www.tst.jus.br/noticias?p_p_id=89Dk&p_p_lifecycle=0&refererPlid=10730&_89Dk_articleId=37696143&_89Dk_groupId=10157",
+      "resumo": "Baixe o áudio Reproduzir o áudio Pausar o áudio Aumentar o volume Diminuir o volume 09/12/2026 - Instituído em 1962, o 13º salário representa para o empregado brasileiro um alívio no orçamento doméstico e, por isso, é o mais aguardado dos salários. Devido a empregados com carteira assinada, aposenta",
+      "publicado_em": "2026-12-09T11:15:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "44a6badc7a031540",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Quarta-feira, 3 de dezembro, é celebrado o Dia Internacional da Pessoa com Deficiência",
+      "link": "https://www.tst.jus.br/-/quarta-feira-3-de-dezembro-e-celebrado-o-dia-internacional-da-pessoa-com-deficiencia",
+      "resumo": "Baixe o áudio Reproduzir o áudio Pausar o áudio Aumentar o volume Diminuir o volume 09/12/2026 - No mercado de trabalho, isso envolve desde o acesso ao emprego até o respeito aos direitos desses profissionais no dia a dia. As empresas devem oferecer condições adequadas de trabalho, promover a acessi",
+      "publicado_em": "2026-12-09T11:06:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
       "id": "3a7edaa9b60cd708",
       "fonte_id": "tst",
       "fonte_nome": "TST",
@@ -277,6 +403,22 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "76816579bfcc2a0c",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Trabalho temporário: saiba quais são os direitos garantidos por lei",
+      "link": "https://www.tst.jus.br/-/trabalho-temporario-saiba-quais-s%C3%A3o-os-direitos-garantidos-por-lei",
+      "resumo": "Contratos sazonais ganham força no comércio com a chegada das festas de fim de ano Imprimir 9/12/2026 – Com a proximidade das festas de fim de ano, o movimento do comércio aumenta e a demanda por trabalhadores em diferentes setores também cresce no país. Com a expectativa de elevação das vendas de N",
+      "publicado_em": "2026-12-09T08:54:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
     },
     {
       "id": "8f9d97300405ca7f",
@@ -314,6 +456,37 @@ window.DADOS = {
       "coletado_em": "2026-12-09T08:00:03-03:00"
     },
     {
+      "id": "75709a3b84f75dea",
+      "fonte_id": "trt2",
+      "fonte_nome": "TRT-2",
+      "titulo": "Evento celebra 85 anos da Justiça do Trabalho e destaca memória histórica do TRT-2",
+      "link": "https://ww2.trt2.jus.br/noticias/noticias/noticia/evento-celebra-85-anos-da-justica-do-trabalho-e-destaca-memoria-historica-do-trt-2",
+      "resumo": "",
+      "publicado_em": "2026-12-09T12:00:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "81743a0def303316",
+      "fonte_id": "trt15",
+      "fonte_nome": "TRT-15",
+      "titulo": "Seminário da EJud-15 debate impactos da ludopatia na saúde mental e nas relações de trabalho",
+      "link": "https://trt15.jus.br/noticia/2026/seminario-da-ejud-15-debate-impactos-da-ludopatia-na-saude-mental-e-nas-relacoes-de",
+      "resumo": "Seminário da EJud-15 debate impactos da ludopatia na saúde mental e nas relações de trabalho anagatto Qua, 09/12/2026 - 10:58 Seminário da EJud-15 debate impactos da ludopatia na saúde mental e nas relações de trabalho Conteúdo da Notícia A Escola Judicial do Tribunal Regional do Trabalho da 15ª Reg",
+      "publicado_em": "2026-12-09T10:58:41-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 38,
+      "tags": [
+        "judicial",
+        "seminario"
+      ],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
       "id": "5e7524f2c3448ade",
       "fonte_id": "trt15",
       "fonte_nome": "TRT-15",
@@ -326,6 +499,38 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "6274299c415ef7a9",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "TJSP participa de campanha conjunta de doação de sangue",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116261&pagina=1",
+      "resumo": "Ação realizada na Sefaz coletou 135 bolsas.\n \n\tO Tribunal de Justiça participou, nos dias 26 e 27 de novembro, de mais uma edição da campanha",
+      "publicado_em": "2026-12-09T12:00:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "6986fb0f472ce6c0",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Fachin destaca avanços do Judiciário nos 300 dias do pacto contra o feminicídio",
+      "link": "https://noticias.stf.jus.br/postsnoticias/fachin-destaca-avancos-do-judiciario-nos-300-dias-do-pacto-contra-o-feminicidio/",
+      "resumo": "Prazo médio para concessão de medidas protetivas de urgência caiu de 16 dias para 48 horas",
+      "publicado_em": "2026-12-09T12:36:26-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 52,
+      "tags": [
+        "prazo"
+      ],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
     },
     {
       "id": "de38e255210ccb74",
@@ -359,6 +564,256 @@ window.DADOS = {
         "processo"
       ],
       "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "4989be9fe2dabe3d",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Vai à Câmara proibição de ultraprocessados nas cantinas escolares",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/vai-a-camara-proibicao-de-ultraprocessados-nas-cantinas-escolares",
+      "resumo": "",
+      "publicado_em": "2026-12-09T12:48:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "8c061107dcdbde83",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Meia-entrada e bolsas para alunos de cursinhos populares vai à Câmara",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/meia-entrada-e-bolsas-para-alunos-de-cursinhos-populares-vai-a-camara",
+      "resumo": "",
+      "publicado_em": "2026-12-09T12:45:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "e5929bd4a8cbf2d9",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "CE aprova política para ampliar acesso de estudantes a arte e cultura",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/ce-aprova-politica-para-ampliar-acesso-de-estudantes-a-arte-e-cultura",
+      "resumo": "",
+      "publicado_em": "2026-12-09T12:36:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "709df869bfef7cc9",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Extorsão sexual pode se tornar crime",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/extorsao-sexual-pode-se-tornar-crime",
+      "resumo": "",
+      "publicado_em": "2026-12-09T12:29:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "d4e1e1a6a7caeb50",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "CE aprova funções pedagógicas em secretarias de educação como magistério",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/ce-aprova-funcoes-pedagogicas-em-secretarias-de-educacao-como-magisterio",
+      "resumo": "",
+      "publicado_em": "2026-12-09T12:27:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "610a9b753add9a1f",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Vai à sanção Dia Nacional da Previdência Complementar",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/vai-a-sancao-dia-nacional-da-previdencia-complementar",
+      "resumo": "",
+      "publicado_em": "2026-12-09T12:25:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 62,
+      "tags": [
+        "sancao",
+        "vai a sancao"
+      ],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "222db2e6ba6fe098",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Vai ao Plenário previsão de reabilitação on-line para pessoa com deficiência",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/vai-ao-plenario-previsao-de-reabilitacao-on-line-para-pessoa-com-deficiencia",
+      "resumo": "",
+      "publicado_em": "2026-12-09T12:21:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "575cae43d0dc4abf",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Comissão aprova criação de cargos para juiz e servidores no TRT do Ceará",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/comissao-aprova-criacao-de-cargos-para-juiz-e-servidores-no-trt-do-ceara",
+      "resumo": "",
+      "publicado_em": "2026-12-09T12:10:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "660ae461b867cf6c",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Vai à Câmara proibição do uso de PMMA para fins estéticos",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/vai-a-camara-proibicao-do-uso-de-pmma-para-fins-esteticos",
+      "resumo": "",
+      "publicado_em": "2026-12-09T12:01:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "f533777836ce0483",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Romaria fluvial entre SE e AL pode ser reconhecida como manifestação cultural",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/romaria-fluvial-entre-se-e-al-pode-ser-reconhecida-como-manifestacao-cultural",
+      "resumo": "",
+      "publicado_em": "2026-12-09T11:56:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "73e63423fcbf777f",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "CCT aprova ênfase em inteligência artificial na educação digital das escolas",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/cct-aprova-enfase-em-inteligencia-artificial-na-educacao-digital-das-escolas",
+      "resumo": "",
+      "publicado_em": "2026-12-09T11:42:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "34f9c0df41d14998",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Estupro e feminicídio podem se tornar crimes imprescritíveis",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/estupro-e-feminicidio-podem-se-tornar-crimes-imprescritiveis",
+      "resumo": "",
+      "publicado_em": "2026-12-09T11:34:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "867da49f28f1d27d",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Vacinação contra o HPV para idades de 9 a 25 anos vai à Câmara",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/vacinacao-contra-o-hpv-para-idades-de-9-a-25-anos-vai-a-camara",
+      "resumo": "",
+      "publicado_em": "2026-12-09T11:33:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "c6b612f935d5cfbf",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Novos cargos de juiz para TRT no Rio Grande do Sul vão a Plenário",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/novos-cargos-de-juiz-para-trt-no-rio-grande-do-sul-vao-a-plenario",
+      "resumo": "",
+      "publicado_em": "2026-12-09T11:19:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "45063005ff477285",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "CAS aprova novas regras para registro e anuidades de engenheiros e agrônomos",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/cas-aprova-novas-regras-para-registro-e-anuidades-de-engenheiros-e-agronomos",
+      "resumo": "",
+      "publicado_em": "2026-12-09T11:15:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 62,
+      "tags": [
+        "novas regras",
+        "aprova"
+      ],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "9549e359aa6795be",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "CAS aprova campanhas sobre câncer de próstata em locais de grande circulação",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/cas-aprova-campanhas-sobre-cancer-de-prostata-em-locais-de-grande-circulacao",
+      "resumo": "",
+      "publicado_em": "2026-12-09T11:03:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
     },
     {
       "id": "e3a64d57225e4bae",
@@ -620,6 +1075,22 @@ window.DADOS = {
       "coletado_em": "2026-12-09T11:00:02-03:00"
     },
     {
+      "id": "81e8a88dddc7a119",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Painel Receita conquista 1º lugar no 31º Prêmio Tesouro Nacional",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/painel-receita-conquista-1o-lugar-no-31o-premio-tesouro-nacional",
+      "resumo": "",
+      "publicado_em": "2026-12-09T11:34:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 28,
+      "tags": [
+        "premio"
+      ],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
       "id": "53b7fabba45d8272",
       "fonte_id": "receita_federal",
       "fonte_nome": "Receita Federal",
@@ -634,13 +1105,13 @@ window.DADOS = {
       "coletado_em": "2026-12-09T11:00:02-03:00"
     },
     {
-      "id": "aa2d85eb6583b1d4",
+      "id": "cb64f5c06c87bbf7",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
-      "titulo": "Boulos sobre Orçamento Participativo: ‘Ninguém sabe melhor o que um bairro precisa do que quem mora lá’",
-      "link": "https://agenciagov.ebc.com.br/noticias/202612/2018ninguem-sabe-melhor-o-que-um-bairro-precisa-do-que-quem-mora-la2019-diz-boulos-sobre-orcamento-participativo-federal",
+      "titulo": "Governo apresenta resultados das ações de enfrentamento ao feminicídio",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/com-participacao-de-lula-governo-apresenta-resultados-das-acoes-de-enfrentamento-ao-feminicidio-assista",
       "resumo": "",
-      "publicado_em": "2026-12-09T10:38:00-03:00",
+      "publicado_em": "2026-12-09T11:25:00-03:00",
       "dia": "2026-12-09",
       "data_estimada": false,
       "score": 40,
@@ -648,13 +1119,41 @@ window.DADOS = {
       "coletado_em": "2026-12-09T11:00:02-03:00"
     },
     {
-      "id": "cb64f5c06c87bbf7",
+      "id": "ec7736ae07548830",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
-      "titulo": "Governo apresenta resultados das ações de enfrentamento ao feminicídio",
-      "link": "https://agenciagov.ebc.com.br/noticias/202612/com-participacao-de-lula-governo-apresenta-resultados-das-acoes-de-enfrentamento-ao-feminicidio-assista",
+      "titulo": "Número de nascimentos aumenta em 2025 após seis anos de queda",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/numero-de-nascimentos-aumenta-em-2025-apos-seis-anos-de-queda",
       "resumo": "",
-      "publicado_em": "2026-12-09T09:27:00-03:00",
+      "publicado_em": "2026-12-09T11:03:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "ca154137580a8843",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Governo cobra R$ 29,5 milhões de influenciadores digitais por propaganda ilegal de bets",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/agu-cobra-r-29-5-milhoes-de-influenciadores-digitais-por-propaganda-ilegal-de-bets",
+      "resumo": "",
+      "publicado_em": "2026-12-09T11:00:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "aa2d85eb6583b1d4",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Boulos sobre Orçamento Participativo: ‘Ninguém sabe melhor o que um bairro precisa do que quem mora lá’",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/2018ninguem-sabe-melhor-o-que-um-bairro-precisa-do-que-quem-mora-la2019-diz-boulos-sobre-orcamento-participativo-federal",
+      "resumo": "",
+      "publicado_em": "2026-12-09T10:38:00-03:00",
       "dia": "2026-12-09",
       "data_estimada": false,
       "score": 40,
@@ -674,6 +1173,82 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "2ef7052cf26a34b2",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Eduardo Braga fecha acordo com governo e propõe CBS de 10,5% para 2027",
+      "link": "https://www.congressoemfoco.com.br/noticia/132316/eduardo-braga-fecha-acordo-com-governo-e-propoe-cbs-de-10-5-para-2027",
+      "resumo": "Percentual é inferior aos 11,3% calculados pelo TCU, e relator estima alíquota média efetiva de 7,1% sobre uma cesta padrão de consumo das famílias. Proposta será votada na Comissão de Assuntos Econômicos.",
+      "publicado_em": "2026-12-09T11:37:07-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 52,
+      "tags": [
+        "cbs"
+      ],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "6295297f3c4baf0b",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Jorge Oliveira e Antonio Anastasia tomam posse no comando do TCU",
+      "link": "https://www.congressoemfoco.com.br/noticia/132314/jorge-oliveira-e-antonio-anastasia-tomam-posse-no-comando-do-tcu",
+      "resumo": "Cerimônia de posse reuniu os presidentes da Câmara, do Senado e do STF, além do vice-presidente da República, Geraldo Alckmin.",
+      "publicado_em": "2026-12-09T11:29:38-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 22,
+      "tags": [
+        "posse"
+      ],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "c6111f0779e58963",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Janja chora ao pedir um Brasil onde mulheres possam viver sem medo",
+      "link": "https://www.congressoemfoco.com.br/noticia/132311/janja-chora-ao-pedir-um-brasil-onde-mulheres-possam-viver-sem-medo",
+      "resumo": "Primeira-dama lamentou as mortes provocadas pela violência de gênero e fez um apelo pela continuidade das ações conjuntas entre os Três Poderes.",
+      "publicado_em": "2026-12-09T10:57:40-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "064bacf6cd356be3",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Vai ao plenário projeto que autoriza divulgação de flagrantes em lojas",
+      "link": "https://www.congressoemfoco.com.br/noticia/132310/vai-ao-plenario-projeto-que-autoriza-divulgacao-de-flagrantes-em-lojas",
+      "resumo": "Divulgação deverá se restringir a registros dos sistemas próprios de monitoramento, com aviso prévio ao público sobre a captação de imagens e áudios.",
+      "publicado_em": "2026-12-09T10:52:12-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "8641b04998f36e95",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Valdemar defende Nikolas e diz que pedirá a Flávio que volte ao Brasil",
+      "link": "https://www.congressoemfoco.com.br/noticia/132309/valdemar-defende-nikolas-e-diz-que-pedira-a-flavio-que-volte-ao-brasil",
+      "resumo": "Em meio à crise no PL, presidente do partido vai aos Estados Unidos tentar selar uma trégua entre Eduardo Bolsonaro e Nikolas Ferreira e convencer Flávio a retornar ao país.",
+      "publicado_em": "2026-12-09T10:42:12-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
     },
     {
       "id": "a95f3c5b71d66964",
@@ -819,6 +1394,147 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "84104d09b08f1cce",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Audiência discute impacto da inteligência artificial na violência sexual contra crianças e adolescentes",
+      "link": "https://www.camara.leg.br/noticias/1327189-audiencia-discute-impacto-da-inteligencia-artificial-na-violencia-sexual-contra-criancas-e-adolescentes",
+      "resumo": "",
+      "publicado_em": "2026-12-09T12:54:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "9a5535677814c768",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate regras para a produção e venda de suplementos alimentares",
+      "link": "https://www.camara.leg.br/noticias/1327105-comissao-debate-regras-para-a-producao-e-venda-de-suplementos-alimentares",
+      "resumo": "",
+      "publicado_em": "2026-12-09T12:02:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "6e9575f3d16a0ce8",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova proposta que torna hediondos o furto, o roubo e a receptação de fios e cabos",
+      "link": "https://www.camara.leg.br/noticias/1327677-comissao-aprova-proposta-que-torna-hediondos-o-furto-o-roubo-e-a-receptacao-de-fios-e-cabos",
+      "resumo": "",
+      "publicado_em": "2026-12-09T12:01:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "e354804557fa9c9b",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate direitos de bancários com transtorno do espectro autista",
+      "link": "https://www.camara.leg.br/noticias/1327584-comissao-debate-direitos-de-bancarios-com-transtorno-do-espectro-autista",
+      "resumo": "",
+      "publicado_em": "2026-12-09T11:48:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "4456f37fd0348e3b",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova direito da mulher a acompanhante mesmo em áreas restritas de unidades de saúde",
+      "link": "https://www.camara.leg.br/noticias/1326756-comissao-aprova-direito-da-mulher-a-acompanhante-mesmo-em-areas-restritas-de-unidades-de-saude",
+      "resumo": "",
+      "publicado_em": "2026-12-09T11:48:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "8b3074e769d02426",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova projeto que agiliza proteção de crianças e adolescentes vítimas de violência doméstica",
+      "link": "https://www.camara.leg.br/noticias/1327599-comissao-aprova-projeto-que-agiliza-protecao-de-criancas-e-adolescentes-vitimas-de-violencia-domestica",
+      "resumo": "",
+      "publicado_em": "2026-12-09T11:34:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "8252c4bcc77bcf7a",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova pagamento a leiloeiro quando leilão judicial for cancelado em razão de acordo",
+      "link": "https://www.camara.leg.br/noticias/1327602-comissao-aprova-pagamento-a-leiloeiro-quando-leilao-judicial-for-cancelado-em-razao-de-acordo",
+      "resumo": "",
+      "publicado_em": "2026-12-09T11:27:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "aprova",
+        "judicial"
+      ],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "5dab831b0a6e402e",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova preço mínimo e fundo de estabilização para o cultivo de cacau",
+      "link": "https://www.camara.leg.br/noticias/1327031-comissao-aprova-preco-minimo-e-fundo-de-estabilizacao-para-o-cultivo-de-cacau",
+      "resumo": "",
+      "publicado_em": "2026-12-09T11:16:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "e160085a42383dce",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova proposta que autoriza guarda municipal a abordar e revistar suspeitos de crimes",
+      "link": "https://www.camara.leg.br/noticias/1327624-comissao-aprova-proposta-que-autoriza-guarda-municipal-a-abordar-e-revistar-suspeitos-de-crimes",
+      "resumo": "",
+      "publicado_em": "2026-12-09T11:15:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
     },
     {
       "id": "c3131c6fe6212e10",
@@ -1017,6 +1733,23 @@ window.DADOS = {
         "cade"
       ],
       "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "aa1cb2a9bb1a9890",
+      "fonte_id": "anpd",
+      "fonte_nome": "ANPD",
+      "titulo": "ANPD publica Guia sobre Mecanismos de Aferição de Idade e estende prazo para plataformas se adaptarem",
+      "link": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-guia-sobre-mecanismos-de-afericao-de-idade-e-estende-prazo-para-plataformas-se-adaptarem-a-implantacao-dessas-solucoes",
+      "resumo": "Documento esclarece quando e como a idade dos usuários deve ser aferida na internet e detalha responsabilidades dos fornecedores do ECA Digital. Período de adaptação vai até 17/03",
+      "publicado_em": "2026-12-09T11:53:19-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "prazo",
+        "acao"
+      ],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
     },
     {
       "id": "8fdd076d3b6e166f",
@@ -5645,7 +6378,7 @@ window.DADOS = {
       "fonte_nome": "CNJ",
       "titulo": "Presidente do CNJ apresenta Pena Justa em evento com Corte Constitucional da Colômbia",
       "link": "https://www.cnj.jus.br/presidente-do-cnj-apresenta-pena-justa-em-evento-com-corte-constitucional-da-colombia/",
-      "resumo": "O presidente do Supremo Tribunal Federal (STF) e do Conselho Nacional de Justiça (CNJ), ministro Edson Fachin, apresentou, nesta segunda-feira (7), em Bogotá, na Colômbia, o Plano Pena Justa, elaborado a partir da decisão do STF que reconheceu o estado de coisas inconstitucional no sistema prisional",
+      "resumo": "O presidente do Supremo Tribunal Federal (STF) e do Conselho Nacional de Justiça (CNJ), ministro Edson Fachin, apresentou, nesta segunda-feira (7), em Bogotá, na Colômbia, o plano Pena Justa, elaborado a partir da decisão do STF que reconheceu o estado de coisas inconstitucional no sistema prisional",
       "publicado_em": "2026-12-07T12:00:00-03:00",
       "dia": "2026-12-07",
       "data_estimada": true,
@@ -6288,7 +7021,7 @@ window.DADOS = {
       "fonte_nome": "CNJ",
       "titulo": "21 Dias de Ativismo: Pena Justa Mulheres integra campanha de enfrentamento à violência",
       "link": "https://www.cnj.jus.br/21-dias-de-ativismo-pena-justa-mulheres-integra-campanha-de-enfrentamento-a-violencia/",
-      "resumo": "A conselheira do Conselho Nacional de Justiça (CNJ) Jaceguara Dantas visitou nesta sexta-feira (4) a Penitenciária Feminina do Distrito Federal, conhecida como Colmeia, para acompanhar a implementação do Pena Justa Mulheres, estratégia que incorpora perspectiva de gênero ao enfrentamento da situação",
+      "resumo": "A conselheira do Conselho Nacional de Justiça (CNJ) Jaceguara Dantas visitou, nesta sexta-feira (4), a Penitenciária Feminina do Distrito Federal, conhecida como Colmeia, para acompanhar a implementação do Pena Justa Mulheres, estratégia que incorpora perspectiva de gênero ao enfrentamento da situaç",
       "publicado_em": "2026-12-05T12:00:00-03:00",
       "dia": "2026-12-05",
       "data_estimada": true,
@@ -6304,7 +7037,7 @@ window.DADOS = {
       "fonte_nome": "CNJ",
       "titulo": "Justiça Verde: CNJ defende fortalecimento dos NATs ambientais em evento",
       "link": "https://www.cnj.jus.br/justica-verde-cnj-defende-fortalecimento-dos-nats-ambientais-em-evento/",
-      "resumo": "O Conselheiro do CNJ Ilan Presser, presidente do Fórum Ambiental do Poder Judiciário (Fonamb) e supervisor da Política Nacional do Poder Judiciário para o Clima e o Meio Ambiente, conduziu nesta sexta-feira (4), em Manaus, o Workshop Justiça Verde 2026, realizado em parceria com o Tribunal Regional ",
+      "resumo": "O Conselheiro do CNJ Ilan Presser, presidente do Fórum Ambiental do Poder Judiciário (Fonamb) e supervisor da Política Nacional do Poder Judiciário para o Clima e o Meio Ambiente, conduziu nesta sexta-feira (4), em Manaus, o Workshop Justiça Verde 2026, realizado em parceria com o Tribunal Regional ",
       "publicado_em": "2026-12-05T12:00:00-03:00",
       "dia": "2026-12-05",
       "data_estimada": true,
@@ -8427,7 +9160,7 @@ window.DADOS = {
       "fonte_nome": "CNJ",
       "titulo": "Integração de ouvidorias judiciais amplia transparência e participação cidadã",
       "link": "https://www.cnj.jus.br/integracao-de-ouvidorias-judiciais-amplia-transparencia-e-participacao-cidada/",
-      "resumo": "Comunicação mais ágil e segura entre as ouvidorias judiciais, integração de sistemas, maior transparência e fortalecimento da participação cidadã na gestão do Poder Judiciário. Esses são alguns dos benefícios do Sistema Nacional de Ouvidorias de Justiça (OuvJus) que será desenvolvido e implantado a ",
+      "resumo": "Comunicação mais ágil e segura entre as ouvidorias judiciais, integração de sistemas, maior transparência e fortalecimento da participação cidadã na gestão do Poder Judiciário: esses são alguns dos benefícios do Sistema Nacional de Ouvidorias de Justiça (OuvJus) que será desenvolvido e implantado a ",
       "publicado_em": "2026-12-04T12:00:00-03:00",
       "dia": "2026-12-04",
       "data_estimada": true,
