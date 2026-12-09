@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-12-09T08:00:03-03:00",
+  "gerado_em": "2026-12-09T11:00:02-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -161,7 +161,7 @@ window.DADOS = {
     {
       "id": "senado",
       "status": "ok",
-      "itens": 17,
+      "itens": 20,
       "erro": null
     },
     {
@@ -251,6 +251,53 @@ window.DADOS = {
   ],
   "noticias": [
     {
+      "id": "3a7edaa9b60cd708",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "13º salário: tudo que você precisa saber",
+      "link": "https://www.tst.jus.br/noticias?p_p_id=89Dk&p_p_lifecycle=0&refererPlid=10730&_89Dk_articleId=37695818&_89Dk_groupId=10157",
+      "resumo": "Baixe o áudio Reproduzir o áudio Pausar o áudio Aumentar o volume Diminuir o volume Instituído em 1962, o 13º salário representa para o empregado brasileiro um alívio no orçamento doméstico e, por isso, é o mais aguardado dos salários. Devido a empregados com carteira assinada, aposentados, pensioni",
+      "publicado_em": "2026-12-09T09:59:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "64e33c43eedea836",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Trabalho temporário ganha força no comércio com a chegada das festas de fim de ano",
+      "link": "https://www.tst.jus.br/-/trabalho-temporario-ganha-forca-no-comercio-com-a-chegada-das-festas-de-fim-de-ano",
+      "resumo": "Contratações sazonais reforçam equipes para Natal e Ano-Novo e podem abrir portas para oportunidades permanentes Imprimir 9/12/2026 – Com a proximidade das festas de fim de ano, o movimento do comércio aumenta e a demanda por trabalhadores em diferentes setores também cresce no país. Com a expectati",
+      "publicado_em": "2026-12-09T08:54:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "8f9d97300405ca7f",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "PSB é absolvido de indenizar família de piloto vítima do acidente que matou Eduardo Campos",
+      "link": "https://www.tst.jus.br/-/psb-e-absolvido-de-indenizar-familia-de-piloto-vitima-do-acidente-que-matou-eduardo-campos",
+      "resumo": "STF afastou vínculo de emprego entre o profissional e o partido Imprimir Resumo: A viúva do piloto que morreu no acidente aéreo que também vitimou o então candidato à Presidência Eduardo Campos, em agosto de 2014, pediu indenização por danos morais. A 2ª Turma do TST havia mantido a condenação do PS",
+      "publicado_em": "2026-12-09T08:00:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 76,
+      "tags": [
+        "condenacao",
+        "indenizar",
+        "indenizacao",
+        "acao"
+      ],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
       "id": "39f0f04e551a15fb",
       "fonte_id": "tst",
       "fonte_nome": "TST",
@@ -265,6 +312,711 @@ window.DADOS = {
         "condenada"
       ],
       "coletado_em": "2026-12-09T08:00:03-03:00"
+    },
+    {
+      "id": "5e7524f2c3448ade",
+      "fonte_id": "trt15",
+      "fonte_nome": "TRT-15",
+      "titulo": "14ª Câmara condena empresa de reciclagem por acidente com empregado",
+      "link": "https://trt15.jus.br/noticia/2026/14a-camara-condena-empresa-de-reciclagem-por-acidente-com-empregado",
+      "resumo": "14ª Câmara condena empresa de reciclagem por acidente com empregado anagatto Qua, 09/12/2026 - 10:10 14ª Câmara condena empresa de reciclagem por acidente com empregado Conteúdo da Notícia A 14ª Câmara do Tribunal Regional do Trabalho da 15ª Região condenou uma empresa de reciclagem de papel a pagar",
+      "publicado_em": "2026-12-09T10:10:15-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "de38e255210ccb74",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Confira a pauta do STF desta quarta-feira (9)",
+      "link": "https://noticias.stf.jus.br/postsnoticias/confira-a-pauta-do-stf-desta-quarta-feira-9/",
+      "resumo": "Sessão começa às 14h e será transmitida ao vivo pela Rádio e TV Justiça e pelo canal do STF no YouTube",
+      "publicado_em": "2026-12-09T09:11:53-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "adi"
+      ],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "f6420fa5223de6ba",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "STF vai decidir se cálculo da aposentadoria de pessoas com deficiência mudou após Reforma da Previdência",
+      "link": "https://noticias.stf.jus.br/postsnoticias/stf-vai-decidir-se-calculo-da-aposentadoria-de-pessoas-com-deficiencia-mudou-apos-reforma-da-previdencia/",
+      "resumo": "Tese a ser fixada no caso valerá para todos os processos semelhantes no país",
+      "publicado_em": "2026-12-09T08:38:23-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 60,
+      "tags": [
+        "tese",
+        "processo"
+      ],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "e3a64d57225e4bae",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Senado aprova pena maior para falsificação de alimentos, bebidas e cigarros",
+      "link": "https://www12.senado.leg.br/noticias/videos/2026/12/senado-aprova-pena-maior-para-falsificacao-de-alimentos-bebidas-e-cigarros",
+      "resumo": "",
+      "publicado_em": "2026-12-09T10:53:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "804fd387093e195e",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Vão a Plenário novas regras para infraestruturas do mercado financeiro",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/vao-a-plenario-novas-regras-para-infraestruturas-do-mercado-financeiro",
+      "resumo": "",
+      "publicado_em": "2026-12-09T10:50:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "novas regras"
+      ],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "16998abe6ee5c06c",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Vai à sanção Semana Nacional de Enfrentamento das Parasitoses Intestinais",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/vai-a-sancao-semana-nacional-de-enfrentamento-das-parasitoses-intestinais",
+      "resumo": "",
+      "publicado_em": "2026-12-09T10:46:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 62,
+      "tags": [
+        "sancao",
+        "vai a sancao"
+      ],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "23d4ee41e3b0a999",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Acompanhamento de medidas protetivas evita feminicídios, aponta estudo",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/acompanhamento-de-medidas-protetivas-evita-feminicidios-aponta-estudo",
+      "resumo": "",
+      "publicado_em": "2026-12-09T10:33:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "6a7712517583625b",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Projeto amplia diagnóstico precoce de fissura labiopalatina",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/projeto-amplia-diagnostico-precoce-de-fissura-labiopalatina",
+      "resumo": "",
+      "publicado_em": "2026-12-09T10:28:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "299be10d2eef26c0",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Observatório do Desenvolvimento Nacional no Senado passa na CCJ",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/observatorio-do-desenvolvimento-nacional-no-senado-passa-na-ccj",
+      "resumo": "",
+      "publicado_em": "2026-12-09T10:27:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "0e4c996cb5945534",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Maior pena para homicídio e lesão corporal contra vulneráveis vai à Câmara",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/maior-pena-para-homicidio-e-lesao-corporal-contra-vulneraveis-vai-a-camara",
+      "resumo": "",
+      "publicado_em": "2026-12-09T10:14:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "95c62af8756e22d3",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Divulgação de imagens de crimes em comércios vai a Plenário",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/divulgacao-de-imagens-de-crimes-em-comercios-vai-a-plenario",
+      "resumo": "",
+      "publicado_em": "2026-12-09T10:13:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "2c7d66a22dacd6d0",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Aprovado aumento de penas para uso de celulares em presídios",
+      "link": "https://www12.senado.leg.br/noticias/videos/2026/12/aprovado-aumento-de-penas-para-uso-de-celulares-em-presidios",
+      "resumo": "",
+      "publicado_em": "2026-12-09T09:52:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "aprovado",
+        "aprova"
+      ],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "db9628ce89bcb5be",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Aprovado padrão de segurança para motoristas profissionais",
+      "link": "https://www12.senado.leg.br/noticias/videos/2026/12/aprovado-padrao-de-seguranca-para-motoristas-profissionais",
+      "resumo": "",
+      "publicado_em": "2026-12-09T09:48:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "aprovado",
+        "aprova"
+      ],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "789c2d8d7d4561eb",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Senado Cultural Senador Eunício Oliveira abre as portas ao público",
+      "link": "https://www12.senado.leg.br/noticias/videos/2026/12/senado-cultural-senador-eunicio-oliveira-abre-as-portas-ao-publico",
+      "resumo": "",
+      "publicado_em": "2026-12-09T09:41:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "7e67784bbf8e1b0b",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Prioridades de municípios é tema de sessão de debates no Senado Federal",
+      "link": "https://www12.senado.leg.br/noticias/videos/2026/12/prioridades-de-municipios-e-tema-de-sessao-de-debates-no-senado-federal",
+      "resumo": "",
+      "publicado_em": "2026-12-09T09:25:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "8834aef2a2eee827",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Senado aumenta penas para falsificação de bebidas, alimentos e cigarros",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-aumenta-penas-para-falsificacao-de-bebidas-alimentos-e-cigarros",
+      "resumo": "",
+      "publicado_em": "2026-12-09T09:15:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "b74b08955f05d39b",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Adiada votação de projeto que pune discriminação bancária contra políticos",
+      "link": "https://www12.senado.leg.br/noticias/videos/2026/12/adiada-votacao-de-projeto-que-pune-discriminacao-bancaria-contra-politicos",
+      "resumo": "",
+      "publicado_em": "2026-12-09T09:09:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "adi",
+        "acao"
+      ],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "1358b14e939c778e",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Senado autoriza empréstimo de R$ 1,6 bi para prevenção de desastres climáticos",
+      "link": "https://www12.senado.leg.br/noticias/videos/2026/12/senado-autoriza-emprestimo-de-r-1-6-bi-para-prevencao-de-desastres-climaticos",
+      "resumo": "",
+      "publicado_em": "2026-12-09T09:04:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "a715483ef8a86b5c",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Projeto amplia combate ao uso ilegal de celulares em presídios",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-amplia-combate-ao-uso-ilegal-de-celulares-em-presidios",
+      "resumo": "",
+      "publicado_em": "2026-12-09T09:01:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "fb0c9b72599d79ca",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Senado avalia inclusão da IA no currículo dos ensinos fundamental e médio",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-avalia-inclusao-da-ia-no-curriculo-dos-ensinos-fundamental-e-medio",
+      "resumo": "",
+      "publicado_em": "2026-12-09T08:55:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "53b7fabba45d8272",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Dia Internacional de Combate à Corrupção reforça compromisso com a integridade",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/dia-internacional-de-combate-a-corrupcao-reforca-compromisso-com-a-integridade",
+      "resumo": "",
+      "publicado_em": "2026-12-09T09:09:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "aa2d85eb6583b1d4",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Boulos sobre Orçamento Participativo: ‘Ninguém sabe melhor o que um bairro precisa do que quem mora lá’",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/2018ninguem-sabe-melhor-o-que-um-bairro-precisa-do-que-quem-mora-la2019-diz-boulos-sobre-orcamento-participativo-federal",
+      "resumo": "",
+      "publicado_em": "2026-12-09T10:38:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "cb64f5c06c87bbf7",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Governo apresenta resultados das ações de enfrentamento ao feminicídio",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/com-participacao-de-lula-governo-apresenta-resultados-das-acoes-de-enfrentamento-ao-feminicidio-assista",
+      "resumo": "",
+      "publicado_em": "2026-12-09T09:27:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "b986628bcdadec89",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Assinatura GOV.BR bate recorde com 300 milhões de documentos assinados em 2026",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/assinatura-gov-br-bate-recorde-com-300-milhoes-de-documentos-assinados-em-2026",
+      "resumo": "",
+      "publicado_em": "2026-12-09T08:44:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "a95f3c5b71d66964",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Indústria de defensivos agrícolas pode ter impacto bilionário no caixa",
+      "link": "https://www.congressoemfoco.com.br/noticia/132308/industria-de-defensivos-agricolas-pode-ter-impacto-bilionario-no-caixa",
+      "resumo": "Diferença na tributação de ingredientes ativos e produtos prontos pode elevar em R$ 7,43 bilhões a antecipação de tributos na importação e afetar cadeia que reúne 14 mil empregos.",
+      "publicado_em": "2026-12-09T10:36:09-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "cade",
+        "acao"
+      ],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "b7bd8a226da96990",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "CCJ do Senado aprova tornar estupro e feminicídio imprescritíveis",
+      "link": "https://www.congressoemfoco.com.br/noticia/132307/ccj-do-senado-aprova-tornar-estupro-e-feminicidio-imprescritiveis",
+      "resumo": "Medida permitirá a responsabilização criminal dos agressores mesmo décadas após a prática dos crimes.",
+      "publicado_em": "2026-12-09T10:25:37-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "2b3c105c1d94827b",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "CCJ aprova texto que torna homicídio de adolescentes crime qualificado",
+      "link": "https://www.congressoemfoco.com.br/noticia/132305/ccj-aprova-texto-que-torna-homicidio-de-adolescentes-crime-qualificado",
+      "resumo": "Batizada de Lei Rodrigo Castanheira, proposta foi motivada pela morte do adolescente de 16 anos após agressões no Distrito Federal.",
+      "publicado_em": "2026-12-09T09:48:07-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "e21f71794149cc70",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Boulos explica saída do Psol e vê no PT melhor projeto para a esquerda",
+      "link": "https://www.congressoemfoco.com.br/noticia/132304/boulos-explica-saida-do-psol-e-ve-no-pt-melhor-projeto-para-a-esquerda",
+      "resumo": "Ministro defende decisão coletiva, descarta ataques à antiga legenda e afirma que mudança fortalecerá a mobilização dos movimentos sociais.",
+      "publicado_em": "2026-12-09T09:25:07-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "decisao",
+        "acao"
+      ],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "f91a7a1576da4356",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Grupo ligado a Boulos e Erika anuncia saída do Psol e filiação ao PT",
+      "link": "https://www.congressoemfoco.com.br/noticia/132302/grupo-ligado-a-boulos-e-erika-anuncia-saida-do-psol-e-filiacao-ao-pt",
+      "resumo": "Decisão da corrente Revolução Solidária foi anunciada pela deputada federal eleita Natália Boulos. Migração pode levar quatro parlamentares ao PT e reduzir em quase 29% a bancada do Psol na Câmara.",
+      "publicado_em": "2026-12-09T08:32:30-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "decisao",
+        "acao"
+      ],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "99ce7aa4b522ab24",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Ajuste fiscal: Corte em emendas deve cair de R$ 17 bi para R$ 11 bi",
+      "link": "https://www.congressoemfoco.com.br/noticia/132300/ajuste-fiscal-corte-em-emendas-deve-cair-de-r-17-bi-para-r-11-bi",
+      "resumo": "Relator na Câmara, Mauro Benevides Filho prevê reduzir o corte proposto originalmente pelo governo e concentrá-lo nas emendas de bancada. Pacote também restringe o crescimento das despesas dos Poderes.",
+      "publicado_em": "2026-12-09T08:08:54-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "dc2b7a4c606ffe30",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Deputados do Psol querem extinguir emendas de comissão no Congresso",
+      "link": "https://www.congressoemfoco.com.br/noticia/132299/deputados-do-psol-querem-extinguir-emendas-de-comissao-no-congresso",
+      "resumo": "Parlamentares defendem a recuperação da capacidade de planejamento do Estado e a redução da fragmentação dos recursos públicos.",
+      "publicado_em": "2026-12-09T08:02:05-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "recurso",
+        "acao"
+      ],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "a2733454c19cb519",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "21 Dias de Ativismo: Justiça leva prevenção à violência contra a mulher às escolas",
+      "link": "https://www.cnj.jus.br/21-dias-de-ativismo-justica-leva-prevencao-a-violencia-contra-a-mulher-as-escolas/",
+      "resumo": "A prevenção da violência contra meninas e mulheres deve começar na infância, por meio da educação para o respeito, da valorização das diferenças e da construção de relações baseadas na igualdade e no consentimento. É essa a proposta da campanha 21 Dias de Ativismo pelo Fim da Violência contra as",
+      "publicado_em": "2026-12-09T12:00:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-02T13:00:03-03:00"
+    },
+    {
+      "id": "d091b1a4c89d424a",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Fachin participa de solenidade pelos 300 dias do Pacto Brasil contra o Feminicídio nesta quarta (9/12)",
+      "link": "https://www.cnj.jus.br/fachin-participa-de-solenidade-pelos-300-dias-do-pacto-brasil-contra-o-feminicidio-nesta-quarta-9-12/",
+      "resumo": "O presidente do Conselho Nacional de Justiça (CNJ) e do Supremo Tribunal Federal (STF), ministro Edson Fachin, participa, nesta quarta-feira (9/12), da solenidade alusiva aos 300 dias do Pacto Nacional Brasil de Enfrentamento ao Feminicídio. A cerimônia será realizada às 9h, no Palácio do Planalto, ",
+      "publicado_em": "2026-12-09T12:00:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "c3131c6fe6212e10",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Câmara pode votar projeto do novo pacote fiscal nesta quarta-feira",
+      "link": "https://www.camara.leg.br/noticias/1327581-camara-pode-votar-projeto-do-novo-pacote-fiscal-nesta-quarta-feira",
+      "resumo": "",
+      "publicado_em": "2026-12-09T10:57:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "12c1c50e529a5f0f",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Câmara premia iniciativas de transparência e fiscalização dos recursos públicos",
+      "link": "https://www.camara.leg.br/noticias/1327580-camara-premia-iniciativas-de-transparencia-e-fiscalizacao-dos-recursos-publicos",
+      "resumo": "",
+      "publicado_em": "2026-12-09T10:57:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "recurso",
+        "acao"
+      ],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "dbe41979bbeb8bdc",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão externa debate cumprimento das regras do ECA Digital pelas plataformas",
+      "link": "https://www.camara.leg.br/noticias/1327049-comissao-externa-debate-cumprimento-das-regras-do-eca-digital-pelas-plataformas",
+      "resumo": "",
+      "publicado_em": "2026-12-09T09:27:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "cc391081948929d4",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate enquadramento automático de consumidores na Tarifa Hora Certa",
+      "link": "https://www.camara.leg.br/noticias/1326913-comissao-debate-enquadramento-automatico-de-consumidores-na-tarifa-hora-certa",
+      "resumo": "",
+      "publicado_em": "2026-12-09T08:52:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "8ee1b2c006af0985",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate implementação do Pacto Nacional de Prevenção aos Feminicídios",
+      "link": "https://www.camara.leg.br/noticias/1326973-comissao-debate-implementacao-do-pacto-nacional-de-prevencao-aos-feminicidios",
+      "resumo": "",
+      "publicado_em": "2026-12-09T08:50:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "65e021875160a549",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate implementação da rede de hospitais inteligentes do SUS",
+      "link": "https://www.camara.leg.br/noticias/1323416-comissao-debate-implementacao-da-rede-de-hospitais-inteligentes-do-sus",
+      "resumo": "",
+      "publicado_em": "2026-12-09T08:50:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "6188b69ca331b5fc",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate desafios estruturais que compõem o Custo Brasil",
+      "link": "https://www.camara.leg.br/noticias/1326940-comissao-debate-desafios-estruturais-que-compoem-o-custo-brasil",
+      "resumo": "",
+      "publicado_em": "2026-12-09T08:47:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "96f4f4b5d0ed429f",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate Plano Nacional de Políticas Culturais para os Povos Indígenas",
+      "link": "https://www.camara.leg.br/noticias/1326978-comissao-debate-plano-nacional-de-politicas-culturais-para-os-povos-indigenas",
+      "resumo": "",
+      "publicado_em": "2026-12-09T08:45:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T13:00:03-03:00"
+    },
+    {
+      "id": "ecf71c6c83d4650a",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão pode votar medida provisória do Desenrola Brasil 3.0",
+      "link": "https://www.camara.leg.br/noticias/1326535-comissao-pode-votar-medida-provisoria-do-desenrola-brasil-3-0",
+      "resumo": "",
+      "publicado_em": "2026-12-09T08:42:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 52,
+      "tags": [
+        "medida provisoria"
+      ],
+      "coletado_em": "2026-12-08T08:00:03-03:00"
+    },
+    {
+      "id": "673b42b1ff029ccc",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate impactos das enchentes no Rio Grande do Sul e balanço dos trabalhos",
+      "link": "https://www.camara.leg.br/noticias/1326999-comissao-debate-impactos-das-enchentes-no-rio-grande-do-sul-e-balanco-dos-trabalhos",
+      "resumo": "",
+      "publicado_em": "2026-12-09T08:40:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-08T17:00:03-03:00"
+    },
+    {
+      "id": "d0cdf72ec729f152",
+      "fonte_id": "cade",
+      "fonte_nome": "Cade",
+      "titulo": "Cade requisita dois servidores públicos para atuarem na Seção de Gestão Estratégica de Pessoas",
+      "link": "https://www.gov.br/cade/pt-br/assuntos/noticias/cade-requisita-dois-servidores-publicos-para-atuarem-na-secao-de-gestao-estrategica-de-pessoas",
+      "resumo": "",
+      "publicado_em": "2026-12-09T12:00:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": true,
+      "score": 50,
+      "tags": [
+        "cade"
+      ],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "d655703912cf5032",
+      "fonte_id": "cade",
+      "fonte_nome": "Cade",
+      "titulo": "Cade anuncia os vencedores da 4ª edição do Prêmio InovaCade",
+      "link": "https://www.gov.br/cade/pt-br/assuntos/noticias/cade-anuncia-os-vencedores-da-4a-edicao-do-premio-inovacade",
+      "resumo": "",
+      "publicado_em": "2026-12-09T12:00:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": true,
+      "score": 38,
+      "tags": [
+        "cade",
+        "premio"
+      ],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "417df7686d7825ed",
+      "fonte_id": "cade",
+      "fonte_nome": "Cade",
+      "titulo": "Cade e autoridade da concorrência do Quênia assinam Memorando de Entendimento",
+      "link": "https://www.gov.br/cade/pt-br/assuntos/noticias/cade-e-autoridade-da-concorrencia-do-quenia-assinam-memorando-de-entendimento",
+      "resumo": "",
+      "publicado_em": "2026-12-09T12:00:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": true,
+      "score": 50,
+      "tags": [
+        "cade"
+      ],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
     },
     {
       "id": "8fdd076d3b6e166f",
@@ -1537,6 +2289,22 @@ window.DADOS = {
       "coletado_em": "2026-12-08T17:00:03-03:00"
     },
     {
+      "id": "b6d2e9519eb9e40d",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Guilherme Boulos ressalta a importância da participação popular na política",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/guilherme-boulos-ressalta-a-importancia-da-participacao-popular-na-construcao-de-politicas-publicas-no-201cbom-dia-ministro201d-desta-quarta-9-12",
+      "resumo": "",
+      "publicado_em": "2026-12-08T14:42:00-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
       "id": "61e0d495fcced149",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
@@ -1921,6 +2689,23 @@ window.DADOS = {
       "coletado_em": "2026-12-09T08:00:03-03:00"
     },
     {
+      "id": "f8d426437bc4db02",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Randolfe revisita 16 anos de Senado e revela planos fora do Congresso",
+      "link": "https://www.congressoemfoco.com.br/noticia/132292/randolfe-revisita-16-anos-de-senado-e-revela-planos-fora-do-congresso",
+      "resumo": "Recordista do Prêmio Congresso em Foco, senador relembra momentos marcantes de sua trajetória, diz não ter arrependimentos, revela o destino de seus 51 prêmios e se põe à disposição de Lula.",
+      "publicado_em": "2026-12-08T16:59:54-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 16,
+      "tags": [
+        "visita",
+        "premio"
+      ],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
       "id": "4e2f5508564e4710",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -1949,6 +2734,20 @@ window.DADOS = {
       "coletado_em": "2026-12-09T08:00:03-03:00"
     },
     {
+      "id": "8c026a07bf961d4a",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Randolfe cobra para o Lula 4 a frente ampla que faltou no Lula 3",
+      "link": "https://www.congressoemfoco.com.br/noticia/132289/randolfe-cobra-para-o-lula-4-a-frente-ampla-que-faltou-no-lula-3",
+      "resumo": "Líder governista diz que faltou \"cara maior de frente ampla\" na atual gestão e alerta que a oposição terá força para requerer CPIs quando quiser no próximo Senado.",
+      "publicado_em": "2026-12-08T16:55:50-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
       "id": "9dbfb5882e4dcf46",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -1964,6 +2763,20 @@ window.DADOS = {
         "recurso"
       ],
       "coletado_em": "2026-12-09T08:00:03-03:00"
+    },
+    {
+      "id": "b53387a74687e1a9",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Randolfe: PT será \"atropelado pela história\" se não se abrir a aliados",
+      "link": "https://www.congressoemfoco.com.br/noticia/132286/randolfe-pt-sera-atropelado-pela-historia-se-nao-se-abrir-a-aliados",
+      "resumo": "Líder do governo aponta erros eleitorais do PT, critica a \"aversão\" da esquerda ao debate sobre segurança pública e defende abertura a outras lideranças no pós-Lula.",
+      "publicado_em": "2026-12-08T16:35:45-03:00",
+      "dia": "2026-12-08",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T11:00:02-03:00"
     },
     {
       "id": "3876f002f250864b",
@@ -2715,20 +3528,6 @@ window.DADOS = {
       "coletado_em": "2026-12-08T17:00:03-03:00"
     },
     {
-      "id": "673b42b1ff029ccc",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Comissão debate impactos das enchentes no Rio Grande do Sul e balanço dos trabalhos",
-      "link": "https://www.camara.leg.br/noticias/1326999-comissao-debate-impactos-das-enchentes-no-rio-grande-do-sul-e-balanco-dos-trabalhos",
-      "resumo": "",
-      "publicado_em": "2026-12-08T15:23:00-03:00",
-      "dia": "2026-12-08",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-12-08T17:00:03-03:00"
-    },
-    {
       "id": "20f596ef81ee2de2",
       "fonte_id": "camara",
       "fonte_nome": "Câmara dos Deputados",
@@ -2757,22 +3556,6 @@ window.DADOS = {
       "coletado_em": "2026-12-08T17:00:03-03:00"
     },
     {
-      "id": "8ee1b2c006af0985",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Comissão debate implementação do Pacto Nacional de Prevenção aos Feminicídios",
-      "link": "https://www.camara.leg.br/noticias/1326973-comissao-debate-implementacao-do-pacto-nacional-de-prevencao-aos-feminicidios",
-      "resumo": "",
-      "publicado_em": "2026-12-08T14:59:00-03:00",
-      "dia": "2026-12-08",
-      "data_estimada": false,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-12-08T17:00:03-03:00"
-    },
-    {
       "id": "072994f40494a692",
       "fonte_id": "camara",
       "fonte_nome": "Câmara dos Deputados",
@@ -2787,20 +3570,6 @@ window.DADOS = {
       "coletado_em": "2026-12-08T17:00:03-03:00"
     },
     {
-      "id": "6188b69ca331b5fc",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Comissão debate desafios estruturais que compõem o Custo Brasil",
-      "link": "https://www.camara.leg.br/noticias/1326940-comissao-debate-desafios-estruturais-que-compoem-o-custo-brasil",
-      "resumo": "",
-      "publicado_em": "2026-12-08T14:47:00-03:00",
-      "dia": "2026-12-08",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-12-08T17:00:03-03:00"
-    },
-    {
       "id": "7eed2cdef31f10ea",
       "fonte_id": "camara",
       "fonte_nome": "Câmara dos Deputados",
@@ -2808,20 +3577,6 @@ window.DADOS = {
       "link": "https://www.camara.leg.br/noticias/1326953-comissao-especial-pode-votar-nesta-quarta-feira-parecer-sobre-mudancas-no-codigo-de-transito",
       "resumo": "",
       "publicado_em": "2026-12-08T12:58:00-03:00",
-      "dia": "2026-12-08",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-12-08T13:00:03-03:00"
-    },
-    {
-      "id": "96f4f4b5d0ed429f",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Comissão debate Plano Nacional de Políticas Culturais para os Povos Indígenas",
-      "link": "https://www.camara.leg.br/noticias/1326978-comissao-debate-plano-nacional-de-politicas-culturais-para-os-povos-indigenas",
-      "resumo": "",
-      "publicado_em": "2026-12-08T11:30:00-03:00",
       "dia": "2026-12-08",
       "data_estimada": false,
       "score": 40,
@@ -2989,22 +3744,6 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-08T11:00:03-03:00"
-    },
-    {
-      "id": "ecf71c6c83d4650a",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Comissão pode votar medida provisória do Desenrola Brasil 3.0",
-      "link": "https://www.camara.leg.br/noticias/1326535-comissao-pode-votar-medida-provisoria-do-desenrola-brasil-3-0",
-      "resumo": "",
-      "publicado_em": "2026-12-08T07:54:00-03:00",
-      "dia": "2026-12-08",
-      "data_estimada": false,
-      "score": 52,
-      "tags": [
-        "medida provisoria"
-      ],
-      "coletado_em": "2026-12-08T08:00:03-03:00"
     },
     {
       "id": "a6e05c4105476cbb",
@@ -5810,6 +6549,20 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-04T13:00:03-03:00"
+    },
+    {
+      "id": "8e6eec0af4e4dcd1",
+      "fonte_id": "trt15",
+      "fonte_nome": "TRT-15",
+      "titulo": "3ª Câmara reconhece caráter discriminatório de dispensa após empregada relatar problemas de saúde",
+      "link": "https://trt15.jus.br/noticia/2026/3a-camara-reconhece-carater-discriminatorio-de-dispensa-apos-empregada-relatar",
+      "resumo": "3ª Câmara reconhece caráter discriminatório de dispensa após empregada relatar problemas de saúde anagatto Sex, 04/12/2026 - 10:27 3ª Câmara reconhece caráter discriminatório de dispensa após empregada relatar problemas de saúde Conteúdo da Notícia A 3ª Câmara do Tribunal Regional do Trabalho da 15ª",
+      "publicado_em": "2026-12-04T10:27:37-03:00",
+      "dia": "2026-12-04",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-02T13:00:03-03:00"
     },
     {
       "id": "29e490c9de50ab78",
@@ -10925,20 +11678,6 @@ window.DADOS = {
       "coletado_em": "2026-12-02T17:00:03-03:00"
     },
     {
-      "id": "8e6eec0af4e4dcd1",
-      "fonte_id": "trt15",
-      "fonte_nome": "TRT-15",
-      "titulo": "3ª Câmara reconhece caráter discriminatório de dispensa após empregada relatar problemas de saúde",
-      "link": "https://trt15.jus.br/noticia/2026/3a-camara-reconhece-carater-discriminatorio-de-dispensa-apos-empregada-relatar",
-      "resumo": "3ª Câmara reconhece caráter discriminatório de dispensa após empregada relatar problemas de saúde anagatto Qua, 02/12/2026 - 10:27 3ª Câmara reconhece caráter discriminatório de dispensa após empregada relatar problemas de saúde Conteúdo da Notícia A 3ª Câmara do Tribunal Regional do Trabalho da 15ª",
-      "publicado_em": "2026-12-02T10:27:37-03:00",
-      "dia": "2026-12-02",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-12-02T13:00:03-03:00"
-    },
-    {
       "id": "5851446dca5d63f4",
       "fonte_id": "tjsp",
       "fonte_nome": "TJSP",
@@ -13689,22 +14428,6 @@ window.DADOS = {
         "premio"
       ],
       "coletado_em": "2026-12-02T11:00:04-03:00"
-    },
-    {
-      "id": "a2733454c19cb519",
-      "fonte_id": "cnj",
-      "fonte_nome": "CNJ",
-      "titulo": "21 Dias de Ativismo: Justiça leva prevenção à violência contra a mulher às escolas",
-      "link": "https://www.cnj.jus.br/21-dias-de-ativismo-justica-leva-prevencao-a-violencia-contra-a-mulher-as-escolas/",
-      "resumo": "A prevenção da violência contra meninas e mulheres deve começar na infância, por meio da educação para o respeito, da valorização das diferenças e da construção de relações baseadas na igualdade e no consentimento. É essa a proposta da campanha 21 Dias de Ativismo pelo Fim da Violência contra as",
-      "publicado_em": "2026-12-02T12:00:00-03:00",
-      "dia": "2026-12-02",
-      "data_estimada": true,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-12-02T13:00:03-03:00"
     },
     {
       "id": "e166534d448289e8",
