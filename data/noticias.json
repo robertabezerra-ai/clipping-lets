@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-10T13:00:03-03:00",
+  "gerado_em": "2026-12-10T17:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -126,7 +126,7 @@
       "id": "stj",
       "status": "falhou",
       "itens": 0,
-      "erro": "falhou após 3 tentativas: 400 Client Error: Bad Request for url: https://www.stj.jus.br/sites/portalp/Inicio"
+      "erro": "'padrao_link'"
     },
     {
       "id": "tst",
@@ -148,9 +148,9 @@
     },
     {
       "id": "tjsp",
-      "status": "ok",
-      "itens": 10,
-      "erro": null
+      "status": "falhou",
+      "itens": 0,
+      "erro": "falhou após 3 tentativas: HTTPSConnectionPool(host='www.tjsp.jus.br', port=443): Read timed out. (read timeout=20)"
     },
     {
       "id": "pgfn",
@@ -161,7 +161,7 @@
     {
       "id": "senado",
       "status": "ok",
-      "itens": 20,
+      "itens": 19,
       "erro": null
     },
     {
@@ -173,7 +173,7 @@
     {
       "id": "receita_federal",
       "status": "ok",
-      "itens": 30,
+      "itens": 29,
       "erro": null
     },
     {
@@ -239,7 +239,7 @@
     {
       "id": "governo_federal",
       "status": "ok",
-      "itens": 20,
+      "itens": 19,
       "erro": null
     },
     {
@@ -250,6 +250,22 @@
     }
   ],
   "noticias": [
+    {
+      "id": "e94f312b2317746e",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Correição no TRT-15 destaca boas práticas e iniciativas de acesso à Justiça",
+      "link": "https://www.tst.jus.br/-/correicao-no-trt-15-destaca-boas-praticas-e-iniciativas-de-acesso-a-justica",
+      "resumo": "Ata publicada pela Corregedoria-Geral apresenta resultados na conciliação, indicadores de desempenho e medidas para aprimorar a prestação jurisdicional Imprimir 10/12/2026 – A Corregedoria-Geral da Justiça do Trabalho (CGJT) publicou a ata da correição ordinária realizada no Tribunal Regional do Tra",
+      "publicado_em": "2026-12-10T15:07:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
     {
       "id": "3a610d606a14f971",
       "fonte_id": "tst",
@@ -397,6 +413,22 @@
       "coletado_em": "2026-12-10T08:00:03-03:00"
     },
     {
+      "id": "b054be2ca7aefe7c",
+      "fonte_id": "trt2",
+      "fonte_nome": "TRT-2",
+      "titulo": "Banco é condenado por danos morais em caso de empregada que desenvolveu transtornos psiquiátricos",
+      "link": "https://ww2.trt2.jus.br/noticias/noticias/noticia/banco-e-condenado-por-danos-morais-em-caso-de-empregada-que-desenvolveu-transtornos-psiquiatricos",
+      "resumo": "",
+      "publicado_em": "2026-12-10T12:00:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": true,
+      "score": 50,
+      "tags": [
+        "condenado"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
       "id": "0f09e8f91c3d10ee",
       "fonte_id": "trt15",
       "fonte_nome": "TRT-15",
@@ -427,6 +459,69 @@
       "coletado_em": "2026-12-10T13:00:03-03:00"
     },
     {
+      "id": "2d43489bb0eb21fe",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Ministro Fachin reafirma compromisso do STF com promoção e proteção dos direitos humanos",
+      "link": "https://noticias.stf.jus.br/postsnoticias/ministro-fachin-reafirma-compromisso-do-stf-com-promocao-e-protecao-dos-direitos-humanos/",
+      "resumo": "Presidente destacou a importância da atuação do Judiciário para garantir direitos constitucionais e tratados internacionais",
+      "publicado_em": "2026-12-10T16:39:17-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "50840aed3a7573cc",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Profissionais de beleza pedem no STF redução de impostos para serviços de saúde",
+      "link": "https://noticias.stf.jus.br/postsnoticias/profissionais-de-beleza-pedem-no-stf-reducao-de-impostos-para-servicos-de-saude/",
+      "resumo": "Entidade questiona exclusão de esteticistas, acupunturistas e massoterapeutas do benefício previsto na Reforma Tributária",
+      "publicado_em": "2026-12-10T16:26:24-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 68,
+      "tags": [
+        "reforma tributaria",
+        "imposto"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "709cc7fd668deeec",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Modernização do Sistema de Justiça: grupo de trabalho faz última reunião de 2026",
+      "link": "https://noticias.stf.jus.br/postsnoticias/modernizacao-do-sistema-de-justica-grupo-de-trabalho-faz-ultima-reuniao-de-2026/",
+      "resumo": "Em dois dias de atividades, colegiado analisou 64 propostas e contribuições da sociedade civil; novos encontros estão previstos para fevereiro de 2027",
+      "publicado_em": "2026-12-10T15:31:22-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "7595ffc08c925c46",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Universidade Federal de Campina Grande vence segunda edição do STF Moot",
+      "link": "https://noticias.stf.jus.br/postsnoticias/universidade-federal-de-campina-grande-vence-segunda-edicao-do-stf-moot/",
+      "resumo": "Disputa terminou empatada em pontos e foi definida por critério de desempate previsto no edital",
+      "publicado_em": "2026-12-10T14:27:44-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
       "id": "66e3827afa0dd0e7",
       "fonte_id": "stf",
       "fonte_nome": "STF",
@@ -441,6 +536,174 @@
         "adi"
       ],
       "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
+      "id": "ba5167675f0930f4",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Leila Barros e atletas olímpicos recebem homenagem no Senado",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/leila-barros-e-atletas-olimpicos-recebem-homenagem-no-senado",
+      "resumo": "",
+      "publicado_em": "2026-12-10T16:23:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 20,
+      "tags": [
+        "homenagem"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "7ebbe4f891ee9139",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Uso de cães farejadores na fiscalização agropecuária segue para o Plenário",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/uso-de-caes-farejadores-na-fiscalizacao-agropecuaria-segue-para-o-plenario",
+      "resumo": "",
+      "publicado_em": "2026-12-10T15:55:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "d235a7a108c6e62c",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Vai à CCJ projeto que restringe benefícios penais para criminosos profissionais",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/vai-a-ccj-projeto-que-restringe-beneficios-penais-para-criminosos-profissionais",
+      "resumo": "",
+      "publicado_em": "2026-12-10T14:06:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "223a80e393d36b9d",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Girão pede fiscalização dos gastos com reforma do Castelão",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/girao-pede-fiscalizacao-dos-gastos-com-reforma-do-castelao-1",
+      "resumo": "",
+      "publicado_em": "2026-12-10T13:56:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "93b9da6c7ee2eedf",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "CSP analisa projeto sobre abate de drones por forças de segurança",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/csp-analisa-projeto-sobre-abate-de-drones-por-forcas-de-seguranca",
+      "resumo": "",
+      "publicado_em": "2026-12-10T13:47:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "967292b667e11a74",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Projeto sobre habeas corpus vai ao Plenário",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-sobre-habeas-corpus-vai-ao-plenario",
+      "resumo": "",
+      "publicado_em": "2026-12-10T13:40:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "55d1e0ea0733ab51",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Redistribuição de recursos para pesquisa na Amazônia vai à Câmara",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/redistribuicao-de-recursos-para-pesquisa-na-amazonia-vai-a-camara",
+      "resumo": "",
+      "publicado_em": "2026-12-10T13:36:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "recurso"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "bd5e3be248d20505",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "CCJ aprova projeto que torna crimes de estupro e feminicídio imprescritíveis",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/ccj-aprova-projeto-que-torna-crimes-de-estupro-e-feminicidio-imprescritiveis",
+      "resumo": "",
+      "publicado_em": "2026-12-10T13:25:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "7b5ac746296879eb",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Projeto sobre formação para profissão de turismólogo avança no Senado",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-sobre-formacao-para-profissao-de-turismologo-avanca-no-senado",
+      "resumo": "",
+      "publicado_em": "2026-12-10T13:22:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "434dad055490ca86",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "CAS cobrará cumprimento de leis que garantem tratamento de câncer no SUS",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/cas-cobrara-cumprimento-de-leis-que-garantem-tratamento-de-cancer-no-sus",
+      "resumo": "",
+      "publicado_em": "2026-12-10T13:20:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "c9321d5589f450f7",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Senado aprova PEC do ajuste fiscal; texto vai à Câmara",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-texto-vai-a-camara",
+      "resumo": "",
+      "publicado_em": "2026-12-10T13:09:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
     },
     {
       "id": "6bb4a2684a75129a",
@@ -653,6 +916,54 @@
       "coletado_em": "2026-12-10T08:00:03-03:00"
     },
     {
+      "id": "a278b07bb6ab9fca",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Receita Federal e Polícia Civil apreendem cerca de 51 kg de anabolizantes e canetas emagrecedoras em Cajazeiras",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-policia-civil-apreendem-cerca-de-51-kg-de-anabolizantes-e-canetas-emagrecedoras-em-cajazeiras",
+      "resumo": "",
+      "publicado_em": "2026-12-10T14:47:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 26,
+      "tags": [
+        "apreende"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "1aa45cd5acd56b77",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Receita Federal e Polícia Civil realizam Operação Agreste Legal em Caruaru",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-policia-civil-realizam-operacao-agreste-legal-em-caruaru",
+      "resumo": "",
+      "publicado_em": "2026-12-10T14:33:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "ead4e7c3664260a6",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Receita Federal e Polícia Civil apreendem mais de mil comprimidos de ecstasy em Mossoró/RN",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-policia-civil-apreendem-mais-de-mil-comprimidos-de-ecstasy-em-mossoro-rn",
+      "resumo": "",
+      "publicado_em": "2026-12-10T14:30:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 26,
+      "tags": [
+        "apreende"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
       "id": "f89222009ab76821",
       "fonte_id": "receita_federal",
       "fonte_nome": "Receita Federal",
@@ -681,6 +992,181 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-10T13:00:03-03:00"
+    },
+    {
+      "id": "ef7e865c2b6df2f1",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Gênero na segurança pública: mulheres têm mais escolaridade, mas enfrentam desigualdades nas corporações",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/genero-na-seguranca-publica-mulheres-sao-mais-escolarizadas-mas-barreiras-e-violencias-ainda-aparecem-como-desafios-nas-corporacoes",
+      "resumo": "",
+      "publicado_em": "2026-12-10T12:00:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "5f54c33e50775404",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Sinesp CAD 3.0 chega ao Espírito Santo e amplia integração das forças de segurança no estado",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/sinesp-cad-3-0-chega-ao-espirito-santo-e-amplia-integracao-das-forcas-de-seguranca-no-estado",
+      "resumo": "",
+      "publicado_em": "2026-12-10T12:00:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "f4ef6e76e07c351e",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Senasp promove seminário internacional para fortalecer a integração de dados de segurança pública",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/senasp-promove-seminario-internacional-para-fortalecer-a-integracao-de-dados-de-seguranca-publica",
+      "resumo": "",
+      "publicado_em": "2026-12-10T12:00:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": true,
+      "score": 36,
+      "tags": [
+        "acao",
+        "seminario"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "1cd9feab8ef11f4e",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Objetivo do Conselhão é ouvir, o que não ocorreria numa autocracia, diz Alckmin",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/objetivo-do-conselhao-e-ouvir-o-que-nao-ocorreria-numa-autocracia-diz-alckmin",
+      "resumo": "",
+      "publicado_em": "2026-12-10T16:43:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "9ae9815e30f6700d",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Lula e Alckmin são diplomados presidente e vice no TSE nesta quinta (10)",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/lula-e-alckmin-sao-diplomados-presidente-e-vice-no-tse-nesta-quinta-10",
+      "resumo": "",
+      "publicado_em": "2026-12-10T16:31:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 26,
+      "tags": [
+        "diploma"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "6369eec1299fc277",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Moradores de um em cada cinco domicílios do Brasil viajaram em 2025",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/moradores-de-um-em-cada-cinco-domicilios-do-brasil-viajaram-em-2025",
+      "resumo": "",
+      "publicado_em": "2026-12-10T15:08:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "9505da846eb3f0cd",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Conselhão realiza reunião plenária conduzida por Geraldo Alckmin",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/conselhao-realiza-reuniao-plenaria-conduzida-por-geraldo-alckmin",
+      "resumo": "",
+      "publicado_em": "2026-12-10T14:55:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "ba55e32ad5b5f3fa",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Setor de serviços tem crescimento de 1,2% no acumulado do ano",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/setor-de-servicos-tem-crescimento-de-1-2-no-acumulado-do-ano",
+      "resumo": "",
+      "publicado_em": "2026-12-10T14:49:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "962ea01a004fe882",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Ministério destina 13,5 mil vagas às universidades federais para ampliar cursos",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/ministerio-destina-13-5-mil-vagas-as-universidades-federais-para-ampliar-cursos-e-fortalecer-instituicoes",
+      "resumo": "",
+      "publicado_em": "2026-12-10T14:08:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "96620ffdc1a84a2b",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Gás do Povo disponibiliza 4,6 milhões de vales nesta quinta-feira (10)",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/gas-do-povo-disponibiliza-4-6-milhoes-de-vales-nesta-quinta-feira-10",
+      "resumo": "",
+      "publicado_em": "2026-12-10T13:37:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "6b41d83430e2ebd5",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Bolsa Família chega a 19,02 milhões de famílias brasileiras em dezembro",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/bolsa-familia-chega-a-19-02-milhoes-de-familias-em-dezembro",
+      "resumo": "",
+      "publicado_em": "2026-12-10T13:29:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "1a38dfe567a1a6ea",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Rede com 72 laboratórios atua na asfixia financeira do crime organizado no Brasil",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/rede-com-72-laboratorios-fortalece-estrategia-de-asfixia-financeira-do-crime-organizado-no-brasil",
+      "resumo": "",
+      "publicado_em": "2026-12-10T12:49:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
     },
     {
       "id": "4bb2635752ba3bfb",
@@ -774,6 +1260,22 @@
       "coletado_em": "2026-12-10T11:00:03-03:00"
     },
     {
+      "id": "040c2ef7071e97b0",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "No aniversário de 34 anos, Secretaria de Política Econômica debate avanços e desafios",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/no-aniversario-de-34-anos-secretaria-de-politica-economica-debate-avancos-e-desafios",
+      "resumo": "",
+      "publicado_em": "2026-12-10T12:00:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": true,
+      "score": 20,
+      "tags": [
+        "aniversario"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
       "id": "1a92bb83774b3830",
       "fonte_id": "cvm",
       "fonte_nome": "CVM",
@@ -790,6 +1292,121 @@
       "coletado_em": "2026-12-10T13:00:03-03:00"
     },
     {
+      "id": "b1ae2bdd08645010",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "PEC do ajuste fiscal: Veja como cada senador votou nos dois turnos",
+      "link": "https://www.congressoemfoco.com.br/noticia/132370/pec-do-ajuste-fiscal-veja-como-cada-senador-votou-nos-dois-turnos",
+      "resumo": "Dez dos 15 senadores do PL apoiaram a proposta em pelo menos um dos turnos. Efraim Filho foi o único a mudar de voto. Flávio Bolsonaro e outros seis parlamentares votaram em apenas uma das etapas.",
+      "publicado_em": "2026-12-10T14:10:43-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "8deb9d4094b05aa1",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Renan Filho apresenta parecer ao PL do ajuste fiscal; veja íntegra",
+      "link": "https://www.congressoemfoco.com.br/noticia/132369/renan-filho-apresenta-parecer-ao-pl-do-ajuste-fiscal-veja-integra",
+      "resumo": "Relator recomenda a manutenção das mudanças tributárias aprovadas pela Câmara, com ajustes de redação para viabilizar a sanção direta do texto.",
+      "publicado_em": "2026-12-10T14:03:18-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 44,
+      "tags": [
+        "sancao",
+        "aprova",
+        "acao",
+        "comenda"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "5e111c29f48043bd",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Conselheiros do TC/DF batem boca após renúncia em eleição interna",
+      "link": "https://www.congressoemfoco.com.br/noticia/132368/conselheiros-do-tc-df-batem-boca-apos-renuncia-em-eleicao-interna",
+      "resumo": "Conselheiro ameaçou abandonar sessão plenária após presidente do tribunal desqualificar o trabalho desenvolvido por comissão interna.",
+      "publicado_em": "2026-12-10T13:56:51-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "a562c8d1c848bb0b",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Senado aprova projeto de lei do ajuste fiscal por 47 votos a 25",
+      "link": "https://www.congressoemfoco.com.br/noticia/132366/ao-vivo-senado-vota-texto-base-do-projeto-de-lei-que-taxa-big-techs",
+      "resumo": "Proposta integra pacote de ajuste fiscal elaborado pelo Ministério da Fazenda para ampliar a arrecadação e conter as despesas públicas.",
+      "publicado_em": "2026-12-10T13:00:55-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "f36c554fc8fba6aa",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Em clima de férias, cachorra tira cochilo em plenário de Câmara no TO",
+      "link": "https://www.congressoemfoco.com.br/noticia/132365/em-clima-de-ferias-cachorra-tira-cochilo-em-plenario-de-camara-no-to",
+      "resumo": "Acolhida por servidores do Legislativo de Gurupi, no Tocantins, cadela caramelo ganhou uma cama improvisada ao lado da tribuna dos vereadores.",
+      "publicado_em": "2026-12-10T12:52:13-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "cade"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "a54eb09c41f5c5d0",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Imposto do Pecado: Saiba quem vai pagar, quanto e a partir de quando",
+      "link": "https://www.congressoemfoco.com.br/noticia/132361/imposto-do-pecado-saiba-quem-vai-pagar-quanto-e-a-partir-de-quando",
+      "resumo": "Relator do ajuste fiscal incorporou ao projeto a medida provisória que define as alíquotas sobre cigarros, bebidas, veículos e apostas. Aprovado pela Câmara, texto prevê início da cobrança em fevereiro de 2027.",
+      "publicado_em": "2026-12-10T11:47:17-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 78,
+      "tags": [
+        "medida provisoria",
+        "imposto",
+        "aprovado",
+        "aprova"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "2d52c400a49dd6d5",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "A saúde que o Brasil precisa depende da indústria que o país fortalece",
+      "link": "https://www.congressoemfoco.com.br/artigo/132360/a-saude-que-o-brasil-precisa-depende-da-industria-que-o-pais-fortalece",
+      "resumo": "Compras públicas, financiamento e inovação são instrumentos estratégicos para ampliar a competitividade da indústria e a segurança do abastecimento.",
+      "publicado_em": "2026-12-10T11:40:17-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
       "id": "158999f45420b8c9",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -804,6 +1421,83 @@
         "aprova"
       ],
       "coletado_em": "2026-12-10T13:00:03-03:00"
+    },
+    {
+      "id": "3b05604ca4a2f961",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Senado aprova PEC do ajuste fiscal em dois turnos",
+      "link": "https://www.congressoemfoco.com.br/noticia/132359/senado-aprova-pec-do-ajuste-fiscal-em-dois-turnos",
+      "resumo": "Proposta recebeu substitutivo do senador Camilo Santana, com mudanças ao texto e inclusão de \"jabutis\".",
+      "publicado_em": "2026-12-10T11:37:41-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "c003fcf8162b7136",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Lula, Trabuco e a ilusão de controle",
+      "link": "https://www.congressoemfoco.com.br/artigo/132358/lula-trabuco-e-a-ilusao-de-controle",
+      "resumo": "A sucessão de previsões frustradas na eleição e na escolha do ministro da Fazenda revela um viés que também aprisiona executivos: acreditar que controlamos o que é incerto.",
+      "publicado_em": "2026-12-10T11:26:49-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "bcc8518ad79dd8f7",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Entenda score das cidades brasileiras para o empreendedorismo feminino",
+      "link": "https://www.congressoemfoco.com.br/artigo/132357/entenda-score-das-cidades-brasileiras-para-o-empreendedorismo-feminino",
+      "resumo": "Ferramenta avalia cinco dimensões do ambiente empreendedor nos 5.570 municípios brasileiros e aponta caminhos para transformar a realidade das mulheres empreendedoras em políticas de desenvolvimento econômico local.",
+      "publicado_em": "2026-12-10T11:18:20-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "2f852e2c7bb8c551",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Tema 1.254: A antipatia do STJ pela prescrição",
+      "link": "https://www.congressoemfoco.com.br/artigo/132356/tema-1-254-a-antipatia-do-stj-pela-prescricao",
+      "resumo": "Entre a promessa de satisfação eterna de créditos e a deterioração das condições materiais da prestação jurisdicional.",
+      "publicado_em": "2026-12-10T10:45:47-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "prescricao",
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "4a1b71d6a6e130b6",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Onde estão as mulheres do governo Lula 4?",
+      "link": "https://www.congressoemfoco.com.br/coluna/132355/onde-estao-as-mulheres-do-governo-lula-4",
+      "resumo": "Decisivas nas urnas, eleitoras veem a representação feminina ficar em segundo plano nas negociações para a composição do novo ministério.",
+      "publicado_em": "2026-12-10T10:39:53-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
     },
     {
       "id": "ade575042f688325",
@@ -1055,6 +1749,222 @@
       "coletado_em": "2026-12-10T13:00:03-03:00"
     },
     {
+      "id": "4d26ef0be2ac7247",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Seminário apresenta pesquisas sobre acesso à Justiça, conciliação e litigiosidade trabalhista",
+      "link": "https://www.cnj.jus.br/seminario-apresenta-pesquisas-sobre-acesso-a-justica-conciliacao-e-litigiosidade-trabalhista/",
+      "resumo": "O acesso dos trabalhadores à Justiça, a aplicação da jurisprudência internacional em casos de trabalho análogo à escravidão, a análise de acordos trabalhistas e a constatação do aumento de litigiosidade sobre o Benefício Social Familiar. Esses quatro temas foram desenvolvidos em pesquisas que serão ",
+      "publicado_em": "2026-12-10T12:00:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "trabalhista",
+        "acao",
+        "seminario"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "84d0719eb6293651",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "CNJ e TRT-BA discutem contratação de cooperativas de catadores",
+      "link": "https://www.cnj.jus.br/cnj-e-trt-ba-discutem-contratacao-de-cooperativas-de-catadores/",
+      "resumo": "A contratação remunerada de associações e cooperativas de catadores de materiais recicláveis foi pauta de encontro entre a presidente do Tribunal Regional do Trabalho da Bahia (TRT-BA), desembargadora Ivana Magaldi, e o conselheiro do Conselho Nacional de Justiça (CNJ) Paulo Régis Machado Botelho, n",
+      "publicado_em": "2026-12-10T12:00:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "f9768dc09ae78771",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "CNJ recebe protocolo para padronizar Salas Lilás nos estádios da Copa Feminina de 2027",
+      "link": "https://www.cnj.jus.br/cnj-recebe-protocolo-para-padronizar-salas-lilas-nos-estadios-da-copa-feminina-de-2027/",
+      "resumo": "Garantir que as mulheres possam frequentar os estádios de futebol com liberdade e segurança é uma das prioridades na preparação para a Copa do Mundo Feminina de 2027. Essa é a proposta do Protocolo Operativo de Enfrentamento à Violência contra as Mulheres nos Estádios de Futebol. A iniciativa foi de",
+      "publicado_em": "2026-12-10T12:00:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": true,
+      "score": 56,
+      "tags": [
+        "adi",
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "2a335c436e7876a1",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Brasil ultrapassa a marca de 1 milhão de novos processos por violência doméstica em 2026",
+      "link": "https://www.cnj.jus.br/brasil-ultrapassa-a-marca-de-1-milhao-de-novos-processos-por-violencia-domestica-em-2026/",
+      "resumo": "O Poder Judiciário brasileiro recebeu, nos primeiros dez meses deste ano, 1.069.550 processos relacionados a violência doméstica. O volume representa um aumento de 13% em comparação com o mesmo período de 2025, quando foram registrados 946.229 processos. Apenas no mês de outubro, foram mais de 102 m",
+      "publicado_em": "2026-12-10T12:00:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": true,
+      "score": 52,
+      "tags": [
+        "processo",
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "43c9d8c37dfce0a5",
+      "fonte_id": "carf",
+      "fonte_nome": "CARF",
+      "titulo": "Servidores do CARF integram equipe vencedora do 31º Prêmio Tesouro Nacional",
+      "link": "https://www.gov.br/carf/pt-br/assuntos/noticias/2026/servidores-do-carf-integram-equipe-vencedora-do-31o-premio-tesouro-nacional",
+      "resumo": "Painel Receita conquista o primeiro lugar, na categoria Soluções em Gestão Fiscal, em reconhecimento a uma iniciativa inovadora da Receita Federal.",
+      "publicado_em": "2026-12-10T15:35:06-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 28,
+      "tags": [
+        "premio"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "3a07801db5e343be",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova projeto que reconhece biólogos como profissionais da saúde",
+      "link": "https://www.camara.leg.br/noticias/1328291-comissao-aprova-projeto-que-reconhece-biologos-como-profissionais-da-saude",
+      "resumo": "",
+      "publicado_em": "2026-12-10T16:16:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "7223d55faeb4e279",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova medidas contra calor extremo em escolas, serviços públicos e transporte coletivo",
+      "link": "https://www.camara.leg.br/noticias/1328297-comissao-aprova-medidas-contra-calor-extremo-em-escolas-servicos-publicos-e-transporte-coletivo",
+      "resumo": "",
+      "publicado_em": "2026-12-10T15:14:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "0515f95f16aa3db7",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Nova lei fixa prazo maior para pedido de reparação por crime sexual contra crianças e adolescentes",
+      "link": "https://www.camara.leg.br/noticias/1328177-nova-lei-fixa-prazo-maior-para-pedido-de-reparacao-por-crime-sexual-contra-criancas-e-adolescentes",
+      "resumo": "",
+      "publicado_em": "2026-12-10T14:48:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "prazo",
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "6dde84f66ee7bda8",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova regras para inclusão de alunos com deficiência no regime escolar especial",
+      "link": "https://www.camara.leg.br/noticias/1328311-comissao-aprova-regras-para-inclusao-de-alunos-com-deficiencia-no-regime-escolar-especial",
+      "resumo": "",
+      "publicado_em": "2026-12-10T14:32:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "48e4570a80e0d935",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova inclusão de história e cultura afro-brasileira e indígena na formação de professores",
+      "link": "https://www.camara.leg.br/noticias/1328304-comissao-aprova-inclusao-de-historia-e-cultura-afro-brasileira-e-indigena-na-formacao-de-professores",
+      "resumo": "",
+      "publicado_em": "2026-12-10T13:43:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "6a84b7ba9692c5c3",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova obrigatoriedade de aeroportos fornecerem cadeiras de rodas para pessoas com deficiência",
+      "link": "https://www.camara.leg.br/noticias/1328266-comissao-aprova-obrigatoriedade-de-aeroportos-fornecerem-cadeiras-de-rodas-para-pessoas-com-deficiencia",
+      "resumo": "",
+      "publicado_em": "2026-12-10T13:40:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 72,
+      "tags": [
+        "obrigatoriedade",
+        "cade",
+        "aprova"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "ab78c8684db54f90",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova proposta que permite repasse de emendas parlamentares durante período eleitoral",
+      "link": "https://www.camara.leg.br/noticias/1328125-comissao-aprova-proposta-que-permite-repasse-de-emendas-parlamentares-durante-periodo-eleitoral",
+      "resumo": "",
+      "publicado_em": "2026-12-10T13:39:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "11672428827eb192",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Lei cria mobilização de 21 dias pelo fim da violência e do racismo contra mulheres",
+      "link": "https://www.camara.leg.br/noticias/1328220-lei-cria-mobilizacao-de-21-dias-pelo-fim-da-violencia-e-do-racismo-contra-mulheres",
+      "resumo": "",
+      "publicado_em": "2026-12-10T12:04:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
       "id": "7fdaebc7e170e97d",
       "fonte_id": "camara",
       "fonte_nome": "Câmara dos Deputados",
@@ -1303,6 +2213,20 @@
         "cade"
       ],
       "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
+      "id": "ef7f63168ffb12e9",
+      "fonte_id": "anpd",
+      "fonte_nome": "ANPD",
+      "titulo": "ANPD publica edital para seleção de instituição parceira no Sandbox Regulatório de jogos digitais",
+      "link": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-selecao-sandbox-jogos-digitais",
+      "resumo": "Instituição escolhida prestará consultoria técnico-científica ao projeto, que terá como tema a promoção do uso equilibrado e seguro de jogos digitais por crianças e adolescentes",
+      "publicado_em": "2026-12-10T15:22:44-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T17:00:03-03:00"
     },
     {
       "id": "5ddd8ae840abb103",
