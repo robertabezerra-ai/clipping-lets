@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-12-10T08:00:03-03:00",
+  "gerado_em": "2026-12-10T11:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -161,7 +161,7 @@ window.DADOS = {
     {
       "id": "senado",
       "status": "ok",
-      "itens": 18,
+      "itens": 20,
       "erro": null
     },
     {
@@ -251,6 +251,88 @@ window.DADOS = {
   ],
   "noticias": [
     {
+      "id": "f7d8da3f79fc93a2",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Prefeitura pode suspender alimentação fornecida a merendeira há mais de 25 anos",
+      "link": "https://www.tst.jus.br/-/prefeitura-pode-suspender-alimentacao-fornecida-a-merendeira-ha-mais-de-25-anos",
+      "resumo": "10/12/2026 - A Quinta Turma do Tribunal Superior do Trabalho decidiu que a Prefeitura de Piracicaba (SP) pode suspender o fornecimento de refeições a uma merendeira, mesmo após 25 anos de concessão do benefício. O colegiado entendeu que, na administração pública, uma vantagem precisa estar prevista ",
+      "publicado_em": "2026-12-10T09:42:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
+      "id": "4a90760ff6189bb6",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Shopping deve pagar R$ 5 milhões por acidentes de trabalho que causaram mortes",
+      "link": "https://www.tst.jus.br/-/shopping-deve-pagar-r-5-milhoes-por-acidentes-de-trabalho-que-causaram-mortes",
+      "resumo": "10/12/2026 - A Terceira Turma do Tribunal Superior do Trabalho manteve a condenação do Shopping Manaíra, em João Pessoa (PB), ao pagamento de R$ 5 milhões por danos morais coletivos. O valor será destinado ao Fundo de Amparo ao Trabalhador (FAT). A decisão considerou diversas irregularidades nas con",
+      "publicado_em": "2026-12-10T09:26:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 68,
+      "tags": [
+        "decisao",
+        "condenacao",
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
+      "id": "fad43cbd7a50f209",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Intolerância religiosa no trabalho e racismo",
+      "link": "https://www.tst.jus.br/-/intolerancia-religiosa-no-trabalho-e-racismo",
+      "resumo": "10/12/2026 - A intolerância religiosa ainda faz parte da realidade de muitos trabalhadores brasileiros, principalmente de seguidores de religiões de matriz africana. Esta reportagem mostra relatos de profissionais que enfrentaram preconceito e discriminação por manifestarem sua fé no ambiente de tra",
+      "publicado_em": "2026-12-10T09:21:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
+      "id": "4b30cd46aa874d7a",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Justiça Itinerante leva mais de 30 serviços gratuitos à população de Pacaraima (RR)",
+      "link": "https://www.tst.jus.br/-/justica-itinerante-leva-mais-de-30-servicos-gratuitos-a-populacao-de-pacaraima-rr-",
+      "resumo": "10/12/2026 - A quarta edição do projeto Cidadania Aqui com Você levou serviços gratuitos à população de Pacaraima, em Roraima, na fronteira com a Venezuela. Durante quatro dias, foram oferecidos mais de 30 serviços, entre emissão de documentos, regularização de benefícios sociais e audiências trabal",
+      "publicado_em": "2026-12-10T09:10:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
+      "id": "d40456bc5fbeaa51",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Justiça itinerante garante direitos na fronteira do Brasil com a Venezuela | Programa completo",
+      "link": "https://www.tst.jus.br/-/justica-itinerante-garante-direitos-na-fronteira-do-brasil-com-a-venezuela-%7C-programa-completo",
+      "resumo": "10/12/2026 - Veja os destaques desta edição: ( 01:05 ) Conheça a Escola Nacional de Formação de Magistrados do Trabalho - Enamat ( 01:46 ) Justiça Itinerante leva mais de 30 serviços à população de Pacaraima (RR) ( 05:36 ) CSJT lança novo painel digital com decisões sobre direitos humanos ( 06:51 ) ",
+      "publicado_em": "2026-12-10T09:04:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
       "id": "0f9110f20b761302",
       "fonte_id": "tst",
       "fonte_nome": "TST",
@@ -281,6 +363,124 @@ window.DADOS = {
         "condenada"
       ],
       "coletado_em": "2026-12-10T08:00:03-03:00"
+    },
+    {
+      "id": "66e3827afa0dd0e7",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Confira a pauta do STF desta quinta-feira (10)",
+      "link": "https://noticias.stf.jus.br/postsnoticias/confira-a-pauta-do-stf-desta-quinta-feira-10/",
+      "resumo": "Sessão começa às 14h e será transmitida ao vivo pela Rádio e TV Justiça e pelo canal do STF no YouTube",
+      "publicado_em": "2026-12-10T09:37:07-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "adi"
+      ],
+      "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
+      "id": "3e20863ca3de6256",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Emenda protege liberdade religiosa em projeto sobre maus-tratos de animais",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/emenda-protege-liberdade-religiosa-em-projeto-sobre-maus-tratos-de-animais",
+      "resumo": "",
+      "publicado_em": "2026-12-10T10:25:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
+      "id": "c53889af92af5b16",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Reserva de Santa Isabel pode virar parque nacional",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/reserva-de-santa-isabel-pode-virar-parque-nacional",
+      "resumo": "",
+      "publicado_em": "2026-12-10T10:24:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
+      "id": "eecd4eba2add1dbb",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Agosto será o Mês Nacional de Combate à Desigualdade Social e à Pobreza",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/agosto-sera-o-mes-nacional-de-combate-a-desigualdade-social-e-a-pobreza",
+      "resumo": "",
+      "publicado_em": "2026-12-10T10:14:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
+      "id": "7be3fd91ce58493f",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "MP destina R$ 15,4 bi para subsidiar diesel",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/mp-destina-r-15-4-bi-para-subsidiar-diesel",
+      "resumo": "",
+      "publicado_em": "2026-12-10T09:52:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
+      "id": "02bf0188bb7c60bb",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Demarcação de terra está entre demandas de indígenas eleitos ao Congresso",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/demarcacao-de-terra-esta-entre-demandas-de-indigenas-eleitos-ao-congresso",
+      "resumo": "",
+      "publicado_em": "2026-12-10T09:16:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
+      "id": "0a8204121712a322",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Lei cria mobilização de 21 dias contra violência e racismo contra as mulheres",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/lei-cria-mobilizacao-de-21-dias-contra-violencia-e-racismo-contra-as-mulheres",
+      "resumo": "",
+      "publicado_em": "2026-12-10T09:03:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
+      "id": "6845c24f722303a6",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Senado vota PEC de ajuste das contas públicas nesta quinta",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-vota-pec-de-ajuste-das-contas-publicas-nesta-quinta",
+      "resumo": "",
+      "publicado_em": "2026-12-10T07:59:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T11:00:03-03:00"
     },
     {
       "id": "fe7152069abb3c72",
@@ -330,6 +530,196 @@ window.DADOS = {
       "coletado_em": "2026-12-10T08:00:03-03:00"
     },
     {
+      "id": "f89222009ab76821",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Receita Federal apreende medicamentos ocultos em caixas de chocolates e cereais na Ponte da Amizade",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-apreende-medicamentos-ocultos-em-caixas-de-chocolates-e-cereais-na-ponte-da-amizade",
+      "resumo": "",
+      "publicado_em": "2026-12-10T10:51:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 26,
+      "tags": [
+        "apreende"
+      ],
+      "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
+      "id": "622cbeffa12f5063",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Brasil anuncia resultado de sua primeira emissão no mercado doméstico chinês",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/brasil-anuncia-resultado-de-sua-primeira-emissao-no-mercado-domestico-chines-1",
+      "resumo": "",
+      "publicado_em": "2026-12-10T12:00:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
+      "id": "d7c3a27d42a695a5",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Ministério da Fazenda discute como a Transformação Ecológica contribui para a sustentabilidade das contas públicas",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-discute-como-a-transformacao-ecologica-contribui-para-a-sustentabilidade-das-contas-publicas",
+      "resumo": "",
+      "publicado_em": "2026-12-10T12:00:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
+      "id": "63e6d39f1c97a2e4",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Fux retira pedido de julgamento presencial do fim da escala 6x1 no STF",
+      "link": "https://www.congressoemfoco.com.br/noticia/132352/fux-retira-pedido-de-julgamento-presencial-do-fim-da-escala-6x1-no-stf",
+      "resumo": "Mudança ocorre a seis dias do início da redução da jornada de trabalho de 44 para 42 horas semanais.",
+      "publicado_em": "2026-12-10T10:25:22-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 62,
+      "tags": [
+        "julgamento",
+        "julga"
+      ],
+      "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
+      "id": "12d63d04ba68ddfb",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Entenda como os vapes entraram e saíram do pacote de ajuste fiscal",
+      "link": "https://www.congressoemfoco.com.br/noticia/132350/entenda-como-os-vapes-entraram-e-sairam-do-pacote-de-ajuste-fiscal",
+      "resumo": "Com a expectativa de arrecadar até R$ 13 bilhões, relator propôs regulamentar e tributar os cigarros eletrônicos. Após sucessivas mudanças no parecer, a medida foi retirada pelo Plenário da Câmara.",
+      "publicado_em": "2026-12-10T09:35:38-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "regulamenta"
+      ],
+      "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
+      "id": "e9057b59e53bac5f",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Daniela Mercury critica dosimetria e pede mulheres no STF em premiação",
+      "link": "https://www.congressoemfoco.com.br/noticia/132349/daniela-mercury-critica-dosimetria-e-pede-mulheres-no-stf-em-premiacao",
+      "resumo": "Cantora também se manifestou contra a redução da maioridade penal, proposta que avançou na Câmara nesta semana.",
+      "publicado_em": "2026-12-10T09:13:59-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
+      "id": "a3c988898c5a2838",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Câmara do DF autoriza federalização ou privatização do BRB",
+      "link": "https://www.congressoemfoco.com.br/noticia/132348/camara-do-df-autoriza-federalizacao-ou-privatizacao-do-brb",
+      "resumo": "Transferência do controle acionário é alternativa para socorrer o banco, abalado pelas operações com o Master. Deputados garantiram a manutenção dos empregos dos concursados. Veja como cada distrital votou.",
+      "publicado_em": "2026-12-10T09:07:53-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
+      "id": "e8b22a04e9357061",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Camilo recua e retira mudanças na escala 6x1 da PEC do ajuste fiscal",
+      "link": "https://www.congressoemfoco.com.br/noticia/132347/camilo-recua-e-retira-mudancas-na-escala-6x1-da-pec-do-ajuste-fiscal",
+      "resumo": "Após reação de sindicalistas e lideranças políticas, senador desiste de flexibilizar as regras de descanso semanal aprovadas pelo Congresso em outubro.",
+      "publicado_em": "2026-12-10T08:40:22-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
+      "id": "2a487cc7ed9b67d3",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Motta rebate Marcel van Hattem na Câmara: \"os gritos não nos assustam\"",
+      "link": "https://www.congressoemfoco.com.br/noticia/132346/motta-rebate-marcel-van-hattem-na-camara--os-gritos-nao-nos-assustam",
+      "resumo": "Deputado do Novo questionou a condução da votação do pacote fiscal e acusou o presidente da Câmara de desrespeitar o regimento interno.",
+      "publicado_em": "2026-12-10T08:08:58-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
+      "id": "9e20dde97271d1ef",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Erika Hilton anuncia acordo para barrar mudanças no fim da escala 6x1",
+      "link": "https://www.congressoemfoco.com.br/noticia/132345/erika-hilton-anuncia-acordo-para-barrar-mudancas-no-fim-da-escala-6x1",
+      "resumo": "Deputada afirma que trechos serão retirados da PEC do ajuste fiscal, cuja votação será retomada às 10h desta quinta-feira (10).",
+      "publicado_em": "2026-12-10T07:59:58-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
+      "id": "90d1a679873445a1",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Votos do PL a favor do ajuste fiscal de Lula quase triplicam na Câmara",
+      "link": "https://www.congressoemfoco.com.br/noticia/132344/votos-do-pl-a-favor-do-ajuste-fiscal-de-lula-quase-triplicam-na-camara",
+      "resumo": "Dezenove deputados contrariaram a orientação do partido, ante sete em novembro. Psol mudou de posição, base governista votou unida e cinco grandes legendas do Centrão deram 14 votos a menos.",
+      "publicado_em": "2026-12-10T07:48:21-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
+      "id": "a00e6c6f55689c93",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Aos 92 anos, Luiza Erundina se despede da Câmara após sete mandatos",
+      "link": "https://www.congressoemfoco.com.br/noticia/132343/aos-92-anos-luiza-erundina-se-despede-da-camara-apos-sete-mandatos",
+      "resumo": "Em discurso emocionado, parlamentar reafirmou seus ideais políticos e cobrou medidas de enfrentamento à violência contra as mulheres.",
+      "publicado_em": "2026-12-10T07:39:36-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
       "id": "3d60f55d43843eed",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -342,6 +732,185 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-10T08:00:03-03:00"
+    },
+    {
+      "id": "7c1870856bff0991",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Arquivo Público de SC doa ao TRE-SC livro histórico de atas de apuração das eleições de 1933",
+      "link": "https://www.cnj.jus.br/arquivo-publico-de-sc-doa-ao-tre-sc-livro-historico-de-atas-de-apuracao-das-eleicoes-de-1933/",
+      "resumo": "O Tribunal Regional Eleitoral de Santa Catarina (TRE-SC) recebeu, nesta segunda-feira (9/12), a doação do livro de atas de apuração das eleições para a Assembleia Nacional Constituinte, realizadas em 1933. O documento, que estava sob a guarda do Arquivo Público do Estado de Santa Catarina (APESC), f",
+      "publicado_em": "2026-12-10T12:00:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
+      "id": "fadb30f45e1e2c07",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Ouvidoria Nacional da Mulher lança novo formulário e amplia canais de atendimento",
+      "link": "https://www.cnj.jus.br/ouvidoria-nacional-da-mulher-lanca-novo-formulario-e-amplia-canais-de-atendimento/",
+      "resumo": "Nem sempre uma mulher que sofre violência ou tem seus direitos desrespeitados sabe a quem recorrer. Em algumas situações, a busca por ajuda também vem acompanhada de dúvidas, dificuldades para acessar os serviços da Justiça ou falta de orientações sobre como agir. No encerramento dos 21 Dias de Ativ",
+      "publicado_em": "2026-12-10T12:00:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
+      "id": "89b5f958458bbf9e",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Lei define agosto como mês de combate à desigualdade e à pobreza",
+      "link": "https://www.camara.leg.br/noticias/1328139-lei-define-agosto-como-mes-de-combate-a-desigualdade-e-a-pobreza",
+      "resumo": "",
+      "publicado_em": "2026-12-10T10:55:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
+      "id": "f27231ba8b02542c",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Novo ajuste fiscal altera regras de crédito presumido para instituições financeiras",
+      "link": "https://www.camara.leg.br/noticias/1328100-novo-ajuste-fiscal-altera-regras-de-credito-presumido-para-instituicoes-financeiras",
+      "resumo": "",
+      "publicado_em": "2026-12-10T10:42:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
+      "id": "5fc61a0c75d7d196",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Motta afirma que ajuste fiscal busca ampliar estabilidade econômica em 2027",
+      "link": "https://www.camara.leg.br/noticias/1328197-motta-afirma-que-ajuste-fiscal-busca-ampliar-estabilidade-economica-em-2027",
+      "resumo": "",
+      "publicado_em": "2026-12-10T10:34:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
+      "id": "5545caf11784cbaf",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Plenário pode votar novo Estatuto do Aprendiz",
+      "link": "https://www.camara.leg.br/noticias/1328135-plenario-pode-votar-novo-estatuto-do-aprendiz",
+      "resumo": "",
+      "publicado_em": "2026-12-10T10:06:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
+      "id": "49546bb84004b1f0",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Ajuste fiscal aprovado pela Câmara incorpora regulamentação do Imposto Seletivo",
+      "link": "https://www.camara.leg.br/noticias/1328149-ajuste-fiscal-aprovado-pela-camara-incorpora-regulamentacao-do-imposto-seletivo",
+      "resumo": "",
+      "publicado_em": "2026-12-10T09:54:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 86,
+      "tags": [
+        "regulamenta",
+        "imposto",
+        "aprovado",
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
+      "id": "95de4ab9c908f2bb",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Cancelado debate sobre participação social no acompanhamento de recomendações da ONU ao Brasil",
+      "link": "https://www.camara.leg.br/noticias/1327051-cancelado-debate-sobre-participacao-social-no-acompanhamento-de-recomendacoes-da-onu-ao-brasil",
+      "resumo": "",
+      "publicado_em": "2026-12-10T09:00:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 26,
+      "tags": [
+        "acao",
+        "comenda"
+      ],
+      "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
+      "id": "cf311149c8cfdf1a",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão cancela debate sobre regras para a produção e venda de suplementos alimentares",
+      "link": "https://www.camara.leg.br/noticias/1327105-comissao-cancela-debate-sobre-regras-para-a-producao-e-venda-de-suplementos-alimentares",
+      "resumo": "",
+      "publicado_em": "2026-12-10T08:49:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
+      "id": "84104d09b08f1cce",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Audiência discute impacto da inteligência artificial na violência sexual contra crianças e adolescentes",
+      "link": "https://www.camara.leg.br/noticias/1327189-audiencia-discute-impacto-da-inteligencia-artificial-na-violencia-sexual-contra-criancas-e-adolescentes",
+      "resumo": "",
+      "publicado_em": "2026-12-10T08:40:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "0625b4a23fd599be",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Cancelado debate sobre cumprimento das regras do ECA Digital pelas plataformas",
+      "link": "https://www.camara.leg.br/noticias/1327049-cancelado-debate-sobre-cumprimento-das-regras-do-eca-digital-pelas-plataformas",
+      "resumo": "",
+      "publicado_em": "2026-12-10T08:40:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
+      "id": "e354804557fa9c9b",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate direitos de bancários com transtorno do espectro autista",
+      "link": "https://www.camara.leg.br/noticias/1327584-comissao-debate-direitos-de-bancarios-com-transtorno-do-espectro-autista",
+      "resumo": "",
+      "publicado_em": "2026-12-10T08:38:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-09T13:00:03-03:00"
     },
     {
       "id": "4b9a2496c6c55251",
@@ -376,6 +945,24 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-10T08:00:03-03:00"
+    },
+    {
+      "id": "ac6734e8aec0a6f3",
+      "fonte_id": "cade",
+      "fonte_nome": "Cade",
+      "titulo": "Pauta da próxima sessão de julgamento (16/12) do Cade é publicada",
+      "link": "https://www.gov.br/cade/pt-br/assuntos/noticias/pauta-da-proxima-sessao-de-julgamento-16-12-do-cade-e-publicada",
+      "resumo": "",
+      "publicado_em": "2026-12-10T12:00:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": true,
+      "score": 72,
+      "tags": [
+        "julgamento",
+        "julga",
+        "cade"
+      ],
+      "coletado_em": "2026-12-10T11:00:03-03:00"
     },
     {
       "id": "5ddd8ae840abb103",
@@ -2580,6 +3167,20 @@ window.DADOS = {
       "coletado_em": "2026-12-10T08:00:03-03:00"
     },
     {
+      "id": "6a5f3870fa581f52",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Imergir no azul, conceber o vermelho",
+      "link": "https://www.congressoemfoco.com.br/coluna/132333/imergir-no-azul-conceber-o-vermelho",
+      "resumo": "A Cor do Ano da Pantone, os fragmentos de Maggie Nelson sobre o azul e o capítulo em que o vermelho fala, em Orhan Pamuk.",
+      "publicado_em": "2026-12-09T17:39:35-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
       "id": "ad35e2507b301f80",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -3142,6 +3743,24 @@ window.DADOS = {
       "coletado_em": "2026-12-10T08:00:03-03:00"
     },
     {
+      "id": "36f580e21feb2771",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "CNJ acaba com exigência de atestado de lactação e garante isonomia entre mães",
+      "link": "https://www.cnj.jus.br/cnj-acaba-com-exigencia-de-atestado-de-lactacao-e-garante-isonomia-entre-maes/",
+      "resumo": "O Plenário Virtual do Conselho Nacional de Justiça (CNJ) aprovou, por unanimidade, na sessão encerrada no último dia 4 de dezembro, proposta de alteração da Resolução CNJ n. 343/2020. A mudança substitui o critério da lactação por prazos vinculados à idade da criança e ao término da licença correspo",
+      "publicado_em": "2026-12-09T12:00:00-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": true,
+      "score": 68,
+      "tags": [
+        "resolucao",
+        "prazo",
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
       "id": "554dca8e7c8ada7d",
       "fonte_id": "carf",
       "fonte_nome": "CARF",
@@ -3437,20 +4056,6 @@ window.DADOS = {
       "coletado_em": "2026-12-09T17:00:03-03:00"
     },
     {
-      "id": "84104d09b08f1cce",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Audiência discute impacto da inteligência artificial na violência sexual contra crianças e adolescentes",
-      "link": "https://www.camara.leg.br/noticias/1327189-audiencia-discute-impacto-da-inteligencia-artificial-na-violencia-sexual-contra-criancas-e-adolescentes",
-      "resumo": "",
-      "publicado_em": "2026-12-09T12:54:00-03:00",
-      "dia": "2026-12-09",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-12-09T13:00:03-03:00"
-    },
-    {
       "id": "9a5535677814c768",
       "fonte_id": "camara",
       "fonte_nome": "Câmara dos Deputados",
@@ -3479,20 +4084,6 @@ window.DADOS = {
         "aprova",
         "acao"
       ],
-      "coletado_em": "2026-12-09T13:00:03-03:00"
-    },
-    {
-      "id": "e354804557fa9c9b",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Comissão debate direitos de bancários com transtorno do espectro autista",
-      "link": "https://www.camara.leg.br/noticias/1327584-comissao-debate-direitos-de-bancarios-com-transtorno-do-espectro-autista",
-      "resumo": "",
-      "publicado_em": "2026-12-09T11:48:00-03:00",
-      "dia": "2026-12-09",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
       "coletado_em": "2026-12-09T13:00:03-03:00"
     },
     {
