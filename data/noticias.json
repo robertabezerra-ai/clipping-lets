@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-10T11:00:03-03:00",
+  "gerado_em": "2026-12-10T13:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -126,7 +126,7 @@
       "id": "stj",
       "status": "falhou",
       "itens": 0,
-      "erro": "'padrao_link'"
+      "erro": "falhou após 3 tentativas: 400 Client Error: Bad Request for url: https://www.stj.jus.br/sites/portalp/Inicio"
     },
     {
       "id": "tst",
@@ -251,6 +251,38 @@
   ],
   "noticias": [
     {
+      "id": "3a610d606a14f971",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Embrapa e trabalhadores fecham acordo coletivo após negociação no TST",
+      "link": "https://www.tst.jus.br/-/embrapa-e-trabalhadores-fecham-acordo-coletivo-apos-negociacao-no-tst",
+      "resumo": "10/12/2026 - Após nove meses de negociações, a Embrapa e o Sindicato Nacional dos Trabalhadores de Pesquisa e Desenvolvimento Agropecuário (SINPAF) chegaram a um acordo coletivo em audiência de conciliação. O entendimento prevê reajuste salarial de 4,11%, manutenção de cláusulas vigentes e avanços n",
+      "publicado_em": "2026-12-10T11:20:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T13:00:03-03:00"
+    },
+    {
+      "id": "79dca0163466d464",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Cão policial conquista as redes sociais e vira funcionário do mês | Direto da Rede",
+      "link": "https://www.tst.jus.br/-/cao-policial-conquista-as-redes-sociais-e-vira-funcionario-do-mes-%7C-direto-da-rede",
+      "resumo": "10/12/2026 - O PJ, cão de trabalho da polícia judicial, conquistou o público nas redes sociais do Tribunal Superior do Trabalho. O novo integrante acompanha os agentes durante as rondas e participa das atividades de segurança nas dependências do órgão. No quadro Direto da Rede, veja a repercussão da",
+      "publicado_em": "2026-12-10T11:07:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "judicial"
+      ],
+      "coletado_em": "2026-12-10T13:00:03-03:00"
+    },
+    {
       "id": "f7d8da3f79fc93a2",
       "fonte_id": "tst",
       "fonte_nome": "TST",
@@ -365,6 +397,36 @@
       "coletado_em": "2026-12-10T08:00:03-03:00"
     },
     {
+      "id": "0f09e8f91c3d10ee",
+      "fonte_id": "trt15",
+      "fonte_nome": "TRT-15",
+      "titulo": "TRT-15 analisa resultados das Metas Nacionais e perspectivas para 2027",
+      "link": "https://trt15.jus.br/noticia/2026/trt-15-analisa-resultados-das-metas-nacionais-e-perspectivas-para-2027",
+      "resumo": "TRT-15 analisa resultados das Metas Nacionais e perspectivas para 2027 anasiqueira Qui, 10/12/2026 - 12:40 TRT-15 analisa resultados das Metas Nacionais e perspectivas para 2027 Conteúdo da Notícia O Tribunal Regional do Trabalho da 15ª Região realizou, nesta quarta-feira, 9/12, a última Reunião de ",
+      "publicado_em": "2026-12-10T12:40:54-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T13:00:03-03:00"
+    },
+    {
+      "id": "efda4059ff60ac56",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "TJSP na Mídia: ações com crianças em acolhimento institucional são destaque na imprensa",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116270&pagina=1",
+      "resumo": "Papai Noel dos Correios e Projeto Leitura Amiga.\n\n\n \n\n\n\tDois projetos com crianças em situação de acolhimento institucional abraçados pelo Tribunal de Justiça de São Paulo",
+      "publicado_em": "2026-12-10T12:00:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T13:00:03-03:00"
+    },
+    {
       "id": "66e3827afa0dd0e7",
       "fonte_id": "stf",
       "fonte_nome": "STF",
@@ -379,6 +441,67 @@
         "adi"
       ],
       "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
+      "id": "6bb4a2684a75129a",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Lei estende para 20 anos prazo de reparação civil para abuso sexual",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/lei-estende-para-20-anos-prazo-de-reparacao-civil-para-abuso-sexual",
+      "resumo": "",
+      "publicado_em": "2026-12-10T11:46:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "prazo",
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T13:00:03-03:00"
+    },
+    {
+      "id": "0290bcb405bd80b4",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "CMA aprova projeto que amplia incentivos fiscais à reciclagem",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/cma-aprova-projeto-que-amplia-incentivos-fiscais-a-reciclagem",
+      "resumo": "",
+      "publicado_em": "2026-12-10T11:36:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-10T13:00:03-03:00"
+    },
+    {
+      "id": "400504ed6b7b6850",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Dia Nacional da Limpeza pode ser celebrado em 20 de setembro",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/dia-nacional-da-limpeza-pode-ser-celebrado-em-20-de-setembro",
+      "resumo": "",
+      "publicado_em": "2026-12-10T11:25:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T13:00:03-03:00"
+    },
+    {
+      "id": "0679dcdca2d446b2",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Plano nacional busca reduzir acidentes com fauna silvestre",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/plano-nacional-busca-reduzir-acidentes-com-fauna-silvestre",
+      "resumo": "",
+      "publicado_em": "2026-12-10T11:05:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T13:00:03-03:00"
     },
     {
       "id": "3e20863ca3de6256",
@@ -546,6 +669,81 @@
       "coletado_em": "2026-12-10T11:00:03-03:00"
     },
     {
+      "id": "7ddc5d2ed7f1bf0e",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Rede com 72 laboratórios fortalece estratégia de asfixia financeira do crime organizado no Brasil",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/rede-com-72-laboratorios-fortalece-estrategia-de-asfixia-financeira-do-crime-organizado-no-brasil",
+      "resumo": "",
+      "publicado_em": "2026-12-10T12:00:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T13:00:03-03:00"
+    },
+    {
+      "id": "4bb2635752ba3bfb",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Governo Federal nomeia mais de 400 aprovados no Concurso Público Nacional Unificado 1",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/governo-federal-nomeia-mais-de-400-aprovados-no-concurso-publico-nacional-unificado-1",
+      "resumo": "",
+      "publicado_em": "2026-12-10T12:20:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "aprovado",
+        "aprova"
+      ],
+      "coletado_em": "2026-12-10T13:00:03-03:00"
+    },
+    {
+      "id": "fdb9604d609ca29d",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "‘O social tem que ser parte do desenvolvimento econômico’, afirma Wellington Dias",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/2018o-social-tem-que-ser-parte-do-desenvolvimento-economico2019-afirma-wellington-dias",
+      "resumo": "",
+      "publicado_em": "2026-12-10T11:09:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T13:00:03-03:00"
+    },
+    {
+      "id": "6f6bcbe1121f3d47",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Brasil anuncia resultado de sua primeira emissão de títulos no mercado doméstico chinês",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/brasil-anuncia-resultado-de-sua-primeira-emissao-no-mercado-domestico-chines-1",
+      "resumo": "",
+      "publicado_em": "2026-12-10T10:42:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T13:00:03-03:00"
+    },
+    {
+      "id": "37d9bd9765fb64e0",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Violista José Ricardo Taboada participa do Blim-Blem-Blom, na Rádio MEC",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/violista-jose-ricardo-taboada-participa-do-blim-blem-blom-na-radio-mec",
+      "resumo": "",
+      "publicado_em": "2026-12-10T08:37:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "adi"
+      ],
+      "coletado_em": "2026-12-10T13:00:03-03:00"
+    },
+    {
       "id": "622cbeffa12f5063",
       "fonte_id": "fazenda",
       "fonte_nome": "Ministério da Fazenda",
@@ -576,6 +774,66 @@
       "coletado_em": "2026-12-10T11:00:03-03:00"
     },
     {
+      "id": "1a92bb83774b3830",
+      "fonte_id": "cvm",
+      "fonte_nome": "CVM",
+      "titulo": "Colegiado da CVM aceita proposta global de Termo de Compromisso com diretores da Azul S.A.",
+      "link": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/colegiado-da-cvm-aceita-proposta-global-de-termo-de-compromisso-com-diretores-da-azul-s-a",
+      "resumo": "Reunião, realizada em 8/12/2026, também deliberou sobre outros dois processos",
+      "publicado_em": "2026-12-10T12:11:32-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "processo"
+      ],
+      "coletado_em": "2026-12-10T13:00:03-03:00"
+    },
+    {
+      "id": "158999f45420b8c9",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "AO VIVO: Senado aprova PEC do ajuste fiscal em dois turnos",
+      "link": "https://www.congressoemfoco.com.br/noticia/132359/ao-vivo-senado-aprova-pec-do-ajuste-fiscal-em-dois-turnos",
+      "resumo": "Proposta recebeu substitutivo do senador Camilo Santana, com mudanças ao texto e inclusão de \"jabutis\".",
+      "publicado_em": "2026-12-10T11:37:41-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-10T13:00:03-03:00"
+    },
+    {
+      "id": "ade575042f688325",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "O presidencialismo refém do Congresso",
+      "link": "https://www.congressoemfoco.com.br/artigo/132354/o-presidencialismo-refem-do-congresso",
+      "resumo": "Quarto mandato de Lula expõe os limites do presidencialismo de coalizão.",
+      "publicado_em": "2026-12-10T10:31:08-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T13:00:03-03:00"
+    },
+    {
+      "id": "19b7450ccc64f07c",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Bancadas evangélica e católica se unem para barrar o PL da Misoginia",
+      "link": "https://www.congressoemfoco.com.br/noticia/132353/bancadas-evangelica-e-catolica-se-unem-para-barrar-o-pl-da-misoginia",
+      "resumo": "Tabata Amaral retirou agravantes penais para influenciadores digitais e incluiu garantia expressa à liberdade religiosa. Frentes parlamentares mantêm oposição à proposta, que está na pauta do Plenário desta quinta.",
+      "publicado_em": "2026-12-10T10:30:43-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-10T13:00:03-03:00"
+    },
+    {
       "id": "63e6d39f1c97a2e4",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -591,6 +849,22 @@
         "julga"
       ],
       "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
+      "id": "a645f1c103cbb110",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Lula muda de rumo e tenta ampliar base no Congresso",
+      "link": "https://www.congressoemfoco.com.br/coluna/132351/lula-muda-de-rumo-e-tenta-ampliar-base-no-congresso",
+      "resumo": "Negociações para a composição ministerial indicam uma estratégia de ampliação da base parlamentar e de redução do protagonismo do PT.",
+      "publicado_em": "2026-12-10T10:19:31-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T13:00:03-03:00"
     },
     {
       "id": "12d63d04ba68ddfb",
@@ -764,6 +1038,55 @@
       "coletado_em": "2026-12-10T11:00:03-03:00"
     },
     {
+      "id": "bef77df7575218e7",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Evento reúne vencedores do Prêmio Pena Justa de Jornalismo e Comunicação",
+      "link": "https://www.cnj.jus.br/evento-reune-vencedores-do-premio-pena-justa-de-jornalismo-e-comunicacao/",
+      "resumo": "O Conselho Nacional de Justiça (CNJ) realizou nesta quarta (9) a cerimônia de premiação do 1º Prêmio Pena Justa/CNJ de Jornalismo e Comunicação. Ao todo, foram 22 trabalhos finalistas e sete vencedores entre mais de 500 trabalhos inscritos nas categorias texto, áudio, foto, vídeo, assessoria de comu",
+      "publicado_em": "2026-12-10T12:00:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": true,
+      "score": 34,
+      "tags": [
+        "acao",
+        "premio"
+      ],
+      "coletado_em": "2026-12-10T13:00:03-03:00"
+    },
+    {
+      "id": "7fdaebc7e170e97d",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Lei cria mobilização de 21 dias contra violência e racismo contra as mulheres",
+      "link": "https://www.camara.leg.br/noticias/1328220-lei-cria-mobilizacao-de-21-dias-contra-violencia-e-racismo-contra-as-mulheres",
+      "resumo": "",
+      "publicado_em": "2026-12-10T11:34:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-10T13:00:03-03:00"
+    },
+    {
+      "id": "7a0dd14e863c1e66",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova projeto que impede cobrança automática de dívidas de empresas do mesmo grupo",
+      "link": "https://www.camara.leg.br/noticias/1328119-comissao-aprova-projeto-que-impede-cobranca-automatica-de-dividas-de-empresas-do-mesmo-grupo",
+      "resumo": "",
+      "publicado_em": "2026-12-10T11:22:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-10T13:00:03-03:00"
+    },
+    {
       "id": "89b5f958458bbf9e",
       "fonte_id": "camara",
       "fonte_nome": "Câmara dos Deputados",
@@ -838,6 +1161,23 @@
         "acao"
       ],
       "coletado_em": "2026-12-10T11:00:03-03:00"
+    },
+    {
+      "id": "20610c0ae5480087",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Texto aprovado limita isenção de tributos na Copa do Mundo Feminina a prestadores licenciados e fornecedores específicos",
+      "link": "https://www.camara.leg.br/noticias/1328098-texto-aprovado-limita-isencao-de-tributos-na-copa-do-mundo-feminina-a-prestadores-licenciados-e-fornecedores-especificos",
+      "resumo": "",
+      "publicado_em": "2026-12-10T09:50:00-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "aprovado",
+        "aprova"
+      ],
+      "coletado_em": "2026-12-10T13:00:03-03:00"
     },
     {
       "id": "95de4ab9c908f2bb",
