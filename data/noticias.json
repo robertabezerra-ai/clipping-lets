@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-11T08:00:03-03:00",
+  "gerado_em": "2026-12-11T11:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -251,6 +251,73 @@
   ],
   "noticias": [
     {
+      "id": "b76ffc19b414980f",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Trabalho durante aborto no México e perseguição após licença-maternidade geram indenização de R$ 50 mil para empregada",
+      "link": "https://www.tst.jus.br/noticias?p_p_id=89Dk&p_p_lifecycle=0&refererPlid=10730&_89Dk_articleId=37709181&_89Dk_groupId=10157",
+      "resumo": "Baixe o áudio Reproduzir o áudio Pausar o áudio Aumentar o volume Diminuir o volume A Justiça do Trabalho condenou uma companhia aérea ao pagamento de indenização de R$ 50 mil por danos morais após reconhecer que uma ex-empregada foi obrigada a continuar trabalhando durante um aborto espontâneo ocor",
+      "publicado_em": "2026-12-11T10:13:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "indenizacao",
+        "acao"
+      ],
+      "coletado_em": "2026-12-11T11:00:03-03:00"
+    },
+    {
+      "id": "3de1ceed019c3204",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Funcionário excluído de confraternização durante aviso-prévio será indenizado",
+      "link": "https://www.tst.jus.br/noticias?p_p_id=89Dk&p_p_lifecycle=0&refererPlid=10730&_89Dk_articleId=37709016&_89Dk_groupId=10157",
+      "resumo": "Baixe o áudio Reproduzir o áudio Pausar o áudio Aumentar o volume Diminuir o volume Um atendente de lanchonete não convidado para a confraternização de fim de ano da empresa será indenizado por danos morais. A decisão é da 5ª Turma do Tribunal Regional do Trabalho da 12ª Região (TRT-SC), que conclui",
+      "publicado_em": "2026-12-11T10:08:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "decisao",
+        "acao"
+      ],
+      "coletado_em": "2026-12-11T11:00:03-03:00"
+    },
+    {
+      "id": "e56eb0e28e8cd010",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Corregedorias da Justiça do Trabalho discutem integração e aprimoramento dos serviços judiciais",
+      "link": "https://www.tst.jus.br/-/corregedorias-da-justica-do-trabalho-discutem-integracao-e-aprimoramento-dos-servicos-judiciais",
+      "resumo": "5º Fórum Nacional reuniu representantes dos TRTs em Brasília (DF) para fortalecer a atuação das unidades correcionais Imprimir 11/12/2026 – A integração entre a Corregedoria-Geral da Justiça do Trabalho e as corregedorias dos Tribunais Regionais do Trabalho (TRTs) foi o objetivo do 5º Fórum Nacional",
+      "publicado_em": "2026-12-11T10:05:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-11T11:00:03-03:00"
+    },
+    {
+      "id": "a21ea2a4f079801c",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "TRT-16 fortalece gestão de precatórios e requisições de pequeno valor",
+      "link": "https://www.tst.jus.br/noticias?p_p_id=89Dk&p_p_lifecycle=0&refererPlid=10730&_89Dk_articleId=37708975&_89Dk_groupId=10157",
+      "resumo": "Baixe o áudio Reproduzir o áudio Pausar o áudio Aumentar o volume Diminuir o volume O Tribunal Regional do Trabalho da 16ª Região, por meio da Portaria GP/TRT n. 502/2022 , de 15 de agosto de 2022, vinculou a Coordenadoria de Precatórios diretamente à Presidência. A Coordenadoria de Precatórios tem ",
+      "publicado_em": "2026-12-11T10:00:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 62,
+      "tags": [
+        "portaria",
+        "precatorio"
+      ],
+      "coletado_em": "2026-12-11T11:00:03-03:00"
+    },
+    {
       "id": "264e56dfdf88fe33",
       "fonte_id": "tst",
       "fonte_nome": "TST",
@@ -288,7 +355,7 @@
       "fonte_nome": "TST",
       "titulo": "CLEP - Legislação por Temas - Mãe-Nutriz",
       "link": "https://www.tst.jus.br/clep/legislacao-por-temas/mae-nutriz",
-      "resumo": "MÃE-NUTRIZ",
+      "resumo": "MÃE-NUTRIZ Legislação Complementar TST - Ato SEGPES.GDGSET.GP n. 105, de 8 de março de 2018",
       "publicado_em": "2026-12-11T00:42:00-03:00",
       "dia": "2026-12-11",
       "data_estimada": false,
@@ -304,7 +371,7 @@
       "fonte_nome": "TST",
       "titulo": "CLEP - Legislação por Temas - Berçário",
       "link": "https://www.tst.jus.br/clep/legislacao-por-temas/bercario",
-      "resumo": "BERÇÁRIO",
+      "resumo": "BERÇÁRIO Legislação Complementar TST - Ato TST.GP n. 275, de 12 de junho de 2018",
       "publicado_em": "2026-12-11T00:42:00-03:00",
       "dia": "2026-12-11",
       "data_estimada": false,
@@ -313,6 +380,160 @@
         "acao"
       ],
       "coletado_em": "2026-12-11T08:00:03-03:00"
+    },
+    {
+      "id": "803a786e3beba4b5",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "GMF promove palestra sobre gestão prisional e desafios da execução penal",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116265&pagina=1",
+      "resumo": "Explanação sobre garantia de direitos e Plano Pena Justa.\n \n\tO Grupo de Monitoramento e Fiscalização do Sistema Carcerário (GMF) do Tribunal de Justiça de São",
+      "publicado_em": "2026-12-11T12:00:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-11T11:00:03-03:00"
+    },
+    {
+      "id": "92004cabcdb023b6",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "MP amplia recursos de loterias para esporte e destina parcela à Embratur",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/mp-amplia-recursos-de-loterias-para-esporte-e-destina-parcela-a-embratur",
+      "resumo": "",
+      "publicado_em": "2026-12-11T10:45:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "recurso"
+      ],
+      "coletado_em": "2026-12-11T11:00:03-03:00"
+    },
+    {
+      "id": "a4321e85a23600c5",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "CAS debate ampliação do acesso a tratamentos contra o câncer",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/cas-debate-ampliacao-do-acesso-a-tratamentos-contra-o-cancer",
+      "resumo": "",
+      "publicado_em": "2026-12-11T09:45:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-11T11:00:03-03:00"
+    },
+    {
+      "id": "b053086ef898222f",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Avança projeto com incentivo permanente à reciclagem",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/avanca-projeto-com-incentivo-permanente-a-reciclagem",
+      "resumo": "",
+      "publicado_em": "2026-12-11T08:45:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-11T11:00:03-03:00"
+    },
+    {
+      "id": "dfa776273e876d76",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Debatedoras cobram maior proteção à vítima de imagem íntima produzida por IA",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/debatedoras-cobram-maior-protecao-a-vitima-de-imagem-intima-produzida-por-ia",
+      "resumo": "",
+      "publicado_em": "2026-12-11T08:43:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-11T11:00:03-03:00"
+    },
+    {
+      "id": "cec6a5b314f8d868",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Projeto inclui proteção de indígenas entre competências das Forças Armadas",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-inclui-protecao-de-indigenas-entre-competencias-das-forcas-armadas",
+      "resumo": "",
+      "publicado_em": "2026-12-11T08:31:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-11T11:00:03-03:00"
+    },
+    {
+      "id": "ec0a195f531997ff",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Senado aprova pacote que taxa big techs e eleva imposto de bancos",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-aprova-pacote-que-taxa-big-techs-e-eleva-imposto-de-bancos",
+      "resumo": "",
+      "publicado_em": "2026-12-11T08:31:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "imposto",
+        "aprova"
+      ],
+      "coletado_em": "2026-12-11T11:00:03-03:00"
+    },
+    {
+      "id": "79ae8895ca10833d",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Aprovada redução da fração mínima de parcelamento da propriedade rural",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/aprovada-reducao-da-fracao-minima-de-parcelamento-da-propriedade-rural",
+      "resumo": "",
+      "publicado_em": "2026-12-11T08:29:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-11T11:00:03-03:00"
+    },
+    {
+      "id": "15c4c6210f90af37",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Apoio a vítimas de violência doméstica e crédito para mulheres avançam",
+      "link": "https://www12.senado.leg.br/noticias/videos/2026/12/apoio-a-vitimas-de-violencia-domestica-e-credito-para-mulheres-avancam",
+      "resumo": "",
+      "publicado_em": "2026-12-11T08:27:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-11T11:00:03-03:00"
+    },
+    {
+      "id": "49a64350481e233a",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Aprovada PEC do ajuste fiscal que aciona corte de gastos se a dívida pública subir",
+      "link": "https://www12.senado.leg.br/noticias/videos/2026/12/aprovada-pec-do-ajuste-fiscal-que-aciona-corte-de-gastos-se-a-divida-publica-subir",
+      "resumo": "",
+      "publicado_em": "2026-12-11T08:16:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-11T11:00:03-03:00"
     },
     {
       "id": "42d1a7b9a86bf303",
@@ -327,6 +548,259 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-11T08:00:03-03:00"
+    },
+    {
+      "id": "3d39309dfda783be",
+      "fonte_id": "pgfn",
+      "fonte_nome": "PGFN",
+      "titulo": "Fazenda confirma permanência de Anelize Almeida à frente da PGFN",
+      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/fazenda-confirma-permanencia-de-anelize-almeida-a-frente-da-pgfn",
+      "resumo": "",
+      "publicado_em": "2026-12-11T12:00:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-11T11:00:03-03:00"
+    },
+    {
+      "id": "ae93cf5db26f72dd",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Fundo Nacional de Segurança Pública destinará R$ 552 milhões adicionais aos estados e ao Distrito Federal",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/fundo-nacional-de-seguranca-publica-destinara-r-552-milhoes-adicionais-aos-estados-e-ao-distrito-federal",
+      "resumo": "",
+      "publicado_em": "2026-12-11T12:00:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": true,
+      "score": 50,
+      "tags": [
+        "adi"
+      ],
+      "coletado_em": "2026-12-11T11:00:03-03:00"
+    },
+    {
+      "id": "1836a058ff2e6178",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Senacon identifica diárias de até R$ 67,5 mil e avança para responsabilização de fornecedores por aumentos abusivos",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-identifica-diarias-de-ate-r-67-5-mil-e-avanca-para-responsabilizacao-de-fornecedores-por-aumentos-abusivos",
+      "resumo": "",
+      "publicado_em": "2026-12-11T12:00:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-11T11:00:03-03:00"
+    },
+    {
+      "id": "be7eda945e0ce412",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Inflação fica em 0,36% em novembro, informa levantamento do IBGE",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/inflacao-fica-em-0-36-em-novembro",
+      "resumo": "",
+      "publicado_em": "2026-12-11T10:37:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-11T11:00:03-03:00"
+    },
+    {
+      "id": "993ab364125ac9b2",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Lula agradece mobilização popular que o levou a ser diplomado presidente pela quarta vez",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/lula-agradece-mobilizacao-popular-que-o-levou-a-ser-diplomado-presidente-pela-quarta-vez",
+      "resumo": "",
+      "publicado_em": "2026-12-11T09:50:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 32,
+      "tags": [
+        "acao",
+        "diploma"
+      ],
+      "coletado_em": "2026-12-11T08:00:03-03:00"
+    },
+    {
+      "id": "2225a7bdadf995ea",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Centros de convivência da terceira idade devem ser pilares de uma política de cuidados, avalia ministério",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/cooperacao-entre-estados-e-municipios-para-garantir-direitos-da-pessoa-idosa-marca-encontro-em-brasilia",
+      "resumo": "",
+      "publicado_em": "2026-12-11T09:44:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-11T11:00:03-03:00"
+    },
+    {
+      "id": "58e3bb3879715dc9",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Diárias de até R$ 67,5 mil para posse em Brasília estão sob a mira da Secretaria do Consumidor",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/senacon-identifica-diarias-de-ate-r-67-5-mil-e-avanca-para-responsabilizacao-de-fornecedores-por-aumentos-abusivos",
+      "resumo": "",
+      "publicado_em": "2026-12-11T09:32:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 22,
+      "tags": [
+        "posse"
+      ],
+      "coletado_em": "2026-12-11T11:00:03-03:00"
+    },
+    {
+      "id": "aca00cca1358affd",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Investigação policial conjunta cerca comércio de armas que lava dinheiro no Rio",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/pf-e-mpf-reprimem-lavagem-de-dinheiro-ligada-ao-comercio-de-armas",
+      "resumo": "",
+      "publicado_em": "2026-12-11T09:23:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-11T11:00:03-03:00"
+    },
+    {
+      "id": "7d43e52e0483626d",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Mutirão de perícia médica do INSS tem vagas neste fim de semana. Confira os locais",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/mutirao-de-atendimentos-da-pericia-medica-federal-oferece-mais-de-7-mil-vagas-neste-fim-de-semana-12-e-13",
+      "resumo": "",
+      "publicado_em": "2026-12-11T08:35:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-11T11:00:03-03:00"
+    },
+    {
+      "id": "9ad6e9fc073d5828",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "AO VIVO: Câmara retoma discussão da PEC do ajuste fiscal",
+      "link": "https://www.congressoemfoco.com.br/noticia/132392/ao-vivo-camara-retoma-discussao-da-pec-do-ajuste-fiscal",
+      "resumo": "Deputados devem concluir a análise dos destaques e votar em segundo turno a proposta de contenção de despesas públicas ainda nesta sexta-feira.",
+      "publicado_em": "2026-12-11T09:33:34-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-11T11:00:03-03:00"
+    },
+    {
+      "id": "b539e343dd8a2656",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Fachin marca julgamento sobre fim da escala 6x1 para segunda-feira",
+      "link": "https://www.congressoemfoco.com.br/noticia/132391/fachin-marca-julgamento-sobre-fim-da-escala-6x1-para-segunda-feira",
+      "resumo": "Sessão tem fim previsto para 23h59 de terça-feira (15), véspera da regra de transição entrar em vigor.",
+      "publicado_em": "2026-12-11T09:32:05-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 62,
+      "tags": [
+        "julgamento",
+        "julga"
+      ],
+      "coletado_em": "2026-12-11T11:00:03-03:00"
+    },
+    {
+      "id": "a77386743a3c73ad",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Zanatta propõe até 18 anos de prisão para quem trocar emendas por voto",
+      "link": "https://www.congressoemfoco.com.br/noticia/132390/zanatta-propoe-ate-18-anos-de-prisao-para-quem-trocar-emendas-por-voto",
+      "resumo": "Iniciativa também propõe punição para agentes públicos que ofereçam, prometam ou liberem recursos orçamentários em troca de apoio.",
+      "publicado_em": "2026-12-11T09:17:46-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "recurso"
+      ],
+      "coletado_em": "2026-12-11T11:00:03-03:00"
+    },
+    {
+      "id": "e0faed9d13001b82",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Kim Kataguiri cita o time do São Paulo ao criticar o ajuste fiscal",
+      "link": "https://www.congressoemfoco.com.br/noticia/132389/kim-kataguiri-cita-o-time-do-sao-paulo-ao-criticar-o-ajuste-fiscal",
+      "resumo": "Deputado mencionou as promessas do novo presidente do clube de futebol e questionou as medidas de contenção de gastos públicos.",
+      "publicado_em": "2026-12-11T08:41:41-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-11T11:00:03-03:00"
+    },
+    {
+      "id": "5ea572ad393a12ff",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "STF começa a julgar hoje proposta de Gilmar para conter \"pautas-bomba\"",
+      "link": "https://www.congressoemfoco.com.br/noticia/132388/stf-comeca-a-julgar-hoje-proposta-de-gilmar-para-conter-pautas-bomba",
+      "resumo": "Súmula vinculante busca consolidar exigências fiscais para leis que criem despesas ou reduzam a arrecadação. AGU defende ampliar o alcance da medida, e Senado pede sua rejeição.",
+      "publicado_em": "2026-12-11T08:31:31-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 70,
+      "tags": [
+        "julga",
+        "sumula",
+        "acao"
+      ],
+      "coletado_em": "2026-12-11T11:00:03-03:00"
+    },
+    {
+      "id": "4569d6c85fa3b0e5",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Flávio diz que PF pediu quebra de sigilo de filhas a mando de Moraes",
+      "link": "https://www.congressoemfoco.com.br/noticia/132386/flavio-diz-que-pf-pediu-quebra-de-sigilo-de-filhas-a-mando-de-moraes",
+      "resumo": "Senador diz que pedido da Polícia Federal também inclui sua esposa e alega que investigação foi manipulada para colocá-lo entre os alvos.",
+      "publicado_em": "2026-12-11T07:52:52-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-11T11:00:03-03:00"
+    },
+    {
+      "id": "bed7ed3963930151",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Novas regras para big techs: Entenda o que pode mudar no seu dia a dia",
+      "link": "https://www.congressoemfoco.com.br/noticia/132385/novas-regras-para-big-techs-entenda-o-que-pode-mudar-no-seu-dia-a-dia",
+      "resumo": "Taxação das plataformas vai à sanção de Lula, e novas regras de concorrência aguardam votação no Senado. Veja como as propostas podem afetar consumidores e empresas.",
+      "publicado_em": "2026-12-11T07:45:01-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 82,
+      "tags": [
+        "sancao",
+        "vai a sancao",
+        "novas regras",
+        "acao"
+      ],
+      "coletado_em": "2026-12-11T11:00:03-03:00"
     },
     {
       "id": "5550e12d794e1bc4",
@@ -345,6 +819,71 @@
         "acao"
       ],
       "coletado_em": "2026-12-11T08:00:03-03:00"
+    },
+    {
+      "id": "5006ddbd9cab2140",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Tribunais receberão listas de execuções fiscais com possibilidade de recuperação de valores para a União",
+      "link": "https://www.cnj.jus.br/tribunais-receberao-listas-de-execucoes-fiscais-com-possibilidade-de-recuperacao-de-valores-para-a-uniao/",
+      "resumo": "O Conselho Nacional de Justiça (CNJ) articula, junto à Procuradoria-Geral da Fazenda Nacional (PGFN), o envio de listas com aproximadamente 3.500 processos de execução fiscal da União que não serão alcançados pela desistência determinada pela Fazenda Nacional. Os ofícios serão encaminhados na próxim",
+      "publicado_em": "2026-12-11T12:00:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": true,
+      "score": 52,
+      "tags": [
+        "processo",
+        "acao"
+      ],
+      "coletado_em": "2026-12-11T11:00:03-03:00"
+    },
+    {
+      "id": "75e40e2042f9a5f5",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Câmara retoma votação da PEC do ajuste fiscal; acompanhe",
+      "link": "https://www.camara.leg.br/noticias/1328600-camara-retoma-votacao-da-pec-do-ajuste-fiscal-acompanhe",
+      "resumo": "",
+      "publicado_em": "2026-12-11T10:44:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-11T11:00:03-03:00"
+    },
+    {
+      "id": "e5666f3fa2b64df4",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Hugo Motta espera concluir votação da PEC do ajuste fiscal nesta sexta",
+      "link": "https://www.camara.leg.br/noticias/1328622-hugo-motta-espera-concluir-votacao-da-pec-do-ajuste-fiscal-nesta-sexta",
+      "resumo": "",
+      "publicado_em": "2026-12-11T10:13:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-11T11:00:03-03:00"
+    },
+    {
+      "id": "4b818d3f0ac2c565",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Câmara deve retomar votação da PEC do ajuste fiscal nesta sexta-feira",
+      "link": "https://www.camara.leg.br/noticias/1328586-camara-deve-retomar-votacao-da-pec-do-ajuste-fiscal-nesta-sexta-feira",
+      "resumo": "",
+      "publicado_em": "2026-12-11T09:50:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-11T11:00:03-03:00"
     },
     {
       "id": "ad1403f7bf644129",
@@ -1523,23 +2062,6 @@
       "coletado_em": "2026-12-11T08:00:03-03:00"
     },
     {
-      "id": "993ab364125ac9b2",
-      "fonte_id": "governo_federal",
-      "fonte_nome": "Governo Federal",
-      "titulo": "Lula agradece mobilização popular que o levou a ser diplomado presidente pela quarta vez",
-      "link": "https://agenciagov.ebc.com.br/noticias/202612/lula-agradece-mobilizacao-popular-que-o-levou-a-ser-diplomado-presidente-pela-quarta-vez",
-      "resumo": "",
-      "publicado_em": "2026-12-10T21:58:00-03:00",
-      "dia": "2026-12-10",
-      "data_estimada": false,
-      "score": 32,
-      "tags": [
-        "acao",
-        "diploma"
-      ],
-      "coletado_em": "2026-12-11T08:00:03-03:00"
-    },
-    {
       "id": "9ae9815e30f6700d",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
@@ -2112,6 +2634,20 @@
       "coletado_em": "2026-12-10T17:00:03-03:00"
     },
     {
+      "id": "cc88edb2a422ab1c",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Europa avança contra tabagismo com alternativas restritas no Brasil",
+      "link": "https://www.congressoemfoco.com.br/noticia/132363/europa-avanca-contra-tabagismo-com-alternativas-restritas-no-brasil",
+      "resumo": "Reino Unido reduziu pela metade a proporção de fumantes e Suécia se aproxima do patamar de 5%. Em entrevistas ao Congresso em Foco, especialistas britânicos apontam caminhos para o Brasil.",
+      "publicado_em": "2026-12-10T12:13:51-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-11T11:00:03-03:00"
+    },
+    {
       "id": "5b2ed1b6e9bb6794",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -2576,7 +3112,7 @@
       "fonte_nome": "CNJ",
       "titulo": "Portfólio reúne iniciativa de tribunais de todo o Brasil em celebração aos 20 anos da Lei Maria da Penha",
       "link": "https://www.cnj.jus.br/portfolio-reune-iniciativa-de-tribunais-de-todo-o-brasil-em-celebracao-aos-20-anos-da-lei-maria-da-penha/",
-      "resumo": "Marcando o encerramento da campanha 21 Dias de Ativismo pelo Fim da Violência contra as Mulheres, o Conselho Nacional de Justiça (CNJ) lançou hoje o portfólio “20 anos da Lei Maria da Penha – Duas décadas de transformação no Poder Judiciário: memória, iniciativas e caminhos para o futuro”.  A public",
+      "resumo": "Marcando o encerramento da campanha 21 Dias de Ativismo pelo Fim da Violência contra as Mulheres, o Conselho Nacional de Justiça (CNJ) lançou hoje o portfólio “20 Anos da Lei Maria da Penha — duas décadas de transformação no Poder Judiciário: memória, iniciativas e caminhos para o futuro”.  A public",
       "publicado_em": "2026-12-10T12:00:00-03:00",
       "dia": "2026-12-10",
       "data_estimada": true,
