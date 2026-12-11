@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-12-11T11:00:03-03:00",
+  "gerado_em": "2026-12-11T13:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -161,7 +161,7 @@ window.DADOS = {
     {
       "id": "senado",
       "status": "ok",
-      "itens": 19,
+      "itens": 20,
       "erro": null
     },
     {
@@ -250,6 +250,39 @@ window.DADOS = {
     }
   ],
   "noticias": [
+    {
+      "id": "b2c03737c6c598ca",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Webinário sobre o fim da escala 6x1 aconteceu na quinta-feira (10)",
+      "link": "https://www.tst.jus.br/noticias?p_p_id=89Dk&p_p_lifecycle=0&refererPlid=10730&_89Dk_articleId=37709962&_89Dk_groupId=10157",
+      "resumo": "Baixe o áudio Reproduzir o áudio Pausar o áudio Aumentar o volume Diminuir o volume 11/12/2026 – Terminou na quinta- feira webinário “Jornada de Trabalho: O Fim da Escala 6x1 – Impactos Sociais e Desafios Jurídicos” , promovido pela Escola Nacional de Formação e Aperfeiçoamento de Magistrados do Tra",
+      "publicado_em": "2026-12-11T11:23:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-11T13:00:03-03:00"
+    },
+    {
+      "id": "cdf7d69e7dc258ca",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Presidente do TST participou de assinatura de decreto que regulamenta fim da escala 6x1",
+      "link": "https://www.tst.jus.br/noticias?p_p_id=89Dk&p_p_lifecycle=0&refererPlid=10730&_89Dk_articleId=37709796&_89Dk_groupId=10157",
+      "resumo": "Baixe o áudio Reproduzir o áudio Pausar o áudio Aumentar o volume Diminuir o volume 11/12/2026 – O presidente da República, Luiz Inácio Lula da Silva, assinou na quinta-feira (19/11), em cerimônia no Palácio do Planalto, o decreto que regulamenta a redução da jornada de trabalho para a escala 5x2. A",
+      "publicado_em": "2026-12-11T11:15:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 66,
+      "tags": [
+        "decreto",
+        "regulamenta"
+      ],
+      "coletado_em": "2026-12-11T13:00:03-03:00"
+    },
     {
       "id": "b76ffc19b414980f",
       "fonte_id": "tst",
@@ -396,6 +429,157 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-11T11:00:03-03:00"
+    },
+    {
+      "id": "39f06d6478ffb549",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "Tribunal do Júri em Santo André condena homem a 16 anos de reclusão",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116291&pagina=1",
+      "resumo": "Réu matou artista em supermercado após discussão.\n \n\tTribunal do Júri realizado ontem (10) na Comarca de Santo André condenou homem por homicídio qualificado a pena",
+      "publicado_em": "2026-12-11T12:00:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-11T13:00:03-03:00"
+    },
+    {
+      "id": "62be5fb54f261cc8",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Entenda: STF vai decidir regras de transição para implementação da jornada 5×2",
+      "link": "https://noticias.stf.jus.br/postsnoticias/entenda-stf-vai-decidir-regras-de-transicao-para-implementacao-da-jornada-5x2/",
+      "resumo": "Julgamento envolve prazo para redução da jornada, compensação das folgas e regras para acordos coletivos",
+      "publicado_em": "2026-12-11T12:28:38-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 80,
+      "tags": [
+        "julgamento",
+        "julga",
+        "prazo",
+        "acao"
+      ],
+      "coletado_em": "2026-12-11T13:00:03-03:00"
+    },
+    {
+      "id": "d7384d8749eb1936",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Confira os destaques do Plenário Virtual desta semana",
+      "link": "https://noticias.stf.jus.br/postsnoticias/confira-os-destaques-do-plenario-virtual-desta-semana-12/",
+      "resumo": "Sessão ordinária vai até 18 de dezembro; julgamento sobre a escala 6×2 será nos dias 14 e 15",
+      "publicado_em": "2026-12-11T11:32:50-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 62,
+      "tags": [
+        "julgamento",
+        "julga"
+      ],
+      "coletado_em": "2026-12-11T13:00:03-03:00"
+    },
+    {
+      "id": "84390e5c583ee8d0",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Presidência do STF encerra atuação excepcional no caso Master e devolve autos ao relator",
+      "link": "https://noticias.stf.jus.br/postsnoticias/presidencia-do-stf-encerra-atuacao-excepcional-no-caso-master-e-devolve-autos-ao-relator/",
+      "resumo": "Para o ministro Edson Fachin, a atuação da Presidência no caso não é mais necessária,  em respeito aos princípios do juiz natural, da segurança jurídica e da razoável duração do processo",
+      "publicado_em": "2026-12-11T11:26:13-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 52,
+      "tags": [
+        "processo",
+        "acao"
+      ],
+      "coletado_em": "2026-12-11T13:00:03-03:00"
+    },
+    {
+      "id": "3b9cc1644a261f89",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Avanca prioridade para análise no STJ de condenação no exterior",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/avanca-prioridade-para-analise-no-stj-de-condenacao-no-exterior",
+      "resumo": "",
+      "publicado_em": "2026-12-11T12:40:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "condenacao",
+        "acao"
+      ],
+      "coletado_em": "2026-12-11T13:00:03-03:00"
+    },
+    {
+      "id": "2ca44aba0cdaeb86",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Senado aprova aumento de pena dos crimes contra a dignidade sexual",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-aprova-aumento-de-pena-dos-crimes-contra-a-dignidade-sexual",
+      "resumo": "",
+      "publicado_em": "2026-12-11T12:36:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-11T13:00:03-03:00"
+    },
+    {
+      "id": "f7799d3b4be5afce",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Izalci Lucas comemora aprovação de PEC sobre segurança pública do DF",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/izalci-lucas-comemora-aprovacao-de-pec-sobre-seguranca-publica-do-df",
+      "resumo": "",
+      "publicado_em": "2026-12-11T12:29:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 38,
+      "tags": [
+        "aprova",
+        "acao",
+        "comemora"
+      ],
+      "coletado_em": "2026-12-11T13:00:03-03:00"
+    },
+    {
+      "id": "d8b47cc15403660d",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Girão cobra investigação sobre compra de respiradores pelo Consórcio Nordeste",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/girao-cobra-investigacao-sobre-compra-de-respiradores-pelo-consorcio-nordeste",
+      "resumo": "",
+      "publicado_em": "2026-12-11T12:16:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-11T13:00:03-03:00"
+    },
+    {
+      "id": "7b2e5c5a49c47117",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Ajuste fiscal que taxa big techs vai à sanção",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/ajuste-fiscal-que-taxa-big-techs-vai-a-sancao",
+      "resumo": "",
+      "publicado_em": "2026-12-11T11:45:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 62,
+      "tags": [
+        "sancao",
+        "vai a sancao"
+      ],
+      "coletado_em": "2026-12-11T13:00:03-03:00"
     },
     {
       "id": "92004cabcdb023b6",
@@ -564,10 +748,24 @@ window.DADOS = {
       "coletado_em": "2026-12-11T11:00:03-03:00"
     },
     {
+      "id": "cfa0e5e6f38a03e1",
+      "fonte_id": "pgfn",
+      "fonte_nome": "PGFN",
+      "titulo": "PGFN celebra acordo de R$ 271 milhões com Atlético Mineiro",
+      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-celebra-acordo-de-r-271-milhoes-com-atletico-mineiro",
+      "resumo": "",
+      "publicado_em": "2026-12-11T12:00:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-11T13:00:03-03:00"
+    },
+    {
       "id": "ae93cf5db26f72dd",
       "fonte_id": "mjsp",
       "fonte_nome": "MJSP",
-      "titulo": "Fundo Nacional de Segurança Pública destinará R$ 552 milhões adicionais aos estados e ao Distrito Federal",
+      "titulo": "Justiça e Segurança Pública destinam R$ 552 milhões adicionais aos estados e ao Distrito Federal",
       "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/fundo-nacional-de-seguranca-publica-destinara-r-552-milhoes-adicionais-aos-estados-e-ao-distrito-federal",
       "resumo": "",
       "publicado_em": "2026-12-11T12:00:00-03:00",
@@ -594,6 +792,36 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-11T11:00:03-03:00"
+    },
+    {
+      "id": "a08c58d4e702eda3",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Ministério mantém alerta para aumento de casos de Covid-19 e reforça vacinação",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/covid-19-ministerio-da-saude-mantem-alerta-para-aumento-de-casos-da-doenca-reforca-medidas-de-prevencao-e-a-vacinacao-dos-grupos-recomendados",
+      "resumo": "",
+      "publicado_em": "2026-12-11T11:40:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-11T13:00:03-03:00"
+    },
+    {
+      "id": "29a0b61bb9308b25",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Mulheres têm mais escolaridade, mas enfrentam desigualdades nas corporações",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/genero-na-seguranca-publica-mulheres-tem-mais-escolaridade-mas-enfrentam-desigualdades-nas-corporacoes",
+      "resumo": "",
+      "publicado_em": "2026-12-11T11:05:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-11T13:00:03-03:00"
     },
     {
       "id": "be7eda945e0ce412",
@@ -689,12 +917,74 @@ window.DADOS = {
       "coletado_em": "2026-12-11T11:00:03-03:00"
     },
     {
+      "id": "ffa4291035750e75",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Cleitinho chama petista Marília Campos de \"minha senadora preferida\"",
+      "link": "https://www.congressoemfoco.com.br/noticia/132401/cleitinho-chama-petista-marilia-campos-de-minha-senadora-preferida",
+      "resumo": "Governador eleito de Minas Gerais voltou a fazer acenos ao PT após rebater acusações de traição por parte de integrantes da direita.",
+      "publicado_em": "2026-12-11T12:31:44-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-11T13:00:03-03:00"
+    },
+    {
+      "id": "90ceef5236cc4666",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Câmara libera doações de empresas a campanhas eleitorais sem teto",
+      "link": "https://www.congressoemfoco.com.br/noticia/132398/pacote-fiscal-camara-retira-teto-para-doacoes-eleitorais-de-empresas",
+      "resumo": "Texto anterior aprovado pelo Senado restringia o financiamento empresarial a 30% do valor do Fundo Eleitoral, com correção pela inflação.",
+      "publicado_em": "2026-12-11T11:44:52-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 62,
+      "tags": [
+        "aprovado",
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-11T13:00:03-03:00"
+    },
+    {
+      "id": "290f328f136f4524",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Um ano depois, a lei que fizemos para o seguro",
+      "link": "https://www.congressoemfoco.com.br/artigo/132396/um-ano-depois-a-lei-que-fizemos-para-o-seguro",
+      "resumo": "Novo marco legal fortalece a proteção dos segurados, estabelece responsabilidades e amplia a previsibilidade das relações contratuais.",
+      "publicado_em": "2026-12-11T10:37:51-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-11T13:00:03-03:00"
+    },
+    {
+      "id": "1a9620e19e5bad46",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "A concessão que finge ter fim",
+      "link": "https://www.congressoemfoco.com.br/coluna/132395/a-concessao-que-finge-ter-fim",
+      "resumo": "Substituição dos prazos contratuais por critérios de desempenho pode estimular investimentos e melhorar a qualidade dos serviços públicos.",
+      "publicado_em": "2026-12-11T10:26:41-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 52,
+      "tags": [
+        "prazo"
+      ],
+      "coletado_em": "2026-12-11T13:00:03-03:00"
+    },
+    {
       "id": "9ad6e9fc073d5828",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
       "titulo": "AO VIVO: Câmara retoma discussão da PEC do ajuste fiscal",
       "link": "https://www.congressoemfoco.com.br/noticia/132392/ao-vivo-camara-retoma-discussao-da-pec-do-ajuste-fiscal",
-      "resumo": "Deputados devem concluir a análise dos destaques e votar em segundo turno a proposta de contenção de despesas públicas ainda nesta sexta-feira.",
+      "resumo": "Deputados votam em segundo turno a proposta de contenção de despesas públicas ainda nesta sexta-feira.",
       "publicado_em": "2026-12-11T09:33:34-03:00",
       "dia": "2026-12-11",
       "data_estimada": false,
@@ -836,6 +1126,115 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-11T11:00:03-03:00"
+    },
+    {
+      "id": "c81199e96dd4c739",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Deputados retiram da PEC do ajuste fiscal limite para repasses de fundos a estados e municípios; acompanhe",
+      "link": "https://www.camara.leg.br/noticias/1328746-deputados-retiram-da-pec-do-ajuste-fiscal-limite-para-repasses-de-fundos-a-estados-e-municipios-acompanhe",
+      "resumo": "",
+      "publicado_em": "2026-12-11T12:40:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-11T13:00:03-03:00"
+    },
+    {
+      "id": "fca55a85485584b0",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova proposta de punição para desafios de consumo excessivo de alimentos",
+      "link": "https://www.camara.leg.br/noticias/1328713-comissao-aprova-proposta-de-punicao-para-desafios-de-consumo-excessivo-de-alimentos",
+      "resumo": "",
+      "publicado_em": "2026-12-11T12:23:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-11T13:00:03-03:00"
+    },
+    {
+      "id": "13cfec094e75ece2",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Limite para doações de empresas em campanhas sai da PEC do ajuste fiscal; acompanhe",
+      "link": "https://www.camara.leg.br/noticias/1328691-limite-para-doacoes-de-empresas-em-campanhas-sai-da-pec-do-ajuste-fiscal-acompanhe",
+      "resumo": "",
+      "publicado_em": "2026-12-11T12:12:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-11T13:00:03-03:00"
+    },
+    {
+      "id": "fd427d1352ad3a05",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova regras para facilitar matrícula de irmãos na mesma escola pública",
+      "link": "https://www.camara.leg.br/noticias/1328577-comissao-aprova-regras-para-facilitar-matricula-de-irmaos-na-mesma-escola-publica",
+      "resumo": "",
+      "publicado_em": "2026-12-11T12:10:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-11T13:00:03-03:00"
+    },
+    {
+      "id": "821642ca28498021",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Medida provisória libera crédito de R$ 15 bilhões para subsidiar preços do diesel",
+      "link": "https://www.camara.leg.br/noticias/1328588-medida-provisoria-libera-credito-de-r-15-bilhoes-para-subsidiar-precos-do-diesel",
+      "resumo": "",
+      "publicado_em": "2026-12-11T11:44:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 52,
+      "tags": [
+        "medida provisoria"
+      ],
+      "coletado_em": "2026-12-11T13:00:03-03:00"
+    },
+    {
+      "id": "1c1bd254976787c6",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova critérios de gratuidade da justiça para produtores rurais",
+      "link": "https://www.camara.leg.br/noticias/1328570-comissao-aprova-criterios-de-gratuidade-da-justica-para-produtores-rurais",
+      "resumo": "",
+      "publicado_em": "2026-12-11T11:43:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-11T13:00:03-03:00"
+    },
+    {
+      "id": "cdd686c7f4fe56d6",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova ampliação da isenção do IR para aposentados e pensionistas a partir dos 70 anos",
+      "link": "https://www.camara.leg.br/noticias/1328563-comissao-aprova-ampliacao-da-isencao-do-ir-para-aposentados-e-pensionistas-a-partir-dos-70-anos",
+      "resumo": "",
+      "publicado_em": "2026-12-11T11:33:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-11T13:00:03-03:00"
     },
     {
       "id": "75e40e2042f9a5f5",
