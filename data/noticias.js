@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-12-12T13:00:03-03:00",
+  "gerado_em": "2026-12-12T17:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -312,6 +312,135 @@ window.DADOS = {
         "apreende"
       ],
       "coletado_em": "2026-12-12T13:00:03-03:00"
+    },
+    {
+      "id": "d46e5d913d3813a2",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Lula defende aprovação de ajuste fiscal e nega redução de benefícios",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/lula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios",
+      "resumo": "",
+      "publicado_em": "2026-12-12T15:46:00-03:00",
+      "dia": "2026-12-12",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-12T17:00:03-03:00"
+    },
+    {
+      "id": "ed12bb04b70ffe3b",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Lula pede ao STF que rejeite ação de inconstitucionalidade contra normas que regulamentam jornada 5X2",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/pr-pede-ao-stf-que-rejeite-acao-de-inconstitucionalidade-contra-normas-que-regulamentam-jornada-5x2",
+      "resumo": "",
+      "publicado_em": "2026-12-12T13:42:00-03:00",
+      "dia": "2026-12-12",
+      "data_estimada": false,
+      "score": 76,
+      "tags": [
+        "inconstitucional",
+        "regulamenta",
+        "acao"
+      ],
+      "coletado_em": "2026-12-12T17:00:03-03:00"
+    },
+    {
+      "id": "7239432a6110c480",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Advocacia-Geral da União defende no STF a escala 5x2 sem redução salarial",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/advogado-geral-da-uniao-defende-no-stf-a-escala-5x2-sem-reducao-salarial",
+      "resumo": "",
+      "publicado_em": "2026-12-12T13:35:00-03:00",
+      "dia": "2026-12-12",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-12T17:00:03-03:00"
+    },
+    {
+      "id": "7988249909d23cbc",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Confira todas atrações musicais e nome do festival da posse do quarto mandato de Lula",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/confira-todas-atracoes-musicais-e-nome-do-festival-da-posse-do-quarto-mandato-do-presidente-lula",
+      "resumo": "",
+      "publicado_em": "2026-12-12T13:15:00-03:00",
+      "dia": "2026-12-12",
+      "data_estimada": false,
+      "score": 22,
+      "tags": [
+        "posse"
+      ],
+      "coletado_em": "2026-12-12T17:00:03-03:00"
+    },
+    {
+      "id": "b7fc05c09896e013",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Semana Gov: diplomação de Lula e ajustes econômicos preparam quarto mandato",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/semana-gov-diplomacao-de-lula-e-ajustes-economicos-preparam-quarto-mandato",
+      "resumo": "",
+      "publicado_em": "2026-12-12T13:05:00-03:00",
+      "dia": "2026-12-12",
+      "data_estimada": false,
+      "score": 32,
+      "tags": [
+        "acao",
+        "diploma"
+      ],
+      "coletado_em": "2026-12-12T17:00:03-03:00"
+    },
+    {
+      "id": "f9324f143f79eaa3",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Museu Histórico Nacional recebe o mais alto nível de proteção da Unesco",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/escudo-azul-o-museu-historico-nacional-recebe-o-mais-alto-nivel-de-protecao-do-direito-internacional-para-bens-culturais",
+      "resumo": "",
+      "publicado_em": "2026-12-12T10:30:00-03:00",
+      "dia": "2026-12-12",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-12T17:00:03-03:00"
+    },
+    {
+      "id": "d1bae9e26bd1c394",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Lula critica pedido de adiamento da redução da jornada de trabalho",
+      "link": "https://www.congressoemfoco.com.br/noticia/132412/lula-critica-pedido-de-adiamento-da-reducao-da-jornada-de-trabalho",
+      "resumo": "Presidente defendeu a implementação do fim da escala 6x1, comentou o pacote de ajuste fiscal e relatou bronca em Camilo Santana.",
+      "publicado_em": "2026-12-12T14:05:52-03:00",
+      "dia": "2026-12-12",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "adi",
+        "acao"
+      ],
+      "coletado_em": "2026-12-12T17:00:03-03:00"
+    },
+    {
+      "id": "8ff03ce4d61fe1e2",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Lula admite troca de ministérios com partidos por apoio no Congresso",
+      "link": "https://www.congressoemfoco.com.br/noticia/132411/lula-admite-troca-de-ministerios-com-partidos-por-apoio-no-congresso",
+      "resumo": "Declaração ocorreu durante live com o deputado André Janones neste sábado.",
+      "publicado_em": "2026-12-12T11:31:13-03:00",
+      "dia": "2026-12-12",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-12T17:00:03-03:00"
     },
     {
       "id": "4c6461744954e2cb",
@@ -1480,6 +1609,34 @@ window.DADOS = {
       "coletado_em": "2026-12-12T08:00:03-03:00"
     },
     {
+      "id": "03bc9f4cd29cdf79",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Congresso promulga nova etapa do plano fiscal que fortalece equilíbrio das contas públicas",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/congresso-nacional-promulga-emenda-constitucional-143-e-fortalece-a-governanca-fiscal-e-o-equilibrio-das-contas-publicas",
+      "resumo": "",
+      "publicado_em": "2026-12-11T19:19:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-12T17:00:03-03:00"
+    },
+    {
+      "id": "ec3bed6a0b96a30f",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Última chuva de meteoros de 2026 ocorrerá de domingo (13) para segunda-feira (14)",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/ultima-chuva-de-meteoros-de-2026-ocorrera-de-domingo-para-segunda-feira",
+      "resumo": "",
+      "publicado_em": "2026-12-11T19:18:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-12T17:00:03-03:00"
+    },
+    {
       "id": "61d76701b6f6f7da",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
@@ -1506,6 +1663,36 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-12T08:00:03-03:00"
+    },
+    {
+      "id": "5a92b4b22af15892",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Governo Federal bloqueia mais de 126 mil sites de apostas em 2026",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/governo-federal-bloqueia-mais-de-126-mil-sites-de-apostas-em-2026",
+      "resumo": "",
+      "publicado_em": "2026-12-11T16:45:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-12T17:00:03-03:00"
+    },
+    {
+      "id": "fafa1e1dfdfa0b67",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "INSS inaugura primeira espaço voltado ao atendimento de mulheres em situação de violência",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/inss-inaugura-primeira-sala-lilas-da-instituicao-no-brasil-no-rj",
+      "resumo": "",
+      "publicado_em": "2026-12-11T16:05:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-12T17:00:03-03:00"
     },
     {
       "id": "ad866c138c908dc0",
@@ -2275,6 +2462,53 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-12T08:00:03-03:00"
+    },
+    {
+      "id": "f4c12401ca28f278",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Fachin afirma que transparência acessível a todos é dever do Judiciário",
+      "link": "https://www.cnj.jus.br/cnj-debate-transparencia-e-integridade-em-observatorio-com-pesquisadores-e-sociedade-civil/",
+      "resumo": "Garantir a transparência é dever do Judiciário, mas isso não acontece apenas com a disponibilização de dados; é preciso garantir que as informações sejam acessíveis e compreensíveis por qualquer pessoa. A afirmação é do presidente do Conselho Nacional de Justiça (CNJ) e do Supremo Tribunal Federal (",
+      "publicado_em": "2026-12-11T12:00:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-12T17:00:03-03:00"
+    },
+    {
+      "id": "81c9df99195a9d07",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Políticas judiciárias entram na pauta da 20ª Sessão Ordinária do CNJ",
+      "link": "https://www.cnj.jus.br/politicas-judiciarias-entram-na-pauta-da-20a-sessao-ordinaria-do-cnj/",
+      "resumo": "O Plenário do Conselho Nacional de Justiça (CNJ) se reunirá na terça-feira (15/12), a partir das 10h, para sua 20ª Sessão Ordinária de 2026. Entre os 12 itens na pauta de julgamento, conselheiros e conselheiras devem analisar a instituição de duas novas políticas judiciárias. A sessão, que será a úl",
+      "publicado_em": "2026-12-11T12:00:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": true,
+      "score": 62,
+      "tags": [
+        "julgamento",
+        "julga"
+      ],
+      "coletado_em": "2026-12-12T17:00:03-03:00"
+    },
+    {
+      "id": "3220f86b193b9aa9",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "CNJ consulta povo Karitiana e prepara primeiro encontro nacional do Fonepi em Rondônia",
+      "link": "https://www.cnj.jus.br/cnj-consulta-povo-karitiana-e-prepara-primeiro-encontro-nacional-do-fonepi-em-rondonia/",
+      "resumo": "Uma comitiva do Conselho Nacional de Justiça (CNJ) visitou a Aldeia Central Karitiana, em Porto Velho (RO), nos dias 9 e 10, como parte da agenda preparatória para o Encontro Nacional do Fórum Nacional do Poder Judiciário para Monitoramento e Efetividade das Demandas Relacionadas aos Povos Indígenas",
+      "publicado_em": "2026-12-11T12:00:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-12T17:00:03-03:00"
     },
     {
       "id": "3c9372596b44175f",
@@ -8022,6 +8256,23 @@ window.DADOS = {
         "posse"
       ],
       "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "09a912defa0d12d7",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Donizette propõe custeio pelo SUS da preservação de órgãos para doação",
+      "link": "https://www.congressoemfoco.com.br/noticia/132312/donizette-propoe-custeio-pelo-sus-da-preservacao-de-orgaos-para-doacao",
+      "resumo": "Medida busca evitar que potenciais doações sejam perdidas por falta de recursos para a manutenção clínica dos doadores.",
+      "publicado_em": "2026-12-09T11:15:09-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "recurso",
+        "acao"
+      ],
+      "coletado_em": "2026-12-12T17:00:03-03:00"
     },
     {
       "id": "c6111f0779e58963",
