@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-12T11:00:03-03:00",
+  "gerado_em": "2026-12-12T13:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -265,6 +265,53 @@
         "acao"
       ],
       "coletado_em": "2026-12-12T11:00:03-03:00"
+    },
+    {
+      "id": "3639d25a93c7b0b2",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "Dignidade da pessoa encarcerada é tema de palestra do GMF",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116288&pagina=1",
+      "resumo": "Direitos humanos e garantias fundamentais no sistema prisional.\n \n\tO Grupo de Monitoramento e Fiscalização do Sistema Carcerário (GMF) do Tribunal de Justiça de São Paulo,",
+      "publicado_em": "2026-12-12T12:00:00-03:00",
+      "dia": "2026-12-12",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-12T13:00:03-03:00"
+    },
+    {
+      "id": "29780f25c84ef28e",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Supremo na Semana destaca consulta prévia a povos indígenas para obras públicas",
+      "link": "https://noticias.stf.jus.br/postsnoticias/supremo-na-semana-destaca-consulta-previa-a-povos-indigenas-para-obras-publicas/",
+      "resumo": "Episódio #214 está disponível nas principais plataformas de áudio e no YouTube",
+      "publicado_em": "2026-12-12T12:00:00-03:00",
+      "dia": "2026-12-12",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-12T13:00:03-03:00"
+    },
+    {
+      "id": "db21ef7511c84a01",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Operação Protetor apreende 61,5 kg de skunk no Paraná",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/operacao-protetor-apreende-61-5-kg-de-skunk-no-parana",
+      "resumo": "",
+      "publicado_em": "2026-12-12T12:00:00-03:00",
+      "dia": "2026-12-12",
+      "data_estimada": true,
+      "score": 32,
+      "tags": [
+        "acao",
+        "apreende"
+      ],
+      "coletado_em": "2026-12-12T13:00:03-03:00"
     },
     {
       "id": "4c6461744954e2cb",
@@ -7863,6 +7910,20 @@
       "coletado_em": "2026-12-09T17:00:03-03:00"
     },
     {
+      "id": "7e029d33afab30d8",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Deputado propõe proteção a famílias de vigilantes mortos em serviço",
+      "link": "https://www.congressoemfoco.com.br/noticia/132321/deputado-propoe-protecao-a-familias-de-vigilantes-mortos-em-servico",
+      "resumo": "Medida beneficia profissionais da segurança privada incapacitados permanentemente e dependentes de trabalhadores mortos.",
+      "publicado_em": "2026-12-09T14:46:12-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-12T13:00:03-03:00"
+    },
+    {
       "id": "ff04aa44dbf413d1",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -8088,6 +8149,20 @@
         "acao"
       ],
       "coletado_em": "2026-12-09T11:00:02-03:00"
+    },
+    {
+      "id": "3fe56e30516f4f9d",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Receitas médicas com imagens poderão ser obrigatórias no âmbito do SUS",
+      "link": "https://www.congressoemfoco.com.br/noticia/132303/receitas-medicas-com-imagens-poderao-ser-obrigatorias-no-ambito-do-sus",
+      "resumo": "Objetivo é ampliar a autonomia de pacientes com dificuldades de leitura e garantir maior segurança no uso de medicamentos.",
+      "publicado_em": "2026-12-09T08:54:23-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-12T13:00:03-03:00"
     },
     {
       "id": "f91a7a1576da4356",
