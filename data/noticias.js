@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-12-12T08:00:03-03:00",
+  "gerado_em": "2026-12-12T11:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -208,9 +208,9 @@ window.DADOS = {
     },
     {
       "id": "coaf",
-      "status": "falhou",
-      "itens": 0,
-      "erro": "respondeu, mas 0 itens reconhecidos"
+      "status": "ok",
+      "itens": 20,
+      "erro": null
     },
     {
       "id": "cade",
@@ -250,6 +250,36 @@ window.DADOS = {
     }
   ],
   "noticias": [
+    {
+      "id": "d6a28f049944e0e8",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "Siga o TJSP nas redes sociais",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116292&pagina=1",
+      "resumo": "Plataformas informam serviços para a população. \n \n\tPara facilitar o acesso a informações e promover a interação da população, o Tribunal de Justiça de São Paulo",
+      "publicado_em": "2026-12-12T12:00:00-03:00",
+      "dia": "2026-12-12",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-12T11:00:03-03:00"
+    },
+    {
+      "id": "4c6461744954e2cb",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Flávio chama Michelle de incoerente e culpa senadora por \"problemas\"",
+      "link": "https://www.congressoemfoco.com.br/noticia/132410/flavio-chama-michelle-de-incoerente-e-culpa-senadora-por-problemas",
+      "resumo": "Senador revelou que não mantém contato com Michelle e que não foi procurado por ela após a derrota nas eleições.",
+      "publicado_em": "2026-12-12T08:15:53-03:00",
+      "dia": "2026-12-12",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-12T11:00:03-03:00"
+    },
     {
       "id": "72a727a59d6efac8",
       "fonte_id": "congresso_em_foco",
@@ -683,7 +713,7 @@ window.DADOS = {
       "id": "488aec7afe294424",
       "fonte_id": "senado",
       "fonte_nome": "Senado",
-      "titulo": "Congresso promulga emenda do ajuste, que pode render R$ 1 trilhão em 10 anos",
+      "titulo": "Congresso promulga emenda do ajuste, com gatilhos para corte de gastos",
       "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos",
       "resumo": "",
       "publicado_em": "2026-12-11T18:28:00-03:00",
@@ -1960,6 +1990,20 @@ window.DADOS = {
       "coletado_em": "2026-12-11T13:00:03-03:00"
     },
     {
+      "id": "8e41ca36d5fe5ddf",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Os desafios de Minas em 2027",
+      "link": "https://www.congressoemfoco.com.br/coluna/132394/os-desafios-de-minas-em-2027",
+      "resumo": "Endividamento, despesas com pessoal e restrições à capacidade de investimento exigirão planejamento e responsabilidade fiscal da nova gestão.",
+      "publicado_em": "2026-12-11T10:17:52-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-12T11:00:03-03:00"
+    },
+    {
       "id": "9ad6e9fc073d5828",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -2106,6 +2150,20 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-11T08:00:03-03:00"
+    },
+    {
+      "id": "cd5da05bff4b0c51",
+      "fonte_id": "coaf",
+      "fonte_nome": "Coaf",
+      "titulo": "Coreia do Sul: Coaf participa de curso do Gafi sobre beneficiário final",
+      "link": "https://www.gov.br/coaf/pt-br/assuntos/noticias/ultimas-noticias/coreia-do-sul-coaf-participa-de-curso-do-gafi-sobre-beneficiario-final",
+      "resumo": "",
+      "publicado_em": "2026-12-11T13:31:39-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-12T11:00:03-03:00"
     },
     {
       "id": "5006ddbd9cab2140",
@@ -4282,6 +4340,22 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-11T08:00:03-03:00"
+    },
+    {
+      "id": "051d6702ea666970",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Jader Barbalho propõe liberação de projetos de infraestrutura no FGI",
+      "link": "https://www.congressoemfoco.com.br/noticia/132372/jader-barbalho-propoe-liberacao-de-projetos-de-infraestrutura-no-fgi",
+      "resumo": "Projeto prevê a destinação de até 20% do patrimônio do fundo garantidor a investimentos nos setores de energia, transporte e saneamento.",
+      "publicado_em": "2026-12-10T15:48:07-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-12T11:00:03-03:00"
     },
     {
       "id": "b1ae2bdd08645010",
