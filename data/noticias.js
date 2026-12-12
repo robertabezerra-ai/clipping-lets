@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-12-11T17:00:03-03:00",
+  "gerado_em": "2026-12-12T08:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -161,7 +161,7 @@ window.DADOS = {
     {
       "id": "senado",
       "status": "ok",
-      "itens": 19,
+      "itens": 18,
       "erro": null
     },
     {
@@ -250,6 +250,22 @@ window.DADOS = {
     }
   ],
   "noticias": [
+    {
+      "id": "72a727a59d6efac8",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "PGR defende que STF amplie o prazo de transição para fim da 6x1",
+      "link": "https://www.congressoemfoco.com.br/noticia/132409/pgr-defende-que-stf-amplie-o-prazo-de-transicao-para-fim-da-6x1",
+      "resumo": "Procuradoria considera insuficiente o período de transição de dois meses e pede ao STF uma nova data para a adoção das regras.",
+      "publicado_em": "2026-12-12T07:25:48-03:00",
+      "dia": "2026-12-12",
+      "data_estimada": false,
+      "score": 52,
+      "tags": [
+        "prazo"
+      ],
+      "coletado_em": "2026-12-12T08:00:03-03:00"
+    },
     {
       "id": "d62c3592d9308d97",
       "fonte_id": "tst",
@@ -463,6 +479,23 @@ window.DADOS = {
       "coletado_em": "2026-12-11T08:00:03-03:00"
     },
     {
+      "id": "645d753c47b87ebf",
+      "fonte_id": "trt15",
+      "fonte_nome": "TRT-15",
+      "titulo": "Desembargador Edmundo Fraga Lopes toma posse como presidente do TRT-15 para o biênio 2027-2028",
+      "link": "https://trt15.jus.br/noticia/2026/desembargador-edmundo-fraga-lopes-toma-posse-como-presidente-do-trt-15-para-o-bienio",
+      "resumo": "Desembargador Edmundo Fraga Lopes toma posse como presidente do TRT-15 para o biênio 2027-2028 anasiqueira Sex, 11/12/2026 - 21:31 Desembargador Edmundo Fraga Lopes toma posse como presidente do TRT-15 para o biênio 2027-2028 Conteúdo da Notícia Clima de festa nesta sexta-feira, 11/12, no Plenário M",
+      "publicado_em": "2026-12-11T21:31:05-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 0,
+      "tags": [
+        "posse",
+        "toma posse"
+      ],
+      "coletado_em": "2026-12-12T08:00:03-03:00"
+    },
+    {
       "id": "025a6e9a322f3c5f",
       "fonte_id": "trt15",
       "fonte_nome": "TRT-15",
@@ -542,6 +575,39 @@ window.DADOS = {
       "coletado_em": "2026-12-11T17:00:03-03:00"
     },
     {
+      "id": "b27ef526ea3cc019",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "EPM e Ejep abrem inscrições para especialização em Direito Eleitoral",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116281&pagina=1",
+      "resumo": "Início das aulas em março de 2027.\n \n\tA Escola Paulista da Magistratura, em parceria com a Escola Judiciária Eleitoral Paulista (Ejep), abriu as inscrições para",
+      "publicado_em": "2026-12-11T12:00:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-12T08:00:03-03:00"
+    },
+    {
+      "id": "ea557f31cbc82e5a",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "STF derruba exigência de identificação para consulta a salários no Ministério Público",
+      "link": "https://noticias.stf.jus.br/postsnoticias/stf-derruba-exigencia-de-identificacao-para-consulta-a-salarios-no-ministerio-publico/",
+      "resumo": "Plenário considerou que dispositivos de resolução do Conselho Nacional do Ministério Público restringiam a transparência dos gastos públicos",
+      "publicado_em": "2026-12-11T18:00:34-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "resolucao",
+        "acao"
+      ],
+      "coletado_em": "2026-12-12T08:00:03-03:00"
+    },
+    {
       "id": "8ff5268dc1c3593a",
       "fonte_id": "stf",
       "fonte_nome": "STF",
@@ -612,6 +678,113 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-11T13:00:03-03:00"
+    },
+    {
+      "id": "488aec7afe294424",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Congresso promulga emenda do ajuste, que pode render R$ 1 trilhão em 10 anos",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos",
+      "resumo": "",
+      "publicado_em": "2026-12-11T18:28:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-12T08:00:03-03:00"
+    },
+    {
+      "id": "c5baea13b1fda354",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Sessão especial, requerida por Izalci, homenageia auditores independentes",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/sessao-especial-requerida-por-izalci-homenageia-auditores-independentes",
+      "resumo": "",
+      "publicado_em": "2026-12-11T17:49:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 20,
+      "tags": [
+        "homenageia"
+      ],
+      "coletado_em": "2026-12-12T08:00:03-03:00"
+    },
+    {
+      "id": "61b95e8ab27b7133",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Locais de grande circulação poderão ter campanhas sobre câncer de próstata",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/locais-de-grande-circulacao-poderao-ter-campanhas-sobre-cancer-de-prostata",
+      "resumo": "",
+      "publicado_em": "2026-12-11T17:37:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-12T08:00:03-03:00"
+    },
+    {
+      "id": "c0bf35a1a5efe85a",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Debatedores na CDH: consumo de pornografia é problema de saúde pública",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/debatedores-na-cdh-consumo-de-pornografia-e-problema-de-saude-publica",
+      "resumo": "",
+      "publicado_em": "2026-12-11T17:28:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-12T08:00:03-03:00"
+    },
+    {
+      "id": "524018f0e2b3972e",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "CCT aprova 14 concessões e renovações para emissoras de rádio",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/cct-aprova-14-concessoes-e-renovacoes-para-emissoras-de-radio",
+      "resumo": "",
+      "publicado_em": "2026-12-11T17:18:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "adi",
+        "aprova"
+      ],
+      "coletado_em": "2026-12-12T08:00:03-03:00"
+    },
+    {
+      "id": "315bafcf80ed39e0",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Senado Aprova: Regras para serviços de streaming",
+      "link": "https://www12.senado.leg.br/noticias/videos/2026/12/senado-aprova-regras-para-servicos-de-streaming",
+      "resumo": "",
+      "publicado_em": "2026-12-11T17:15:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-12T08:00:03-03:00"
+    },
+    {
+      "id": "39c6dcbcd91da915",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Bancos e presídios podem ter de manter planos contra o 'novo cangaço'",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/bancos-e-presidios-podem-ter-de-manter-planos-contra-o-novo-cangaco",
+      "resumo": "",
+      "publicado_em": "2026-12-11T17:06:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-12T08:00:03-03:00"
     },
     {
       "id": "e5381647b29c8644",
@@ -1002,6 +1175,23 @@ window.DADOS = {
       "coletado_em": "2026-12-11T17:00:03-03:00"
     },
     {
+      "id": "3560f6808f89008b",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Reforma Tributária do Consumo: Ambiente Beta da CBS será fechado a partir de 14 de dezembro para preparar entrada em produção",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-do-consumo-ambiente-beta-da-cbs-sera-fechado-a-partir-de-14-de-dezembro-para-preparar-entrada-em-producao",
+      "resumo": "",
+      "publicado_em": "2026-12-11T16:21:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 70,
+      "tags": [
+        "reforma tributaria",
+        "cbs"
+      ],
+      "coletado_em": "2026-12-12T08:00:03-03:00"
+    },
+    {
       "id": "e46a910667e89d7c",
       "fonte_id": "receita_federal",
       "fonte_nome": "Receita Federal",
@@ -1165,6 +1355,96 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-11T17:00:03-03:00"
+    },
+    {
+      "id": "5396a6ff17e693e1",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Semana do ministério: Pacto Contra o Feminicídio completa 300 dias e estados recebem R$ 552 milhões adicionais",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/semana-do-ministerio-pacto-contra-o-feminicidio-completa-300-dias-e-estados-recebem-r-552-milhoes-adicionais",
+      "resumo": "",
+      "publicado_em": "2026-12-11T12:00:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": true,
+      "score": 50,
+      "tags": [
+        "adi"
+      ],
+      "coletado_em": "2026-12-12T08:00:03-03:00"
+    },
+    {
+      "id": "486e9734b02dca6a",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Igualdade racial: MJSP ouve movimentos negros e avança em plano e protocolo de investigação",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/igualdade-racial-mjsp-ouve-movimentos-negros-e-avanca-em-plano-e-protocolo-de-investigacao",
+      "resumo": "",
+      "publicado_em": "2026-12-11T12:00:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-12T08:00:03-03:00"
+    },
+    {
+      "id": "56c84337adb5dd81",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Operações federais resultam em prisões por crimes ambientais e invasão de terras no Pará",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/operacoes-federais-resultam-em-prisoes-por-crimes-ambientais-e-invasao-de-terras-no-para",
+      "resumo": "",
+      "publicado_em": "2026-12-11T12:00:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-12T08:00:03-03:00"
+    },
+    {
+      "id": "61d76701b6f6f7da",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Operações federais resultam em prisões por crimes ambientais e invasão de terras no Pará",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/operacoes-federais-resultam-em-prisoes-por-crimes-ambientais-e-invasao-de-terras-no-para",
+      "resumo": "",
+      "publicado_em": "2026-12-11T17:44:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-12T08:00:03-03:00"
+    },
+    {
+      "id": "0bce0e200e5f12be",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Copa do Mundo Feminina 2027: Brasil estreia contra Nova Zelândia no Maracanã",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/copa-do-mundo-feminina-2027-brasil-estreia-contra-nova-zelandia-no-maracana",
+      "resumo": "",
+      "publicado_em": "2026-12-11T16:48:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-12T08:00:03-03:00"
+    },
+    {
+      "id": "ad866c138c908dc0",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "STJ: planos de saúde devem juros de mora ao ressarcir o SUS, mesmo durante recurso",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/stj-garante-incidencia-de-juros-de-mora-em-ressarcimento-ao-sus-por-planos-de-saude",
+      "resumo": "",
+      "publicado_em": "2026-12-11T15:52:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "recurso"
+      ],
+      "coletado_em": "2026-12-12T08:00:03-03:00"
     },
     {
       "id": "6718662795068602",
@@ -1444,6 +1724,69 @@ window.DADOS = {
       "coletado_em": "2026-12-11T17:00:03-03:00"
     },
     {
+      "id": "e7ddf5a908632b44",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Seminário da Corregedoria do Ministério da Fazenda debate integridade e prevenção de ilícitos nos setores público e privado",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/seminario-da-corregedoria-do-ministerio-da-fazenda-debate-integridade-e-prevencao-de-ilicitos-nos-setores-publico-e-privado",
+      "resumo": "",
+      "publicado_em": "2026-12-11T12:00:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": true,
+      "score": 30,
+      "tags": [
+        "seminario"
+      ],
+      "coletado_em": "2026-12-12T08:00:03-03:00"
+    },
+    {
+      "id": "eeb749aa4bcdd5ed",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Liberadas novas APIs para Apuração de CBS",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-libera-novas-apis-para-consulta-de-dados-e-emissao-de-darf-relativas-a-apuracao-da-cbs",
+      "resumo": "",
+      "publicado_em": "2026-12-11T12:00:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": true,
+      "score": 58,
+      "tags": [
+        "cbs",
+        "acao"
+      ],
+      "coletado_em": "2026-12-12T08:00:03-03:00"
+    },
+    {
+      "id": "8125192d6652e5ae",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Ajuste fiscal ameaça 80 unidades do Sesc e do Senac, diz CNC",
+      "link": "https://www.congressoemfoco.com.br/noticia/132408/ajuste-fiscal-ameaca-80-unidades-do-sesc-e-do-senac-diz-cnc",
+      "resumo": "Entidades vão apelar a Lula para vetar dispositivo que dobra a retenção de recursos do Sistema S. Setor prevê redução de atendimentos de saúde, cursos gratuitos e distribuição de alimentos.",
+      "publicado_em": "2026-12-11T17:24:09-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "recurso"
+      ],
+      "coletado_em": "2026-12-12T08:00:03-03:00"
+    },
+    {
+      "id": "35ec1ec77bbfe2c0",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Congresso promulga PEC do ajuste fiscal; entenda o que prevê o texto",
+      "link": "https://www.congressoemfoco.com.br/noticia/132407/congresso-promulga-pec-do-ajuste-fiscal-entenda-o-que-preve-o-texto",
+      "resumo": "Proposta integra a segunda etapa do ajuste fiscal elaborado pela equipe econômica do governo.",
+      "publicado_em": "2026-12-11T16:05:41-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-12T08:00:03-03:00"
+    },
+    {
       "id": "b6018e42b15ae8fa",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -1521,6 +1864,38 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-11T13:00:03-03:00"
+    },
+    {
+      "id": "e573af08d36d266f",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Há 58 anos, AI-5 fechou Congresso e levou à cassação de 105 deputados",
+      "link": "https://www.congressoemfoco.com.br/noticia/132400/ha-58-anos-ai-5-fechou-congresso-e-levou-a-cassacao-de-105-deputados",
+      "resumo": "Ato institucional de 13 de dezembro de 1968 atingiu deputados de todos os Estados da época, entre eles 31 integrantes do partido governista e cinco das seis mulheres eleitas para a Câmara em 1966. Veja quem perdeu o mandato.",
+      "publicado_em": "2026-12-11T12:11:35-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-12T08:00:03-03:00"
+    },
+    {
+      "id": "78783db44c5e6676",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Ditadura editou mais de 700 decretos-leis em dez meses sem Congresso",
+      "link": "https://www.congressoemfoco.com.br/noticia/132399/ditadura-editou-mais-de-700-decretos-leis-em-dez-meses-sem-congresso",
+      "resumo": "Regime militar transformou os Correios em empresa pública, criou fundos de saúde e ciência, alterou tributos e ampliou a repressão. Parte das normas ainda está em vigor.",
+      "publicado_em": "2026-12-11T12:08:44-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 52,
+      "tags": [
+        "decreto"
+      ],
+      "coletado_em": "2026-12-12T08:00:03-03:00"
     },
     {
       "id": "90ceef5236cc4666",
@@ -1755,13 +2130,80 @@ window.DADOS = {
       "fonte_nome": "CNJ",
       "titulo": "Filhos de brasileiros concebidos por reprodução assistida no exterior podem ser registrados em consulados",
       "link": "https://www.cnj.jus.br/filhos-de-brasileiros-concebidos-por-reproducao-assistida-no-exterior-podem-ser-registrados-em-consulados/",
-      "resumo": "Os filhos de brasileiros concebidos por técnicas de reprodução assistida no exterior podem ter o nascimento registrado em consulados brasileiros, por meio da transcrição de certidão estrangeira ou de registro consular direto. A possibilidade está prevista em voto do conselheiro Silvio Amorim, na 18ª",
+      "resumo": "Os filhos de brasileiros concebidos por técnicas de reprodução assistida no exterior podem ter o nascimento registrado em consulados brasileiros por meio da transcrição de certidão estrangeira ou de registro consular direto. A possibilidade está prevista em voto do conselheiro Silvio Amorim, na 18ª ",
       "publicado_em": "2026-12-11T12:00:00-03:00",
       "dia": "2026-12-11",
       "data_estimada": true,
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-11T17:00:03-03:00"
+    },
+    {
+      "id": "56786de88c4f9972",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "CNJ esclarece critérios para PCDs em correção de provas de concursos",
+      "link": "https://www.cnj.jus.br/cnj-esclarece-criterios-para-pcds-em-correcao-de-provas-de-concursos/",
+      "resumo": "As provas discursivas de candidatos com deficiência em concursos públicos do Poder Judiciário podem ter critérios diferenciados de correção, desde que a adaptação seja necessária para eliminar barreiras relacionadas à deficiência, sem comprometer a avaliação dos conhecimentos e das competências exig",
+      "publicado_em": "2026-12-11T12:00:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": true,
+      "score": 58,
+      "tags": [
+        "liminar",
+        "acao"
+      ],
+      "coletado_em": "2026-12-12T08:00:03-03:00"
+    },
+    {
+      "id": "427ee078e218f863",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Sustentabilidade nos tribunais é tema de apresentação do CNJ no encerramento do Consepre",
+      "link": "https://www.cnj.jus.br/sustentabilidade-nos-tribunais-e-tema-de-apresentacao-do-cnj-no-encerramento-do-consepre/",
+      "resumo": "A questão da sustentabilidade dos tribunais foi o principal tema abordado pelo conselheiro do Conselho Nacional de Justiça, Paulo Régis, no XXIII Encontro do Conselho de Presidentes dos Tribunais de Justiça Estaduais e Militares do Brasil (Consepre), que aconteceu entre os dias 9 e 11, no Fórum Cent",
+      "publicado_em": "2026-12-11T12:00:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-12T08:00:03-03:00"
+    },
+    {
+      "id": "3c9372596b44175f",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Texto aprovado da PEC do ajuste fiscal permite doação de empresas a campanhas eleitorais",
+      "link": "https://www.camara.leg.br/noticias/1328940-texto-aprovado-da-pec-do-ajuste-fiscal-permite-doacao-de-empresas-a-campanhas-eleitorais",
+      "resumo": "",
+      "publicado_em": "2026-12-11T19:02:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 62,
+      "tags": [
+        "aprovado",
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-12T08:00:03-03:00"
+    },
+    {
+      "id": "13aafbbd8078e416",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate abertura plena da Ponte Internacional da Integração Brasil-Paraguai; participe",
+      "link": "https://www.camara.leg.br/noticias/1328247-comissao-debate-abertura-plena-da-ponte-internacional-da-integracao-brasil-paraguai-participe",
+      "resumo": "",
+      "publicado_em": "2026-12-11T18:21:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-12T08:00:03-03:00"
     },
     {
       "id": "63d73867f17a4884",
@@ -1872,6 +2314,22 @@ window.DADOS = {
         "aprova"
       ],
       "coletado_em": "2026-12-11T17:00:03-03:00"
+    },
+    {
+      "id": "3132bc154e0f23fe",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Câmara aprova PEC do ajuste fiscal em dois turnos; texto foi promulgado nesta sexta-feira",
+      "link": "https://www.camara.leg.br/noticias/1328732-camara-aprova-pec-do-ajuste-fiscal-em-dois-turnos-texto-foi-promulgado-nesta-sexta-feira",
+      "resumo": "",
+      "publicado_em": "2026-12-11T13:48:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-12T08:00:03-03:00"
     },
     {
       "id": "0890c02645c5faed",
@@ -2095,6 +2553,40 @@ window.DADOS = {
       "coletado_em": "2026-12-11T17:00:03-03:00"
     },
     {
+      "id": "972782995347241f",
+      "fonte_id": "cade",
+      "fonte_nome": "Cade",
+      "titulo": "Cade instaura processo administrativo contra a Meta por restrições à oferta de serviços de inteligência artificial no WhatsApp",
+      "link": "https://www.gov.br/cade/pt-br/assuntos/noticias/cade-instaura-processo-administrativo-contra-a-meta-por-restricoes-a-oferta-de-servicos-de-inteligencia-artificial-no-whatsapp",
+      "resumo": "",
+      "publicado_em": "2026-12-11T12:00:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": true,
+      "score": 56,
+      "tags": [
+        "cade",
+        "processo"
+      ],
+      "coletado_em": "2026-12-12T08:00:03-03:00"
+    },
+    {
+      "id": "bf467628fd49c931",
+      "fonte_id": "cade",
+      "fonte_nome": "Cade",
+      "titulo": "Com 24 processos administrativos de carteis encerrados, Cade bate recorde histórico",
+      "link": "https://www.gov.br/cade/pt-br/assuntos/noticias/com-24-processos-administrativos-de-carteis-encerrados-cade-bate-recorde-historico",
+      "resumo": "",
+      "publicado_em": "2026-12-11T12:00:00-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": true,
+      "score": 56,
+      "tags": [
+        "cade",
+        "processo"
+      ],
+      "coletado_em": "2026-12-12T08:00:03-03:00"
+    },
+    {
       "id": "aba81aec2895a0c1",
       "fonte_id": "bacen",
       "fonte_nome": "Bacen",
@@ -2109,6 +2601,22 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-11T17:00:03-03:00"
+    },
+    {
+      "id": "dcee8bf12a8222b3",
+      "fonte_id": "anpd",
+      "fonte_nome": "ANPD",
+      "titulo": "ANPD participa do lançamento do Plano Trienal da Política Nacional de Proteção das Crianças e Adolescentes no Ambiente Digital",
+      "link": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-participa-do-lancamento-do-plano-trienal-da-politica-nacional-de-protecao-das-criancas-e-adolescentes-no-ambiente-digital",
+      "resumo": "Agência integrou ato solene na programação da Semana Nacional dos Direitos Humanos, depois de ter atuação direta na elaboração do documento",
+      "publicado_em": "2026-12-11T19:07:13-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-12T08:00:03-03:00"
     },
     {
       "id": "1cedde8541a26ebb",
@@ -136821,203 +137329,6 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-09-14T13:47:26-03:00"
-    },
-    {
-      "id": "117f3c14fc7bf98b",
-      "fonte_id": "trt15",
-      "fonte_nome": "TRT-15",
-      "titulo": "2ª Câmara afasta pagamento de intervalo de digitador a caixa bancária após alteração da cláusula coletiva",
-      "link": "https://trt15.jus.br/noticia/2026/2a-camara-afasta-pagamento-de-intervalo-de-digitador-caixa-bancaria-apos-alteracao-da",
-      "resumo": "2ª Câmara afasta pagamento de intervalo de digitador a caixa bancária após alteração da cláusula coletiva anagatto Sáb, 12/09/2026 - 11:12 2ª Câmara afasta pagamento de intervalo de digitador a caixa bancária após alteração da cláusula coletiva Conteúdo da Notícia A 2ª Câmara do Tribunal Regional do",
-      "publicado_em": "2026-09-12T11:12:45-03:00",
-      "dia": "2026-09-12",
-      "data_estimada": false,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-08-31T14:57:26-03:00"
-    },
-    {
-      "id": "c15c34d003df71bd",
-      "fonte_id": "tjsp",
-      "fonte_nome": "TJSP",
-      "titulo": "Familiares serão indenizados após troca de corpos em sepultamento",
-      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=115255&pagina=1",
-      "resumo": "Danos morais fixados em R$ 45 mil.\n \n\tA 2ª Câmara de Direito Público do Tribunal de Justiça de São Paulo manteve, em parte, decisão da",
-      "publicado_em": "2026-09-12T12:00:00-03:00",
-      "dia": "2026-09-12",
-      "data_estimada": true,
-      "score": 52,
-      "tags": [
-        "decisao"
-      ],
-      "coletado_em": "2026-09-12T10:53:38-03:00"
-    },
-    {
-      "id": "98ddcb5b4936cba5",
-      "fonte_id": "tjsp",
-      "fonte_nome": "TJSP",
-      "titulo": "Programa Semear apresenta e analisa projetos em encontro mensal",
-      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=115293&pagina=1",
-      "resumo": "Esforços realizados em prol de reeducandos.\n \n\tIntegrantes do Sistema Estadual de Métodos para Execução Penal e Adaptação Social do Recuperando (Semear) participaram, na quinta-feira (10),",
-      "publicado_em": "2026-09-12T12:00:00-03:00",
-      "dia": "2026-09-12",
-      "data_estimada": true,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-09-12T13:35:40-03:00"
-    },
-    {
-      "id": "40846273c549adb8",
-      "fonte_id": "stf",
-      "fonte_nome": "STF",
-      "titulo": "Presidente do STF assume relatoria de petição e determina envio de casos Master e INSS à Presidência",
-      "link": "https://noticias.stf.jus.br/postsnoticias/presidente-do-stf-assume-relatoria-de-peticao-e-determina-envio-de-casos-master-e-inss-a-presidencia/",
-      "resumo": "Ministro Edson Fachin será o relator da Pet 16662, que será levada ao Plenário na terça-feira (15)",
-      "publicado_em": "2026-09-12T22:04:44-03:00",
-      "dia": "2026-09-12",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-13T11:48:19-03:00"
-    },
-    {
-      "id": "a0cd536831ca6bb6",
-      "fonte_id": "stf",
-      "fonte_nome": "STF",
-      "titulo": "Credenciamento de imprensa para sessão da próxima terça-feira (15) termina neste domingo",
-      "link": "https://noticias.stf.jus.br/postsnoticias/aberto-credenciamento-de-imprensa-para-sessao-do-stf-da-proxima-terca-feira-15/",
-      "resumo": "Profissionais de imprensa devem se cadastrar até as 23h59",
-      "publicado_em": "2026-09-12T18:01:02-03:00",
-      "dia": "2026-09-12",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-12T18:50:06-03:00"
-    },
-    {
-      "id": "e6057c82f2e10562",
-      "fonte_id": "receita_federal",
-      "fonte_nome": "Receita Federal",
-      "titulo": "Quando Cada Minuto Conta: Receita Federal e Anvisa garantem liberação emergencial de medicamento em Guarulhos",
-      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/quando-cada-minuto-conta-receita-federal-e-anvisa-garantem-liberacao-emergencial-de-medicamento-em-guarulhos",
-      "resumo": "",
-      "publicado_em": "2026-09-12T10:23:00-03:00",
-      "dia": "2026-09-12",
-      "data_estimada": false,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-09-12T10:53:38-03:00"
-    },
-    {
-      "id": "30fb38ae4932d3e7",
-      "fonte_id": "governo_federal",
-      "fonte_nome": "Governo Federal",
-      "titulo": "Mais de 152 mil inscritos farão o Enamed 2026 neste domingo (13)",
-      "link": "https://agenciagov.ebc.com.br/noticias/202609/mais-de-152-mil-inscritos-farao-o-enamed-2026-neste-domingo-13",
-      "resumo": "",
-      "publicado_em": "2026-09-12T10:10:00-03:00",
-      "dia": "2026-09-12",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-12T13:35:40-03:00"
-    },
-    {
-      "id": "172ab8bb71b39a2e",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Caso Master: Fachin assume relatoria de ação contra Moraes",
-      "link": "https://www.congressoemfoco.com.br/noticia/122207/caso-master-fachin-assume-relatoria-de-acao-contra-moraes",
-      "resumo": "Presidente da Corte cita possibilidade de que ações se enquadrem no Código de Processo Civil; medida também inclui a fraude no INSS.",
-      "publicado_em": "2026-09-12T20:23:26-03:00",
-      "dia": "2026-09-12",
-      "data_estimada": false,
-      "score": 52,
-      "tags": [
-        "processo",
-        "acao"
-      ],
-      "coletado_em": "2026-09-13T11:48:19-03:00"
-    },
-    {
-      "id": "0f69de8947c8b8c4",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Muitas ações, pouca surpresa: Vorcaro vira coadjuvante no caso Master",
-      "link": "https://www.congressoemfoco.com.br/noticia/122206/muitas-acoes-pouca-surpresa-vorcaro-vira-coadjuvante-no-caso-master",
-      "resumo": "Abertura de mais de 30 processos criou expectativa de novas revelações, mas milhares de documentos trouxeram, até aqui, poucas surpresas e deslocaram o foco do banqueiro para ministros do STF, policiais e políticos.",
-      "publicado_em": "2026-09-12T17:08:13-03:00",
-      "dia": "2026-09-12",
-      "data_estimada": false,
-      "score": 46,
-      "tags": [
-        "processo"
-      ],
-      "coletado_em": "2026-09-12T18:50:06-03:00"
-    },
-    {
-      "id": "a60715e72abbf42f",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Fachin dá 24 horas para PF explicar custódia do celular de Vorcaro",
-      "link": "https://www.congressoemfoco.com.br/noticia/122205/fachin-da-24-horas-para-pf-explicar-custodia-do-celular-de-vorcaro",
-      "resumo": "Presidente do STF cobra informações sobre a custódia do material após Zanin, Moraes e Gilmar pedirem acesso à íntegra dos dados.",
-      "publicado_em": "2026-09-12T12:03:20-03:00",
-      "dia": "2026-09-12",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-12T18:50:06-03:00"
-    },
-    {
-      "id": "1e629d08607e04c4",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Fachin mantém caso contra Moraes na terça e contra Mendonça no dia 23",
-      "link": "https://www.congressoemfoco.com.br/noticia/122204/fachin-mantem-caso-contra-moraes-na-terca-e-contra-mendonca-no-dia-23",
-      "resumo": "Presidente do STF diz que caso contra Mendonça ainda não está pronto para análise e mantém sessão extraordinária de terça-feira restrita à ação contra Moraes.",
-      "publicado_em": "2026-09-12T11:21:31-03:00",
-      "dia": "2026-09-12",
-      "data_estimada": false,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-09-12T13:35:40-03:00"
-    },
-    {
-      "id": "b74a2db05cf69a23",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Lula canta Roberto Carlos e entrega rosas ao público",
-      "link": "https://www.congressoemfoco.com.br/noticia/122203/lula-canta-roberto-carlos-e-entrega-rosas-ao-publico",
-      "resumo": "Presidente fez referência a \"Como É Grande o Meu Amor por Você\" antes de seguir com o discurso.",
-      "publicado_em": "2026-09-12T09:03:58-03:00",
-      "dia": "2026-09-12",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-12T10:53:38-03:00"
-    },
-    {
-      "id": "64f6a8a48ef34d5c",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Gilmar vê acesso \"assimétrico\" a celular de Vorcaro e cobra íntegra",
-      "link": "https://www.congressoemfoco.com.br/noticia/122202/gilmar-ve-acesso-assimetrico-a-celular-de-vorcaro-e-cobra-integra",
-      "resumo": "Caso Mendonça não forneça os dados, Gilmar sugere que sejam solicitados diretamente à Polícia Federal.",
-      "publicado_em": "2026-09-12T08:37:15-03:00",
-      "dia": "2026-09-12",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-12T10:53:38-03:00"
     }
   ]
 };
