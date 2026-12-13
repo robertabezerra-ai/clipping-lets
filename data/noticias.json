@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-13T11:00:03-03:00",
+  "gerado_em": "2026-12-13T13:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -126,7 +126,7 @@
       "id": "stj",
       "status": "falhou",
       "itens": 0,
-      "erro": "falhou após 3 tentativas: 400 Client Error: Bad Request for url: https://www.stj.jus.br/sites/portalp/Inicio"
+      "erro": "'padrao_link'"
     },
     {
       "id": "tst",
@@ -250,6 +250,69 @@
     }
   ],
   "noticias": [
+    {
+      "id": "5fcb77617d7fd3df",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "Visita telepresencial \"Memória TJSP\" celebra 40 anos da Comarca de Serrana",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116289&pagina=1",
+      "resumo": "Edição especial valoriza patrimônio histórico e cultural.\n \n\tA Comarca de Serrana, pertencente à 41ª Circunscrição Judiciária (41ª CJ) – Ribeirão Preto, recebeu, sexta-feira (11), edição",
+      "publicado_em": "2026-12-13T12:00:00-03:00",
+      "dia": "2026-12-13",
+      "data_estimada": true,
+      "score": 28,
+      "tags": [
+        "visita"
+      ],
+      "coletado_em": "2026-12-13T13:00:03-03:00"
+    },
+    {
+      "id": "deff86f80c4fd571",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "Cinco pessoas são condenadas por série de extorsões e sequestros no interior paulista",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116280&pagina=1",
+      "resumo": "Somatório das penas ultrapassa 400 anos.\n \n\tA Vara Única de Rio das Pedras condenou cinco pessoas por associação criminosa, extorsão, extorsão mediante sequestro e roubo.",
+      "publicado_em": "2026-12-13T12:00:00-03:00",
+      "dia": "2026-12-13",
+      "data_estimada": true,
+      "score": 56,
+      "tags": [
+        "condenada",
+        "acao"
+      ],
+      "coletado_em": "2026-12-13T13:00:03-03:00"
+    },
+    {
+      "id": "6930d03fc2e6b89c",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Lula defende aliança com adversários no novo governo: \"eleição acabou\"",
+      "link": "https://www.congressoemfoco.com.br/noticia/132416/lula-defende-alianca-com-adversarios-no-novo-governo--eleicao-acabou",
+      "resumo": "Presidente afirmou que busca construir uma coalizão partidária para garantir o cumprimento das promessas de campanha.",
+      "publicado_em": "2026-12-13T11:01:51-03:00",
+      "dia": "2026-12-13",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-13T13:00:03-03:00"
+    },
+    {
+      "id": "9303c794ce7a313c",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Cleitinho abre show de samba em BH: \"quem votou em mim levanta a mão\"",
+      "link": "https://www.congressoemfoco.com.br/noticia/132415/cleitinho-abre-show-de-samba-em-bh--quem-votou-em-mim-levanta-a-mao",
+      "resumo": "Apresentação antecedeu Alexandre Pires, Belo e Ferrugem na abertura do evento \"Último Samba do Ano\".",
+      "publicado_em": "2026-12-13T10:21:45-03:00",
+      "dia": "2026-12-13",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-13T13:00:03-03:00"
+    },
     {
       "id": "b132c9f35a0f5ded",
       "fonte_id": "congresso_em_foco",
@@ -8269,6 +8332,20 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-12T13:00:03-03:00"
+    },
+    {
+      "id": "06bbbe5b8396a755",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Tabata Amaral propõe criar auxílio menopausa e até três dias de folga",
+      "link": "https://www.congressoemfoco.com.br/noticia/132320/tabata-amaral-propoe-criar-auxilio-menopausa-e-ate-tres-dias-de-folga",
+      "resumo": "Iniciativa busca garantir a permanência das mulheres no mercado de trabalho e facilitar o acesso ao acompanhamento médico.",
+      "publicado_em": "2026-12-09T14:44:36-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-13T13:00:03-03:00"
     },
     {
       "id": "ff04aa44dbf413d1",
