@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-12-13T08:00:03-03:00",
+  "gerado_em": "2026-12-13T11:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -126,7 +126,7 @@ window.DADOS = {
       "id": "stj",
       "status": "falhou",
       "itens": 0,
-      "erro": "'padrao_link'"
+      "erro": "falhou após 3 tentativas: 400 Client Error: Bad Request for url: https://www.stj.jus.br/sites/portalp/Inicio"
     },
     {
       "id": "tst",
@@ -208,9 +208,9 @@ window.DADOS = {
     },
     {
       "id": "coaf",
-      "status": "falhou",
-      "itens": 0,
-      "erro": "respondeu, mas 0 itens reconhecidos"
+      "status": "ok",
+      "itens": 20,
+      "erro": null
     },
     {
       "id": "cade",
@@ -250,6 +250,36 @@ window.DADOS = {
     }
   ],
   "noticias": [
+    {
+      "id": "b132c9f35a0f5ded",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "MPE pede rejeição da conta de Jair Renan e devolução de R$ 558,4 mil",
+      "link": "https://www.congressoemfoco.com.br/noticia/132414/mpe-pede-rejeicao-da-conta-de-jair-renan-e-devolucao-de-r-558-4-mil",
+      "resumo": "Montante questionado corresponde a 18,62% dos R$ 3 milhões em recursos públicos recebidos pelo então candidato.",
+      "publicado_em": "2026-12-13T10:00:52-03:00",
+      "dia": "2026-12-13",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "recurso"
+      ],
+      "coletado_em": "2026-12-13T11:00:03-03:00"
+    },
+    {
+      "id": "1a5a19bdb3790a38",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Michelle rebate críticas de Flávio: \"minha aliança é com meu marido\"",
+      "link": "https://www.congressoemfoco.com.br/noticia/132413/michelle-rebate-criticas-de-flavio--minha-alianca-e-com-meu-marido",
+      "resumo": "\"Continuo cuidando e amando o meu marido. Minha aliança é com ele\", afirmou a ex-primeira-dama.",
+      "publicado_em": "2026-12-13T09:32:10-03:00",
+      "dia": "2026-12-13",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-13T11:00:03-03:00"
+    },
     {
       "id": "d6a28f049944e0e8",
       "fonte_id": "tjsp",
@@ -8077,6 +8107,22 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-10T08:00:03-03:00"
+    },
+    {
+      "id": "a56dd2be7ad2e120",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Kim propõe fim da isenção de pena para crime patrimonial familiar",
+      "link": "https://www.congressoemfoco.com.br/noticia/132330/kim-propoe-fim-da-isencao-de-pena-para-crime-patrimonial-familiar",
+      "resumo": "Proposta altera o Código Penal para permitir a responsabilização criminal de filhos, pais e cônjuges, quando houver interessa da vítima.",
+      "publicado_em": "2026-12-09T17:12:16-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-13T11:00:03-03:00"
     },
     {
       "id": "033441cc564a26b4",
