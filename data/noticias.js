@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-12-12T17:00:03-03:00",
+  "gerado_em": "2026-12-13T08:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -208,9 +208,9 @@ window.DADOS = {
     },
     {
       "id": "coaf",
-      "status": "ok",
-      "itens": 20,
-      "erro": null
+      "status": "falhou",
+      "itens": 0,
+      "erro": "respondeu, mas 0 itens reconhecidos"
     },
     {
       "id": "cade",
@@ -312,6 +312,41 @@ window.DADOS = {
         "apreende"
       ],
       "coletado_em": "2026-12-12T13:00:03-03:00"
+    },
+    {
+      "id": "a386b73975afb1c7",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Operação Protetor apreende 20 kg de skunk e prende dois homens por tráfico interestadual de drogas em Goiás",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/operacao-protetor-apreende-20-kg-de-skunk-e-prende-dois-homens-por-trafico-interestadual-de-drogas-em-goias",
+      "resumo": "",
+      "publicado_em": "2026-12-12T12:00:00-03:00",
+      "dia": "2026-12-12",
+      "data_estimada": true,
+      "score": 12,
+      "tags": [
+        "acao",
+        "apreende",
+        "droga"
+      ],
+      "coletado_em": "2026-12-13T08:00:03-03:00"
+    },
+    {
+      "id": "f24ba42a07eb674e",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Operação Protetor apreende quase meia tonelada de maconha e causa prejuízo de R$ 1 milhão ao crime no Paraná",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/operacao-protetor-apreende-quase-meia-tonelada-de-maconha-e-causa-prejuizo-de-r-1-milhao-ao-crime-no-parana",
+      "resumo": "",
+      "publicado_em": "2026-12-12T12:00:00-03:00",
+      "dia": "2026-12-12",
+      "data_estimada": true,
+      "score": 32,
+      "tags": [
+        "acao",
+        "apreende"
+      ],
+      "coletado_em": "2026-12-13T08:00:03-03:00"
     },
     {
       "id": "d46e5d913d3813a2",
@@ -2081,6 +2116,22 @@ window.DADOS = {
         "julga"
       ],
       "coletado_em": "2026-12-11T17:00:03-03:00"
+    },
+    {
+      "id": "e6adfb7f4af4917f",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Novo projeto contra misoginia prevê prisão e perda de cargo público",
+      "link": "https://www.congressoemfoco.com.br/noticia/132404/novo-projeto-contra-misoginia-preve-prisao-e-perda-de-cargo-publico",
+      "resumo": "Texto assinado por sete deputadas estabelece critérios para a caracterização do crime, amplia a atuação da Polícia Federal e prevê exceções para manifestações religiosas.",
+      "publicado_em": "2026-12-11T14:07:19-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-13T08:00:03-03:00"
     },
     {
       "id": "d35d65dba3c07254",
@@ -8130,6 +8181,22 @@ window.DADOS = {
       "coletado_em": "2026-12-09T17:00:03-03:00"
     },
     {
+      "id": "cfba2ebb27dd018e",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Projeto prevê identificação obrigatória de entregadores por QR Code",
+      "link": "https://www.congressoemfoco.com.br/noticia/132323/projeto-preve-identificacao-obrigatoria-de-entregadores-por-qr-code",
+      "resumo": "Texto prevê prova de vida ou tecnologia equivalente para verificar a identidade dos profissionais e combater o uso indevido de cadastros.",
+      "publicado_em": "2026-12-09T15:16:32-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-13T08:00:03-03:00"
+    },
+    {
       "id": "b9175de3152e2fe7",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -8256,6 +8323,20 @@ window.DADOS = {
         "posse"
       ],
       "coletado_em": "2026-12-09T13:00:03-03:00"
+    },
+    {
+      "id": "496a56319353fbeb",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Deputado propõe vetar exigência de fiador em contrato de aluguel",
+      "link": "https://www.congressoemfoco.com.br/noticia/132313/deputado-propoe-vetar-exigencia-de-fiador-em-contrato-de-aluguel",
+      "resumo": "Texto apresentado pelo deputado Capitão Augusto também proíbe a penhora do imóvel familiar do fiador e permite o parcelamento da caução em dinheiro.",
+      "publicado_em": "2026-12-09T11:16:54-03:00",
+      "dia": "2026-12-09",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-13T08:00:03-03:00"
     },
     {
       "id": "09a912defa0d12d7",
@@ -137574,161 +137655,6 @@ window.DADOS = {
         "protecao de dados"
       ],
       "coletado_em": "2026-10-26T14:07:55-03:00"
-    },
-    {
-      "id": "d164fc18dc7a16e4",
-      "fonte_id": "tjsp",
-      "fonte_nome": "TJSP",
-      "titulo": "Mantida condenação de homem que forjou próprio sequestro para extorquir a mãe",
-      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=115272&pagina=1",
-      "resumo": "Réu exigiu R$ 800 como pagamento pelo resgate.\n \n\tA 11ª Câmara de Direito Criminal do Tribunal de Justiça de São Paulo manteve decisão da Vara",
-      "publicado_em": "2026-09-13T12:00:00-03:00",
-      "dia": "2026-09-13",
-      "data_estimada": true,
-      "score": 68,
-      "tags": [
-        "decisao",
-        "condenacao",
-        "acao"
-      ],
-      "coletado_em": "2026-09-13T11:48:19-03:00"
-    },
-    {
-      "id": "e5a2b4c4d363755e",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Moraes aponta petição suprimida e pede nova quebra de sigilo",
-      "link": "https://www.congressoemfoco.com.br/noticia/122215/moraes-aponta-peticao-suprimida-e-pede-nova-quebra-de-sigilo",
-      "resumo": "Fachin respondeu ao pedido e encaminhou para que a PGR se manifeste.",
-      "publicado_em": "2026-09-13T18:29:25-03:00",
-      "dia": "2026-09-13",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-13T18:57:27-03:00"
-    },
-    {
-      "id": "4b5f57aa11b24780",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Zanin manda PF entregar dados do celular de Vorcaro até 23h de hoje",
-      "link": "https://www.congressoemfoco.com.br/noticia/122214/zanin-manda-pf-entregar-dados-do-celular-de-vorcaro-ate-23h-de-hoje",
-      "resumo": "Ministro destacou que não há hierarquia entre membros da Corte.",
-      "publicado_em": "2026-09-13T17:10:05-03:00",
-      "dia": "2026-09-13",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-13T18:57:27-03:00"
-    },
-    {
-      "id": "c7aa22bd040e187e",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Caso Master e eleições dominam a semana; Congresso segue parado",
-      "link": "https://www.congressoemfoco.com.br/noticia/122213/caso-master-e-eleicoes-dominam-a-semana-congresso-segue-parado",
-      "resumo": "Crise institucional e reta final da campanha concentram o debate político e mantêm o Legislativo esvaziado.",
-      "publicado_em": "2026-09-13T16:37:41-03:00",
-      "dia": "2026-09-13",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-13T18:57:27-03:00"
-    },
-    {
-      "id": "a5923ada383dd955",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Mendonça diz que abrir celular de Vorcaro tumultua julgamento",
-      "link": "https://www.congressoemfoco.com.br/noticia/122212/mendonca-diz-que-abrir-celular-de-vorcaro-tumultua-julgamento",
-      "resumo": "Ministro afirma que novos elementos às vésperas da sessão de terça podem comprometer investigações e pede esclarecimentos a quatro delegados da PF.",
-      "publicado_em": "2026-09-13T14:48:40-03:00",
-      "dia": "2026-09-13",
-      "data_estimada": false,
-      "score": 62,
-      "tags": [
-        "julgamento",
-        "julga"
-      ],
-      "coletado_em": "2026-09-13T15:31:42-03:00"
-    },
-    {
-      "id": "367669deeeaf24ed",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Dados de celular de Vorcaro podem ser enviados imediatamente, diz PF",
-      "link": "https://www.congressoemfoco.com.br/noticia/122211/dados-de-celular-de-vorcaro-podem-ser-enviados-imediatamente-diz-pf",
-      "resumo": "Manifestação ocorre após Fachin dar 24h para que a corporação explicar custódia do aparelho.",
-      "publicado_em": "2026-09-13T11:59:25-03:00",
-      "dia": "2026-09-13",
-      "data_estimada": false,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-09-13T14:07:10-03:00"
-    },
-    {
-      "id": "40ddb75e74e21b65",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Dino diz que sigilo seletivo escolhe alvos por \"amizade ou inimizade\"",
-      "link": "https://www.congressoemfoco.com.br/noticia/122210/dino-diz-que-sigilo-seletivo-escolhe-alvos-por-amizade-ou-inimizade",
-      "resumo": "MInistro reitera que vazamentos podem \"agradar\" políticos, banqueiros e \"alimentar passeatas\".",
-      "publicado_em": "2026-09-13T10:43:04-03:00",
-      "dia": "2026-09-13",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-13T11:48:19-03:00"
-    },
-    {
-      "id": "e6bd4489fed76a59",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Mario Frias seria peça central em esquema de Dark Horse, aponta Dino",
-      "link": "https://www.congressoemfoco.com.br/noticia/122209/mario-frias-seria-peca-central-em-esquema-de-dark-horse-aponta-dino",
-      "resumo": "Ministro diz que apuração indica atuação ativa do parlamentar em movimentações financeiras sob suspeita.",
-      "publicado_em": "2026-09-13T10:30:18-03:00",
-      "dia": "2026-09-13",
-      "data_estimada": false,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-09-13T11:48:19-03:00"
-    },
-    {
-      "id": "e89ca9e00b4341b6",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Dino retira sigilo de investigação sobre Dark Horse em São Paulo",
-      "link": "https://www.congressoemfoco.com.br/noticia/122208/dino-retira-sigilo-de-investigacao-sobre-dark-horse-em-sao-paulo",
-      "resumo": "Ministro afirmou que o Supremo passa por uma \"viragem jurisprudencial\" em relação à publicidade das investigações.",
-      "publicado_em": "2026-09-13T10:21:58-03:00",
-      "dia": "2026-09-13",
-      "data_estimada": false,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-09-13T11:48:19-03:00"
-    },
-    {
-      "id": "f3e6ab15a18cfc31",
-      "fonte_id": "cnj",
-      "fonte_nome": "CNJ",
-      "titulo": "Judiciário e Executivo do Paraná firmam cooperação para fornecimento de medicamentos",
-      "link": "https://www.cnj.jus.br/judiciario-e-executivo-do-parana-firmam-cooperacao-para-fornecimento-de-medicamentos/",
-      "resumo": "O Tribunal de Justiça do Estado do Paraná (TJPR) e o Governo do Paraná, por intermédio da Secretaria de Estado de Saúde (Sesa), firmaram um Termo de Cooperação Técnica para estabelecer uma atuação conjunta no cumprimento de decisões judiciais que determinam o fornecimento de medicamentos pelo estado",
-      "publicado_em": "2026-09-13T12:00:00-03:00",
-      "dia": "2026-09-13",
-      "data_estimada": true,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-09-14T13:47:26-03:00"
     }
   ]
 };
