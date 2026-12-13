@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-12-13T13:00:03-03:00",
+  "gerado_em": "2026-12-13T17:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -208,9 +208,9 @@ window.DADOS = {
     },
     {
       "id": "coaf",
-      "status": "ok",
-      "itens": 20,
-      "erro": null
+      "status": "falhou",
+      "itens": 0,
+      "erro": "respondeu, mas 0 itens reconhecidos"
     },
     {
       "id": "cade",
@@ -2380,6 +2380,22 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-12T11:00:03-03:00"
+    },
+    {
+      "id": "83d04317da78e30b",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Rosângela Reis propõe nova lei orgânica para polícias municipais",
+      "link": "https://www.congressoemfoco.com.br/noticia/132393/rosangela-reis-propoe-nova-lei-organica-para-policias-municipais",
+      "resumo": "Projeto regulamenta as atribuições de policiamento ostensivo e comunitário conferidas aos municípios pela PEC da Segurança Pública.",
+      "publicado_em": "2026-12-11T10:13:42-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "regulamenta"
+      ],
+      "coletado_em": "2026-12-13T17:00:03-03:00"
     },
     {
       "id": "9ad6e9fc073d5828",
@@ -4828,6 +4844,22 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-10T17:00:03-03:00"
+    },
+    {
+      "id": "3f7435b9f2ff6bb2",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Projeto dobra pena de quem usa capacete para ocultar rosto em roubo",
+      "link": "https://www.congressoemfoco.com.br/noticia/132367/projeto-dobra-pena-de-quem-usa-capacete-para-ocultar-rosto-em-roubo",
+      "resumo": "Proposta de Marcos Pereira prevê pena em dobro quando o autor do roubo utilizar acessórios para dificultar sua identificação.",
+      "publicado_em": "2026-12-10T13:05:05-03:00",
+      "dia": "2026-12-10",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-13T17:00:03-03:00"
     },
     {
       "id": "a562c8d1c848bb0b",
