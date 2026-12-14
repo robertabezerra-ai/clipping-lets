@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-12-14T11:00:03-03:00",
+  "gerado_em": "2026-12-14T13:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -126,7 +126,7 @@ window.DADOS = {
       "id": "stj",
       "status": "falhou",
       "itens": 0,
-      "erro": "'padrao_link'"
+      "erro": "falhou após 3 tentativas: 404 Client Error: Not Found for url: https://www.stj.jus.br/sites/portalp/Inicio"
     },
     {
       "id": "tst",
@@ -251,6 +251,22 @@ window.DADOS = {
   ],
   "noticias": [
     {
+      "id": "99a34e5ebb88fe74",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Ex-funcionária de uma unidade do McDonald’s em Salvador deverá receber adicional de insalubridade em grau máximo",
+      "link": "https://www.tst.jus.br/-/ex-funcionaria-de-uma-unidade-do-mcdonalds-em-salvador-devera-receber-adicional-de-insalubridade-em-grau-maximo",
+      "resumo": "Baixe o áudio Reproduzir o áudio Pausar o áudio Aumentar o volume Diminuir o volume 14/12/2026 - A Quarta Turma do Tribunal Regional do Trabalho da Bahia (TRT-BA) determinou que uma unidade do McDonald’s em Salvador pague adicional de insalubridade em grau máximo (40% do salário mínimo) a uma ex-fun",
+      "publicado_em": "2026-12-14T11:27:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "adi"
+      ],
+      "coletado_em": "2026-12-14T13:00:03-03:00"
+    },
+    {
       "id": "fa7fc6d16f8ecd24",
       "fonte_id": "tst",
       "fonte_nome": "TST",
@@ -321,6 +337,48 @@ window.DADOS = {
       "coletado_em": "2026-12-14T08:00:03-03:00"
     },
     {
+      "id": "61eac5dbee6d5482",
+      "fonte_id": "trt2",
+      "fonte_nome": "TRT-2",
+      "titulo": "Acesso indevido ao Malote Digital: verifique se seus dados foram acessados",
+      "link": "https://ww2.trt2.jus.br/noticias/noticias/noticia/acesso-indevido-ao-malote-digital-verifique-se-seus-dados-foram-acessados-1",
+      "resumo": "",
+      "publicado_em": "2026-12-14T12:00:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T13:00:03-03:00"
+    },
+    {
+      "id": "03875e35f67e4cbb",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "TJSP inaugura novo Fórum de Mirandópolis",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116309&pagina=1",
+      "resumo": "Melhoria no atendimento aos jurisdicionados.\n \n\tO Tribunal de Justiça de São Paulo (TJSP) inaugurou, na quinta-feira (10), as novas instalações do Fórum de Mirandópolis, em",
+      "publicado_em": "2026-12-14T12:00:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T13:00:03-03:00"
+    },
+    {
+      "id": "0ee242d8d03f9c0f",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "TJSP adota novas medidas para aprimorar desempenho do eproc",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116311&pagina=1",
+      "resumo": "Monitoramento contínuo orienta ajustes e melhorias. \n \n\tPara assegurar aos usuários internos e externos um sistema ágil, estável e eficiente, o Tribunal de Justiça de São",
+      "publicado_em": "2026-12-14T12:00:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T13:00:03-03:00"
+    },
+    {
       "id": "d1701e793fbde2e6",
       "fonte_id": "stf",
       "fonte_nome": "STF",
@@ -333,6 +391,36 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "3383e7b786fdfd2e",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Projeto exclui renda de cuidador familiar do cálculo do BPC",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-exclui-renda-de-cuidador-familiar-do-calculo-do-bpc",
+      "resumo": "",
+      "publicado_em": "2026-12-14T12:50:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T13:00:03-03:00"
+    },
+    {
+      "id": "46bf1713fda453d4",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Plenário vota na terça sanção a bancos que recusarem contas de políticos",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/14/plenario-vota-na-terca-sancao-a-bancos-que-recusarem-contas-de-politicos",
+      "resumo": "",
+      "publicado_em": "2026-12-14T11:44:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "sancao"
+      ],
+      "coletado_em": "2026-12-14T13:00:03-03:00"
     },
     {
       "id": "d73b1d4f4fe3d665",
@@ -439,6 +527,24 @@ window.DADOS = {
       "coletado_em": "2026-12-14T11:00:03-03:00"
     },
     {
+      "id": "f14d4834f17b2ce8",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Receita Federal regulamenta a utilização de saldos credores da não-cumulatividade de PIS/Pasep e de Cofins para compensação com a CBS",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs",
+      "resumo": "",
+      "publicado_em": "2026-12-14T12:28:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 72,
+      "tags": [
+        "regulamenta",
+        "cbs",
+        "acao"
+      ],
+      "coletado_em": "2026-12-14T13:00:03-03:00"
+    },
+    {
       "id": "5f10107ca6a2a6dc",
       "fonte_id": "receita_federal",
       "fonte_nome": "Receita Federal",
@@ -516,6 +622,52 @@ window.DADOS = {
       "coletado_em": "2026-12-14T11:00:03-03:00"
     },
     {
+      "id": "e9271010598deede",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Receita Federal divulga comunicado sobre Cashback Desconto da Contribuição sobre Bens e Serviços (CBS)",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-comunicado-sobre-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs",
+      "resumo": "",
+      "publicado_em": "2026-12-14T12:00:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": true,
+      "score": 52,
+      "tags": [
+        "cbs"
+      ],
+      "coletado_em": "2026-12-14T13:00:03-03:00"
+    },
+    {
+      "id": "889130bbbf91f199",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Ministério da Fazenda e Banco Mundial avançam no desenho de leilões de até R$ 18,3 bilhões em créditos fiscais para hidrogênio de baixo carbono",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-e-banco-mundial-avancam-no-desenho-de-leiloes-de-ate-r-18-3-bilhoes-em-creditos-fiscais-para-hidrogenio-de-baixo-carbono",
+      "resumo": "",
+      "publicado_em": "2026-12-14T12:00:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T13:00:03-03:00"
+    },
+    {
+      "id": "616599cb80f67edf",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
+      "resumo": "",
+      "publicado_em": "2026-12-14T12:00:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": true,
+      "score": 52,
+      "tags": [
+        "ibs"
+      ],
+      "coletado_em": "2026-12-14T13:00:03-03:00"
+    },
+    {
       "id": "b865376f768233d1",
       "fonte_id": "cvm",
       "fonte_nome": "CVM",
@@ -530,6 +682,52 @@ window.DADOS = {
         "premio"
       ],
       "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "64637464616b10b6",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Fin reúne BC e Coaf para discutir combate a fraudes e golpes em 2027",
+      "link": "https://www.congressoemfoco.com.br/noticia/132437/fin-reune-bc-e-coaf-para-discutir-combate-a-fraudes-e-golpes-em-2027",
+      "resumo": "Encontro marcará a certificação de 16 instituições financeiras e o anúncio de novas estratégias de prevenção.",
+      "publicado_em": "2026-12-14T11:54:40-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-14T13:00:03-03:00"
+    },
+    {
+      "id": "01c372ede0d1f620",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Carlos acusa aliados de prosperarem com a prisão do pai: \"malandros\"",
+      "link": "https://www.congressoemfoco.com.br/noticia/132436/carlos-acusa-aliados-de-prosperarem-com-a-prisao-do-pai--malandros",
+      "resumo": "Sem citar nomes, senador eleito criticou um grupo político por desmerecer aqueles que contribuíram para sua ascensão.",
+      "publicado_em": "2026-12-14T11:47:55-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T13:00:03-03:00"
+    },
+    {
+      "id": "4381131d5064edd1",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Senado pauta projeto que limita a 10% desconto em livro recém-lançado",
+      "link": "https://www.congressoemfoco.com.br/noticia/132433/senado-pauta-projeto-que-limita-a-10-desconto-em-livro-recem-lancado",
+      "resumo": "Proposta limita descontos durante um ano após o lançamento, inclui livros digitais e prevê multas de até R$ 2 milhões. Medida divide opiniões sobre a concorrência entre livrarias e grandes plataformas de comércio eletrônico.",
+      "publicado_em": "2026-12-14T10:32:34-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "multa"
+      ],
+      "coletado_em": "2026-12-14T13:00:03-03:00"
     },
     {
       "id": "6724d36e59fd4a77",
@@ -549,6 +747,22 @@ window.DADOS = {
       "coletado_em": "2026-12-14T11:00:03-03:00"
     },
     {
+      "id": "2057e7576a968c0c",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Quem manda mulheres para a cozinha não abre mão do palco",
+      "link": "https://www.congressoemfoco.com.br/coluna/132430/quem-manda-mulheres-para-a-cozinha-nao-abre-mao-do-palco",
+      "resumo": "Ascensão de discursos antifeministas nas redes sociais expõe contradições entre a rejeição ao feminismo e o exercício dos direitos conquistados.",
+      "publicado_em": "2026-12-14T10:08:05-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "adi"
+      ],
+      "coletado_em": "2026-12-14T13:00:03-03:00"
+    },
+    {
       "id": "b17715c0b2f92530",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -565,6 +779,20 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "7a652bcc5a8cf735",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "O jogo do trilhão na conta dos juros",
+      "link": "https://www.congressoemfoco.com.br/artigo/132428/o-jogo-do-trilhao-na-conta-dos-juros",
+      "resumo": "O debate fiscal no Brasil se reduziu a uma falsa assimetria que prejudica o social em favor do rentismo.",
+      "publicado_em": "2026-12-14T09:58:17-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T13:00:03-03:00"
     },
     {
       "id": "c4c02f2849b6b478",
@@ -652,6 +880,20 @@ window.DADOS = {
       "coletado_em": "2026-12-14T11:00:03-03:00"
     },
     {
+      "id": "50bcb6d1087b503c",
+      "fonte_id": "coaf",
+      "fonte_nome": "Coaf",
+      "titulo": "Coaf se reúne com setor de embarcações para fortalecer ações de prevenção a lavagem de dinheiro",
+      "link": "https://www.gov.br/coaf/pt-br/assuntos/noticias/ultimas-noticias/coaf-se-reune-com-setor-de-embarcacoes-para-fortalecer-acoes-de-prevencao-a-lavagem-de-dinheiro",
+      "resumo": "",
+      "publicado_em": "2026-12-14T12:02:05-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T13:00:03-03:00"
+    },
+    {
       "id": "a620caf20433e88e",
       "fonte_id": "cnj",
       "fonte_nome": "CNJ",
@@ -664,6 +906,54 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "a91597af3653dbf4",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão externa pode votar relatório sobre medidas para recuperação de cidades atingidas por enchentes em Minas Gerais",
+      "link": "https://www.camara.leg.br/noticias/1329019-comissao-externa-pode-votar-relatorio-sobre-medidas-para-recuperacao-de-cidades-atingidas-por-enchentes-em-minas-gerais",
+      "resumo": "",
+      "publicado_em": "2026-12-14T11:34:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-14T13:00:03-03:00"
+    },
+    {
+      "id": "d8c584b7e342bbc0",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão discute fortalecimento da Defensoria Pública da União e valorização de servidores",
+      "link": "https://www.camara.leg.br/noticias/1328218-comissao-discute-fortalecimento-da-defensoria-publica-da-uniao-e-valorizacao-de-servidores",
+      "resumo": "",
+      "publicado_em": "2026-12-14T11:26:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-14T13:00:03-03:00"
+    },
+    {
+      "id": "bc64af579ba71156",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova projeto que obriga escolas a prevenir violência contra alunos com deficiência",
+      "link": "https://www.camara.leg.br/noticias/1328995-comissao-aprova-projeto-que-obriga-escolas-a-prevenir-violencia-contra-alunos-com-deficiencia",
+      "resumo": "",
+      "publicado_em": "2026-12-14T11:19:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-14T13:00:03-03:00"
     },
     {
       "id": "93d81b204e24368f",
@@ -752,6 +1042,24 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-11T17:00:03-03:00"
+    },
+    {
+      "id": "582cc6be229fcbc0",
+      "fonte_id": "cade",
+      "fonte_nome": "Cade",
+      "titulo": "Cade abre processo seletivo para duas vagas na Assessoria de Comunicação",
+      "link": "https://www.gov.br/cade/pt-br/assuntos/noticias/cade-abre-processo-seletivo-para-duas-vagas-na-assessoria-de-comunicacao",
+      "resumo": "",
+      "publicado_em": "2026-12-14T12:00:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": true,
+      "score": 62,
+      "tags": [
+        "cade",
+        "processo",
+        "acao"
+      ],
+      "coletado_em": "2026-12-14T13:00:03-03:00"
     },
     {
       "id": "5fcb77617d7fd3df",
@@ -1162,6 +1470,22 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "2fea25a49ea6ab31",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "China habilita mais sete estabelecimentos brasileiros para exportação de carnes",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/china-habilita-mais-sete-estabelecimentos-brasileiros-para-exportacao-de-carnes",
+      "resumo": "",
+      "publicado_em": "2026-12-12T12:00:00-03:00",
+      "dia": "2026-12-12",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-14T13:00:03-03:00"
     },
     {
       "id": "939faf7268535928",
@@ -3198,6 +3522,24 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-11T08:00:03-03:00"
+    },
+    {
+      "id": "4af8cff33593e101",
+      "fonte_id": "coaf",
+      "fonte_nome": "Coaf",
+      "titulo": "Coaf examina 7 processos na sessão de julgamento de agosto",
+      "link": "https://www.gov.br/coaf/pt-br/assuntos/noticias/ultimas-noticias/coaf-examina-7-processos-na-sessao-de-julgamento-de-agosto-1",
+      "resumo": "",
+      "publicado_em": "2026-12-11T13:36:54-03:00",
+      "dia": "2026-12-11",
+      "data_estimada": false,
+      "score": 68,
+      "tags": [
+        "julgamento",
+        "julga",
+        "processo"
+      ],
+      "coletado_em": "2026-12-14T13:00:03-03:00"
     },
     {
       "id": "cd5da05bff4b0c51",
