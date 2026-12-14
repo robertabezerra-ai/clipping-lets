@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-12-14T13:00:03-03:00",
+  "gerado_em": "2026-12-14T17:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -126,7 +126,7 @@ window.DADOS = {
       "id": "stj",
       "status": "falhou",
       "itens": 0,
-      "erro": "falhou após 3 tentativas: 404 Client Error: Not Found for url: https://www.stj.jus.br/sites/portalp/Inicio"
+      "erro": "'padrao_link'"
     },
     {
       "id": "tst",
@@ -161,7 +161,7 @@ window.DADOS = {
     {
       "id": "senado",
       "status": "ok",
-      "itens": 18,
+      "itens": 20,
       "erro": null
     },
     {
@@ -250,6 +250,20 @@ window.DADOS = {
     }
   ],
   "noticias": [
+    {
+      "id": "9ea9020985867b35",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "TRT da 12ª Região (SC) recebe correição da Justiça do Trabalho até 18 de novembro",
+      "link": "https://www.tst.jus.br/-/trt-da-12-regiao-sc-recebe-correicao-da-justica-do-trabalho-ate-18-de-novembro",
+      "resumo": "Atividades serão realizadas na sede do Tribunal, em Florianópolis Imprimir 14/12/2026 – O Tribunal Regional do Trabalho da 12ª Região (SC) recebe, de 14 a 18 de novembro , a correição ordinária conduzida pelo corregedor-geral da Justiça do Trabalho e ministro do Tribunal Superior do Trabalho (TST), ",
+      "publicado_em": "2026-12-14T15:01:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
     {
       "id": "99a34e5ebb88fe74",
       "fonte_id": "tst",
@@ -351,6 +365,23 @@ window.DADOS = {
       "coletado_em": "2026-12-14T13:00:03-03:00"
     },
     {
+      "id": "5fd4012d86fed099",
+      "fonte_id": "trt2",
+      "fonte_nome": "TRT-2",
+      "titulo": "Gestão de precatórios e requisições de pequeno valor na 2ª Região conquista prêmio nacional",
+      "link": "https://ww2.trt2.jus.br/noticias/noticias/noticia/gestao-de-precatorios-e-requisicoes-de-pequeno-valor-na-2a-regiao-conquista-premio-nacional",
+      "resumo": "",
+      "publicado_em": "2026-12-14T12:00:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [
+        "precatorio",
+        "premio"
+      ],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
       "id": "03875e35f67e4cbb",
       "fonte_id": "tjsp",
       "fonte_nome": "TJSP",
@@ -379,6 +410,70 @@ window.DADOS = {
       "coletado_em": "2026-12-14T13:00:03-03:00"
     },
     {
+      "id": "e998e145ff2cea4b",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "Mantida condenação de ex-servidora pública por desvio de dinheiro de pessoa com deficiência",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116316&pagina=1",
+      "resumo": "Valores de benefício assistencial. \n \n\tA 11ª Câmara de Direito Público do Tribunal de Justiça de São Paulo manteve decisão da 2ª Vara da Fazenda Pública",
+      "publicado_em": "2026-12-14T12:00:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": true,
+      "score": 68,
+      "tags": [
+        "decisao",
+        "condenacao",
+        "acao"
+      ],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "195ccaa49eb8e8d9",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "6ª edição do Sarau Mil Grau reforça cultura e direitos de crianças e adolescentes",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116312&pagina=1",
+      "resumo": "Diferentes apresentações artísticas.\n \n\tO ritmo da percussão, a leveza do balé, os movimentos da capoeira e as vozes de jovens cantores ocuparam o Salão dos",
+      "publicado_em": "2026-12-14T12:00:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "acb0431a44c57a26",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "TJSP participa de seminário do CNJ sobre integridade e transparência no Judiciário",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116315&pagina=1",
+      "resumo": "Evento reuniu autoridades brasileiras e internacionais.\n\n\n \n\n\n\tO Tribunal de Justiça de São Paulo participou, na sexta-feira (11), do Seminário Internacional sobre Integridade e Transparência no",
+      "publicado_em": "2026-12-14T12:00:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": true,
+      "score": 30,
+      "tags": [
+        "seminario"
+      ],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "685fd89ce6ca8047",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Rede questiona no STF lei mineira que limita exigências para repasse de emendas parlamentares",
+      "link": "https://noticias.stf.jus.br/postsnoticias/rede-questiona-no-stf-lei-mineira-que-limita-exigencias-para-repasse-de-emendas-parlamentares/",
+      "resumo": "Para o partido, regra compromete autonomia dos municípios para fiscalizar uso dos recursos",
+      "publicado_em": "2026-12-14T16:45:32-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "recurso"
+      ],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
       "id": "d1701e793fbde2e6",
       "fonte_id": "stf",
       "fonte_nome": "STF",
@@ -391,6 +486,160 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "134afd3b781fa69d",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Início da redução da carga de trabalho semanal está previsto para quarta-feira",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/inicio-da-reducao-da-carga-de-trabalho-semanal-esta-previsto-para-quarta-feira",
+      "resumo": "",
+      "publicado_em": "2026-12-14T16:46:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "7bb8e550e9a507f9",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Confúcio Moura relembra vítimas da ditadura e defende democracia",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/14/confucio-moura-relembra-vitimas-da-ditadura-e-defende-democracia",
+      "resumo": "",
+      "publicado_em": "2026-12-14T16:40:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "284f21dad1814057",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Para Izalci, PEC enviada à Câmara é fundamental para autonomia do DF",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/14/para-izalci-pec-enviada-a-camara-e-fundamental-para-autonomia-do-df",
+      "resumo": "",
+      "publicado_em": "2026-12-14T16:30:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "f62ecb14bd8dc660",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Roberta Acioly defende financiamento permanente de livros didáticos",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/14/roberta-acioly-defende-financiamento-permanente-de-livros-didaticos",
+      "resumo": "",
+      "publicado_em": "2026-12-14T16:25:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "b2a9531e6fc17fa5",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Debatedores pedem agência para coordenar defesa contra ataques digitais",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/14/debatedores-pedem-agencia-para-coordenar-defesa-contra-ataques-digitais",
+      "resumo": "",
+      "publicado_em": "2026-12-14T15:56:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "1cf345194d939bfa",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Legado de grandes nomes do esporte é destaque em sessão especial",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/legado-de-grandes-nomes-do-esporte-e-destaque-em-sessao-especial",
+      "resumo": "",
+      "publicado_em": "2026-12-14T15:07:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "e99f9d1775654e6c",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Senado destaca excelência e inclusão nos 50 anos da Unesp",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/14/sessao-especial-do-senado-homenageia-unesp-pelos-seus-50-anos",
+      "resumo": "",
+      "publicado_em": "2026-12-14T13:56:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "9c3844ecdc6978a1",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Senado poderá ter observatório do desenvolvimento nacional",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-podera-ter-observatorio-do-desenvolvimento-nacional",
+      "resumo": "",
+      "publicado_em": "2026-12-14T13:16:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "fef16a7e1f82f17a",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Comissões do Senado: veja as principais matérias em análise nesta semana",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/comissoes-do-senado-veja-as-principais-materias-em-analise-nesta-semana",
+      "resumo": "",
+      "publicado_em": "2026-12-14T13:07:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "ccd8fe56407dae64",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Mulher vítima de violência poderá ter acesso a conta conjunta com agressor",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/mulher-vitima-de-violencia-podera-ter-acesso-a-conta-conjunta-com-agressor",
+      "resumo": "",
+      "publicado_em": "2026-12-14T12:58:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "57f2837c8a11952a",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Projeto garante a menor de 16 anos viajar ao lado de responsável sem custo",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-garante-a-menor-de-16-anos-viajar-ao-lado-de-responsavel-sem-custo",
+      "resumo": "",
+      "publicado_em": "2026-12-14T12:57:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
     },
     {
       "id": "3383e7b786fdfd2e",
@@ -527,6 +776,36 @@ window.DADOS = {
       "coletado_em": "2026-12-14T11:00:03-03:00"
     },
     {
+      "id": "76592c462d637397",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Receita Federal participa dos preparativos para a Copa do Mundo Feminina de 2027",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-participa-dos-preparativos-para-a-copa-do-mundo-feminina-de-2027",
+      "resumo": "",
+      "publicado_em": "2026-12-14T16:26:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "33a466f63448f46e",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Receita Federal retém mercadorias avaliadas em R$ 2,2 milhões durante fiscalização de ônibus de turismo em Foz do Iguaçu",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-retem-mercadorias-avaliadas-em-r-2-2-milhoes-durante-fiscalizacao-de-onibus-de-turismo-em-foz-do-iguacu",
+      "resumo": "",
+      "publicado_em": "2026-12-14T13:57:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
       "id": "f14d4834f17b2ce8",
       "fonte_id": "receita_federal",
       "fonte_nome": "Receita Federal",
@@ -576,6 +855,78 @@ window.DADOS = {
         "ibs"
       ],
       "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "8f7fd6b10f479fd9",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Ministérios da Justiça e da Segurança Pública lamentam a morte do cacique Raoni Metuktire",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/ministerios-da-justica-e-da-seguranca-publica-lamentam-profundamente-a-morte-do-cacique-raoni-metuktire",
+      "resumo": "",
+      "publicado_em": "2026-12-14T12:00:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "14b0d425124fe1df",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Revista Susp aborda prevenção ampliada e segurança pública em edição especial coordenada pela Senad",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/revista-susp-aborda-prevencao-ampliada-e-seguranca-publica-em-edicao-especial-coordenada-pela-senad",
+      "resumo": "",
+      "publicado_em": "2026-12-14T12:00:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "805cf0a57e40fb01",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Com apoio do Ciberlab, PCBA prende 19 pessoas na Operação Mil Faces contra fraudes bancárias",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/com-apoio-do-ciberlab-pcba-prende-19-pessoas-na-operacao-mil-faces-contra-fraudes-bancarias",
+      "resumo": "",
+      "publicado_em": "2026-12-14T12:00:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "8040f34c27b7fd2a",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "No G20, Lula lembra que guerra, tarifaço e ações unilaterais bloqueiam economia mundial",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/no-g-20-lula-lembra-que-guerra-tarifaco-e-acoes-unilaterais-bloqueiam-economia-mundial",
+      "resumo": "",
+      "publicado_em": "2026-12-14T14:29:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "24adb5e9a4a7de6b",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Receita orienta sobre cashback para contas de luz, água, gás canalizado e telefonia",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/receita-federal-divulga-comunicado-sobre-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs",
+      "resumo": "",
+      "publicado_em": "2026-12-14T12:43:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
     },
     {
       "id": "abf74f8e267f722f",
@@ -668,6 +1019,74 @@ window.DADOS = {
       "coletado_em": "2026-12-14T13:00:03-03:00"
     },
     {
+      "id": "47b925bfcfa90755",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Receita Federal regulamenta a utilização de saldos credores da não-cumulatividade de PIS/Pasep e de Cofins para compensação com a CBS",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs",
+      "resumo": "",
+      "publicado_em": "2026-12-14T12:00:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": true,
+      "score": 72,
+      "tags": [
+        "regulamenta",
+        "cbs",
+        "acao"
+      ],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "0e601d3f3477231d",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Prisma Fiscal: projeção de déficit primário do Governo Central em 2026 recua para R$ 52,790 bilhões em dezembro",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/prisma-fiscal-projecao-de-deficit-primario-do-governo-central-em-2026-recua-para-r-52-790-bilhoes-em-dezembro",
+      "resumo": "",
+      "publicado_em": "2026-12-14T12:00:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "d6e0e3ca1666e896",
+      "fonte_id": "cvm",
+      "fonte_nome": "CVM",
+      "titulo": "Sessão de Julgamento em 15/12",
+      "link": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/sessao-de-julgamento-em-15-12",
+      "resumo": "Processos serão julgados a partir das 14h, com transmissão ao vivo no Youtube da CVM",
+      "publicado_em": "2026-12-14T16:18:29-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 68,
+      "tags": [
+        "julgamento",
+        "julga",
+        "processo"
+      ],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "77b32c61b1bffb88",
+      "fonte_id": "cvm",
+      "fonte_nome": "CVM",
+      "titulo": "CVM define governança para coordenar a execução dos planos de reestruturação da fiscalização até 2030",
+      "link": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/cvm-define-governanca-para-coordenar-a-execucao-dos-planos-de-reestruturacao-da-fiscalizacao-ate-2030",
+      "resumo": "Portaria estabelece Comitê Diretor, Coordenação Executiva e um coordenador para cada ação orçamentária, com prestação de contas periódica no âmbito da ADI 7.791",
+      "publicado_em": "2026-12-14T16:08:29-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 66,
+      "tags": [
+        "adi",
+        "portaria",
+        "acao"
+      ],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
       "id": "b865376f768233d1",
       "fonte_id": "cvm",
       "fonte_nome": "CVM",
@@ -682,6 +1101,142 @@ window.DADOS = {
         "premio"
       ],
       "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "4663c9a11ef49da6",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Morte de Raoni \"abre uma lacuna difícil de preencher\", diz Hugo Motta",
+      "link": "https://www.congressoemfoco.com.br/noticia/132449/morte-de-raoni-abre-uma-lacuna-dificil-de-preencher--diz-hugo-motta",
+      "resumo": "Presidente da Câmara destacou o reconhecimento internacional do cacique pela defesa da Amazônia e dos direitos dos povos indígenas.",
+      "publicado_em": "2026-12-14T16:42:12-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "747f8814f02afff8",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Com ajuste fiscal, CMO aumenta receita estimada para 2027 em R$ 15 bi",
+      "link": "https://www.congressoemfoco.com.br/noticia/132447/com-ajuste-fiscal-cmo-aumenta-receita-estimada-para-2027-em-r-15-bi",
+      "resumo": "Tributação das grandes empresas de tecnologia responde por quase metade do acréscimo na previsão de arrecadação para o próximo ano.",
+      "publicado_em": "2026-12-14T15:44:04-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "48c5a2780e7ccb14",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Morre cacique Raoni, símbolo mundial da luta indígena e ambiental",
+      "link": "https://www.congressoemfoco.com.br/noticia/132446/morre-cacique-raoni-simbolo-mundial-da-luta-indigena-e-ambiental",
+      "resumo": "Liderança do povo Kayapó, Raoni tinha 94 anos e enfrentava um câncer. Reconhecido internacionalmente, dedicou mais de seis décadas à defesa dos povos indígenas e da floresta amazônica.",
+      "publicado_em": "2026-12-14T15:16:18-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "a11464222afc7b18",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Cármen Lúcia acompanha Dino sobre fim da 6x1; placar é 3 a 0",
+      "link": "https://www.congressoemfoco.com.br/noticia/132445/carmen-lucia-acompanha-dino-sobre-fim-da-6x1-placar-e-3-a-0",
+      "resumo": "Demais ministros têm até 23h59 de terça-feira para votar; ministro Alexandre de Moraes também acompanhou o relator.",
+      "publicado_em": "2026-12-14T14:30:02-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "c6366dc14308b8f5",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Lula critica tarifaços e alerta para impacto na economia global no G20",
+      "link": "https://www.congressoemfoco.com.br/noticia/132444/lula-critica-tarifacos-e-alerta-para-impacto-na-economia-global-no-g20",
+      "resumo": "Presidente também alerta para risco de bolha financeira ligada à inteligência artificial e cobra reformas em organismos internacionais.",
+      "publicado_em": "2026-12-14T14:25:52-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "d2687991d9aa09e0",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Agências têm 42% de cargos vagos; Senado debate indicação de políticos",
+      "link": "https://www.congressoemfoco.com.br/noticia/132443/agencias-tem-42-de-cargos-vagos-senado-debate-indicacao-de-politicos",
+      "resumo": "Proposta que prevê o fim da quarentena para políticos está na pauta do Senado nesta semana e divide opiniões dentro e fora do Congresso. Mudança pode ampliar o espaço de negociação de Lula com partidos e aliados.",
+      "publicado_em": "2026-12-14T13:52:35-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "44ae5851c581cd44",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Bilynskyj propõe endurecer critérios para cálculo de penas criminais",
+      "link": "https://www.congressoemfoco.com.br/noticia/132442/bilynskyj-propoe-endurecer-criterios-para-calculo-de-penas-criminais",
+      "resumo": "Projeto prevê acréscimo de um sétimo da diferença entre as penas mínima e máxima para cada circunstância judicial desfavorável ao réu.",
+      "publicado_em": "2026-12-14T13:36:19-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "judicial"
+      ],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "a7aa843e5a3a9789",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Deputado propõe piso mínimo de R$ 2 mil para plantões médicos no SUS",
+      "link": "https://www.congressoemfoco.com.br/noticia/132440/deputado-propoe-piso-minimo-de-r-2-mil-para-plantoes-medicos-no-sus",
+      "resumo": "Proposta estabelece remuneração mínima de R$ 2 mil para plantões diurnos, R$ 2,4 mil para noturnos e R$ 3,6 mil para os de 24 horas.",
+      "publicado_em": "2026-12-14T13:00:33-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "e2336ec2d7e3b51b",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Kim Kataguiri quer permitir gravações secretas como prova de acusação",
+      "link": "https://www.congressoemfoco.com.br/noticia/132438/kim-kataguiri-quer-permitir-gravacoes-secretas-como-prova-de-acusacao",
+      "resumo": "Deputado pretende facilitar a comprovação de crimes praticados em ambientes privados, como corrupção, extorsão e ameaças.",
+      "publicado_em": "2026-12-14T12:59:47-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
     },
     {
       "id": "64637464616b10b6",
@@ -712,6 +1267,37 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-14T13:00:03-03:00"
+    },
+    {
+      "id": "735e827afdf6aa03",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Quanto custa ao Brasil não investir em saúde?",
+      "link": "https://www.congressoemfoco.com.br/artigo/132435/quanto-custa-ao-brasil-nao-investir-em-saude",
+      "resumo": "O subfinanciamento histórico do SUS, a disputa pela riqueza nacional e a defesa de uma economia a serviço da vida.",
+      "publicado_em": "2026-12-14T11:08:08-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "2d5648d682d8ea94",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Quem acompanhará o novo orçamento da segurança pública?",
+      "link": "https://www.congressoemfoco.com.br/artigo/132434/quem-acompanhara-o-novo-orcamento-da-seguranca-publica",
+      "resumo": "O financiamento constitucional e a fiscalização dos recursos transferidos aos Estados.",
+      "publicado_em": "2026-12-14T10:53:12-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "recurso",
+        "acao"
+      ],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
     },
     {
       "id": "4381131d5064edd1",
@@ -745,6 +1331,24 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "72eddef4e9c1d987",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "As Áreas de Livre Comércio na Reforma Tributária",
+      "link": "https://www.congressoemfoco.com.br/artigo/132431/as-areas-de-livre-comercio-na-reforma-tributaria",
+      "resumo": "O que o Congresso protegeu e a tributação da CBS sobre produtos rurais.",
+      "publicado_em": "2026-12-14T10:27:44-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 76,
+      "tags": [
+        "reforma tributaria",
+        "cbs",
+        "acao"
+      ],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
     },
     {
       "id": "2057e7576a968c0c",
@@ -906,6 +1510,211 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "82fc2d6ec5a9721d",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Novas regras para controle financeiro e fiscalização tributária dos cartórios já estão em vigor",
+      "link": "https://www.cnj.jus.br/novas-regras-para-controle-financeiro-e-fiscalizacao-tributaria-dos-cartorios-ja-estao-em-vigor/",
+      "resumo": "Para reforçar o controle dos cartórios de todo o país quanto aos registros de receitas e despesas e às obrigações tributárias relacionadas à prestação de seus serviços, a Corregedoria Nacional de Justiça estabeleceu novas regras para a escrituração financeira e a fiscalização das atividades notariai",
+      "publicado_em": "2026-12-14T12:00:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": true,
+      "score": 60,
+      "tags": [
+        "novas regras",
+        "acao"
+      ],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "3879f21083637d50",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Limite de avaliações e remuneração: propostas buscam qualificar comissões de heteroidentificação",
+      "link": "https://www.cnj.jus.br/limite-de-avaliacoes-e-remuneracao-propostas-buscam-qualificar-comissoes-de-heteroidentificacao/",
+      "resumo": "De 12 para 143. Esse foi o aumento no número de pessoas cotistas que avançaram na primeira fase do concurso para juiz substituto do Tribunal de Justiça de Santa Catarina (TJSC), entre as seleções de 2015 e 2023. Esse avanço está relacionado à eliminação da cláusula de barreira, que restringia",
+      "publicado_em": "2026-12-14T12:00:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "063d2202f23a6f0a",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "CNJ anuncia vencedores do II Concurso Nacional de Decisões sobre Meio Ambiente",
+      "link": "https://www.cnj.jus.br/cnj-anuncia-vencedores-do-ii-concurso-nacional-de-decisoes-sobre-meio-ambiente/",
+      "resumo": "Sete premiações, distribuídas entre seis magistrados, foram concedidas no II Concurso Nacional de Decisões Interlocutórias, Sentenças e Acórdãos sobre Meio Ambiente, promovido pelo Conselho Nacional de Justiça (CNJ). As decisões reconhecidas abordam diferentes desafios relacionados à proteção ambien",
+      "publicado_em": "2026-12-14T12:00:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": true,
+      "score": 50,
+      "tags": [
+        "acordao"
+      ],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "cc2702510a4ccdd7",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Motta lamenta morte do cacique Raoni e destaca legado na defesa da Amazônia",
+      "link": "https://www.camara.leg.br/noticias/1329359-motta-lamenta-morte-do-cacique-raoni-e-destaca-legado-na-defesa-da-amazonia",
+      "resumo": "",
+      "publicado_em": "2026-12-14T16:46:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "cab6ab35e36dfd80",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova projeto que cria monitoramento de estudantes com deficiência nas universidades",
+      "link": "https://www.camara.leg.br/noticias/1329022-comissao-aprova-projeto-que-cria-monitoramento-de-estudantes-com-deficiencia-nas-universidades",
+      "resumo": "",
+      "publicado_em": "2026-12-14T16:29:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "e0de0e129ce16c5e",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão Mista de Orçamento aprova revisão da receita prevista no Orçamento de 2027",
+      "link": "https://www.camara.leg.br/noticias/1329327-comissao-mista-de-orcamento-aprova-revisao-da-receita-prevista-no-orcamento-de-2027",
+      "resumo": "",
+      "publicado_em": "2026-12-14T16:23:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "20ec8d3be82b19fd",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate violência vicária e formas de proteger mulheres e crianças",
+      "link": "https://www.camara.leg.br/noticias/1328579-comissao-debate-violencia-vicaria-e-formas-de-proteger-mulheres-e-criancas",
+      "resumo": "",
+      "publicado_em": "2026-12-14T15:55:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "33cc8712ec3e8fd9",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova projeto que permite barrar condenados por violência contra mulheres em estádios",
+      "link": "https://www.camara.leg.br/noticias/1329180-comissao-aprova-projeto-que-permite-barrar-condenados-por-violencia-contra-mulheres-em-estadios",
+      "resumo": "",
+      "publicado_em": "2026-12-14T15:45:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 68,
+      "tags": [
+        "condenado",
+        "adi",
+        "aprova"
+      ],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "4c7c7260dc15be96",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate transição da reforma tributária e impacto na base de cálculo do ICMS",
+      "link": "https://www.camara.leg.br/noticias/1328250-comissao-debate-transicao-da-reforma-tributaria-e-impacto-na-base-de-calculo-do-icms",
+      "resumo": "",
+      "publicado_em": "2026-12-14T15:41:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "reforma tributaria"
+      ],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "674600611abb11bd",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova regras para viagens de táxi entre municípios e estados",
+      "link": "https://www.camara.leg.br/noticias/1329099-comissao-aprova-regras-para-viagens-de-taxi-entre-municipios-e-estados",
+      "resumo": "",
+      "publicado_em": "2026-12-14T15:21:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "4789d533c4f0f477",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova projeto que proíbe substituir professores por inteligência artificial",
+      "link": "https://www.camara.leg.br/noticias/1329038-comissao-aprova-projeto-que-proibe-substituir-professores-por-inteligencia-artificial",
+      "resumo": "",
+      "publicado_em": "2026-12-14T15:02:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "7ef5533127174083",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão pode votar relatório sobre violência sexual contra crianças e adolescentes",
+      "link": "https://www.camara.leg.br/noticias/1329196-comissao-pode-votar-relatorio-sobre-violencia-sexual-contra-criancas-e-adolescentes",
+      "resumo": "",
+      "publicado_em": "2026-12-14T14:55:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "4243dd3c9c50c019",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova projeto que obriga hotéis a exigir documento de hóspedes",
+      "link": "https://www.camara.leg.br/noticias/1329074-comissao-aprova-projeto-que-obriga-hoteis-a-exigir-documento-de-hospedes",
+      "resumo": "",
+      "publicado_em": "2026-12-14T14:33:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
     },
     {
       "id": "a91597af3653dbf4",
@@ -1093,6 +1902,22 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-13T13:00:03-03:00"
+    },
+    {
+      "id": "26096d45dffa5750",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "9 em cada 10 estudantes de pós-graduação são os primeiros da família no mestrado ou doutorado",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/censo-revela-a-cara-da-pos-graduacao-no-brasil-9-em-cada-10-estudantes-sao-os-primeiros-da-familia-no-mestrado-ou-doutorado",
+      "resumo": "",
+      "publicado_em": "2026-12-13T21:55:00-03:00",
+      "dia": "2026-12-13",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
     },
     {
       "id": "ef1b8aee4bc4f749",
@@ -3641,7 +4466,7 @@ window.DADOS = {
       "fonte_nome": "CNJ",
       "titulo": "Políticas judiciárias entram na pauta da 20ª Sessão Ordinária do CNJ",
       "link": "https://www.cnj.jus.br/politicas-judiciarias-entram-na-pauta-da-20a-sessao-ordinaria-do-cnj/",
-      "resumo": "O Plenário do Conselho Nacional de Justiça (CNJ) se reunirá na terça-feira (15/12), a partir das 10h, para sua 20ª Sessão Ordinária de 2026. Entre os 12 itens na pauta de julgamento, conselheiros e conselheiras devem analisar a instituição de duas novas políticas judiciárias. A sessão, que será a úl",
+      "resumo": "O Plenário do Conselho Nacional de Justiça (CNJ) se reunirá na terça-feira (15/12), a partir das 10h, para sua 20ª Sessão Ordinária de 2026. Entre os 12 itens na pauta de julgamento, os conselheiros devem analisar a instituição de duas novas políticas judiciárias. A sessão, que será a última presenc",
       "publicado_em": "2026-12-11T12:00:00-03:00",
       "dia": "2026-12-11",
       "data_estimada": true,
@@ -4087,7 +4912,7 @@ window.DADOS = {
       "id": "dcee8bf12a8222b3",
       "fonte_id": "anpd",
       "fonte_nome": "ANPD",
-      "titulo": "ANPD participa do lançamento do Plano Trienal da Política Nacional de Proteção das Crianças e Adolescentes no Ambiente Digital",
+      "titulo": "ANPD participa do lançamento do Plano da Política de Proteção de Crianças e Adolescentes no Ambiente Digital",
       "link": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-participa-do-lancamento-do-plano-trienal-da-politica-nacional-de-protecao-das-criancas-e-adolescentes-no-ambiente-digital",
       "resumo": "Agência integrou ato solene na programação da Semana Nacional dos Direitos Humanos, depois de ter atuação direta na elaboração do documento",
       "publicado_em": "2026-12-11T19:07:13-03:00",
@@ -7354,7 +8179,7 @@ window.DADOS = {
       "fonte_nome": "STF",
       "titulo": "STF anula regras que permitiam mudança de cargo sem concurso no Paraná",
       "link": "https://noticias.stf.jus.br/postsnoticias/stf-anula-regras-que-permitiam-mudanca-de-cargo-sem-concurso-no-parana/",
-      "resumo": "Plenário considerou inválidos trechos de lei estadual de 2002, mas mantiveram os enquadramentos feitos há mais de 20 anos",
+      "resumo": "Plenário considerou inválidos trechos de lei estadual de 2002, mas manteve os enquadramentos feitos há mais de 20 anos",
       "publicado_em": "2026-12-09T20:43:35-03:00",
       "dia": "2026-12-09",
       "data_estimada": false,
