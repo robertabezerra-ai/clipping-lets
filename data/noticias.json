@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-14T08:00:03-03:00",
+  "gerado_em": "2026-12-14T11:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -239,7 +239,7 @@
     {
       "id": "governo_federal",
       "status": "ok",
-      "itens": 20,
+      "itens": 19,
       "erro": null
     },
     {
@@ -250,6 +250,41 @@
     }
   ],
   "noticias": [
+    {
+      "id": "fa7fc6d16f8ecd24",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "O direito ao descanso semanal remunerado é garantido pela Constituição Federal e regulamentado pela legislação trabalhista | Série “Justiça do Trabalho e a Escala 5x2”",
+      "link": "https://www.tst.jus.br/-/o-direito-ao-descanso-semanal-remunerado-e-garantido-pela-constituicao-federal-e-regulamentado-pela-legislacao-trabalhista-%7C-serie-justica-do-trabalho-e-a-escala-5x2",
+      "resumo": "Baixe o áudio Reproduzir o áudio Pausar o áudio Aumentar o volume Diminuir o volume 14/12/2026 - A emenda constitucional que pôs fim à escala 6x1 fala em duas folgas por semana, sendo que uma delas deve ser, preferencialmente, aos domingos. Ou seja: as folgas podem ser seguidas ou separadas. Quem va",
+      "publicado_em": "2026-12-14T10:43:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 70,
+      "tags": [
+        "regulamenta",
+        "trabalhista",
+        "acao"
+      ],
+      "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "f21b5427c83f35cc",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Justiça do Trabalho condena banco por danos morais em caso de empregada que desenvolveu transtornos psiquiátricos",
+      "link": "https://www.tst.jus.br/-/justica-do-trabalho-condena-banco-por-danos-morais-em-caso-de-empregada-que-desenvolveu-transtornos-psiquiatricos",
+      "resumo": "Baixe o áudio Reproduzir o áudio Pausar o áudio Aumentar o volume Diminuir o volume 14/12/2026 - A 4ª Turma do TRT da 2ª Região confirmou a condenação de um banco ao pagamento de R$ 1,5 milhão por danos morais a uma funcionária, além de pensão vitalícia equivalente a 50% de sua média salarial, a tít",
+      "publicado_em": "2026-12-14T10:30:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "condenacao",
+        "acao"
+      ],
+      "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
     {
       "id": "875bd00efa399bca",
       "fonte_id": "tst",
@@ -286,6 +321,439 @@
       "coletado_em": "2026-12-14T08:00:03-03:00"
     },
     {
+      "id": "d1701e793fbde2e6",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "STF mantém validade de lei que criou Entidade Metropolitana da Região de Salvador (BA)",
+      "link": "https://noticias.stf.jus.br/postsnoticias/stf-mantem-validade-de-lei-que-criou-entidade-metropolitana-da-regiao-de-salvador-ba/",
+      "resumo": "Por unanimidade, Plenário entendeu que a norma estadual respeita a autonomia dos municípios",
+      "publicado_em": "2026-12-14T08:42:13-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "d73b1d4f4fe3d665",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Promulgada lei que destina R$ 300 milhões a ações de defesa civil",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/14/promulgada-lei-que-destina-r-300-milhoes-a-acoes-de-defesa-civil",
+      "resumo": "",
+      "publicado_em": "2026-12-14T09:51:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "17109e270239cae5",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Debate aponta preocupação com avanço da IA e vulnerabilidade cibernética",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/debate-aponta-preocupacao-com-avanco-da-ia-e-vulnerabilidade-cibernetica",
+      "resumo": "",
+      "publicado_em": "2026-12-14T09:02:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "2a55d6e92385f421",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Consulta a indígenas sobre mineração divide opiniões no Senado",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/consulta-a-indigenas-sobre-mineracao-divide-opinioes-no-senado",
+      "resumo": "",
+      "publicado_em": "2026-12-14T08:42:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "14ab127ec16af621",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Comissões temáticas do Senado terão papel central na próxima legislatura",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/comissoes-tematicas-do-senado-terao-papel-central-na-proxima-legislatura",
+      "resumo": "",
+      "publicado_em": "2026-12-14T08:26:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "e1b4eeb0a1c3ea97",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Promulgada emenda à Constituição do ajuste fiscal",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/promulgada-emenda-a-constituicao-do-ajuste-fiscal",
+      "resumo": "",
+      "publicado_em": "2026-12-14T08:26:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "0bc4f265df4de621",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Congresso promulga ajuste fiscal  que tenta conter avanço da dívida pública",
+      "link": "https://www12.senado.leg.br/noticias/videos/2026/12/congresso-promulga-ajuste-fiscal-que-tenta-conter-avanco-da-divida-publica",
+      "resumo": "",
+      "publicado_em": "2026-12-14T08:22:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "85552b991641aafd",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Projeto assegura condições equivalentes na formação de mulheres e homens no esporte",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-assegura-condicoes-equivalentes-na-formacao-de-mulheres-e-homens-no-esporte",
+      "resumo": "",
+      "publicado_em": "2026-12-14T08:07:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "5f10107ca6a2a6dc",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Comunicado - Cashback Desconto da Contribuição sobre Bens e Serviços (CBS)",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs",
+      "resumo": "",
+      "publicado_em": "2026-12-14T10:41:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 52,
+      "tags": [
+        "cbs"
+      ],
+      "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "160460b0964f9aea",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
+      "resumo": "",
+      "publicado_em": "2026-12-14T08:34:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 70,
+      "tags": [
+        "reforma tributaria",
+        "ibs"
+      ],
+      "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "abf74f8e267f722f",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Estatais federais mais que dobram investimentos e ampliam entregas à população",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/estatais-federais-mais-que-dobram-investimentos-e-ampliam-entregas-a-populacao",
+      "resumo": "",
+      "publicado_em": "2026-12-14T09:20:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "d85c8a73add646c9",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Lula viaja para o G20 e prevê reuniões com China, México e Canadá",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/lula-viaja-para-o-g20-e-preve-reunioes-com-china-mexico-e-canada",
+      "resumo": "",
+      "publicado_em": "2026-12-14T08:42:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "cea7109b8abb0934",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Brasil com +Direitos: confira ações que garantem mais proteção para crianças e adolescentes",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/brasil-com-direitos-mais-protecao-para-criancas-e-adolescentes",
+      "resumo": "",
+      "publicado_em": "2026-12-14T08:00:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "b865376f768233d1",
+      "fonte_id": "cvm",
+      "fonte_nome": "CVM",
+      "titulo": "CVM é homenageada na 28ª edição do Prêmio Abrasca",
+      "link": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/cvm-e-homenageada-na-28a-edicao-do-premio-abrasca",
+      "resumo": "Otto Lobo, atual presidente da Autarquia, e Roberto Teixeira da Costa, primeiro a ocupar o cargo, foram reconhecidos durante a cerimônia",
+      "publicado_em": "2026-12-14T10:53:43-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 28,
+      "tags": [
+        "premio"
+      ],
+      "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "6724d36e59fd4a77",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Governo reúne torcidas organizadas para debater segurança nos estádios",
+      "link": "https://www.congressoemfoco.com.br/noticia/132432/governo-reune-torcidas-organizadas-para-debater-seguranca-nos-estadios",
+      "resumo": "Iniciativa terá 32 integrantes e buscará formular políticas públicas de prevenção à violência e democratização do acesso aos estádios.",
+      "publicado_em": "2026-12-14T10:29:39-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "adi",
+        "acao"
+      ],
+      "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "b17715c0b2f92530",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Mendonça pede vista e suspende julgamento sobre policiais em gabinetes",
+      "link": "https://www.congressoemfoco.com.br/noticia/132429/mendonca-pede-vista-e-suspende-julgamento-sobre-policiais-em-gabinetes",
+      "resumo": "Ministro questiona proposta de Gilmar Mendes, aponta possível direcionamento da medida e cobra votação urgente do código de conduta da Corte.",
+      "publicado_em": "2026-12-14T09:59:43-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 68,
+      "tags": [
+        "julgamento",
+        "julga",
+        "acao"
+      ],
+      "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "c4c02f2849b6b478",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Moraes acompanha Dino, e STF tem 2 a 0 contra adiamento do fim da 6x1",
+      "link": "https://www.congressoemfoco.com.br/noticia/132427/moraes-acompanha-dino-e-stf-tem-2-a-0-contra-adiamento-do-fim-da-6x1",
+      "resumo": "Supremo julga quatro ações que questionam os prazos e as condições para a redução da jornada de trabalho. Sessão virtual tem conclusão prevista para a véspera da adoção das 42 horas semanais, com duas folgas remuneradas.",
+      "publicado_em": "2026-12-14T09:31:34-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 72,
+      "tags": [
+        "julga",
+        "adi",
+        "prazo"
+      ],
+      "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "ffc52987482df99e",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Senado retoma projeto contra discriminação de políticos; veja a pauta",
+      "link": "https://www.congressoemfoco.com.br/noticia/132426/senado-retoma-projeto-contra-discriminacao-de-politicos-veja-a-pauta",
+      "resumo": "Relator retirou previsão de prisão para tentar destravar votação. Flexibilização das regras para indicações políticas a estatais e agências reguladoras também está na pauta da semana.",
+      "publicado_em": "2026-12-14T09:25:25-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "dcc85c951dc79932",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "STF retoma nesta segunda julgamento sobre regras para o fim da 6x1",
+      "link": "https://www.congressoemfoco.com.br/noticia/132425/stf-retoma-nesta-segunda-julgamento-sobre-regras-para-o-fim-da-6x1",
+      "resumo": "Flávio Dino antecipou voto a favor da redução da jornada para 42 horas a partir desta quarta-feira (16). Governo defende o calendário aprovado pelo Congresso, enquanto PGR e empresariado pedem adiamento.",
+      "publicado_em": "2026-12-14T08:02:38-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 88,
+      "tags": [
+        "julgamento",
+        "julga",
+        "adi",
+        "aprovado",
+        "aprova"
+      ],
+      "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "ece6eddc4f9f5dc0",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "PL em BH ironiza Pedro Rousseff por apoiar redução da maioridade penal",
+      "link": "https://www.congressoemfoco.com.br/noticia/132423/pl-em-bh-ironiza-pedro-rousseff-por-apoiar-reducao-da-maioridade-penal",
+      "resumo": "Episódio ocorreu na Câmara Municipal de Belo Horizonte, onde os vereadores se reuniram para eleger o novo presidente da Casa.",
+      "publicado_em": "2026-12-14T07:49:08-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "3441e3e2fb3a80d5",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "2ª Turma julga na terça decisão de Mendonça que afastou cúpula da PF",
+      "link": "https://www.congressoemfoco.com.br/noticia/132422/2-turma-julga-na-terca-decisao-de-mendonca-que-afastou-cupula-da-pf",
+      "resumo": "Placar está em 3 a 0 pelo afastamento dos dirigentes. Gilmar Mendes contesta a competência da 2ª Turma e anuncia que não comparecerá à sessão, em novo desdobramento da crise provocada pelo caso Master.",
+      "publicado_em": "2026-12-14T07:23:26-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 62,
+      "tags": [
+        "decisao",
+        "julga"
+      ],
+      "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "a620caf20433e88e",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Magistradas e magistrados têm até 21 de dezembro para responder à pesquisa de perfil sociodemográfico",
+      "link": "https://www.cnj.jus.br/magistradas-e-magistrados-tem-ate-21-de-dezembro-para-responder-a-pesquisa-de-perfil-sociodemografico/",
+      "resumo": "Magistradas e magistrados de todo o país têm até 21 de dezembro para participar da segunda edição da Pesquisa de Perfil Sociodemográfico das Magistradas e Magistrados, promovida pelo Conselho Nacional de Justiça (CNJ). O levantamento busca atualizar informações sobre a composição da magistratura bra",
+      "publicado_em": "2026-12-14T12:00:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "93d81b204e24368f",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Novo relatório da Receita do Orçamento de 2027 prevê acréscimo total de R$ 52,2 bilhões",
+      "link": "https://www.camara.leg.br/noticias/1329027-novo-relatorio-da-receita-do-orcamento-de-2027-preve-acrescimo-total-de-r-522-bilhoes",
+      "resumo": "",
+      "publicado_em": "2026-12-14T10:35:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "cbae0915a89bc6c1",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão externa sobre pirataria pode votar relatório final nesta terça-feira",
+      "link": "https://www.camara.leg.br/noticias/1328242-comissao-externa-sobre-pirataria-pode-votar-relatorio-final-nesta-terca-feira",
+      "resumo": "",
+      "publicado_em": "2026-12-14T10:29:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "c58261ed4608f3bf",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão pode votar nesta terça-feira a medida provisória do Desenrola Brasil 3.0",
+      "link": "https://www.camara.leg.br/noticias/1328994-comissao-pode-votar-nesta-terca-feira-a-medida-provisoria-do-desenrola-brasil-3-0",
+      "resumo": "",
+      "publicado_em": "2026-12-14T10:27:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 52,
+      "tags": [
+        "medida provisoria"
+      ],
+      "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "2ddb44c8de9d63ee",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Câmara pode votar nesta segunda-feira propostas de combate à violência contra a mulher",
+      "link": "https://www.camara.leg.br/noticias/1329012-camara-pode-votar-nesta-segunda-feira-propostas-de-combate-a-violencia-contra-a-mulher",
+      "resumo": "",
+      "publicado_em": "2026-12-14T10:23:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "687710744e099429",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova projeto de incentivo a empreendedores científicos",
+      "link": "https://www.camara.leg.br/noticias/1328722-comissao-aprova-projeto-de-incentivo-a-empreendedores-cientificos",
+      "resumo": "",
+      "publicado_em": "2026-12-14T08:55:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "c7a7a7e9aa989e35",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate inclusão de doulas no Sistema Único de Saúde",
+      "link": "https://www.camara.leg.br/noticias/1328198-comissao-debate-inclusao-de-doulas-no-sistema-unico-de-saude",
+      "resumo": "",
+      "publicado_em": "2026-12-14T08:11:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-11T17:00:03-03:00"
+    },
+    {
       "id": "5fcb77617d7fd3df",
       "fonte_id": "tjsp",
       "fonte_nome": "TJSP",
@@ -317,6 +785,20 @@
         "acao"
       ],
       "coletado_em": "2026-12-13T13:00:03-03:00"
+    },
+    {
+      "id": "ef1b8aee4bc4f749",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Força Nacional do SUS amplia assistência às comunidades afetadas pelas queimadas no Pará",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/forca-nacional-do-sus-amplia-assistencia-as-comunidades-afetadas-pelas-queimadas-no-para",
+      "resumo": "",
+      "publicado_em": "2026-12-13T15:30:00-03:00",
+      "dia": "2026-12-13",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T11:00:03-03:00"
     },
     {
       "id": "bea79aed9320ac15",
@@ -559,6 +1041,34 @@
       "coletado_em": "2026-12-13T08:00:03-03:00"
     },
     {
+      "id": "e77faed2cda8b37b",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "'A gente pode conviver com união e harmonia entre os brasileiros', diz Lula na abertura do Natal Alvorada",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/201ca-gente-pode-conviver-com-uniao-e-harmonia-entre-os-brasileiros201d-diz-lula-na-abertura-do-natal-alvorada",
+      "resumo": "",
+      "publicado_em": "2026-12-12T22:17:00-03:00",
+      "dia": "2026-12-12",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "97bc6686f7cf1558",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Polícia Federal barra drones irregulares no sorteio da Copa Feminina, no Rio de Janeiro",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/pf-barra-drones-irregulares-no-sorteio-da-copa-feminina-no-rio-de-janeiro",
+      "resumo": "",
+      "publicado_em": "2026-12-12T19:22:00-03:00",
+      "dia": "2026-12-12",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
       "id": "d46e5d913d3813a2",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
@@ -579,15 +1089,14 @@
       "id": "ed12bb04b70ffe3b",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
-      "titulo": "Lula pede ao STF que rejeite ação de inconstitucionalidade contra normas que regulamentam jornada 5X2",
+      "titulo": "Lula pede ao STF que rejeite ação contra normas que regulamentam jornada 5X2",
       "link": "https://agenciagov.ebc.com.br/noticias/202612/pr-pede-ao-stf-que-rejeite-acao-de-inconstitucionalidade-contra-normas-que-regulamentam-jornada-5x2",
       "resumo": "",
       "publicado_em": "2026-12-12T13:42:00-03:00",
       "dia": "2026-12-12",
       "data_estimada": false,
-      "score": 76,
+      "score": 60,
       "tags": [
-        "inconstitucional",
         "regulamenta",
         "acao"
       ],
@@ -639,6 +1148,34 @@
         "diploma"
       ],
       "coletado_em": "2026-12-12T17:00:03-03:00"
+    },
+    {
+      "id": "cfc9eeb50a654370",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Copa do Mundo Feminina 2027 tem horários e confrontos definidos nas oito cidades-sede. Confira",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/copa-do-mundo-feminina-2027-tem-horarios-e-confrontos-definidos-nas-oito-cidades-sede-brasileiras",
+      "resumo": "",
+      "publicado_em": "2026-12-12T12:30:00-03:00",
+      "dia": "2026-12-12",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "939faf7268535928",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Base da Força Nacional do SUS em Recife vai agilizar resposta a emergências em saúde",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/ministerio-da-saude-inaugura-base-da-forca-nacional-do-sus-em-recife-para-agilizar-resposta-a-emergencias-em-saude",
+      "resumo": "",
+      "publicado_em": "2026-12-12T11:52:00-03:00",
+      "dia": "2026-12-12",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T11:00:03-03:00"
     },
     {
       "id": "f9324f143f79eaa3",
@@ -2961,20 +3498,6 @@
       "tags": [
         "aprova"
       ],
-      "coletado_em": "2026-12-11T17:00:03-03:00"
-    },
-    {
-      "id": "c7a7a7e9aa989e35",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Comissão debate inclusão de doulas no Sistema Único de Saúde",
-      "link": "https://www.camara.leg.br/noticias/1328198-comissao-debate-inclusao-de-doulas-no-sistema-unico-de-saude",
-      "resumo": "",
-      "publicado_em": "2026-12-11T13:14:00-03:00",
-      "dia": "2026-12-11",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
       "coletado_em": "2026-12-11T17:00:03-03:00"
     },
     {
