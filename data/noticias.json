@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-15T11:00:04-03:00",
+  "gerado_em": "2026-12-15T13:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -130,9 +130,9 @@
     },
     {
       "id": "tst",
-      "status": "ok",
-      "itens": 10,
-      "erro": null
+      "status": "falhou",
+      "itens": 0,
+      "erro": "respondeu, mas 0 itens reconhecidos"
     },
     {
       "id": "trt2",
@@ -317,6 +317,50 @@
       "coletado_em": "2026-11-27T17:00:03-03:00"
     },
     {
+      "id": "ffa4a938513eb9c5",
+      "fonte_id": "trt2",
+      "fonte_nome": "TRT-2",
+      "titulo": "Justiça do Trabalho condena empresa por servir alimentos com larvas em refeitório de centro de distribuição",
+      "link": "https://ww2.trt2.jus.br/noticias/noticias/noticia/justica-do-trabalho-condena-empresa-por-servir-alimentos-com-larvas-em-refeitorio-de-centro-de-distribuicao",
+      "resumo": "",
+      "publicado_em": "2026-12-15T12:00:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-15T13:00:03-03:00"
+    },
+    {
+      "id": "4d53881792d21329",
+      "fonte_id": "trt15",
+      "fonte_nome": "TRT-15",
+      "titulo": "Operação Natal 2026 beneficia quase 6,8 mil jurisdicionados na região de Ribeirão Preto",
+      "link": "https://trt15.jus.br/noticia/2026/operacao-natal-2026-beneficia-quase-68-mil-jurisdicionados-na-regiao-de-ribeirao-preto",
+      "resumo": "Operação Natal 2026 beneficia quase 6,8 mil jurisdicionados na região de Ribeirão Preto anagatto Ter, 15/12/2026 - 12:35 Operação Natal 2026 beneficia quase 6,8 mil jurisdicionados na região de Ribeirão Preto Conteúdo da Notícia A Secretaria Conjunta de Ribeirão Preto, do Tribunal Regional do Trabal",
+      "publicado_em": "2026-12-15T12:35:12-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-15T13:00:03-03:00"
+    },
+    {
+      "id": "1ddcb516e15b7a23",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "Informações sobre plantão especial de recesso forense",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116328&pagina=1",
+      "resumo": "Atendimento entre 19/12 e 6/1.\n \n\tEm razão do recesso judiciário de final de ano, entre 19/12 e 6/1, o Tribunal de Justiça de São Paulo",
+      "publicado_em": "2026-12-15T12:00:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-15T13:00:03-03:00"
+    },
+    {
       "id": "d6a214d96c24faea",
       "fonte_id": "stf",
       "fonte_nome": "STF",
@@ -347,10 +391,42 @@
       "coletado_em": "2026-12-15T11:00:04-03:00"
     },
     {
+      "id": "55929a8088656859",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "CSP aprova aumento de penas para crime de resistência",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/csp-aprova-aumento-de-penas-para-crime-de-resistencia",
+      "resumo": "",
+      "publicado_em": "2026-12-15T12:35:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-15T13:00:03-03:00"
+    },
+    {
+      "id": "dc7e148fae2ce8be",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Lei cria Semana de Conscientização sobre Resíduos Eletroeletrônicos",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/lei-cria-semana-de-conscientizacao-sobre-residuos-eletroeletronicos",
+      "resumo": "",
+      "publicado_em": "2026-12-15T11:57:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-15T13:00:03-03:00"
+    },
+    {
       "id": "25b0d641d23bdba3",
       "fonte_id": "senado",
       "fonte_nome": "Senado",
-      "titulo": "Lei dá nome de Raul Randon a trecho da BR-116",
+      "titulo": "Raul Randon é homenageado com nome de trecho da BR-116",
       "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/lei-da-nome-de-raul-randon-a-trecho-da-br-116",
       "resumo": "",
       "publicado_em": "2026-12-15T10:43:00-03:00",
@@ -451,6 +527,50 @@
       "coletado_em": "2026-12-15T11:00:04-03:00"
     },
     {
+      "id": "274bd59b819bb87d",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Receita Federal disponibiliza página para orientar pessoas físicas sobre o CNPJ técnico",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-disponibiliza-pagina-para-orientar-pessoas-fisicas-sobre-o-cnpj-tecnico",
+      "resumo": "",
+      "publicado_em": "2026-12-15T12:13:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-15T13:00:03-03:00"
+    },
+    {
+      "id": "8a549a2c209c9be2",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Receita Federal divulga documentação da nova API do PGDAS-D.",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d",
+      "resumo": "",
+      "publicado_em": "2026-12-15T11:46:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-15T13:00:03-03:00"
+    },
+    {
+      "id": "eb8a40ab42092cd1",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Receita Federal participa da 4ª reunião do Fórum de Gestores Federais de Alagoas",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-participa-da-4a-reuniao-do-forum-de-gestores-federais-de-alagoas",
+      "resumo": "",
+      "publicado_em": "2026-12-15T11:13:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-15T13:00:03-03:00"
+    },
+    {
       "id": "2dbadab42b7d15ed",
       "fonte_id": "receita_federal",
       "fonte_nome": "Receita Federal",
@@ -500,6 +620,244 @@
       "coletado_em": "2026-12-15T08:00:03-03:00"
     },
     {
+      "id": "55653e9ca5148c98",
+      "fonte_id": "pgfn",
+      "fonte_nome": "PGFN",
+      "titulo": "Investigação da PGFN e órgãos estaduais leva à falência de empresa por fraude fiscal de R$ 150 milhões",
+      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/investigacao-da-pgfn-e-orgaos-estaduais-leva-a-falencia-de-empresa-por-fraude-fiscal-de-r-150-milhoes",
+      "resumo": "",
+      "publicado_em": "2026-12-15T12:00:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": true,
+      "score": 58,
+      "tags": [
+        "falencia",
+        "acao"
+      ],
+      "coletado_em": "2026-12-15T13:00:03-03:00"
+    },
+    {
+      "id": "17b0695d0df277d8",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Livro registra 10 anos do Programa de Proteção Integrada de Fronteiras",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/livro-registra-10-anos-do-programa-de-protecao-integrada-de-fronteiras",
+      "resumo": "",
+      "publicado_em": "2026-12-15T12:00:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-15T13:00:03-03:00"
+    },
+    {
+      "id": "fab118844931ece6",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Toda agricultura familiar vai estar isenta de impostos com a Reforma Tributária, afirma ministra",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/toda-agricultura-familiar-vai-estar-isenta-de-impostos-com-a-reforma-tributaria-afirma-ministra",
+      "resumo": "",
+      "publicado_em": "2026-12-15T10:55:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 68,
+      "tags": [
+        "reforma tributaria",
+        "imposto"
+      ],
+      "coletado_em": "2026-12-15T13:00:03-03:00"
+    },
+    {
+      "id": "dd8d98ff1a816e8d",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Exportações do agronegócio brasileiro batem recorde em novembro e somam US$ 164,6 bilhões no ano",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/exportacoes-do-agronegocio-brasileiro-batem-recorde-em-novembro-e-somam-us-164-6-bilhoes-no-ano",
+      "resumo": "",
+      "publicado_em": "2026-12-15T10:38:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-15T13:00:03-03:00"
+    },
+    {
+      "id": "7fa1b83a4a672ca9",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Safra de grãos deve chegar a mais de 365 milhões de toneladas",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/producao-brasileira-de-graos-deve-registrar-365-3-milhoes-de-toneladas-no-ciclo-2026-27-segundo-a-conab",
+      "resumo": "",
+      "publicado_em": "2026-12-15T09:00:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-15T13:00:03-03:00"
+    },
+    {
+      "id": "1d37fd21b37f92bc",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Ministério da Fazenda realiza workshop de engajamento de Organismos de Verificação e Validação preparatório para 2ª fase da implementação do SBCE",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-realiza-workshop-de-engajamento-de-organismos-de-verificacao-e-validacao-preparatorio-para-2a-fase-da-implementacao-do-sbce",
+      "resumo": "",
+      "publicado_em": "2026-12-15T12:00:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-15T13:00:03-03:00"
+    },
+    {
+      "id": "2d9fa5a3e0be839d",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Série de publicações orienta sobre financiamento da economia circular no Brasil",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/serie-de-publicacoes-orienta-sobre-financiamento-da-economia-circular-no-brasil",
+      "resumo": "",
+      "publicado_em": "2026-12-15T12:00:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-15T13:00:03-03:00"
+    },
+    {
+      "id": "d09ef1fd4571812f",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Operação Blefe apura indícios de crimes tributário e financeiro no setor de apostas online",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/operacao-blefe-apura-indicios-de-crimes-tributario-e-financeiro-no-setor-de-apostas-online",
+      "resumo": "",
+      "publicado_em": "2026-12-15T12:00:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": true,
+      "score": 58,
+      "tags": [
+        "tributario",
+        "acao"
+      ],
+      "coletado_em": "2026-12-15T13:00:03-03:00"
+    },
+    {
+      "id": "d3966c1c8dbedc20",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Tesouro honra em novembro R$ 972,27 milhões em dívidas garantidas pela União",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-honra-em-novembro-r-972-27-milhoes-em-dividas-garantidas-pela-uniao",
+      "resumo": "",
+      "publicado_em": "2026-12-15T12:00:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-15T13:00:03-03:00"
+    },
+    {
+      "id": "d6721a947c9cfcc6",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "G20: Lula anuncia cooperação econômica e comercial com México e Canadá",
+      "link": "https://www.congressoemfoco.com.br/noticia/132483/g20-lula-anuncia-cooperacao-economica-e-comercial-com-mexico-e-canada",
+      "resumo": "Países definiram uma agenda conjunta que inclui investimentos, segurança alimentar, minerais críticos e defesa da democracia.",
+      "publicado_em": "2026-12-15T12:22:34-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-15T13:00:03-03:00"
+    },
+    {
+      "id": "01aee89dad9d5241",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Comissão do Senado aprova cinco diplomatas para atuar em nove países",
+      "link": "https://www.congressoemfoco.com.br/noticia/132479/comissao-do-senado-aprova-cinco-diplomatas-para-atuar-em-nove-paises",
+      "resumo": "Entre os destinos estão Itália, Egito e Paraguai. Indicações de embaixadores ainda dependem do aval do Plenário, e a votação definitiva poderá ficar para fevereiro de 2027.",
+      "publicado_em": "2026-12-15T11:45:14-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [
+        "aprova",
+        "acao",
+        "diploma"
+      ],
+      "coletado_em": "2026-12-15T13:00:03-03:00"
+    },
+    {
+      "id": "db891d336cf4e6ca",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "STF tem 3 a 1 contra segundo turno no RJ; julgamento acaba hoje",
+      "link": "https://www.congressoemfoco.com.br/noticia/132475/stf-tem-3-a-1-contra-segundo-turno-no-rj-julgamento-acaba-hoje",
+      "resumo": "Dias Toffoli e Alexandre de Moraes acompanharam o relator, Cristiano Zanin, enquanto Gilmar Mendes divergiu.",
+      "publicado_em": "2026-12-15T11:10:24-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 62,
+      "tags": [
+        "julgamento",
+        "julga"
+      ],
+      "coletado_em": "2026-12-15T13:00:03-03:00"
+    },
+    {
+      "id": "ae54b8880472b65b",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "STF tem três votos contra instalação obrigatória da CPI do Master",
+      "link": "https://www.congressoemfoco.com.br/noticia/132474/stf-tem-tres-votos-contra-instalacao-obrigatoria-da-cpi-do-master",
+      "resumo": "Ministros Gilmar Mendes e Dias Toffoli acompanharam o voto do relator, Cristiano Zanin, pela rejeição da ação.",
+      "publicado_em": "2026-12-15T10:53:55-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-15T13:00:03-03:00"
+    },
+    {
+      "id": "aef7a3a12f9d98b5",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "A caixa-preta da lei de inteligência artificial",
+      "link": "https://www.congressoemfoco.com.br/artigo/132472/a-caixa-preta-da-lei-de-inteligencia-artificial",
+      "resumo": "Regulação da inteligência artificial não pode ser aprovada às pressas.",
+      "publicado_em": "2026-12-15T10:40:47-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-15T13:00:03-03:00"
+    },
+    {
+      "id": "8255808fae6d0da9",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "O Brasil precisa saber quanto custam suas políticas públicas",
+      "link": "https://www.congressoemfoco.com.br/artigo/132470/o-brasil-precisa-saber-quanto-custam-suas-politicas-publicas",
+      "resumo": "Entender quanto custa oferecer serviços públicos é essencial para avaliar a eficiência dos gastos, aprimorar a gestão dos recursos e garantir melhores entregas à população.",
+      "publicado_em": "2026-12-15T10:25:28-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "recurso",
+        "acao"
+      ],
+      "coletado_em": "2026-12-15T13:00:03-03:00"
+    },
+    {
       "id": "173944c900b19a55",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -514,6 +872,22 @@
         "acao"
       ],
       "coletado_em": "2026-12-15T11:00:04-03:00"
+    },
+    {
+      "id": "fb6c95f4435c2218",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Justiça fiscal também é justiça social",
+      "link": "https://www.congressoemfoco.com.br/artigo/132468/justica-fiscal-tambem-e-justica-social",
+      "resumo": "A tramitação do projeto de lei 6.155/2026 expôs uma escolha importante: como repartir o esforço para equilibrar as contas públicas — e quem deve contribuir mais.",
+      "publicado_em": "2026-12-15T10:13:40-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-15T13:00:03-03:00"
     },
     {
       "id": "7733d5076da7a603",
@@ -691,6 +1065,100 @@
         "acao"
       ],
       "coletado_em": "2026-12-15T11:00:04-03:00"
+    },
+    {
+      "id": "e5532df8a4e92871",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Conteúdo da Revista CNJ contribui para melhor compreensão da Justiça, afirma Fachin",
+      "link": "https://www.cnj.jus.br/conteudo-da-revista-cnj-contribui-para-melhor-compreensao-da-justica-afirma-fachin/",
+      "resumo": "Três importantes temas ganharam destaque na décima nona edição da Revista do Conselho Nacional de Justiça (CNJ): Precatórios, Execução Fiscal e Juizados Especiais. O anúncio foi feito pelo presidente do CNJ e do Supremo Tribunal Federal (STF), ministro Edson Fachin, durante a abertura da 20ª Sessão ",
+      "publicado_em": "2026-12-15T12:00:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": true,
+      "score": 52,
+      "tags": [
+        "precatorio"
+      ],
+      "coletado_em": "2026-12-15T13:00:03-03:00"
+    },
+    {
+      "id": "b1809f4812c8a757",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Fachin faz balanço das ações e apresenta resultados em última sessão plenária do CNJ em 2026",
+      "link": "https://www.cnj.jus.br/fachin-faz-balanco-das-acoes-e-apresenta-resultados-em-ultima-sessao-plenaria-do-cnj-em-2026/",
+      "resumo": "O Conselho Nacional de Justiça (CNJ) julgou, em 2026, 281 processos administrativos disciplinares, condenando à aposentadoria compulsória 107 magistrados e à pena de disponibilidade outros 48. Ao todo, foram 199 sanções aplicadas, sendo que, em 130 delas, os magistrados foram afastados cautelarmente",
+      "publicado_em": "2026-12-15T12:00:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "processo"
+      ],
+      "coletado_em": "2026-12-15T13:00:03-03:00"
+    },
+    {
+      "id": "b026c4694b4973c0",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova projeto que permite ao Congresso atuar imediatamente contra sobretaxas tarifárias",
+      "link": "https://www.camara.leg.br/noticias/1329159-comissao-aprova-projeto-que-permite-ao-congresso-atuar-imediatamente-contra-sobretaxas-tarifarias",
+      "resumo": "",
+      "publicado_em": "2026-12-15T12:53:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-15T13:00:03-03:00"
+    },
+    {
+      "id": "36cadbb6b3e6f86b",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Motta diz que votação de projeto sobre supersalários deve ficar para 2027",
+      "link": "https://www.camara.leg.br/noticias/1329637-motta-diz-que-votacao-de-projeto-sobre-supersalarios-deve-ficar-para-2027",
+      "resumo": "",
+      "publicado_em": "2026-12-15T12:50:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-15T13:00:03-03:00"
+    },
+    {
+      "id": "d4db24b95ef82f29",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Hugo Motta destaca avanços na alfabetização e importância dos municípios na educação",
+      "link": "https://www.camara.leg.br/noticias/1329607-hugo-motta-destaca-avancos-na-alfabetizacao-e-importancia-dos-municipios-na-educacao",
+      "resumo": "",
+      "publicado_em": "2026-12-15T12:04:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-15T13:00:03-03:00"
+    },
+    {
+      "id": "be7bc2272228905d",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Governo apresenta ao Congresso pautas prioritárias para serem votadas antes do recesso parlamentar",
+      "link": "https://www.camara.leg.br/noticias/1329538-governo-apresenta-ao-congresso-pautas-prioritarias-para-serem-votadas-antes-do-recesso-parlamentar",
+      "resumo": "",
+      "publicado_em": "2026-12-15T11:02:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-15T13:00:03-03:00"
     },
     {
       "id": "24962173fc07f529",
