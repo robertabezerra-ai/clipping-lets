@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-12-15T08:00:03-03:00",
+  "gerado_em": "2026-12-15T11:00:04-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -251,12 +251,30 @@ window.DADOS = {
   ],
   "noticias": [
     {
+      "id": "fe7ef1477d12e6ac",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "TST define teses sobre nulidade processual por falta de voto vencido e sobre insalubridade para quem aplica vacinas farmácias",
+      "link": "https://www.tst.jus.br/-/tst-define-teses-sobre-nulidade-processual-por-falta-de-voto-vencido-e-sobre-insalubridade-para-quem-aplica-vacinas-farmacias",
+      "resumo": "Ocorre nulidade se não tiver a juntada das razões de voto vencido e há insalubridade em grau médio para os trabalhadores que aplicam as vacinas Imprimir 15/12/2026 - O Tribunal Superior do Trabalho aprovou duas novas teses sobre temas de Incidente de Recurso de Revista Repetitivo. Elas respondem se ",
+      "publicado_em": "2026-12-15T09:41:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 78,
+      "tags": [
+        "tese",
+        "repetitivo",
+        "recurso"
+      ],
+      "coletado_em": "2026-12-15T11:00:04-03:00"
+    },
+    {
       "id": "97016d0fc137f390",
       "fonte_id": "tst",
       "fonte_nome": "TST",
       "titulo": "Auxiliar de cozinha será indenizada em R$ 28 mil por condições precárias de trabalho",
       "link": "https://www.tst.jus.br/-/auxiliar-de-cozinha-sera-indenizada-em-r-28-mil-por-condicoes-precarias-de-trabalho",
-      "resumo": "Imprimir Resumo Uma auxiliar de cozinha pediu indenização por falta de condições de trabalho em empresa de alimentação. O TRT da 15ª Região condenou a empresa a pagar R$ 6 mil por danos morais. A 2ª Turma do TST elevou a indenização para R$ 28 mil, diante da gravidade das condições de trabalho. 15/1",
+      "resumo": "Falta de instalações sanitárias adequadas e de proteção para acesso à câmara fria motivou aumento da indenização. Imprimir Resumo Uma auxiliar de cozinha pediu indenização por falta de condições de trabalho em empresa de alimentação. O TRT da 15ª Região condenou a empresa a pagar R$ 6 mil por danos ",
       "publicado_em": "2026-12-15T06:47:00-03:00",
       "dia": "2026-12-15",
       "data_estimada": false,
@@ -299,10 +317,177 @@ window.DADOS = {
       "coletado_em": "2026-11-27T17:00:03-03:00"
     },
     {
+      "id": "d6a214d96c24faea",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Podcast Suprema discute contribuições da experiência acadêmica internacional para a pesquisa científica",
+      "link": "https://noticias.stf.jus.br/postsnoticias/podcast-suprema-discute-contribuicoes-da-experiencia-academica-internacional-para-a-pesquisa-cientifica/",
+      "resumo": "Terceiro episódio recebe a professora Francielle Vieira Oliveira, doutora em Direito e parecerista da Revista Suprema",
+      "publicado_em": "2026-12-15T10:03:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "cade"
+      ],
+      "coletado_em": "2026-12-15T11:00:04-03:00"
+    },
+    {
+      "id": "526f32a0bcebe1c8",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Nota da Presidência do Supremo Tribunal Federal",
+      "link": "https://noticias.stf.jus.br/postsnoticias/nota-da-presidencia-do-supremo-tribunal-federal-6/",
+      "resumo": "",
+      "publicado_em": "2026-12-15T09:25:28-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-15T11:00:04-03:00"
+    },
+    {
+      "id": "25b0d641d23bdba3",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Lei dá nome de Raul Randon a trecho da BR-116",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/lei-da-nome-de-raul-randon-a-trecho-da-br-116",
+      "resumo": "",
+      "publicado_em": "2026-12-15T10:43:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-15T11:00:04-03:00"
+    },
+    {
+      "id": "12f57c617c2b0a2e",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Lei facilita acesso de idosos a tecnologias voltadas à saúde mental e cognitiva",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/lei-facilita-acesso-de-idosos-a-tecnologias-voltadas-a-saude-mental-e-cognitiva",
+      "resumo": "",
+      "publicado_em": "2026-12-15T10:18:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-15T11:00:04-03:00"
+    },
+    {
+      "id": "995c555cf5a8ddd9",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Lei institui Plano Nacional de Cultura com duração de dez anos",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/lei-institui-plano-nacional-de-cultura-com-duracao-de-dez-anos",
+      "resumo": "",
+      "publicado_em": "2026-12-15T09:24:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-15T11:00:04-03:00"
+    },
+    {
+      "id": "abdb499b15017be3",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Lei amplia número de desembargadores do TRT de Goiás",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/lei-amplia-numero-de-desembargadores-do-trt-de-goias",
+      "resumo": "",
+      "publicado_em": "2026-12-15T09:16:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-15T11:00:04-03:00"
+    },
+    {
+      "id": "c9776aff8c3ea68e",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Plenário vota apoio à indústria e regras de indicação para agências reguladoras",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/plenario-vota-apoio-a-industria-e-regras-de-indicacao-para-agencias-reguladoras",
+      "resumo": "",
+      "publicado_em": "2026-12-15T08:30:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-15T11:00:04-03:00"
+    },
+    {
+      "id": "bd8d8e3a0fe74064",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Agosto será o mês de combate à desigualdade e à pobreza",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/agosto-sera-o-mes-de-combate-a-desigualdade-e-a-pobreza",
+      "resumo": "",
+      "publicado_em": "2026-12-15T08:27:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-15T11:00:04-03:00"
+    },
+    {
+      "id": "581c9eb90cf93bb4",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Debatedores manifestam preocupação com restrições à circulação de conteúdos",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/debatedores-manifestam-preocupacao-com-restricoes-a-circulacao-de-conteudos",
+      "resumo": "",
+      "publicado_em": "2026-12-15T08:22:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-15T11:00:04-03:00"
+    },
+    {
+      "id": "2dbadab42b7d15ed",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Receita Federal retém 31 quilos de cocaína em Santa Catarina",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-retem-31-quilos-de-cocaina-em-santa-catarina",
+      "resumo": "",
+      "publicado_em": "2026-12-15T09:45:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 18,
+      "tags": [
+        "cocaina"
+      ],
+      "coletado_em": "2026-12-15T11:00:04-03:00"
+    },
+    {
+      "id": "13fe3f093d543e0c",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Operação Blefe apura indícios de crimes tributário e financeiro no setor de apostas online",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/operacao-blefe-apura-indicios-de-crimes-tributario-e-financeiro-no-setor-de-apostas-online",
+      "resumo": "",
+      "publicado_em": "2026-12-15T08:34:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "tributario",
+        "acao"
+      ],
+      "coletado_em": "2026-12-15T11:00:04-03:00"
+    },
+    {
       "id": "bc4435820ce1040e",
       "fonte_id": "receita_federal",
       "fonte_nome": "Receita Federal",
-      "titulo": "Alfândega de Manaus apreende axolote vivo e amostras biológicas",
+      "titulo": "Alfândega da Receita Federal em Manaus apreende axolote vivo e amostras biológicas",
       "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/alfandega-de-manaus-apreende-axolote-vivo-e-amostras-biologicas",
       "resumo": "",
       "publicado_em": "2026-12-15T07:15:00-03:00",
@@ -313,6 +498,136 @@ window.DADOS = {
         "apreende"
       ],
       "coletado_em": "2026-12-15T08:00:03-03:00"
+    },
+    {
+      "id": "173944c900b19a55",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Fin reúne BC e Coaf e entrega selos de prevenção a fraudes",
+      "link": "https://www.congressoemfoco.com.br/noticia/132469/fin-reune-bc-e-coaf-e-entrega-selos-de-prevencao-a-fraudes",
+      "resumo": "Encontro em São Paulo reúne representantes de bancos, fintechs e órgãos reguladores e marcará a certificação de 16 instituições financeiras.",
+      "publicado_em": "2026-12-15T10:18:20-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-15T11:00:04-03:00"
+    },
+    {
+      "id": "7733d5076da7a603",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Da IA à misoginia: Governo quer votar sete projetos até o recesso",
+      "link": "https://www.congressoemfoco.com.br/noticia/132467/da-ia-a-misoginia-governo-quer-votar-sete-projetos-ate-o-recesso",
+      "resumo": "Planalto também prioriza propostas sobre concorrência entre big techs, negociação coletiva no serviço público e incentivos à Copa do Mundo Feminina. Projeto contra supersalários pode ficar para 2027.",
+      "publicado_em": "2026-12-15T10:05:10-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-15T11:00:04-03:00"
+    },
+    {
+      "id": "69a3a5629d200587",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Nikolas e André protocolam projeto para zerar impostos da água mineral",
+      "link": "https://www.congressoemfoco.com.br/noticia/132466/nikolas-e-andre-protocolam-projeto-para-zerar-impostos-da-agua-mineral",
+      "resumo": "Com o fim de um benefício fiscal vigente desde 2012, deputados querem impedir que a reforma tributária encareça o produto.",
+      "publicado_em": "2026-12-15T09:26:20-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 68,
+      "tags": [
+        "reforma tributaria",
+        "imposto"
+      ],
+      "coletado_em": "2026-12-15T11:00:04-03:00"
+    },
+    {
+      "id": "8416d108b5fbc7d3",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Em ata, Copom cita fim da 6x1 e indica juros altos por mais tempo",
+      "link": "https://www.congressoemfoco.com.br/noticia/132465/em-ata-copom-cita-fim-da-6x1-e-indica-juros-altos-por-mais-tempo",
+      "resumo": "Banco Central identifica quatro fatores de pressão sobre a inflação e eleva de 4,7% para 5,1% a projeção de alta dos preços em 2027. Leia a íntegra da ata.",
+      "publicado_em": "2026-12-15T09:18:14-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-15T11:00:04-03:00"
+    },
+    {
+      "id": "4d6dde8495000d81",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Zanin acompanha Dino e STF tem 5 a 0 contra adiamento do fim da 6x1",
+      "link": "https://www.congressoemfoco.com.br/noticia/132464/zanin-acompanha-dino-e-stf-tem-5-a-0-contra-adiamento-do-fim-da-6x1",
+      "resumo": "Falta um voto para o Supremo formar maioria pela redução da jornada semanal de 44 para 42 horas a partir desta quarta-feira.",
+      "publicado_em": "2026-12-15T09:07:26-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "adi"
+      ],
+      "coletado_em": "2026-12-15T11:00:04-03:00"
+    },
+    {
+      "id": "501e65c237daf2c2",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Defesa nega responsabilidade de Ibaneis por negócios do BRB com Master",
+      "link": "https://www.congressoemfoco.com.br/noticia/132463/defesa-nega-responsabilidade-de-ibaneis-por-negocios-do-brb-com-master",
+      "resumo": "Advogado afirma que ex-governador nunca foi chamado a prestar esclarecimentos e diz confiar que o resultado das buscas da PF confirmará a versão de seu cliente. Emedebista é alvo de nova fase da Compliance Zero.",
+      "publicado_em": "2026-12-15T08:41:15-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 62,
+      "tags": [
+        "compliance",
+        "advogado"
+      ],
+      "coletado_em": "2026-12-15T11:00:04-03:00"
+    },
+    {
+      "id": "de8d61ae0941a75e",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Paulo Vieira diz que perdeu contratos ao se posicionar a favor de Lula",
+      "link": "https://www.congressoemfoco.com.br/noticia/132462/paulo-vieira-diz-que-perdeu-contratos-ao-se-posicionar-a-favor-de-lula",
+      "resumo": "Humorista relata prejuízos profissionais e afirma que prefere fazer críticas ao presidente em conversas privadas.",
+      "publicado_em": "2026-12-15T08:26:20-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-15T11:00:04-03:00"
+    },
+    {
+      "id": "a43588dd5a105741",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "PF faz buscas contra Ibaneis em nova fase da operação sobre o Master",
+      "link": "https://www.congressoemfoco.com.br/noticia/132461/pf-faz-buscas-contra-ibaneis-em-nova-fase-da-operacao-sobre-o-master",
+      "resumo": "Ex-governador do Distrito Federal está entre os alvos da 12ª fase da Operação Compliance Zero. Supremo autorizou 11 mandados de busca e apreensão.",
+      "publicado_em": "2026-12-15T08:23:47-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 44,
+      "tags": [
+        "compliance",
+        "acao",
+        "apreensao"
+      ],
+      "coletado_em": "2026-12-15T11:00:04-03:00"
     },
     {
       "id": "3e2f478f0628319f",
@@ -331,6 +646,20 @@ window.DADOS = {
       "coletado_em": "2026-12-15T08:00:03-03:00"
     },
     {
+      "id": "43f95d66ea1156a9",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "\"Detesto futebol feminino\", diz deputada ao criticar PL da misoginia",
+      "link": "https://www.congressoemfoco.com.br/noticia/132458/detesto-futebol-feminino--diz-deputada-ao-criticar-pl-da-misoginia",
+      "resumo": "Parlamentar alegou que colegas compartilham de sua opinião nos bastidores, mas evitam manifestá-la publicamente.",
+      "publicado_em": "2026-12-15T07:35:57-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-15T11:00:04-03:00"
+    },
+    {
       "id": "83fe0c25d783d6b5",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -345,6 +674,170 @@ window.DADOS = {
         "adi"
       ],
       "coletado_em": "2026-12-15T08:00:03-03:00"
+    },
+    {
+      "id": "7cabaa9a5d7225a4",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Moradia Legal: 200 famílias são beneficiadas no município de Batalha (AL)",
+      "link": "https://www.cnj.jus.br/moradia-legal-200-familias-sao-beneficiadas-no-municipio-de-batalha-al/",
+      "resumo": "O Tribunal de Justiça de Alagoas (TJAL), por meio do programa de regularização fundiária Moradia Legal, regularizou o título de propriedade de 200 imóveis no município de Batalha, nesta segunda (14). O presidente do TJAL, desembargador Fábio Bittencourt, ressaltou a importância do programa e os bene",
+      "publicado_em": "2026-12-15T12:00:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": true,
+      "score": 56,
+      "tags": [
+        "adi",
+        "acao"
+      ],
+      "coletado_em": "2026-12-15T11:00:04-03:00"
+    },
+    {
+      "id": "24962173fc07f529",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão especial pode votar hoje relatório sobre prevenção a calamidades naturais",
+      "link": "https://www.camara.leg.br/noticias/1329496-comissao-especial-pode-votar-hoje-relatorio-sobre-prevencao-a-calamidades-naturais",
+      "resumo": "",
+      "publicado_em": "2026-12-15T09:49:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-15T11:00:04-03:00"
+    },
+    {
+      "id": "a2c391e68f8d1817",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Câmara pode votar propostas de combate à violência contra a mulher",
+      "link": "https://www.camara.leg.br/noticias/1329503-camara-pode-votar-propostas-de-combate-a-violencia-contra-a-mulher",
+      "resumo": "",
+      "publicado_em": "2026-12-15T09:39:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-15T11:00:04-03:00"
+    },
+    {
+      "id": "41613f8768ee98ec",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova projeto que estabelece formação continuada de profissionais para fortalecer educação inclusiva",
+      "link": "https://www.camara.leg.br/noticias/1329172-comissao-aprova-projeto-que-estabelece-formacao-continuada-de-profissionais-para-fortalecer-educacao-inclusiva",
+      "resumo": "",
+      "publicado_em": "2026-12-15T08:58:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-15T11:00:04-03:00"
+    },
+    {
+      "id": "84f3c1b1b74893bd",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate violência vicária e formas de proteger mulheres e crianças; participe",
+      "link": "https://www.camara.leg.br/noticias/1328579-comissao-debate-violencia-vicaria-e-formas-de-proteger-mulheres-e-criancas-participe",
+      "resumo": "",
+      "publicado_em": "2026-12-15T08:55:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-15T11:00:04-03:00"
+    },
+    {
+      "id": "4c7c7260dc15be96",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate transição da reforma tributária e impacto na base de cálculo do ICMS",
+      "link": "https://www.camara.leg.br/noticias/1328250-comissao-debate-transicao-da-reforma-tributaria-e-impacto-na-base-de-calculo-do-icms",
+      "resumo": "",
+      "publicado_em": "2026-12-15T08:52:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "reforma tributaria"
+      ],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "7ef5533127174083",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão pode votar relatório sobre violência sexual contra crianças e adolescentes",
+      "link": "https://www.camara.leg.br/noticias/1329196-comissao-pode-votar-relatorio-sobre-violencia-sexual-contra-criancas-e-adolescentes",
+      "resumo": "",
+      "publicado_em": "2026-12-15T08:40:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T17:00:03-03:00"
+    },
+    {
+      "id": "7bb43fdf95b5d28e",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate produção de ingredientes derivados de algas marinhas e oportunidades para a indústria",
+      "link": "https://www.camara.leg.br/noticias/1328225-comissao-debate-producao-de-ingredientes-derivados-de-algas-marinhas-e-oportunidades-para-a-industria",
+      "resumo": "",
+      "publicado_em": "2026-12-15T08:39:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-11T17:00:03-03:00"
+    },
+    {
+      "id": "cbae0915a89bc6c1",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão externa sobre pirataria pode votar relatório final nesta terça-feira",
+      "link": "https://www.camara.leg.br/noticias/1328242-comissao-externa-sobre-pirataria-pode-votar-relatorio-final-nesta-terca-feira",
+      "resumo": "",
+      "publicado_em": "2026-12-15T08:36:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T11:00:03-03:00"
+    },
+    {
+      "id": "13aafbbd8078e416",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate abertura plena da Ponte Internacional da Integração Brasil-Paraguai; participe",
+      "link": "https://www.camara.leg.br/noticias/1328247-comissao-debate-abertura-plena-da-ponte-internacional-da-integracao-brasil-paraguai-participe",
+      "resumo": "",
+      "publicado_em": "2026-12-15T08:34:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-12T08:00:03-03:00"
+    },
+    {
+      "id": "c7c736c0509f6204",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão discute emissão fraudulenta de documentos brasileiros para estrangeiros",
+      "link": "https://www.camara.leg.br/noticias/1328300-comissao-discute-emissao-fraudulenta-de-documentos-brasileiros-para-estrangeiros",
+      "resumo": "",
+      "publicado_em": "2026-12-15T08:31:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-15T11:00:04-03:00"
     },
     {
       "id": "5b0ffbf55ba29641",
@@ -2451,22 +2944,6 @@ window.DADOS = {
       "coletado_em": "2026-12-14T17:00:03-03:00"
     },
     {
-      "id": "4c7c7260dc15be96",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Comissão debate transição da reforma tributária e impacto na base de cálculo do ICMS",
-      "link": "https://www.camara.leg.br/noticias/1328250-comissao-debate-transicao-da-reforma-tributaria-e-impacto-na-base-de-calculo-do-icms",
-      "resumo": "",
-      "publicado_em": "2026-12-14T15:41:00-03:00",
-      "dia": "2026-12-14",
-      "data_estimada": false,
-      "score": 58,
-      "tags": [
-        "reforma tributaria"
-      ],
-      "coletado_em": "2026-12-14T17:00:03-03:00"
-    },
-    {
       "id": "674600611abb11bd",
       "fonte_id": "camara",
       "fonte_nome": "Câmara dos Deputados",
@@ -2496,20 +2973,6 @@ window.DADOS = {
       "tags": [
         "aprova"
       ],
-      "coletado_em": "2026-12-14T17:00:03-03:00"
-    },
-    {
-      "id": "7ef5533127174083",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Comissão pode votar relatório sobre violência sexual contra crianças e adolescentes",
-      "link": "https://www.camara.leg.br/noticias/1329196-comissao-pode-votar-relatorio-sobre-violencia-sexual-contra-criancas-e-adolescentes",
-      "resumo": "",
-      "publicado_em": "2026-12-14T14:55:00-03:00",
-      "dia": "2026-12-14",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
       "coletado_em": "2026-12-14T17:00:03-03:00"
     },
     {
@@ -2584,20 +3047,6 @@ window.DADOS = {
       "link": "https://www.camara.leg.br/noticias/1329027-novo-relatorio-da-receita-do-orcamento-de-2027-preve-acrescimo-total-de-r-522-bilhoes",
       "resumo": "",
       "publicado_em": "2026-12-14T10:35:00-03:00",
-      "dia": "2026-12-14",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-12-14T11:00:03-03:00"
-    },
-    {
-      "id": "cbae0915a89bc6c1",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Comissão externa sobre pirataria pode votar relatório final nesta terça-feira",
-      "link": "https://www.camara.leg.br/noticias/1328242-comissao-externa-sobre-pirataria-pode-votar-relatorio-final-nesta-terca-feira",
-      "resumo": "",
-      "publicado_em": "2026-12-14T10:29:00-03:00",
       "dia": "2026-12-14",
       "data_estimada": false,
       "score": 40,
@@ -5322,22 +5771,6 @@ window.DADOS = {
       "coletado_em": "2026-12-12T08:00:03-03:00"
     },
     {
-      "id": "13aafbbd8078e416",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Comissão debate abertura plena da Ponte Internacional da Integração Brasil-Paraguai; participe",
-      "link": "https://www.camara.leg.br/noticias/1328247-comissao-debate-abertura-plena-da-ponte-internacional-da-integracao-brasil-paraguai-participe",
-      "resumo": "",
-      "publicado_em": "2026-12-11T18:21:00-03:00",
-      "dia": "2026-12-11",
-      "data_estimada": false,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-12-12T08:00:03-03:00"
-    },
-    {
       "id": "63d73867f17a4884",
       "fonte_id": "camara",
       "fonte_nome": "Câmara dos Deputados",
@@ -5345,20 +5778,6 @@ window.DADOS = {
       "link": "https://www.camara.leg.br/noticias/1328897-pec-do-ajuste-fiscal-cria-regras-mais-rigidas-para-acesso-ao-bpc-por-idosos-e-pessoas-com-deficiencia",
       "resumo": "",
       "publicado_em": "2026-12-11T16:45:00-03:00",
-      "dia": "2026-12-11",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-12-11T17:00:03-03:00"
-    },
-    {
-      "id": "7bb43fdf95b5d28e",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Comissão debate produção de ingredientes derivados de algas marinhas e oportunidades para a indústria",
-      "link": "https://www.camara.leg.br/noticias/1328225-comissao-debate-producao-de-ingredientes-derivados-de-algas-marinhas-e-oportunidades-para-a-industria",
-      "resumo": "",
-      "publicado_em": "2026-12-11T15:53:00-03:00",
       "dia": "2026-12-11",
       "data_estimada": false,
       "score": 40,
