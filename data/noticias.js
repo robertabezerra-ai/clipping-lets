@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-12-16T11:00:03-03:00",
+  "gerado_em": "2026-12-16T13:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -161,7 +161,7 @@ window.DADOS = {
     {
       "id": "senado",
       "status": "ok",
-      "itens": 18,
+      "itens": 20,
       "erro": null
     },
     {
@@ -449,6 +449,40 @@ window.DADOS = {
       "coletado_em": "2026-12-16T08:00:03-03:00"
     },
     {
+      "id": "985047fe4ae6c2a7",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "Presidente e magistrados do TJSP são agraciados com Medalha Brigadeiro Tobias",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116334&pagina=1",
+      "resumo": "Mais alta condecoração da PMESP. \n \n\tO presidente do Tribunal de Justiça de São Paulo, desembargador Francisco Eduardo Loureiro, foi agraciado, hoje (15), em solenidade alusiva",
+      "publicado_em": "2026-12-16T12:00:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": true,
+      "score": 28,
+      "tags": [
+        "acao",
+        "medalha"
+      ],
+      "coletado_em": "2026-12-16T13:00:03-03:00"
+    },
+    {
+      "id": "c4a1ed3e02e0543d",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "STF valida Lei da Dosimetria e entende que norma não concede anistia para crimes contra a democracia",
+      "link": "https://noticias.stf.jus.br/postsnoticias/stf-valida-lei-da-dosimetria-e-entende-que-norma-nao-concede-anistia-para-crimes-contra-a-democracia/",
+      "resumo": "Plenário concluiu julgamento nesta terça-feira (15), por maioria de votos",
+      "publicado_em": "2026-12-16T11:55:46-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 62,
+      "tags": [
+        "julgamento",
+        "julga"
+      ],
+      "coletado_em": "2026-12-16T13:00:03-03:00"
+    },
+    {
       "id": "4e4e42e0be58aafa",
       "fonte_id": "stf",
       "fonte_nome": "STF",
@@ -482,6 +516,100 @@ window.DADOS = {
         "adi"
       ],
       "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "e938f169bcad7649",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Comissão aprova regulamentação do Conselho de Gestão Fiscal",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/comissao-aprova-regulamentacao-do-conselho-de-gestao-fiscal",
+      "resumo": "",
+      "publicado_em": "2026-12-16T12:35:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 68,
+      "tags": [
+        "regulamenta",
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T13:00:03-03:00"
+    },
+    {
+      "id": "6dcd59ea60344756",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "CCT aprova comunicação gratuita para órgãos públicos em situações de emergência",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/cct-aprova-comunicacao-gratuita-para-orgaos-publicos-em-situacoes-de-emergencia",
+      "resumo": "",
+      "publicado_em": "2026-12-16T12:35:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T13:00:03-03:00"
+    },
+    {
+      "id": "da4b8de54c170d07",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Ivete defende novo pacto federativo para ampliar autonomia dos municípios",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/ivete-defende-novo-pacto-federativo-para-ampliar-autonomia-dos-municipios",
+      "resumo": "",
+      "publicado_em": "2026-12-16T11:56:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-16T13:00:03-03:00"
+    },
+    {
+      "id": "4ed51ee64d868868",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "CCT aprova 35 concessões e renovações para emissoras de rádio e TV",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/cct-aprova-35-concessoes-e-renovacoes-para-emissoras-de-radio-e-tv",
+      "resumo": "",
+      "publicado_em": "2026-12-16T11:53:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "adi",
+        "aprova"
+      ],
+      "coletado_em": "2026-12-16T13:00:03-03:00"
+    },
+    {
+      "id": "f1336154ecb08ec5",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Flávio Arns destaca produção legislativa e debates da CCT no biênio",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/flavio-arns-destaca-producao-legislativa-e-debates-da-cct-no-bienio",
+      "resumo": "",
+      "publicado_em": "2026-12-16T11:24:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-16T13:00:03-03:00"
+    },
+    {
+      "id": "1c1b723759c9b317",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Gil Paraibano reafirma compromisso com o Piauí ao assumir mandato no Senado",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/gil-paraibano-reafirma-compromisso-com-o-piaui-ao-assumir-mandato-no-senado",
+      "resumo": "",
+      "publicado_em": "2026-12-16T11:04:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-16T13:00:03-03:00"
     },
     {
       "id": "2608ad10e57d19c5",
@@ -596,6 +724,174 @@ window.DADOS = {
         "processo"
       ],
       "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "2d4c6f34839c3034",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "CDH aprova projeto que facilita aposentadoria de mulheres rurais",
+      "link": "https://www.congressoemfoco.com.br/noticia/132527/cdh-aprova-projeto-que-facilita-aposentadoria-de-mulheres-rurais",
+      "resumo": "Texto estabelece que a identificação da mulher como \"do lar\" ou \"doméstica\" não poderá impedir o reconhecimento da condição de trabalhadora rural.",
+      "publicado_em": "2026-12-16T12:17:56-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T13:00:03-03:00"
+    },
+    {
+      "id": "d4ae52f2f543c783",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Proibição a preços mais altos em produtos femininos avança no Senado",
+      "link": "https://www.congressoemfoco.com.br/noticia/132526/proibicao-a-precos-mais-altos-em-produtos-femininos-avanca-no-senado",
+      "resumo": "Proposta combate a chamada taxa rosa e prevê multa por diferenciação de preços de produtos e serviços sem justificativa técnica.",
+      "publicado_em": "2026-12-16T11:57:26-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "multa",
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T13:00:03-03:00"
+    },
+    {
+      "id": "d009e2688ab65dc5",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "CDH do Senado aprova exigência de B.O em caso de aborto por estupro",
+      "link": "https://www.congressoemfoco.com.br/noticia/132525/cdh-do-senado-aprova-exigencia-de-b-o-em-caso-de-aborto-por-estupro",
+      "resumo": "Projeto condiciona a interrupção legal da gravidez à apresentação de boletim de ocorrência e exame de corpo de delito positivo.",
+      "publicado_em": "2026-12-16T11:42:27-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T13:00:03-03:00"
+    },
+    {
+      "id": "96cc0987f2266a62",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Entre o dever de reparar e o poder de punir",
+      "link": "https://www.congressoemfoco.com.br/artigo/132524/entre-o-dever-de-reparar-e-o-poder-de-punir",
+      "resumo": "Decisão do STF reforça a necessidade de distinguir falhas administrativas de condutas dolosas na responsabilização dos agentes públicos.",
+      "publicado_em": "2026-12-16T11:25:21-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "decisao",
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T13:00:03-03:00"
+    },
+    {
+      "id": "79e29286dbc0a700",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Marinho acusa Dino de interferir no Senado com decisão sobre Deltan",
+      "link": "https://www.congressoemfoco.com.br/noticia/132523/marinho-acusa-dino-de-interferir-no-senado-com-decisao-sobre-deltan",
+      "resumo": "Líder da oposição afirmou que o ministro desrespeita a soberania popular ao suspender a diplomação do senador eleito.",
+      "publicado_em": "2026-12-16T11:22:12-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 44,
+      "tags": [
+        "decisao",
+        "acao",
+        "diploma"
+      ],
+      "coletado_em": "2026-12-16T13:00:03-03:00"
+    },
+    {
+      "id": "d2c5cc887b355b43",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Comissão aprova projetos que ampliam porte de arma a três categorias",
+      "link": "https://www.congressoemfoco.com.br/noticia/132522/comissao-aprova-projetos-que-ampliam-porte-de-arma-a-tres-categorias",
+      "resumo": "Projetos de Marcos Pollon contemplam médicos, zootecnistas e profissionais das áreas de segurança digital e da informação.",
+      "publicado_em": "2026-12-16T11:05:41-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T13:00:03-03:00"
+    },
+    {
+      "id": "ec8d6e6abd9a4c15",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "É falso que governo zerou imposto sobre botijões de gás da China",
+      "link": "https://www.congressoemfoco.com.br/noticia/132521/e-falso-que-governo-zerou-imposto-sobre-botijoes-de-gas-da-china",
+      "resumo": "A alíquota aplicada à importação desses recipientes permanece em 12,6% desde 2021.",
+      "publicado_em": "2026-12-16T10:49:45-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "imposto",
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T13:00:03-03:00"
+    },
+    {
+      "id": "497913f2604ce0f1",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "O trilho até Itaguaí já está no plano; falta virar projeto",
+      "link": "https://www.congressoemfoco.com.br/artigo/132519/o-trilho-ate-itaguai-ja-esta-no-plano-falta-virar-projeto",
+      "resumo": "A ligação ferroviária entre Santa Cruz e Itaguaí consta do plano metropolitano desde 2025, com custo estimado de R$ 460 milhões. O que separa o plano do dinheiro é projeto pronto.",
+      "publicado_em": "2026-12-16T10:40:03-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T13:00:03-03:00"
+    },
+    {
+      "id": "a47413df4636ae51",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "PEC do fim da reeleição pode elevar mandato de senadores a dez anos",
+      "link": "https://www.congressoemfoco.com.br/noticia/132518/pec-do-fim-da-reeleicao-pode-elevar-mandato-de-senadores-a-dez-anos",
+      "resumo": "Texto aprovado na CCJ reduz de oito para cinco anos o mandato dos senadores e amplia de quatro para cinco o dos demais cargos eletivos. Parte do Senado quer rever a redução antes da votação, prevista para esta semana.",
+      "publicado_em": "2026-12-16T10:30:22-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 62,
+      "tags": [
+        "aprovado",
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T13:00:03-03:00"
+    },
+    {
+      "id": "001c1a9ba9b7820e",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Quinze partidos anunciam apoio à reeleição de Hugo Motta na Câmara",
+      "link": "https://www.congressoemfoco.com.br/noticia/132516/quinze-partidos-anunciam-apoio-a-reeleicao-de-hugo-motta-na-camara",
+      "resumo": "Bloco reúne 366 deputados eleitos, deixa o PL de fora e estabelece a divisão dos principais cargos da Mesa Diretora para o próximo biênio.",
+      "publicado_em": "2026-12-16T10:20:44-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-16T13:00:03-03:00"
     },
     {
       "id": "131ebacaab9aca41",
@@ -814,6 +1110,83 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "25cbbdc0f5e10109",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Câmara entrega medalha a prefeitos que se destacaram na alfabetização de crianças",
+      "link": "https://www.camara.leg.br/noticias/1330267-camara-entrega-medalha-a-prefeitos-que-se-destacaram-na-alfabetizacao-de-criancas",
+      "resumo": "",
+      "publicado_em": "2026-12-16T12:47:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 28,
+      "tags": [
+        "acao",
+        "medalha"
+      ],
+      "coletado_em": "2026-12-16T13:00:03-03:00"
+    },
+    {
+      "id": "7faf682a93729dfe",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Quinze partidos declaram apoio a Hugo Motta na eleição para a Presidência da Câmara",
+      "link": "https://www.camara.leg.br/noticias/1330294-quinze-partidos-declaram-apoio-a-hugo-motta-na-eleicao-para-a-presidencia-da-camara",
+      "resumo": "",
+      "publicado_em": "2026-12-16T12:04:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-16T13:00:03-03:00"
+    },
+    {
+      "id": "9fc164b3bd008a44",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Congresso pode votar Orçamento de 2027 e vetos presidenciais nesta quinta-feira",
+      "link": "https://www.camara.leg.br/noticias/1330191-congresso-pode-votar-orcamento-de-2027-e-vetos-presidenciais-nesta-quinta-feira",
+      "resumo": "",
+      "publicado_em": "2026-12-16T12:03:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-16T13:00:03-03:00"
+    },
+    {
+      "id": "36e2f4a1833b0c95",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova projeto que facilita venda de bens de empresas em recuperação extrajudicial",
+      "link": "https://www.camara.leg.br/noticias/1330237-comissao-aprova-projeto-que-facilita-venda-de-bens-de-empresas-em-recuperacao-extrajudicial",
+      "resumo": "",
+      "publicado_em": "2026-12-16T11:35:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 62,
+      "tags": [
+        "aprova",
+        "judicial",
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T13:00:03-03:00"
+    },
+    {
+      "id": "42ae705fc5c40cb7",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Morre aos 91 anos o ex-deputado constituinte José Costa, de Alagoas",
+      "link": "https://www.camara.leg.br/noticias/1330247-morre-aos-91-anos-o-ex-deputado-constituinte-jose-costa-de-alagoas",
+      "resumo": "",
+      "publicado_em": "2026-12-16T11:33:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-16T13:00:03-03:00"
     },
     {
       "id": "8f6283229c2c60f4",
@@ -1065,6 +1438,24 @@ window.DADOS = {
         "cade"
       ],
       "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "2ab49350f23068d8",
+      "fonte_id": "cade",
+      "fonte_nome": "Cade",
+      "titulo": "Cade aprova aquisição da Medley, do grupo Sanofi, pela Novamed  mediante celebração de acordo",
+      "link": "https://www.gov.br/cade/pt-br/assuntos/noticias/cade-aprova-aquisicao-da-medley-do-grupo-sanofi-pela-novamed-mediante-celebracao-de-acordo",
+      "resumo": "",
+      "publicado_em": "2026-12-16T12:00:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": true,
+      "score": 64,
+      "tags": [
+        "cade",
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T13:00:03-03:00"
     },
     {
       "id": "554c8c26e5afdb7e",
