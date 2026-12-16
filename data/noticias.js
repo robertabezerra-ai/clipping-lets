@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-12-16T08:00:03-03:00",
+  "gerado_em": "2026-12-16T11:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -161,7 +161,7 @@ window.DADOS = {
     {
       "id": "senado",
       "status": "ok",
-      "itens": 17,
+      "itens": 18,
       "erro": null
     },
     {
@@ -251,6 +251,173 @@ window.DADOS = {
   ],
   "noticias": [
     {
+      "id": "1a42ff96b50f0409",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Acordos coletivos garantem reajustes e novos direitos a trabalhadores marítimos",
+      "link": "https://www.tst.jus.br/-/acordos-coletivos-garantem-reajustes-e-novos-direitos-a-trabalhadores-maritimos",
+      "resumo": "16/12/2026 - Uma audiência de conciliação no Tribunal Superior do Trabalho terminou com a assinatura de três acordos coletivos para trabalhadores do apoio marítimo, de plataformas de produção de petróleo e de embarcações CTV. Os instrumentos preveem reajustes salariais, adicional de insalubridade de",
+      "publicado_em": "2026-12-16T10:48:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "adi",
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "ea2f4136dfe024b4",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Grupo Casas Bahia deve indenizar mulher trans submetida a discriminação no trabalho",
+      "link": "https://www.tst.jus.br/-/grupo-casas-bahia-deve-indenizar-mulher-trans-submetida-a-discriminacao-no-trabalho",
+      "resumo": "16/12/2026 - A Sétima Turma do TST manteve a condenação do grupo Casas Bahia ao pagamento de indenização por danos morais a uma trabalhadora trans. A profissional atuou por sete anos em uma unidade da rede em Curitiba e foi submetida a situações de discriminação e assédio. Ela era obrigada a usar un",
+      "publicado_em": "2026-12-16T10:45:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 76,
+      "tags": [
+        "condenacao",
+        "indenizar",
+        "indenizacao",
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "3c67b2c7ee9ba653",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Adicional de insalubridade para coleta de lixo em condomínios é tema de debate",
+      "link": "https://www.tst.jus.br/-/adicional-de-insalubridade-para-coleta-de-lixo-em-condominios-e-tema-de-debate",
+      "resumo": "16/12/2026 - O Tribunal Superior do Trabalho promoveu audiência pública para ouvir representantes de diferentes setores sobre os riscos enfrentados por profissionais responsáveis pela coleta de lixo em condomínios residenciais. O debate abordou a exposição a materiais contaminados, objetos cortantes",
+      "publicado_em": "2026-12-16T10:38:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 34,
+      "tags": [
+        "adi",
+        "exposicao"
+      ],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "f4ddf5f76a89c830",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Negociação coletiva pode estabelecer divisor 220 para cálculo de horas extras | Direto da Rede",
+      "link": "https://www.tst.jus.br/-/negociacao-coletiva-pode-estabelecer-divisor-220-para-calculo-de-horas-extras-%7C-direto-da-rede",
+      "resumo": "16/12/2026 - O Tribunal Superior do Trabalho fixou tese vinculante sobre a validade de negociações coletivas que estabelecem o divisor 220 para trabalhadores com jornada semanal de 40 horas. O quadro Direto da Rede explica o que é o divisor, como ele influencia o cálculo do valor da hora trabalhada ",
+      "publicado_em": "2026-12-16T10:33:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 60,
+      "tags": [
+        "tese",
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "b019d4c541eb1edd",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Adicional de insalubridade: quem tem direito e como é calculado?",
+      "link": "https://www.tst.jus.br/-/adicional-de-insalubridade-quem-tem-direito-e-como-e-calculado-",
+      "resumo": "Tema liderou a lista de assuntos mais recorrentes na Justiça do Trabalho em 2026; saiba o que caracteriza essa situação e o que fazer quando a empresa não paga o valor devido Imprimir 16/12/2026 – Duas pessoas podem exercer a mesma profissão, realizar as mesmas tarefas, mas ter direitos diferentes q",
+      "publicado_em": "2026-12-16T10:30:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "adi",
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "30d29106fcfd12a5",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Jornadas exaustivas levam entregadores e caminhoneiros ao limite do esgotamento",
+      "link": "https://www.tst.jus.br/-/jornadas-exaustivas-levam-entregadores-e-caminhoneiros-ao-limite-do-esgotamento",
+      "resumo": "16/12/2026 -  Madrugadas em claro, pressão por entregas e longos períodos sem descanso fazem parte da rotina de muitos entregadores de aplicativos e caminhoneiros. Esta reportagem acompanha profissionais que enfrentam jornadas prolongadas e mostra como o excesso de trabalho pode provocar burnout, da",
+      "publicado_em": "2026-12-16T10:24:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "6477a42808ac5756",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "TST define teses sobre nulidade processual por falta de voto vencido e sobre insalubridade para quem aplica injetáveis nas farmácias",
+      "link": "https://www.tst.jus.br/-/tst-define-teses-sobre-nulidade-processual-por-falta-de-voto-vencido-e-sobre-insalubridade-para-quem-aplica-injetaveis-nas-farmacias",
+      "resumo": "Baixe o áudio Reproduzir o áudio Pausar o áudio Aumentar o volume Diminuir o volume 16/12/2026 - O Tribunal Superior do Trabalho aprovou duas novas teses sobre temas de Incidente de Recurso de Revista Repetitivo. Elas respondem se a ausência de juntada das razões do voto vencido enseja nulidade proc",
+      "publicado_em": "2026-12-16T10:15:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 78,
+      "tags": [
+        "tese",
+        "repetitivo",
+        "recurso"
+      ],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "1ed8299b130987f2",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Jornada exaustiva aumenta riscos para trabalhadores sem carga horária definida | Programa completo",
+      "link": "https://www.tst.jus.br/-/jornada-exaustiva-aumenta-riscos-para-trabalhadores-sem-carga-horaria-definida-%7C-programa-completo-1",
+      "resumo": "Veja nesta edição: ( 00:58 ) Conheça a sede do Conselho Superior da Justiça do Trabalho (CSJT) ( 01:22 ) Dano existencial: falta de limites na jornada põe trabalhadores em risco ( 09:18 ) Negociação coletiva sobre o divisor de horas extras gera debates | Direto da Rede ( 11:56 ) Coleta de lixo em co",
+      "publicado_em": "2026-12-16T10:00:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "8b469cf96a11f2d5",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Justiça do Trabalho está no sudeste do Pará, levando serviços de cidadania e orientação jurídica para a população da região",
+      "link": "https://www.tst.jus.br/-/justica-do-trabalho-esta-no-sudeste-do-para-levando-servicos-de-cidadania-e-orientacao-juridica-para-a-populacao-da-regiao",
+      "resumo": "Baixe o áudio Reproduzir o áudio Pausar o áudio Aumentar o volume Diminuir o volume 16/12/2026 - Funciona como uma justiça móvel: a equipe vai até as comunidades mais distantes e leva os serviços do Judiciário pra quem tem mais dificuldade de acesso. Nesta semana, o trabalho é voltado principalmente",
+      "publicado_em": "2026-12-16T10:00:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "c5562d61e0b6264c",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Impactos do fim da escala 6x1 para empresas e trabalhadores são tema de webinário da Enamat",
+      "link": "https://www.tst.jus.br/-/impactos-do-fim-da-escala-6x1-para-empresas-e-trabalhadores-sao-tema-de-webinario-da-enamat",
+      "resumo": "Baixe o áudio Reproduzir o áudio Pausar o áudio Aumentar o volume Diminuir o volume 16/12/2026 - O fim da escala 6x1 exigirá mudanças na organização do trabalho em diferentes setores da economia. A nova regra prevê dois dias de descanso remunerado e mantém os salários, mas também levanta questões so",
+      "publicado_em": "2026-12-16T09:57:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
       "id": "97ee2e681f1edc7e",
       "fonte_id": "tst",
       "fonte_nome": "TST",
@@ -282,6 +449,293 @@ window.DADOS = {
       "coletado_em": "2026-12-16T08:00:03-03:00"
     },
     {
+      "id": "4e4e42e0be58aafa",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "STF rejeita ação do PSD para questionar resultado da eleição para governador do Rio",
+      "link": "https://noticias.stf.jus.br/postsnoticias/stf-rejeita-acao-do-psd-para-questionar-resultado-da-eleicao-para-governador-do-rio/",
+      "resumo": "Para a maioria do Plenário, ADPF não pode substituir recursos previstos na legislação eleitoral contra decisão do TSE que garantiu vitória de Douglas Ruas no primeiro turno",
+      "publicado_em": "2026-12-16T09:30:53-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 76,
+      "tags": [
+        "decisao",
+        "adpf",
+        "recurso",
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "dc35ae5371f5bbc3",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Confira a pauta do STF desta quarta-feira (16)",
+      "link": "https://noticias.stf.jus.br/postsnoticias/confira-a-pauta-do-stf-desta-quarta-feira-16-2/",
+      "resumo": "Sessão começa às 14h e será transmitida ao vivo pela Rádio e TV Justiça e pelo canal do STF no YouTube",
+      "publicado_em": "2026-12-16T09:00:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "adi"
+      ],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "2608ad10e57d19c5",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Sancionada lei que aumenta penas para tráfico de animais silvestres",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/sancionada-lei-que-aumenta-penas-para-trafico-de-animais-silvestres",
+      "resumo": "",
+      "publicado_em": "2026-12-16T10:47:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 52,
+      "tags": [
+        "sancionada"
+      ],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "16523d8751c3dc72",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Senado aprova regras contra discriminação bancária de pessoas politicamente expostas",
+      "link": "https://www12.senado.leg.br/noticias/videos/2026/12/senado-aprova-regras-contra-discriminacao-bancaria-de-pessoas-politicamente-expostas",
+      "resumo": "",
+      "publicado_em": "2026-12-16T09:10:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "78277474edb0e428",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Regulamentação da profissão de salva-vidas pode avançar no Senado",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/regulamentacao-da-profissao-de-salva-vidas-pode-avancar-no-senado",
+      "resumo": "",
+      "publicado_em": "2026-12-16T08:24:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 60,
+      "tags": [
+        "regulamenta",
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "a7d27d66ab4f5fa3",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
+      "resumo": "",
+      "publicado_em": "2026-12-16T09:47:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 76,
+      "tags": [
+        "prazo",
+        "ibs",
+        "cbs"
+      ],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "88b5b66e994a6a21",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Ministro do Planejamento afirma que orçamento da Saúde pública vai aumentar",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/ministro-do-planejamento-afirma-que-orcamento-da-saude-publica-vai-aumentar",
+      "resumo": "",
+      "publicado_em": "2026-12-16T09:45:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "eac0f60996e7cb17",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Lula defende que instituições internacionais tenham força maior para mediar visões particulares",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/lula-defende-que-instituicoes-internacionais-tenham-forca-maior-para-mediar-visoes-particulares",
+      "resumo": "",
+      "publicado_em": "2026-12-16T09:15:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "0479b3b3a9fbda97",
+      "fonte_id": "cvm",
+      "fonte_nome": "CVM",
+      "titulo": "Sessão de Julgamento em 16/12",
+      "link": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/sessao-de-julgamento-em-16-12",
+      "resumo": "Processos serão julgados a partir das 14h, com transmissão ao vivo no Youtube da CVM",
+      "publicado_em": "2026-12-16T09:20:10-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 68,
+      "tags": [
+        "julgamento",
+        "julga",
+        "processo"
+      ],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "131ebacaab9aca41",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Governo veta integralmente projeto que proibia alterações na Bíblia",
+      "link": "https://www.congressoemfoco.com.br/noticia/132515/governo-veta-integralmente-projeto-que-proibia-alteracoes-na-biblia",
+      "resumo": "Executivo considerou que a proposta aprovada pelo Congresso representa interferência do Estado em questões religiosas.",
+      "publicado_em": "2026-12-16T09:51:52-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "15c690753fb9aede",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Toffoli rejeita adiamento da reforma tributária e mantém cronograma",
+      "link": "https://www.congressoemfoco.com.br/noticia/132514/toffoli-rejeita-adiamento-da-reforma-tributaria-e-mantem-cronograma",
+      "resumo": "Ministro do STF rejeitou pedido de liminar de quatro confederações empresariais para adiar as mudanças previstas para janeiro de 2027. Decisão será submetida ao Plenário virtual.",
+      "publicado_em": "2026-12-16T09:48:36-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 92,
+      "tags": [
+        "decisao",
+        "liminar",
+        "adi",
+        "reforma tributaria"
+      ],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "1a5fa4cb6945bce6",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Dino veta diplomação de Deltan ao Senado até decidir inelegibilidade",
+      "link": "https://www.congressoemfoco.com.br/noticia/132513/dino-veta-diplomacao-de-deltan-ao-senado-ate-decidir-inelegibilidade",
+      "resumo": "Ministro critica demora no julgamento sobre a inelegibilidade do ex-procurador, que disputou uma vaga no Senado pelo Paraná.",
+      "publicado_em": "2026-12-16T09:35:52-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "julgamento",
+        "julga",
+        "acao",
+        "diploma"
+      ],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "2447f609e3dec7b7",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "MP/SP pede condenação de deputado do PL por agressões à ex-mulher",
+      "link": "https://www.congressoemfoco.com.br/noticia/132512/mp-sp-pede-condenacao-de-deputado-do-pl-por-agressoes-a-ex-mulher",
+      "resumo": "Lucas Bove é acusado de sete crimes contra Cíntia Chagas; Promotoria também solicita indenização de R$ 100 mil à influenciadora.",
+      "publicado_em": "2026-12-16T09:10:30-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 66,
+      "tags": [
+        "condenacao",
+        "indenizacao",
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "91c8ae04b8f6f2b1",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "STF valida Lei da Dosimetria e expõe divergências sobre anistia",
+      "link": "https://www.congressoemfoco.com.br/noticia/132511/stf-valida-lei-da-dosimetria-e-expoe-divergencias-sobre-anistia",
+      "resumo": "Decisão abre caminho para a redução das penas de Bolsonaro e de outros condenados pela tentativa de golpe. Três ministros contestaram a tese de Moraes de que a Constituição veda a anistia por crimes contra a democracia.",
+      "publicado_em": "2026-12-16T08:17:39-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 76,
+      "tags": [
+        "decisao",
+        "tese",
+        "condenado"
+      ],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "f2fdf7e7f31f6e5f",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Lula critica abrigo aos Bolsonaro nos EUA e nega ter ignorado Trump",
+      "link": "https://www.congressoemfoco.com.br/noticia/132510/lula-critica-abrigo-aos-bolsonaro-nos-eua-e-nega-ter-ignorado-trump",
+      "resumo": "Presidente vê erro político do republicano ao acolher Flávio e Eduardo e explica ausência em jantar oferecido aos líderes mundiais.",
+      "publicado_em": "2026-12-16T08:10:24-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "6d3acce8c2b1f48d",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Por 7 a 3, STF rejeita ação que pedia segundo turno nas eleições do RJ",
+      "link": "https://www.congressoemfoco.com.br/noticia/132509/por-7-a-3-stf-rejeita-acao-que-pedia-segundo-turno-nas-eleicoes-do-rj",
+      "resumo": "Decisão mantém a vitória de Douglas Ruas a três dias da diplomação do governador eleito.",
+      "publicado_em": "2026-12-16T07:50:45-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 44,
+      "tags": [
+        "decisao",
+        "acao",
+        "diploma"
+      ],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "48cde610908eabe4",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Líder do PT pede ao STF que afaste Mendonça do caso Master",
+      "link": "https://www.congressoemfoco.com.br/noticia/132508/lider-do-pt-pede-ao-stf-que-afaste-mendonca-do-caso-master",
+      "resumo": "Em representação a Fachin, Pedro Uczai aponta possíveis conflitos de interesses envolvendo o ministro e sua esposa e solicita novo sorteio da relatoria.",
+      "publicado_em": "2026-12-16T07:43:52-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
       "id": "a1f95703f1318964",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -298,6 +752,179 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "140314ef04e75de2",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Programa Prospera é lançado para apoiar egressos do sistema socioeducativo",
+      "link": "https://www.cnj.jus.br/programa-prospera-e-lancado-para-apoiar-egressos-do-sistema-socioeducativo/",
+      "resumo": "O Programa Pós-Medida Prospera foi lançado oficialmente na terça-feira (15/12), na Comunidade de Atendimento Socioeducativo Masculina (Casem), em Nossa Senhora do Socorro. A iniciativa é uma parceria da Fundação Renascer com o Tribunal de Justiça do Estado de Sergipe (TJSE) e o Conselho Nacional de ",
+      "publicado_em": "2026-12-16T12:00:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "6fb5d60dfd9f6bd8",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Observatório do Meio Ambiente do Poder Judiciário se reúne nesta quarta (16/12)",
+      "link": "https://www.cnj.jus.br/observatorio-do-meio-ambiente-do-poder-judiciario-se-reune-nesta-quarta-16-12/",
+      "resumo": "Fortalecer a atuação do Poder Judiciário na proteção do meio ambiente e no enfrentamento das mudanças climáticas, definir as prioridades de trabalho para 2027 e deliberar sobre providências relacionadas a temas em andamento estão entre os objetivos da reunião desta quarta-feira (16/12) do Observatór",
+      "publicado_em": "2026-12-16T12:00:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "cb36c9c948b538a2",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "CNJ promove I Encontro Nacional de Juízes Ambientais, na quinta-feita (17/12)",
+      "link": "https://www.cnj.jus.br/cnj-promove-i-encontro-nacional-de-juizes-ambientais-na-quinta-feita-17-12/",
+      "resumo": "Para fortalecer a atuação do Judiciário na área ambiental e construir orientações práticas para os tribunais, o Conselho Nacional de Justiça (CNJ) promove nesta quinta-feira (17/12) o I Encontro Nacional de Juízes Ambientais, em Brasília (DF). A programação reúne magistrados indicados pelos tribunai",
+      "publicado_em": "2026-12-16T12:00:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "54da9a751b12a9c2",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Em meio à alta temporada de viagens, InfoVOO auxilia Justiça em ações sobre transporte aéreo",
+      "link": "https://www.cnj.jus.br/em-meio-a-alta-temporada-de-viagens-infovoo-auxilia-justica-em-acoes-sobre-transporte-aereo/",
+      "resumo": "Com a proximidade das festas de fim de ano e das férias escolares, as companhias aéreas brasileiras ampliaram a oferta de voos para atender à demanda da alta temporada. Em um ano marcado pelo recorde de passageiros transportados em voos nacionais, o Poder Judiciário conta com uma ferramenta que reún",
+      "publicado_em": "2026-12-16T12:00:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "8f6283229c2c60f4",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate perseguição a ativistas pró-Palestina; participe",
+      "link": "https://www.camara.leg.br/noticias/1323179-comissao-debate-perseguicao-a-ativistas-pro-palestina-participe",
+      "resumo": "",
+      "publicado_em": "2026-12-16T10:58:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-11-27T13:00:03-03:00"
+    },
+    {
+      "id": "bb7d66dde58a74ba",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "MP do Desenrola 3.0 prevê R$ 750 milhões para fundo garantidor da habitação popular",
+      "link": "https://www.camara.leg.br/noticias/1330163-mp-do-desenrola-3-0-preve-r-750-milhoes-para-fundo-garantidor-da-habitacao-popular",
+      "resumo": "",
+      "publicado_em": "2026-12-16T10:58:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "1d0731653ad3317e",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Câmara pode votar nesta quarta-feira projetos sobre inteligência artificial, misoginia e MEIs",
+      "link": "https://www.camara.leg.br/noticias/1330183-camara-pode-votar-nesta-quarta-feira-projetos-sobre-inteligencia-artificial-misoginia-e-meis",
+      "resumo": "",
+      "publicado_em": "2026-12-16T10:34:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "a6639957d5062c75",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "MP do Desenrola estabelece multas de até R$ 500 milhões por aumento abusivo de preços de combustíveis",
+      "link": "https://www.camara.leg.br/noticias/1330158-mp-do-desenrola-estabelece-multas-de-ate-r-500-milhoes-por-aumento-abusivo-de-precos-de-combustiveis",
+      "resumo": "",
+      "publicado_em": "2026-12-16T10:05:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "multa"
+      ],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "b332209f32418d30",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Desenrola 3.0 prevê renegociação de dívidas até junho de 2028",
+      "link": "https://www.camara.leg.br/noticias/1330156-desenrola-3-0-preve-renegociacao-de-dividas-ate-junho-de-2028",
+      "resumo": "",
+      "publicado_em": "2026-12-16T08:55:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "3e1eefe334e5ac81",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate implementação de recomendações da ONU sobre direitos humanos",
+      "link": "https://www.camara.leg.br/noticias/1329655-comissao-debate-implementacao-de-recomendacoes-da-onu-sobre-direitos-humanos",
+      "resumo": "",
+      "publicado_em": "2026-12-16T08:36:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 26,
+      "tags": [
+        "acao",
+        "comenda"
+      ],
+      "coletado_em": "2026-12-15T17:00:03-03:00"
+    },
+    {
+      "id": "02a397ea7e55f4eb",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate a regulamentação da reforma tributária",
+      "link": "https://www.camara.leg.br/noticias/1329039-comissao-debate-a-regulamentacao-da-reforma-tributaria",
+      "resumo": "",
+      "publicado_em": "2026-12-16T08:22:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 78,
+      "tags": [
+        "regulamenta",
+        "reforma tributaria",
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
     },
     {
       "id": "17e22d69d5a558c6",
@@ -357,6 +984,101 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "dbd8a711d5a66e5c",
+      "fonte_id": "cade",
+      "fonte_nome": "Cade",
+      "titulo": "Revista de Defesa da Concorrência ganha segunda edição de 2026",
+      "link": "https://www.gov.br/cade/pt-br/assuntos/noticias/revista-de-defesa-da-concorrencia-ganha-segunda-edicao-de-2026",
+      "resumo": "",
+      "publicado_em": "2026-12-16T12:00:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "1a5293c76bd2332e",
+      "fonte_id": "cade",
+      "fonte_nome": "Cade",
+      "titulo": "Cade divulga Documento de Trabalho sobre governança antitruste no Brasil",
+      "link": "https://www.gov.br/cade/pt-br/assuntos/noticias/cade-divulga-documento-de-trabalho-sobre-governanca-antitruste-no-brasil",
+      "resumo": "",
+      "publicado_em": "2026-12-16T12:00:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": true,
+      "score": 60,
+      "tags": [
+        "cade",
+        "itr"
+      ],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "a9f69628350f52ef",
+      "fonte_id": "cade",
+      "fonte_nome": "Cade",
+      "titulo": "Cade lança guia sobre riscos concorrenciais relacionados a tabelas de preços",
+      "link": "https://www.gov.br/cade/pt-br/assuntos/noticias/cade-lanca-guia-sobre-riscos-concorrenciais-relacionados-a-tabelas-de-precos",
+      "resumo": "",
+      "publicado_em": "2026-12-16T12:00:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": true,
+      "score": 50,
+      "tags": [
+        "cade"
+      ],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "972d48949688c387",
+      "fonte_id": "cade",
+      "fonte_nome": "Cade",
+      "titulo": "Cade lança edição especial dos Cadernos do Cade sobre compressão de margens",
+      "link": "https://www.gov.br/cade/pt-br/assuntos/noticias/cade-lanca-edicao-especial-dos-cadernos-do-cade-sobre-compressao-de-margens",
+      "resumo": "",
+      "publicado_em": "2026-12-16T12:00:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": true,
+      "score": 50,
+      "tags": [
+        "cade"
+      ],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "e84ab72c79800506",
+      "fonte_id": "cade",
+      "fonte_nome": "Cade",
+      "titulo": "Começa agora a 277ª sessão de julgamento do Cade",
+      "link": "https://www.gov.br/cade/pt-br/assuntos/noticias/comeca-agora-a-277a-sessao-de-julgamento-do-cade",
+      "resumo": "",
+      "publicado_em": "2026-12-16T12:00:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": true,
+      "score": 72,
+      "tags": [
+        "julgamento",
+        "julga",
+        "cade"
+      ],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "554c8c26e5afdb7e",
+      "fonte_id": "anpd",
+      "fonte_nome": "ANPD",
+      "titulo": "ANPD publica orientações sobre relatórios de transparência do MCI e atualiza cronograma dos relatórios do ECA Digital",
+      "link": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-orientacoes-sobre-relatorios-de-transparencia-do-mci-e-atualiza-cronograma-dos-relatorios-do-eca-digital",
+      "resumo": "Agência lança página com os 19 relatórios do ECA Digital já divulgados pelas plataformas, análise técnica e um painel de dados. O despacho também ajusta o calendário dos próximos ciclos",
+      "publicado_em": "2026-12-16T10:30:29-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
     },
     {
       "id": "8b05dd8e5cceef96",
@@ -467,6 +1189,34 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-15T13:00:03-03:00"
+    },
+    {
+      "id": "35dab5a2e49bcbee",
+      "fonte_id": "trt15",
+      "fonte_nome": "TRT-15",
+      "titulo": "Juiz Ronaldo Oliveira Siandela é indicado para o cargo de desembargador do TRT-15",
+      "link": "https://trt15.jus.br/noticia/2026/juiz-ronaldo-oliveira-siandela-e-indicado-para-o-cargo-de-desembargador-do-trt-15",
+      "resumo": "Juiz Ronaldo Oliveira Siandela é indicado para o cargo de desembargador do TRT-15 anasiqueira Ter, 15/12/2026 - 16:17 Juiz Ronaldo Oliveira Siandela é indicado para o cargo de desembargador do TRT-15 Conteúdo da Notícia O Tribunal Pleno do Tribunal Regional do Trabalho da 15ª Região aprovou por unan",
+      "publicado_em": "2026-12-15T16:17:52-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "f6b26aad312e3c84",
+      "fonte_id": "trt15",
+      "fonte_nome": "TRT-15",
+      "titulo": "TRT-15 lança plataforma multilíngue “Cidadania sem Fronteiras” para ampliar o acesso de migrantes a direitos",
+      "link": "https://trt15.jus.br/noticia/2026/trt-15-lanca-plataforma-multilingue-cidadania-sem-fronteiras-para-ampliar-o-acesso-de",
+      "resumo": "TRT-15 lança plataforma multilíngue “Cidadania sem Fronteiras” para ampliar o acesso de migrantes a direitos anasiqueira Ter, 15/12/2026 - 15:54 TRT-15 lança plataforma multilíngue “Cidadania sem Fronteiras” para ampliar o acesso de migrantes a direitos Conteúdo da Notícia O Tribunal Regional do Tra",
+      "publicado_em": "2026-12-15T15:54:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
     },
     {
       "id": "4d53881792d21329",
@@ -2846,7 +3596,7 @@ window.DADOS = {
       "fonte_nome": "CNJ",
       "titulo": "Conteúdo da Revista CNJ contribui para melhor compreensão da Justiça, afirma Fachin",
       "link": "https://www.cnj.jus.br/conteudo-da-revista-cnj-contribui-para-melhor-compreensao-da-justica-afirma-fachin/",
-      "resumo": "Três importantes temas ganharam destaque na décima nona edição da Revista do Conselho Nacional de Justiça (CNJ): Precatórios, Execução Fiscal e Juizados Especiais. O anúncio foi feito pelo presidente do CNJ e do Supremo Tribunal Federal (STF), ministro Edson Fachin, durante a abertura da 20ª Sessão ",
+      "resumo": "Três importantes temas ganharam destaque na décima nona edição da “Revista do Conselho Nacional de Justiça (CNJ): precatórios, execução fiscal e juizados especiais”. O anúncio foi feito pelo presidente do CNJ e do Supremo Tribunal Federal (STF), ministro Edson Fachin, durante a abertura da 20ª Sessã",
       "publicado_em": "2026-12-15T12:00:00-03:00",
       "dia": "2026-12-15",
       "data_estimada": true,
@@ -2862,12 +3612,14 @@ window.DADOS = {
       "fonte_nome": "CNJ",
       "titulo": "Fachin faz balanço das ações e apresenta resultados em última sessão plenária do CNJ em 2026",
       "link": "https://www.cnj.jus.br/fachin-faz-balanco-das-acoes-e-apresenta-resultados-em-ultima-sessao-plenaria-do-cnj-em-2026/",
-      "resumo": "O Conselho Nacional de Justiça (CNJ) julgou, em 2026, 281 processos administrativos disciplinares, condenando à aposentadoria compulsória 107 magistrados e à pena de disponibilidade outros 48. Ao todo, foram 199 sanções aplicadas, sendo que, em 130 delas, os magistrados foram afastados cautelarmente",
+      "resumo": "O CNJ realizou 18 sessões plenárias presenciais, com o julgamento de 117 processos; e outras 26 sessões virtuais, que resolveram 543 processos. Os números fazem parte do balanço apresentado pelo presidente do CNJ e do Supremo Tribunal Federal (STF), ministro Edson Fachin, durante a abertura da 20ª S",
       "publicado_em": "2026-12-15T12:00:00-03:00",
       "dia": "2026-12-15",
       "data_estimada": true,
-      "score": 46,
+      "score": 68,
       "tags": [
+        "julgamento",
+        "julga",
         "processo"
       ],
       "coletado_em": "2026-12-15T13:00:03-03:00"
@@ -2939,6 +3691,22 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-15T17:00:03-03:00"
+    },
+    {
+      "id": "ea762eb6c658fde5",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Judiciário terá cadastro nacional de intérpretes de línguas indígenas",
+      "link": "https://www.cnj.jus.br/judiciario-tera-cadastro-nacional-de-interpretes-de-linguas-indigenas/",
+      "resumo": "O Poder Judiciário contará com um Cadastro Nacional de Intérpretes e Tradutores de Línguas Indígenas (CNITI) para assegurar que os povos originários possam compreender os atos processuais e se expressar em sua língua materna perante a Justiça. A resolução que institui a ferramenta e estabelece diret",
+      "publicado_em": "2026-12-15T12:00:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": true,
+      "score": 50,
+      "tags": [
+        "resolucao"
+      ],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
     },
     {
       "id": "f982e916f7e80e93",
@@ -3054,23 +3822,6 @@ window.DADOS = {
       "tags": [
         "aprova",
         "acao"
-      ],
-      "coletado_em": "2026-12-15T17:00:03-03:00"
-    },
-    {
-      "id": "3e1eefe334e5ac81",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Comissão debate implementação de recomendações da ONU sobre direitos humanos",
-      "link": "https://www.camara.leg.br/noticias/1329655-comissao-debate-implementacao-de-recomendacoes-da-onu-sobre-direitos-humanos",
-      "resumo": "",
-      "publicado_em": "2026-12-15T16:10:00-03:00",
-      "dia": "2026-12-15",
-      "data_estimada": false,
-      "score": 26,
-      "tags": [
-        "acao",
-        "comenda"
       ],
       "coletado_em": "2026-12-15T17:00:03-03:00"
     },
@@ -3588,6 +4339,23 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-15T08:00:03-03:00"
+    },
+    {
+      "id": "645d753c47b87ebf",
+      "fonte_id": "trt15",
+      "fonte_nome": "TRT-15",
+      "titulo": "Desembargador Edmundo Fraga Lopes toma posse como presidente do TRT-15 para o biênio 2027-2028",
+      "link": "https://trt15.jus.br/noticia/2026/desembargador-edmundo-fraga-lopes-toma-posse-como-presidente-do-trt-15-para-o-bienio",
+      "resumo": "Desembargador Edmundo Fraga Lopes toma posse como presidente do TRT-15 para o biênio 2027-2028 anasiqueira Seg, 14/12/2026 - 21:31 Desembargador Edmundo Fraga Lopes toma posse como presidente do TRT-15 para o biênio 2027-2028 Conteúdo da Notícia Clima de festa nesta sexta-feira, 11/12, no Plenário M",
+      "publicado_em": "2026-12-14T21:31:05-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 0,
+      "tags": [
+        "posse",
+        "toma posse"
+      ],
+      "coletado_em": "2026-12-12T08:00:03-03:00"
     },
     {
       "id": "03875e35f67e4cbb",
@@ -6464,23 +7232,6 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-11T08:00:03-03:00"
-    },
-    {
-      "id": "645d753c47b87ebf",
-      "fonte_id": "trt15",
-      "fonte_nome": "TRT-15",
-      "titulo": "Desembargador Edmundo Fraga Lopes toma posse como presidente do TRT-15 para o biênio 2027-2028",
-      "link": "https://trt15.jus.br/noticia/2026/desembargador-edmundo-fraga-lopes-toma-posse-como-presidente-do-trt-15-para-o-bienio",
-      "resumo": "Desembargador Edmundo Fraga Lopes toma posse como presidente do TRT-15 para o biênio 2027-2028 anasiqueira Sex, 11/12/2026 - 21:31 Desembargador Edmundo Fraga Lopes toma posse como presidente do TRT-15 para o biênio 2027-2028 Conteúdo da Notícia Clima de festa nesta sexta-feira, 11/12, no Plenário M",
-      "publicado_em": "2026-12-11T21:31:05-03:00",
-      "dia": "2026-12-11",
-      "data_estimada": false,
-      "score": 0,
-      "tags": [
-        "posse",
-        "toma posse"
-      ],
-      "coletado_em": "2026-12-12T08:00:03-03:00"
     },
     {
       "id": "025a6e9a322f3c5f",
@@ -37088,20 +37839,6 @@ window.DADOS = {
       "link": "https://www.camara.leg.br/noticias/1323188-comissao-debate-financiamento-do-programa-nacional-de-infraestrutura-escolar",
       "resumo": "",
       "publicado_em": "2026-11-27T12:53:00-03:00",
-      "dia": "2026-11-27",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-11-27T13:00:03-03:00"
-    },
-    {
-      "id": "8f6283229c2c60f4",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Comissão debate perseguição a ativistas pró-Palestina; participe",
-      "link": "https://www.camara.leg.br/noticias/1323179-comissao-debate-perseguicao-a-ativistas-pro-palestina-participe",
-      "resumo": "",
-      "publicado_em": "2026-11-27T12:50:00-03:00",
       "dia": "2026-11-27",
       "data_estimada": false,
       "score": 40,
