@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-15T17:00:03-03:00",
+  "gerado_em": "2026-12-16T08:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -118,15 +118,15 @@
   "fontes_status": [
     {
       "id": "stf",
-      "status": "falhou",
-      "itens": 0,
-      "erro": "falhou após 3 tentativas: 503 Server Error: Service Unavailable for url: https://noticias.stf.jus.br/"
+      "status": "ok",
+      "itens": 50,
+      "erro": null
     },
     {
       "id": "stj",
       "status": "falhou",
       "itens": 0,
-      "erro": "falhou após 3 tentativas: 400 Client Error: Bad Request for url: https://www.stj.jus.br/sites/portalp/Inicio"
+      "erro": "'padrao_link'"
     },
     {
       "id": "tst",
@@ -161,7 +161,7 @@
     {
       "id": "senado",
       "status": "ok",
-      "itens": 20,
+      "itens": 17,
       "erro": null
     },
     {
@@ -239,7 +239,7 @@
     {
       "id": "governo_federal",
       "status": "ok",
-      "itens": 18,
+      "itens": 20,
       "erro": null
     },
     {
@@ -250,6 +250,130 @@
     }
   ],
   "noticias": [
+    {
+      "id": "97ee2e681f1edc7e",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "RJ deve pagar R$ 200 mil por danos coletivos por ambiente degradado em IML",
+      "link": "https://www.tst.jus.br/-/rj-deve-pagar-r-200-mil-por-danos-coletivos-por-ambiente-degradado-em-iml",
+      "resumo": "Autópsias eram feitas em setor com falhas frequentes no ar-condcionado Imprimir Resumo A 6ª Turma do TST condenou o Estado do Rio de Janeiro a pagar R$ 200 mil por dano moral coletivo por manter um posto de polícia técnica em condições precárias. No local, autópsias eram feitas em ambiente degradado",
+      "publicado_em": "2026-12-16T06:40:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "2b98b9ccaaf40382",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Enfermeira em escala de plantão com BIP vai receber pelas horas em sobreaviso",
+      "link": "https://www.tst.jus.br/-/enfermeira-em-escala-de-plantao-com-bip-vai-receber-pelas-horas-em-sobreaviso",
+      "resumo": "O TST já consolidou entendimento de que o empregado não precisa ficar em casa para configurar o sobreaviso. Imprimir Resumo: A enfermeira obteve o direito de receber o pagamento pelas horas de sobreaviso. O TRT da 10ª Região (DF/TO) tinha excluído a condenação, porque não havia prova de que a empreg",
+      "publicado_em": "2026-12-16T06:10:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "condenacao",
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "a1f95703f1318964",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Fux pede vista e suspende julgamento sobre instalação da CPI do Master",
+      "link": "https://www.congressoemfoco.com.br/noticia/132506/fux-pede-vista-e-suspende-julgamento-sobre-instalacao-da-cpi-do-master",
+      "resumo": "STF tem cinco votos contra pedido para obrigar Davi Alcolumbre a instalar comissão de investigação. Ministro tem até 90 dias para devolver os autos ao Plenário virtual.",
+      "publicado_em": "2026-12-16T07:17:43-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 68,
+      "tags": [
+        "julgamento",
+        "julga",
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "17e22d69d5a558c6",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate inclusão de auxiliares de creche na carreira do magistério no Rio de Janeiro",
+      "link": "https://www.camara.leg.br/noticias/1329064-comissao-debate-inclusao-de-auxiliares-de-creche-na-carreira-do-magisterio-no-rio-de-janeiro",
+      "resumo": "",
+      "publicado_em": "2026-12-16T07:50:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "4cd70009dad7c334",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão externa discute e vota relatório sobre enfrentamento da tuberculose",
+      "link": "https://www.camara.leg.br/noticias/1329186-comissao-externa-discute-e-vota-relatorio-sobre-enfrentamento-da-tuberculose",
+      "resumo": "",
+      "publicado_em": "2026-12-16T07:45:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-15T17:00:03-03:00"
+    },
+    {
+      "id": "fa1a988905b217e7",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão discute regras para publicidade eleitoral em plataformas digitais",
+      "link": "https://www.camara.leg.br/noticias/1329104-comissao-discute-regras-para-publicidade-eleitoral-em-plataformas-digitais",
+      "resumo": "",
+      "publicado_em": "2026-12-16T07:40:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "90bcaea74c765445",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Câmara aprova punição para quem induzir ao suicídio mulher em situação de violência doméstica",
+      "link": "https://www.camara.leg.br/noticias/1330136-camara-aprova-punicao-para-quem-induzir-ao-suicidio-mulher-em-situacao-de-violencia-domestica",
+      "resumo": "",
+      "publicado_em": "2026-12-16T00:13:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "8b05dd8e5cceef96",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "TST recebe representantes de iniciativas de reinserção profissional de pessoas egressas do sistema prisional",
+      "link": "https://www.tst.jus.br/-/tst-recebe-representantes-de-iniciativas-de-reinsercao-profissional-de-pessoas-egressas-do-sistema-prisional",
+      "resumo": "Representantes de projetos sociais compartilharam experiências de atuação e discutiram caminhos para ampliar a inclusão socioprofissional no âmbito do Plano Pena Justa Imprimir 15/12/2026 – O presidente do Tribunal Superior do Trabalho (TST) e do Conselho Superior da Justiça do Trabalho (CSJT), mini",
+      "publicado_em": "2026-12-15T20:37:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
     {
       "id": "a1579fb8e9a69cd9",
       "fonte_id": "tst",
@@ -424,12 +548,112 @@
       "coletado_em": "2026-12-15T17:00:03-03:00"
     },
     {
+      "id": "7a3b92bda9f82d69",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "Proteção integral de crianças e adolescentes ameaçados de morte é tema de palestra da CIJ e EPM",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116331&pagina=1",
+      "resumo": "Curso apresentou a estrutura e a atuação do PPCAAM.\n \n\tA Coordenadoria de Infância e Juventude (CIJ) e a Escola Paulista da Magistratura realizaram, na sexta-feira",
+      "publicado_em": "2026-12-15T12:00:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "d6c019b646be7e3e",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "União não precisa ser incluída em ações judiciais para realização de cirurgias pelo SUS",
+      "link": "https://noticias.stf.jus.br/postsnoticias/uniao-nao-precisa-ser-incluida-em-acoes-judiciais-para-realizacao-de-cirurgias-pelo-sus/",
+      "resumo": "Entendimento da 1ª Turma do STF é de que, como os recursos já são transferidos pela União, eventuais acertos podem ser feitos posteriormente",
+      "publicado_em": "2026-12-15T18:41:32-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "recurso",
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "73c8c41eb19ba45e",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "STF proíbe pagamento de auxílio-transporte a juízes e membros do MP do Rio de Janeiro",
+      "link": "https://noticias.stf.jus.br/postsnoticias/stf-proibe-pagamento-de-auxilio-transporte-mensal-a-juizes-e-membros-do-mp-do-rio-de-janeiro/",
+      "resumo": "Plenário entendeu que deslocamento diário entre residência e local de trabalho não pode ser custeado pelo poder público como verba indenizatória",
+      "publicado_em": "2026-12-15T17:38:15-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "029b07179228846b",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "2ª Turma do STF encerra 2026 com aumento no número de julgamentos",
+      "link": "https://noticias.stf.jus.br/postsnoticias/2a-turma-do-stf-encerra-2026-com-aumento-no-numero-de-julgamentos/",
+      "resumo": "Colegiado julgou 9.061 processos ao longo do ano; número representa aumento de 8,21% em relação a 2025",
+      "publicado_em": "2026-12-15T17:24:15-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 74,
+      "tags": [
+        "julgamento",
+        "julga",
+        "processo",
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "72264d3f7401a6d2",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "STF tem maioria para manter início da escala 5×2 nesta quarta-feira (16)",
+      "link": "https://noticias.stf.jus.br/postsnoticias/stf-tem-maioria-para-manter-inicio-da-jornada-5x2-nesta-quarta-feira-16/",
+      "resumo": "Voto do relator estabelece diretrizes para implementação da nova regra",
+      "publicado_em": "2026-12-15T16:15:12-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "1e3e9a10116bccd7",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "1ª Turma do STF julga quase 8 mil processos em 2026",
+      "link": "https://noticias.stf.jus.br/postsnoticias/1a-turma-do-stf-julga-quase-8-mil-processos-em-2026/",
+      "resumo": "Colegiado realizou 61 sessões, sendo 46 virtuais e 15 presenciais. Com os julgamentos ainda em andamento, total deve ultrapassar esse número",
+      "publicado_em": "2026-12-15T16:09:51-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 68,
+      "tags": [
+        "julgamento",
+        "julga",
+        "processo"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
       "id": "d6a214d96c24faea",
       "fonte_id": "stf",
       "fonte_nome": "STF",
       "titulo": "Podcast Suprema discute contribuições da experiência acadêmica internacional para a pesquisa científica",
       "link": "https://noticias.stf.jus.br/postsnoticias/podcast-suprema-discute-contribuicoes-da-experiencia-academica-internacional-para-a-pesquisa-cientifica/",
-      "resumo": "Terceiro episódio recebe a professora Francielle Vieira Oliveira, doutora em Direito e parecerista da Revista Suprema",
+      "resumo": "Terceiro episódio recebe a professora Francielle Vieira Oliveira, doutora em direito e parecerista da Revista Suprema",
       "publicado_em": "2026-12-15T10:03:00-03:00",
       "dia": "2026-12-15",
       "data_estimada": false,
@@ -452,6 +676,271 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-15T11:00:04-03:00"
+    },
+    {
+      "id": "734c6b07a95a75a6",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Aprovada punição para discriminação bancária a pessoas politicamente expostas",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/aprovada-punicao-para-discriminacao-bancaria-a-pessoas-politicamente-expostas",
+      "resumo": "",
+      "publicado_em": "2026-12-15T23:41:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "4e587ddce95e4017",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Aprovados benefícios tributários para Copa Feminina de Futebol",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/aprovados-beneficios-tributarios-para-copa-feminina-de-futebol",
+      "resumo": "",
+      "publicado_em": "2026-12-15T23:35:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 68,
+      "tags": [
+        "tributario",
+        "aprovado",
+        "aprova"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "6f4f418602bfd19a",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "PEC que acaba com reeleição pode ser votada nesta quarta, diz Davi",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/pec-que-acaba-com-reeleicao-pode-ser-votada-nesta-quarta-diz-davi",
+      "resumo": "",
+      "publicado_em": "2026-12-15T23:34:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "f6f58f662a860f6c",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "PEC do fim da reeleição pode ser votada ainda nesta semana pelo Plenário",
+      "link": "https://www12.senado.leg.br/noticias/videos/2026/12/pec-do-fim-da-reeleicao-pode-ser-votada-ainda-nesta-semana-pelo-plenario",
+      "resumo": "",
+      "publicado_em": "2026-12-15T23:31:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "cc85ca86f08ddd23",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Senado autoriza empréstimo de US$ 278 milhões para o Ministério da Fazenda",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/senado-autoriza-emprestimo-de-us-278-milhoes-para-o-ministerio-da-fazenda",
+      "resumo": "",
+      "publicado_em": "2026-12-15T23:27:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "94e527fbcddf068a",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Setor de reciclagem: incentivo fiscal permanente está mais perto de virar lei",
+      "link": "https://www12.senado.leg.br/noticias/videos/2026/12/setor-de-reciclagem-incentivo-fiscal-permanente-esta-mais-perto-de-virar-lei",
+      "resumo": "",
+      "publicado_em": "2026-12-15T23:23:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "4fc0d9f0aa2790ea",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Senado aprova novas regras para o sistema de pagamentos do país",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-aprova-novas-regras-para-o-sistema-de-pagamentos-brasileiro",
+      "resumo": "",
+      "publicado_em": "2026-12-15T23:17:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 62,
+      "tags": [
+        "novas regras",
+        "aprova"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "3005985ce81a333d",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Medidas de proteção a investidores em ativos virtuais seguem para sanção",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/medidas-de-protecao-a-investidores-em-ativos-virtuais-seguem-para-sancao",
+      "resumo": "",
+      "publicado_em": "2026-12-15T23:15:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "sancao"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "c5bf0ab95952e54a",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Sessão especial do Senado vai homenagear trajetória de Esperidião Amin",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/sessao-especial-do-senado-vai-homenagear-trajetoria-de-esperidiao-amin",
+      "resumo": "",
+      "publicado_em": "2026-12-15T23:14:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "9e3f7033da63ed50",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Brasil terá alerta por celular para casos de desaparecidos, aprova Senado",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/brasil-tera-alerta-por-celular-para-casos-de-desaparecidos-aprova-senado",
+      "resumo": "",
+      "publicado_em": "2026-12-15T23:12:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "79f01065c41453f1",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Senado terá observatório para acompanhar metas de longo prazo do país",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-tera-observatorio-para-acompanhar-metas-de-longo-prazo-do-pais",
+      "resumo": "",
+      "publicado_em": "2026-12-15T23:08:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 52,
+      "tags": [
+        "prazo"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "7ac8e67035a221e6",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Senado cria observatório para acompanhar PIB, IDH e metas do Plano Plurianual",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/senado-cria-observatorio-para-acompanhar-pib-idh-e-metas-do-plano-plurianual",
+      "resumo": "",
+      "publicado_em": "2026-12-15T23:05:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "2887eb37e8c50464",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Aprovado projeto que ratifica competências da Advocacia do Senado",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/aprovado-projeto-que-ratifica-competencias-da-advocacia-do-senado",
+      "resumo": "",
+      "publicado_em": "2026-12-15T22:57:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "aprovado",
+        "aprova"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "771536285ed67139",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "DataSenado terá três pesquisas de opinião periódicas",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/datasenado-tera-tres-pesquisas-de-opiniao-periodicas",
+      "resumo": "",
+      "publicado_em": "2026-12-15T22:56:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "d987c67976eec139",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Projeto que moderniza Sistema de Pagamentos Brasileiro vai à sanção",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/projeto-que-moderniza-sistema-de-pagamentos-brasileiro-vai-a-sancao",
+      "resumo": "",
+      "publicado_em": "2026-12-15T22:44:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 62,
+      "tags": [
+        "sancao",
+        "vai a sancao"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "888c23e37e1cd65f",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Açude no Ceará terá nome de Eunício Oliveira, aprova Senado",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/acude-no-ceara-tera-nome-de-eunicio-oliveira-aprova-senado",
+      "resumo": "",
+      "publicado_em": "2026-12-15T22:24:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "ee3a6208029ebff2",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Aprovada prorrogação de regra que facilita financiamentos à inovação pelo BNDES",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/aprovada-prorrogacao-de-regra-que-facilita-financiamentos-a-inovacao-pelo-bndes",
+      "resumo": "",
+      "publicado_em": "2026-12-15T22:18:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
     },
     {
       "id": "f2c3d82699b32e0a",
@@ -1103,6 +1592,199 @@
       "coletado_em": "2026-12-15T17:00:03-03:00"
     },
     {
+      "id": "7b539a1c65195fb6",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Operação Protetor apreende mais de 1,9 mil kg de drogas em ações integradas no Paraná e em Mato Grosso do Sul",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/operacao-protetor-apreende-mais-de-1-9-mil-kg-de-drogas-em-acoes-integradas-no-parana-e-em-mato-grosso-do-sul",
+      "resumo": "",
+      "publicado_em": "2026-12-15T12:00:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": true,
+      "score": 12,
+      "tags": [
+        "acao",
+        "apreende",
+        "droga"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "e2e2d15a6f2fe7d5",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Ministro da Justiça e da Segurança Pública participa da apresentação de resultados da Senappen em 2026",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/ministro-da-justica-e-da-seguranca-publica-participa-da-apresentacao-de-resultados-da-senappen-em-2026",
+      "resumo": "",
+      "publicado_em": "2026-12-15T12:00:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "20bed129e068e14b",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Conselho Nacional de Segurança Pública faz balanço de 2026 e debate prioridades para 2027",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/conselho-nacional-de-seguranca-publica-faz-balanco-de-2026-e-debate-prioridades-para-2027",
+      "resumo": "",
+      "publicado_em": "2026-12-15T12:00:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "07029196809f5aee",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Lula concede entrevista coletiva após encerramento da Cúpula do G20",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/lula-concede-entrevista-coletiva-apos-encerramento-da-cupula-do-g20",
+      "resumo": "",
+      "publicado_em": "2026-12-15T21:18:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "a0c5606d61577f2c",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Governo brasileiro aponta tentativa de uso do G20 para legitimar sanções dos Estados Unidos",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/governo-brasileiro-aponta-tentativa-de-uso-do-g20-para-legitimar-sancoes-dos-estados-unidos",
+      "resumo": "",
+      "publicado_em": "2026-12-15T20:19:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "92e3216f137dabfe",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "'Os riscos para o futuro do planeta se agravam a cada dia', alerta Lula no G20",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/os-riscos-para-o-futuro-do-planeta-se-agravam-a-cada-dia-alerta-lula-no-g20",
+      "resumo": "",
+      "publicado_em": "2026-12-15T20:07:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "54497f4c28930ab6",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Com Ministério da Justiça, polícias estaduais apreendem 2 t de drogas em dois dias",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/operacao-protetor-apreende-mais-de-1-9-mil-kg-de-drogas-em-acoes-integradas-no-parana-e-em-mato-grosso-do-sul",
+      "resumo": "",
+      "publicado_em": "2026-12-15T19:14:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 6,
+      "tags": [
+        "apreende",
+        "droga"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "b7020f190396952d",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "MEC divulga resultado final da Prona Nacional Docente 2026",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/mec-divulga-resultado-final-da-pnd-2026",
+      "resumo": "",
+      "publicado_em": "2026-12-15T19:00:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "85f84bccaa5a86c9",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Arte e Cultura na Educação em Tempo Integral chega a 36 mil estudantes em seis meses",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/arte-e-cultura-na-educacao-em-tempo-integral-alcanca-mais-de-36-mil-alunos-em-6-meses",
+      "resumo": "",
+      "publicado_em": "2026-12-15T18:04:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "b19477c5f008cdd6",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "MCTI lança plano com 23 ações para diversidade e a inclusão na ciência brasileira",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/mcti-lanca-plano-com-23-acoes-para-ampliar-a-diversidade-e-a-inclusao-na-ciencia-brasileira",
+      "resumo": "",
+      "publicado_em": "2026-12-15T17:29:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "8303b27be0c9ae33",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Lula critica G20 por pouco investimento em energia limpa e uso de petróleo como arma",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/lula-critica-pouco-investimento-em-energia-limpa-e-uso-de-petroleo-como-arma",
+      "resumo": "",
+      "publicado_em": "2026-12-15T17:15:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "8695d9ac3a3bc24a",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Previdência reduz tempo de espera e concessão mensal de benefícios sobe 48%",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/previdencia-social-amplia-concessao-de-beneficios-em-48-e-reduz-tempo-medio-de-espera-para-21-dias",
+      "resumo": "",
+      "publicado_em": "2026-12-15T17:03:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "a20bb3b13a754d1b",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "EBC adota medidas para implantar escala 5 x 2 para todas as suas equipes",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/ebc-adota-medidas-para-implantar-escala-5-x-2-para-todos-os-empregados",
+      "resumo": "",
+      "publicado_em": "2026-12-15T16:43:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
       "id": "c57059bbe8f8fdb2",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
@@ -1387,6 +2069,25 @@
       "coletado_em": "2026-12-15T17:00:03-03:00"
     },
     {
+      "id": "e6c39e5e36aeff62",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Prazo para cancelamento das opções pelo Simples Nacional e pelo regime regular do IBS e da CBS termina no domingo (20/12)",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro",
+      "resumo": "",
+      "publicado_em": "2026-12-15T12:00:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": true,
+      "score": 90,
+      "tags": [
+        "prazo",
+        "simples nacional",
+        "ibs",
+        "cbs"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
       "id": "9711377237e546bc",
       "fonte_id": "cvm",
       "fonte_nome": "CVM",
@@ -1401,6 +2102,173 @@
         "prazo"
       ],
       "coletado_em": "2026-12-15T17:00:03-03:00"
+    },
+    {
+      "id": "a9c81a35e1aca94b",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Câmara aprova medida provisória da terceira edição do Desenrola Brasil",
+      "link": "https://www.congressoemfoco.com.br/noticia/132505/camara-aprova-medida-provisoria-da-terceira-edicao-do-desenrola-brasil",
+      "resumo": "Deputados endossaram repasse de até R$ 15 bilhões à aquisição de dívidas em atraso de pessoas físicas e microempreendedores individuais.",
+      "publicado_em": "2026-12-15T21:09:34-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 60,
+      "tags": [
+        "medida provisoria",
+        "aprova"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "f109aee997398cc8",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Câmara aprova benefícios fiscais para reciclagem, cultura e esporte",
+      "link": "https://www.congressoemfoco.com.br/noticia/132504/camara-aprova-beneficios-fiscais-para-reciclagem-cultura-e-esporte",
+      "resumo": "Projeto exclui os incentivos fiscais da Lei Rouanet, do audiovisual e do esporte dos cortes lineares previstos no ajuste fiscal.",
+      "publicado_em": "2026-12-15T20:32:31-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "717060b2e248c19b",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Vereadora agride presidente de câmara municipal em Pernambuco",
+      "link": "https://www.congressoemfoco.com.br/noticia/132503/vereadora-agride-presidente-de-camara-municipal-em-pernambuco",
+      "resumo": "Parlamentar atingiu a colega com um microfone após ser acusada de desonestidade durante a sessão de eleição da nova Mesa Diretora em Buenos Aires.",
+      "publicado_em": "2026-12-15T20:16:23-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "13ea0884d6f12b05",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Câmara aprova progressão mais rígida para reincidentes em roubo",
+      "link": "https://www.congressoemfoco.com.br/noticia/132502/camara-aprova-progressao-mais-rigida-para-reincidentes-em-roubo",
+      "resumo": "Texto condiciona a mudança de regime ao ressarcimento das vítimas, salvo nos casos de comprovada insuficiência de recursos do condenado.",
+      "publicado_em": "2026-12-15T19:44:02-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 66,
+      "tags": [
+        "condenado",
+        "aprova",
+        "recurso"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "18a448ccba80e175",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "PGR defende manter proibição de visita de Rogério Marinho a Bolsonaro",
+      "link": "https://www.congressoemfoco.com.br/noticia/132501/pgr-defende-manter-proibicao-de-visita-de-rogerio-marinho-a-bolsonaro",
+      "resumo": "Procurador-geral da República defendeu a proibição de participação de condenados com direitos políticos suspensos em articulações partidárias.",
+      "publicado_em": "2026-12-15T19:16:48-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 44,
+      "tags": [
+        "condenado",
+        "acao",
+        "visita"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "cbdf115c07350640",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Após criticar pauta, Lula deixa de assinar declaração do G20",
+      "link": "https://www.congressoemfoco.com.br/noticia/132500/apos-criticar-pauta-lula-deixa-de-assinar-declaracao-do-g20",
+      "resumo": "Brasil foi o único integrante presente na cúpula a não endossar o documento, que recebeu o aval de outros 19 membros do grupo.",
+      "publicado_em": "2026-12-15T17:37:37-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "bec9a2be0c69a55c",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Vai à sanção texto que torna permanente incentivo fiscal à reciclagem",
+      "link": "https://www.congressoemfoco.com.br/noticia/132499/vai-a-sancao-texto-que-torna-permanente-incentivo-fiscal-a-reciclagem",
+      "resumo": "Projeto de lei aprovado no Senado nesta terça-feira também amplia de 1% para 4% o limite de dedução do Imposto de Renda para pessoas jurídicas.",
+      "publicado_em": "2026-12-15T17:28:09-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 88,
+      "tags": [
+        "sancao",
+        "vai a sancao",
+        "imposto",
+        "aprovado",
+        "aprova"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "63cf2525ff4e15cd",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Pauta de encontro do G20 vai na \"contramão da realidade\", diz Lula",
+      "link": "https://www.congressoemfoco.com.br/noticia/132498/pauta-de-encontro-do-g20-vai-na-contramao-da-realidade--diz-lula",
+      "resumo": "Presidente brasileiro criticou a ausência do debate climático na cúpula e condenou a dependência mundial dos combustíveis fósseis.",
+      "publicado_em": "2026-12-15T17:06:29-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "fb1cf319d7f830fb",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Fim da 6x1 e redução da jornada: Veja o que muda nesta quarta-feira",
+      "link": "https://www.congressoemfoco.com.br/noticia/132496/fim-da-6x1-e-reducao-da-jornada-veja-o-que-muda-nesta-quarta-feira",
+      "resumo": "STF forma maioria contra o adiamento das novas regras trabalhistas. Jornada máxima cai de 44 para 42 horas semanais, com dois dias de descanso remunerado e sem redução salarial. Entenda as exceções.",
+      "publicado_em": "2026-12-15T16:18:18-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 74,
+      "tags": [
+        "adi",
+        "novas regras",
+        "trabalhista"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "bd6d3d5b2d664253",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Fin certifica 16 instituições financeiras por prevenção a fraudes",
+      "link": "https://www.congressoemfoco.com.br/noticia/132495/fin-certifica-16-instituicoes-financeiras-por-prevencao-a-fraudes",
+      "resumo": "Certificação reconhece bancos, fintechs e outras empresas do setor que atendem a critérios de segurança, gestão de riscos e proteção dos consumidores contra golpes e fraudes.",
+      "publicado_em": "2026-12-15T16:03:55-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
     },
     {
       "id": "abadfdf74326fea7",
@@ -1531,6 +2399,38 @@
       "coletado_em": "2026-12-15T17:00:03-03:00"
     },
     {
+      "id": "b63cac58472946be",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "As mulheres ajudam a eleger, mas não ficam com a caneta",
+      "link": "https://www.congressoemfoco.com.br/artigo/132486/as-mulheres-ajudam-a-eleger-mas-nao-ficam-com-a-caneta",
+      "resumo": "Mulheres e pessoas negras tiveram peso importante na reeleição de Lula. Na hora de distribuir o poder, porém, a representatividade volta a esbarrar nos acordos partidários e em uma mesa de negociação predominantemente masculina.",
+      "publicado_em": "2026-12-15T13:00:45-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "cae1a90af273cf24",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Choques de oferta de origem doméstica",
+      "link": "https://www.congressoemfoco.com.br/artigo/132485/choques-de-oferta-de-origem-domestica",
+      "resumo": "O petróleo voltou a subir, mas são o dólar e a inflação esperada para 2027, presos a decisões de Brasília, que mantiveram a Selic em 13,75% no último Copom do ano.",
+      "publicado_em": "2026-12-15T12:48:20-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
       "id": "d6721a947c9cfcc6",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -1545,6 +2445,22 @@
         "acao"
       ],
       "coletado_em": "2026-12-15T13:00:03-03:00"
+    },
+    {
+      "id": "0ffb3c682ad08f72",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Por que não conferir prioridade à PEC dos aposentados?",
+      "link": "https://www.congressoemfoco.com.br/coluna/132481/por-que-nao-conferir-prioridade-a-pec-dos-aposentados",
+      "resumo": "Apensação das PECs 6/2024 e 555/2006 pode evitar o arquivamento da proposta que prevê o fim da contribuição previdenciária dos inativos.",
+      "publicado_em": "2026-12-15T12:07:08-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
     },
     {
       "id": "9147ee7db263de63",
@@ -1930,7 +2846,7 @@
       "fonte_nome": "CNJ",
       "titulo": "Conteúdo da Revista CNJ contribui para melhor compreensão da Justiça, afirma Fachin",
       "link": "https://www.cnj.jus.br/conteudo-da-revista-cnj-contribui-para-melhor-compreensao-da-justica-afirma-fachin/",
-      "resumo": "Três importantes temas ganharam destaque na décima nona edição da “Revista do Conselho Nacional de Justiça (CNJ): precatórios, execução fiscal e juizados especiais”. O anúncio foi feito pelo presidente do CNJ e do Supremo Tribunal Federal (STF), ministro Edson Fachin, durante a abertura da 20ª Sessã",
+      "resumo": "Três importantes temas ganharam destaque na décima nona edição da Revista do Conselho Nacional de Justiça (CNJ): Precatórios, Execução Fiscal e Juizados Especiais. O anúncio foi feito pelo presidente do CNJ e do Supremo Tribunal Federal (STF), ministro Edson Fachin, durante a abertura da 20ª Sessão ",
       "publicado_em": "2026-12-15T12:00:00-03:00",
       "dia": "2026-12-15",
       "data_estimada": true,
@@ -2025,6 +2941,106 @@
       "coletado_em": "2026-12-15T17:00:03-03:00"
     },
     {
+      "id": "f982e916f7e80e93",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Deputados aprovam regime de urgência para criação de programa de incentivo à leitura na primeira infância",
+      "link": "https://www.camara.leg.br/noticias/1330124-deputados-aprovam-regime-de-urgencia-para-criacao-de-programa-de-incentivo-a-leitura-na-primeira-infancia",
+      "resumo": "",
+      "publicado_em": "2026-12-15T23:50:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "cab417516bf8134f",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Câmara aprova inclusão de escolas comunitárias entre beneficiárias do Programa Nacional de Alimentação Escolar",
+      "link": "https://www.camara.leg.br/noticias/1330121-camara-aprova-inclusao-de-escolas-comunitarias-entre-beneficiarias-do-programa-nacional-de-alimentacao-escolar",
+      "resumo": "",
+      "publicado_em": "2026-12-15T23:35:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "4823103e699127c5",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Câmara aprova projeto que prevê medidas de prevenção da depressão e do suicídio de pessoas com TEA",
+      "link": "https://www.camara.leg.br/noticias/1330109-camara-aprova-projeto-que-preve-medidas-de-prevencao-da-depressao-e-do-suicidio-de-pessoas-com-tea",
+      "resumo": "",
+      "publicado_em": "2026-12-15T23:23:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "0e5290417ba96f59",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Câmara aprova projeto que institui a campanha Setembro Dourado de conscientização sobre o câncer infantojuvenil",
+      "link": "https://www.camara.leg.br/noticias/1330104-camara-aprova-projeto-que-institui-a-campanha-setembro-dourado-de-conscientizacao-sobre-o-cancer-infantojuvenil",
+      "resumo": "",
+      "publicado_em": "2026-12-15T23:08:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "ba21872ca287dee2",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Câmara aprova projeto que beneficia estados com repasses de taxa de serviços metrológicos",
+      "link": "https://www.camara.leg.br/noticias/1330073-camara-aprova-projeto-que-beneficia-estados-com-repasses-de-taxa-de-servicos-metrologicos",
+      "resumo": "",
+      "publicado_em": "2026-12-15T22:57:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "b496fecd7397fdb7",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Câmara aprova MP do Desenrola Brasil 3.0 com inclusão de MEIs em renegociação de dívidas",
+      "link": "https://www.camara.leg.br/noticias/1330061-camara-aprova-mp-do-desenrola-brasil-3-0-com-inclusao-de-meis-em-renegociacao-de-dividas",
+      "resumo": "",
+      "publicado_em": "2026-12-15T22:42:00-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
       "id": "6afe8f0d8a8043e8",
       "fonte_id": "camara",
       "fonte_nome": "Câmara dos Deputados",
@@ -2083,20 +3099,6 @@
       "link": "https://www.camara.leg.br/noticias/1329580-lei-preve-inclusao-digital-entre-acoes-de-protecao-a-saude-da-pessoa-idosa",
       "resumo": "",
       "publicado_em": "2026-12-15T15:48:00-03:00",
-      "dia": "2026-12-15",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-12-15T17:00:03-03:00"
-    },
-    {
-      "id": "4cd70009dad7c334",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Comissão externa discute e vota relatório sobre enfrentamento da tuberculose",
-      "link": "https://www.camara.leg.br/noticias/1329186-comissao-externa-discute-e-vota-relatorio-sobre-enfrentamento-da-tuberculose",
-      "resumo": "",
-      "publicado_em": "2026-12-15T15:22:00-03:00",
       "dia": "2026-12-15",
       "data_estimada": false,
       "score": 40,
@@ -2460,9 +3462,9 @@
       "id": "99a34e5ebb88fe74",
       "fonte_id": "tst",
       "fonte_nome": "TST",
-      "titulo": "Ex-funcionária de uma unidade do McDonald’s em Salvador deverá receber adicional de insalubridade em grau máximo",
+      "titulo": "Ex-funcionária do McDonald’s em Salvador deve receber adicional de insalubridade em grau máximo",
       "link": "https://www.tst.jus.br/-/ex-funcionaria-de-uma-unidade-do-mcdonalds-em-salvador-devera-receber-adicional-de-insalubridade-em-grau-maximo",
-      "resumo": "Baixe o áudio Reproduzir o áudio Pausar o áudio Aumentar o volume Diminuir o volume 14/12/2026 - A Quarta Turma do Tribunal Regional do Trabalho da Bahia (TRT-BA) determinou que uma unidade do McDonald’s em Salvador pague adicional de insalubridade em grau máximo (40% do salário mínimo) a uma ex-fun",
+      "resumo": "Baixe o áudio Reproduzir o áudio Pausar o áudio Aumentar o volume Diminuir o volume 14/12/2026 - A Quarta Turma do Tribunal Regional do Trabalho da 5ª Região (BA) determinou que uma unidade do McDonald’s em Salvador pague adicional de insalubridade em grau máximo (40% do salário mínimo) a uma ex-fun",
       "publicado_em": "2026-12-14T11:27:00-03:00",
       "dia": "2026-12-14",
       "data_estimada": false,
@@ -137375,1534 +138377,6 @@
         "cade"
       ],
       "coletado_em": "2026-09-17T12:26:20-03:00"
-    },
-    {
-      "id": "f225bee37d7faf48",
-      "fonte_id": "trt2",
-      "fonte_nome": "TRT-2",
-      "titulo": "Justiça reconhece abusividade em exigir renúncia a ações para adesão a plano de demissão voluntária",
-      "link": "https://ww2.trt2.jus.br/noticias/noticias/noticia/justica-reconhece-abusividade-em-exigir-renuncia-a-acoes-para-adesao-a-plano-de-demissao-voluntaria",
-      "resumo": "",
-      "publicado_em": "2026-09-16T12:00:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": true,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-16T12:20:19-03:00"
-    },
-    {
-      "id": "bf938384e7a7a542",
-      "fonte_id": "trt2",
-      "fonte_nome": "TRT-2",
-      "titulo": "Boletim reúne ações de sustentabilidade do Regional no 2º quadrimestre de 2026",
-      "link": "https://ww2.trt2.jus.br/noticias/noticias/noticia/boletim-reune-acoes-de-sustentabilidade-do-regional-no-2o-quadrimestre-de-2026",
-      "resumo": "",
-      "publicado_em": "2026-09-16T12:00:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": true,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-16T12:20:19-03:00"
-    },
-    {
-      "id": "84b4f33502613fd8",
-      "fonte_id": "trt2",
-      "fonte_nome": "TRT-2",
-      "titulo": "PJe e sistemas de informática ficam indisponíveis no fim de semana",
-      "link": "https://ww2.trt2.jus.br/noticias/noticias/noticia/pje-e-sistemas-de-informatica-ficam-indisponiveis-no-fim-de-semana",
-      "resumo": "",
-      "publicado_em": "2026-09-16T12:00:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": true,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-15T14:48:42-03:00"
-    },
-    {
-      "id": "ab85e1ff17d7bcc1",
-      "fonte_id": "trt15",
-      "fonte_nome": "TRT-15",
-      "titulo": "11ª Câmara reconhece invalidade de dispensa de cipeiro sem assistência sindical",
-      "link": "https://trt15.jus.br/noticia/2026/11a-camara-reconhece-invalidade-de-dispensa-de-cipeiro-sem-assistencia-sindical",
-      "resumo": "11ª Câmara reconhece invalidade de dispensa de cipeiro sem assistência sindical anagatto Qua, 16/09/2026 - 13:06 11ª Câmara reconhece invalidade de dispensa de cipeiro sem assistência sindical Conteúdo da Notícia A 11ª Câmara do Tribunal Regional do Trabalho da 15ª Região negou o recurso da reclamad",
-      "publicado_em": "2026-09-16T13:06:13-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 48,
-      "tags": [
-        "recurso"
-      ],
-      "coletado_em": "2026-09-16T14:48:28-03:00"
-    },
-    {
-      "id": "6af50dc94c119ce1",
-      "fonte_id": "tjsp",
-      "fonte_nome": "TJSP",
-      "titulo": "Cadicrim lança publicação sobre a Lei nº 15.455/26",
-      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=115271&pagina=1",
-      "resumo": "Combate ao trabalho em condição análoga à de escravo.\n \n\tO Centro de Apoio da Seção de Direito Criminal do Tribunal de Justiça de São Paulo",
-      "publicado_em": "2026-09-16T12:00:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": true,
-      "score": 56,
-      "tags": [
-        "adi",
-        "acao"
-      ],
-      "coletado_em": "2026-09-16T12:20:19-03:00"
-    },
-    {
-      "id": "8b108a14b7b33f84",
-      "fonte_id": "tjsp",
-      "fonte_nome": "TJSP",
-      "titulo": "Produtor rural é condenado por danos em APP causados por rebanho",
-      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=115333&pagina=1",
-      "resumo": "Gados acessavam vegetação protegida por abertura na cerca.\n \n\tA 11ª Câmara de Direito Criminal do Tribunal de Justiça de São Paulo manteve decisão da 1ª",
-      "publicado_em": "2026-09-16T12:00:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": true,
-      "score": 68,
-      "tags": [
-        "decisao",
-        "condenado",
-        "acao"
-      ],
-      "coletado_em": "2026-09-16T14:48:28-03:00"
-    },
-    {
-      "id": "fca61f25762b3fec",
-      "fonte_id": "tjsp",
-      "fonte_nome": "TJSP",
-      "titulo": "TJSP participa de Semana do Estágio da SanFran Jr.",
-      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=115338&pagina=1",
-      "resumo": "Evento aproxima estudantes de oportunidades.\n\n\n \n\n\n\tO Tribunal de Justiça de São Paulo participou, hoje (16), da Semana do Estágio da SanFran Jr., evento de estágios",
-      "publicado_em": "2026-09-16T12:00:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": true,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-16T16:22:03-03:00"
-    },
-    {
-      "id": "884271208442983c",
-      "fonte_id": "tjsp",
-      "fonte_nome": "TJSP",
-      "titulo": "Fórum de Itanhaém recebe exposição artística",
-      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=115328&pagina=1",
-      "resumo": "Mostra aberta ao público até 30/9.\n \n\tO Fórum da Comarca de Itanhaém recebe, até 30 de setembro, exposição de pinturas em óleo sobre tela da",
-      "publicado_em": "2026-09-16T12:00:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": true,
-      "score": 24,
-      "tags": [
-        "exposicao"
-      ],
-      "coletado_em": "2026-09-16T16:22:03-03:00"
-    },
-    {
-      "id": "6a1b367e3441fd06",
-      "fonte_id": "tjsp",
-      "fonte_nome": "TJSP",
-      "titulo": "Desembargador Luiz Antonio Figueiredo Gonçalves recebe homenagens após carreira de quase cinco décadas no Judiciário paulista",
-      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=115339&pagina=1",
-      "resumo": "Magistrado se aposentará nos próximos dias.\n \n\tO desembargador Luiz Antonio Figueiredo Gonçalves recebeu, nesta semana, homenagens em virtude de sua aposentadoria após 47 anos de",
-      "publicado_em": "2026-09-16T12:00:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": true,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-16T19:29:52-03:00"
-    },
-    {
-      "id": "6218353dce435c9c",
-      "fonte_id": "stf",
-      "fonte_nome": "STF",
-      "titulo": "STF suspende decisão que determinava execução de emendas parlamentares de 2025 em Teresina (PI)",
-      "link": "https://noticias.stf.jus.br/postsnoticias/stf-suspende-decisao-que-determinava-execucao-de-emendas-parlamentares-de-2025-em-teresina-pi/",
-      "resumo": "Ministro Edson Fachin considerou que a execução de despesas no valor de R$ 2,8 milhões sem previsão no orçamento de 2026 poderia comprometer recursos já destinados a outras políticas públicas",
-      "publicado_em": "2026-09-16T20:50:35-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 60,
-      "tags": [
-        "decisao",
-        "recurso"
-      ],
-      "coletado_em": "2026-09-17T12:26:20-03:00"
-    },
-    {
-      "id": "e393671864ecb7c9",
-      "fonte_id": "stf",
-      "fonte_nome": "STF",
-      "titulo": "STF começa a analisar unificação de prazos de licença-maternidade biológica e adotiva",
-      "link": "https://noticias.stf.jus.br/postsnoticias/stf-comeca-a-analisar-unificacao-de-prazos-de-licenca-maternidade-biologica-e-adotiva/",
-      "resumo": "Plenário tem quatro votos para equiparar a licença-maternidade sem distinguir a origem biológica ou adotiva da criança ou a natureza do vínculo profissional da pessoa beneficiária",
-      "publicado_em": "2026-09-16T20:38:42-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 58,
-      "tags": [
-        "prazo",
-        "acao"
-      ],
-      "coletado_em": "2026-09-17T12:26:20-03:00"
-    },
-    {
-      "id": "fc383d150e671cba",
-      "fonte_id": "stf",
-      "fonte_nome": "STF",
-      "titulo": "STF avança em julgamento sobre imunidade de ITBI para integralização de capital social de imobiliárias",
-      "link": "https://noticias.stf.jus.br/postsnoticias/stf-avanca-em-julgamento-sobre-imunidade-de-itbi-para-integralizacao-de-capital-social-de-imobiliarias/",
-      "resumo": "Cinco ministros entendem que a não incidência é válida, e dois votaram em sentido contrário",
-      "publicado_em": "2026-09-16T20:19:24-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 68,
-      "tags": [
-        "julgamento",
-        "julga",
-        "acao"
-      ],
-      "coletado_em": "2026-09-17T12:26:20-03:00"
-    },
-    {
-      "id": "635cf2f8b8633bc7",
-      "fonte_id": "stf",
-      "fonte_nome": "STF",
-      "titulo": "Programa de liderança feminina do STF é reconhecido entre melhores práticas de gestão de pessoas do Judiciário",
-      "link": "https://noticias.stf.jus.br/postsnoticias/programa-de-lideranca-feminina-do-stf-e-reconhecido-entre-melhores-praticas-de-gestao-de-pessoas-do-judiciario/",
-      "resumo": "Premiação do CNJ destaca relevância de iniciativa do STF voltada à ampliação da participação das mulheres em espaços de liderança",
-      "publicado_em": "2026-09-16T17:57:22-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-09-16T19:29:52-03:00"
-    },
-    {
-      "id": "7225ec8132206ad4",
-      "fonte_id": "stf",
-      "fonte_nome": "STF",
-      "titulo": "STF valida limite mensal para compensação de créditos tributários federais",
-      "link": "https://noticias.stf.jus.br/postsnoticias/stf-valida-limite-mensal-para-compensacao-de-creditos-tributarios-federais/",
-      "resumo": "Em sessão virtual, o Tribunal decidiu que a legislação pode estabelecer condições para a utilização dos créditos",
-      "publicado_em": "2026-09-16T17:33:04-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 58,
-      "tags": [
-        "tributario",
-        "acao"
-      ],
-      "coletado_em": "2026-09-16T19:29:52-03:00"
-    },
-    {
-      "id": "bf3d640b3b7dfc11",
-      "fonte_id": "stf",
-      "fonte_nome": "STF",
-      "titulo": "STF rejeita ação contra novas regras para vale-alimentação e vale-refeição",
-      "link": "https://noticias.stf.jus.br/postsnoticias/stf-rejeita-acao-contra-novas-regras-para-vale-alimentacao-e-vale-refeicao/",
-      "resumo": "Ministra Cármen Lúcia considerou inadequado o meio processual para questionar as alterações operacionais",
-      "publicado_em": "2026-09-16T15:52:52-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 60,
-      "tags": [
-        "novas regras",
-        "acao"
-      ],
-      "coletado_em": "2026-09-16T16:22:03-03:00"
-    },
-    {
-      "id": "ac2f2ed278472d62",
-      "fonte_id": "stf",
-      "fonte_nome": "STF",
-      "titulo": "Confira a pauta do STF desta quarta-feira (16)",
-      "link": "https://noticias.stf.jus.br/postsnoticias/confira-a-pauta-do-stf-desta-quarta-feira-16/",
-      "resumo": "Sessão será transmitida ao vivo pela TV e Rádio Justiça e pelo canal do STF no YouTube, a partir das 14h",
-      "publicado_em": "2026-09-16T10:25:32-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 50,
-      "tags": [
-        "adi"
-      ],
-      "coletado_em": "2026-09-16T12:20:19-03:00"
-    },
-    {
-      "id": "9d080f78cb898905",
-      "fonte_id": "senado",
-      "fonte_nome": "Senado",
-      "titulo": "Medida provisória dos mototaxistas perde a validade",
-      "link": "https://www12.senado.leg.br/noticias/audios/2026/09/medida-provisoria-dos-mototaxistas-perde-a-validade",
-      "resumo": "",
-      "publicado_em": "2026-09-16T19:33:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 52,
-      "tags": [
-        "medida provisoria"
-      ],
-      "coletado_em": "2026-09-17T12:26:20-03:00"
-    },
-    {
-      "id": "8f6e9ece0edf11d0",
-      "fonte_id": "senado",
-      "fonte_nome": "Senado",
-      "titulo": "CCJ pode criar grupo de trabalho para discutir reforma do Judiciário",
-      "link": "https://www12.senado.leg.br/noticias/audios/2026/09/ccj-pode-criar-grupo-de-trabalho-para-discutir-reforma-do-judiciario",
-      "resumo": "",
-      "publicado_em": "2026-09-16T16:55:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-16T19:29:52-03:00"
-    },
-    {
-      "id": "af194bf2b56c3194",
-      "fonte_id": "senado",
-      "fonte_nome": "Senado",
-      "titulo": "Eleições 2026: saiba a ordem dos votos na urna eletrônica",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/09/16/eleicoes-2026-saiba-a-ordem-dos-votos-na-urna-eletronica",
-      "resumo": "",
-      "publicado_em": "2026-09-16T16:35:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-16T19:29:52-03:00"
-    },
-    {
-      "id": "dfb0c109feed7af3",
-      "fonte_id": "senado",
-      "fonte_nome": "Senado",
-      "titulo": "Lei facilita corte de impostos para data centers e programas contra câncer",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/09/16/lei-facilita-corte-de-impostos-para-data-centers-e-programas-contra-cancer",
-      "resumo": "",
-      "publicado_em": "2026-09-16T15:08:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 50,
-      "tags": [
-        "imposto"
-      ],
-      "coletado_em": "2026-09-16T16:22:03-03:00"
-    },
-    {
-      "id": "e3019d72ae4f6ada",
-      "fonte_id": "senado",
-      "fonte_nome": "Senado",
-      "titulo": "Motoristas de aplicativo e taxistas têm crédito facilitado para veículo novo",
-      "link": "https://www12.senado.leg.br/noticias/audios/2026/09/motoristas-de-aplicativo-e-taxistas-tem-credito-facilitado-para-veiculo-novo",
-      "resumo": "",
-      "publicado_em": "2026-09-16T12:01:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-16T12:20:19-03:00"
-    },
-    {
-      "id": "fc84fdaa19d314e1",
-      "fonte_id": "senado",
-      "fonte_nome": "Senado",
-      "titulo": "Urna eletrônica: veja como funciona e como o voto é protegido",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/09/16/urna-eletronica-veja-como-funciona-e-como-o-voto-e-protegido",
-      "resumo": "",
-      "publicado_em": "2026-09-16T11:28:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-16T12:20:19-03:00"
-    },
-    {
-      "id": "5a9a86e73556d59c",
-      "fonte_id": "senado",
-      "fonte_nome": "Senado",
-      "titulo": "Política nacional de conscientização e orientação sobre LAM agora é lei",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/09/16/politica-nacional-de-conscientizacao-e-orientacao-sobre-lam-agora-e-lei",
-      "resumo": "",
-      "publicado_em": "2026-09-16T11:10:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-09-16T12:20:19-03:00"
-    },
-    {
-      "id": "ff71d89ec62fb864",
-      "fonte_id": "senado",
-      "fonte_nome": "Senado",
-      "titulo": "Política nacional sobre a doença rara LAM entre em vigor",
-      "link": "https://www12.senado.leg.br/noticias/audios/2026/09/politica-nacional-sobre-a-doenca-rara-lam-entre-em-vigor",
-      "resumo": "",
-      "publicado_em": "2026-09-16T10:54:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-16T12:20:19-03:00"
-    },
-    {
-      "id": "408c3526f6b9a223",
-      "fonte_id": "senado",
-      "fonte_nome": "Senado",
-      "titulo": "Sancionada lei de incentivo à instalação de data centers",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/09/16/sancionada-lei-de-incentivo-para-a-instalacao-de-data-centers",
-      "resumo": "",
-      "publicado_em": "2026-09-16T10:32:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 58,
-      "tags": [
-        "sancionada",
-        "acao"
-      ],
-      "coletado_em": "2026-09-16T12:20:19-03:00"
-    },
-    {
-      "id": "e2df0685bd20e3b7",
-      "fonte_id": "senado",
-      "fonte_nome": "Senado",
-      "titulo": "Sarau literário celebra Dia Internacional das Mulheres Indígenas",
-      "link": "https://www12.senado.leg.br/noticias/audios/2026/09/sarau-literario-celebra-dia-internacional-das-mulheres-indigenas",
-      "resumo": "",
-      "publicado_em": "2026-09-16T10:01:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-16T12:20:19-03:00"
-    },
-    {
-      "id": "13cf443ed1cb45ed",
-      "fonte_id": "senado",
-      "fonte_nome": "Senado",
-      "titulo": "Incentivo para instalação de datacenters no Brasil é sancionado",
-      "link": "https://www12.senado.leg.br/noticias/videos/2026/09/incentivo-para-instalacao-de-datacenters-no-brasil-e-sancionado",
-      "resumo": "",
-      "publicado_em": "2026-09-16T08:39:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-09-16T12:20:19-03:00"
-    },
-    {
-      "id": "3ed29f93a77c5c12",
-      "fonte_id": "receita_federal",
-      "fonte_nome": "Receita Federal",
-      "titulo": "Receita Federal retém mais de 250 kg de substância análoga à maconha na Aduana da Ponte Internacional da Amizade",
-      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/receita-federal-retem-mais-de-250-kg-de-substancia-analoga-a-maconha-na-aduana-da-ponte-internacional-da-amizade",
-      "resumo": "",
-      "publicado_em": "2026-09-16T15:31:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-16T19:29:52-03:00"
-    },
-    {
-      "id": "211df3f0747d7504",
-      "fonte_id": "mjsp",
-      "fonte_nome": "MJSP",
-      "titulo": "MJSP e Funai promovem escuta sobre enfrentamento à violência contra mulheres e meninas indígenas",
-      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias-1/mjsp-e-funai-promovem-escuta-sobre-enfrentamento-a-violencia-contra-mulheres-e-meninas-indigenas",
-      "resumo": "",
-      "publicado_em": "2026-09-16T12:00:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": true,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-16T12:20:19-03:00"
-    },
-    {
-      "id": "62278551495e21d0",
-      "fonte_id": "mjsp",
-      "fonte_nome": "MJSP",
-      "titulo": "Curso capacita profissionais para atuarem na identificação de pessoas falecidas",
-      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias-1/curso-capacita-profissionais-para-atuarem-na-identificacao-de-pessoas-falecidas",
-      "resumo": "",
-      "publicado_em": "2026-09-16T12:00:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": true,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-09-16T14:48:28-03:00"
-    },
-    {
-      "id": "2641f0933ed11ff6",
-      "fonte_id": "mjsp",
-      "fonte_nome": "MJSP",
-      "titulo": "Escola Nacional de Segurança Pública realiza capacitação para atendimento aos povos indígenas",
-      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias-1/escola-nacional-de-seguranca-publica-realiza-capacitacao-para-atendimento-aos-povos-indigenas",
-      "resumo": "",
-      "publicado_em": "2026-09-16T12:00:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": true,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-09-16T14:48:28-03:00"
-    },
-    {
-      "id": "05c9706d805a499c",
-      "fonte_id": "mjsp",
-      "fonte_nome": "MJSP",
-      "titulo": "Assunto: Ato interno dos Estados Unidos de determinação dos maiores países produtores e de trânsito de drogas para o ano fiscal de 2027",
-      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias-1/assunto-ato-interno-dos-estados-unidos-de-determinacao-dos-maiores-paises-produtores-e-de-transito-de-drogas-para-o-ano-fiscal-de-2027",
-      "resumo": "",
-      "publicado_em": "2026-09-16T12:00:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": true,
-      "score": 26,
-      "tags": [
-        "acao",
-        "droga"
-      ],
-      "coletado_em": "2026-09-17T12:26:20-03:00"
-    },
-    {
-      "id": "abf5aec9ce46e068",
-      "fonte_id": "governo_federal",
-      "fonte_nome": "Governo Federal",
-      "titulo": "Passageiro indisciplinado pode ficar até um ano sem embarcar em voos domésticos",
-      "link": "https://agenciagov.ebc.com.br/noticias/202609/passageiro-indisciplinado-pode-ficar-ate-um-ano-sem-embarcar-em-voos-domesticos",
-      "resumo": "",
-      "publicado_em": "2026-09-16T16:25:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-17T12:26:20-03:00"
-    },
-    {
-      "id": "f1d77cbf03d4be27",
-      "fonte_id": "governo_federal",
-      "fonte_nome": "Governo Federal",
-      "titulo": "Compras de milho preveem até 224 mil toneladas para formação de estoques",
-      "link": "https://agenciagov.ebc.com.br/noticias/202609/compras-de-milho-preveem-ate-224-mil-toneladas-para-formacao-de-estoques",
-      "resumo": "",
-      "publicado_em": "2026-09-16T16:13:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-09-16T19:29:52-03:00"
-    },
-    {
-      "id": "a0ca22946db4778e",
-      "fonte_id": "governo_federal",
-      "fonte_nome": "Governo Federal",
-      "titulo": "Prova Nacional Docente 2026: entenda como funciona a prova",
-      "link": "https://agenciagov.ebc.com.br/noticias/202609/prova-nacional-docente-2026-entenda-como-funciona-a-prova",
-      "resumo": "",
-      "publicado_em": "2026-09-16T15:24:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-16T16:22:03-03:00"
-    },
-    {
-      "id": "6aefc804c26b757c",
-      "fonte_id": "governo_federal",
-      "fonte_nome": "Governo Federal",
-      "titulo": "Segurança digital: como proteger crianças e adolescentes no ambiente online",
-      "link": "https://agenciagov.ebc.com.br/noticias/202609/seguranca-digital-como-proteger-criancas-e-adolescentes-no-ambiente-online",
-      "resumo": "",
-      "publicado_em": "2026-09-16T14:51:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-16T16:22:03-03:00"
-    },
-    {
-      "id": "c10e8e3cfb66f4b4",
-      "fonte_id": "governo_federal",
-      "fonte_nome": "Governo Federal",
-      "titulo": "Censo da População em Situação de Rua tem prova-piloto em Goiânia",
-      "link": "https://agenciagov.ebc.com.br/noticias/202609/censo-da-populacao-em-situacao-de-rua-tem-prova-piloto-em-goiania",
-      "resumo": "",
-      "publicado_em": "2026-09-16T11:43:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-09-16T14:48:28-03:00"
-    },
-    {
-      "id": "9be540436b4bad5e",
-      "fonte_id": "governo_federal",
-      "fonte_nome": "Governo Federal",
-      "titulo": "Veja quais condutas de passageiros são consideradas indisciplina em voo na nova regra",
-      "link": "https://agenciagov.ebc.com.br/noticias/202609/comeca-a-vigorar-norma-que-responsabiliza-passageiros-indisciplinados",
-      "resumo": "",
-      "publicado_em": "2026-09-16T11:30:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-16T12:20:19-03:00"
-    },
-    {
-      "id": "520dc09e31c6796c",
-      "fonte_id": "governo_federal",
-      "fonte_nome": "Governo Federal",
-      "titulo": "Sancionado o Regime Especial de Tributação para Serviços de Datacenter",
-      "link": "https://agenciagov.ebc.com.br/noticias/202609/regime-especial-de-tributacao-para-servicos-de-datacenter-e-sancionado",
-      "resumo": "",
-      "publicado_em": "2026-09-16T11:04:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-09-16T12:20:19-03:00"
-    },
-    {
-      "id": "1d3146676e898aa2",
-      "fonte_id": "governo_federal",
-      "fonte_nome": "Governo Federal",
-      "titulo": "Exército Brasileiro conduz exercício de defesa cibernética entre delegações sul-americanas",
-      "link": "https://agenciagov.ebc.com.br/noticias/202609/exercito-brasileiro-conduz-exercicio-combinado-de-defesa-cibernetica",
-      "resumo": "",
-      "publicado_em": "2026-09-16T10:12:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-16T12:20:19-03:00"
-    },
-    {
-      "id": "30e95bd3ab65a7c4",
-      "fonte_id": "governo_federal",
-      "fonte_nome": "Governo Federal",
-      "titulo": "Trilha Verde da Maria Fumaça valoriza patrimônio histórico e turismo de experiência em MG",
-      "link": "https://agenciagov.ebc.com.br/noticias/202609/trilha-verde-da-maria-fumaca-valoriza-patrimonio-historico-natureza-e-turismo-de-experiencia-em-minas-gerais",
-      "resumo": "",
-      "publicado_em": "2026-09-16T08:58:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-16T12:20:19-03:00"
-    },
-    {
-      "id": "1b96acf232589fdb",
-      "fonte_id": "fazenda",
-      "fonte_nome": "Ministério da Fazenda",
-      "titulo": "Regime Especial de Tributação para Serviços de Datacenter é sancionado",
-      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/setembro/regime-especial-de-tributacao-para-servicos-de-datacenter-e-sancionado",
-      "resumo": "",
-      "publicado_em": "2026-09-16T12:00:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": true,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-09-16T12:20:19-03:00"
-    },
-    {
-      "id": "7ec70af6910740c7",
-      "fonte_id": "fazenda",
-      "fonte_nome": "Ministério da Fazenda",
-      "titulo": "Na China, Brasil avança em parceria estratégica em mercados de carbono e realiza agendas bilaterais com parceiros",
-      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/setembro/na-china-brasil-avanca-em-parceria-estrategica-em-mercados-de-carbono-e-realiza-agendas-bilaterais-com-parceiros",
-      "resumo": "",
-      "publicado_em": "2026-09-16T12:00:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": true,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-17T12:26:20-03:00"
-    },
-    {
-      "id": "172536feb6d052ab",
-      "fonte_id": "cvm",
-      "fonte_nome": "CVM",
-      "titulo": "Técnicos da CVM finalizam proposta de piloto para testar tokenização no mercado de capitais",
-      "link": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/tecnicos-da-cvm-finalizam-proposta-de-piloto-para-testar-tokenizacao-no-mercado-de-capitais",
-      "resumo": "",
-      "publicado_em": "2026-09-16T12:00:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": true,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-09-16T14:48:28-03:00"
-    },
-    {
-      "id": "bd7ea2f59a195c75",
-      "fonte_id": "cvm",
-      "fonte_nome": "CVM",
-      "titulo": "CVM aplica multas que somam mais de R$ 200 milhões em caso envolvendo Banco Master",
-      "link": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/cvm-aplica-multas-que-somam-mais-de-r-200-milhoes-em-caso-envolvendo-banco-master",
-      "resumo": "",
-      "publicado_em": "2026-09-16T12:00:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": true,
-      "score": 50,
-      "tags": [
-        "multa"
-      ],
-      "coletado_em": "2026-09-16T19:29:52-03:00"
-    },
-    {
-      "id": "53391f6c4ed7bad7",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Eliziane propõe acréscimo do salário-maternidade para mães de gêmeos",
-      "link": "https://www.congressoemfoco.com.br/noticia/122338/eliziane-propoe-acrescimo-do-salario-maternidade-para-maes-de-gemeos",
-      "resumo": "Proposta prevê adicional de 50% para gêmeos e de 100% para trigêmeos ou mais, diante dos custos e cuidados após o parto.",
-      "publicado_em": "2026-09-16T19:53:20-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 50,
-      "tags": [
-        "adi"
-      ],
-      "coletado_em": "2026-09-19T18:57:26-03:00"
-    },
-    {
-      "id": "f34097acd574ef70",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "\"Me recuso a ir numa igreja falar de política\", diz Lula a pastores",
-      "link": "https://www.congressoemfoco.com.br/noticia/122337/me-recuso-a-ir-numa-igreja-falar-de-politica--diz-lula-a-pastores",
-      "resumo": "Em encontro com pastores, presidente afirmou que atividades eleitorais devem ficar fora das igrejas em respeito à fé dos frequentadores.",
-      "publicado_em": "2026-09-16T19:12:56-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-16T19:29:52-03:00"
-    },
-    {
-      "id": "9f95ec9dbba0eca7",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Lula sanciona Política Nacional de Minerais Críticos e Estratégicos",
-      "link": "https://www.congressoemfoco.com.br/noticia/122336/lula-sanciona-politica-nacional-de-minerais-criticos-e-estrategicos",
-      "resumo": "Lei prevê incentivos à transformação de minerais no Brasil e instrumentos para reforçar soberania mineral e desenvolvimento tecnológico.",
-      "publicado_em": "2026-09-16T18:22:06-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-09-16T19:29:52-03:00"
-    },
-    {
-      "id": "5819b4232c3905b6",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Gleisi aciona TSE por retirada de conteúdo contra voto feminino",
-      "link": "https://www.congressoemfoco.com.br/noticia/122335/gleisi-aciona-tse-por-retirada-de-conteudo-contra-voto-feminino",
-      "resumo": "Deputada argumenta que conteúdos contra a autonomia do voto feminino podem configurar violência política e pede ação urgente do TSE.",
-      "publicado_em": "2026-09-16T17:52:10-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-09-16T19:29:52-03:00"
-    },
-    {
-      "id": "f1e61b5b5125b43b",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Deputado do PSDB perde mandato por infidelidade partidária",
-      "link": "https://www.congressoemfoco.com.br/noticia/122334/deputado-do-psdb-perde-mandato-por-infidelidade-partidaria",
-      "resumo": "Substituto de Odair Cunha, Glaycon Franco havia trocado de sigla durante a janela partidária ainda na condição de suplente.",
-      "publicado_em": "2026-09-16T17:11:03-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-16T19:29:52-03:00"
-    },
-    {
-      "id": "8c6a45c90edbb57c",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Projeto prevê participação popular no destino de emendas",
-      "link": "https://www.congressoemfoco.com.br/noticia/122333/projeto-preve-participacao-popular-no-destino-de-emendas",
-      "resumo": "Proposta de Erika Kokay prevê que a população decida como serão usados recursos de parte das emendas parlamentares destinadas a investimentos.",
-      "publicado_em": "2026-09-16T16:33:25-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 54,
-      "tags": [
-        "recurso",
-        "acao"
-      ],
-      "coletado_em": "2026-09-20T11:30:53-03:00"
-    },
-    {
-      "id": "4065b2a1bafca472",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Trump acusa Brasil de \"falhar\" em confronto contra facções criminosas",
-      "link": "https://www.congressoemfoco.com.br/noticia/122332/trump-acusa-brasil-de-falhar-em-confronto-contra-faccoes-criminosas",
-      "resumo": "Casa Branca aponta PCC e CV como ameaça internacional e amplia pressão sobre o Brasil por medidas mais duras contra as facções.",
-      "publicado_em": "2026-09-16T16:25:14-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-16T19:29:52-03:00"
-    },
-    {
-      "id": "9a5a98024da38050",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "\"Toma seu Careca, toma seu Vorcaro\": Jardim critica polarização",
-      "link": "https://www.congressoemfoco.com.br/noticia/122331/toma-seu-careca-toma-seu-vorcaro--jardim-critica-polarizacao",
-      "resumo": "Coordenador de mobilização de Caiado diz que ataques dominam campanha, vê eleição contaminada pela crise no STF e critica empobrecimento do debate político.",
-      "publicado_em": "2026-09-16T16:16:21-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-09-17T12:26:20-03:00"
-    },
-    {
-      "id": "3eddc31e2592a2cc",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Vice-presidente da FPA cobra avanço na renegociação das dívidas rurais",
-      "link": "https://www.congressoemfoco.com.br/noticia/122330/vice-presidente-da-fpa-cobra-avanco-na-renegociacao-das-dividas-rurais",
-      "resumo": "Arnaldo Jardim afirma que medidas em vigor ainda não atendem produtores afetados por perdas de safra e defende reforço do seguro rural e retomada das negociações com o governo.",
-      "publicado_em": "2026-09-16T16:12:30-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-09-17T12:26:20-03:00"
-    },
-    {
-      "id": "928bd632b761cd26",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Relator dos minerais críticos quer capital externo e indústria no país",
-      "link": "https://www.congressoemfoco.com.br/noticia/122329/relator-dos-minerais-criticos-quer-capital-externo-e-industria-no-pais",
-      "resumo": "Relator da nova lei defende investimentos de Estados Unidos, China e outros países, mas diz que o Brasil não pode se limitar a exportar commodities minerais e importar produtos de maior valor agregado.",
-      "publicado_em": "2026-09-16T16:02:40-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-17T12:26:20-03:00"
-    },
-    {
-      "id": "6e7bcd28674392db",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "LGPD no B2B: quem deve comprovar a origem dos dados pessoais?",
-      "link": "https://www.congressoemfoco.com.br/artigo/122328/lgpd-no-b2b-quem-deve-comprovar-a-origem-dos-dados-pessoais",
-      "resumo": "A obrigação de demonstrar a origem dos dados pessoais e os deveres de empresas e plataformas diante dos princípios da transparência, responsabilização e prestação de contas previstos na LGPD.",
-      "publicado_em": "2026-09-16T15:45:39-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 62,
-      "tags": [
-        "lgpd",
-        "acao"
-      ],
-      "coletado_em": "2026-09-16T19:29:52-03:00"
-    },
-    {
-      "id": "8cf4aa4aac951aec",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Do PIS/Cofins ao IBS/CBS: impactos nas administradoras de bens",
-      "link": "https://www.congressoemfoco.com.br/artigo/122326/do-pis-cofins-ao-ibs-cbs-impactos-nas-administradoras-de-bens",
-      "resumo": "Tributação incidente sobre estruturas societárias sofreu impacto significativo no que se refere à respectiva carga tributária.",
-      "publicado_em": "2026-09-16T15:26:13-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 70,
-      "tags": [
-        "ibs",
-        "cbs",
-        "acao"
-      ],
-      "coletado_em": "2026-09-16T19:29:52-03:00"
-    },
-    {
-      "id": "f36037c86ce459ab",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Na reta final, ao menos 16 candidatos ao Senado trocaram suplentes",
-      "link": "https://www.congressoemfoco.com.br/noticia/122325/na-reta-final-ao-menos-16-candidatos-ao-senado-trocaram-suplentes",
-      "resumo": "Mudanças ocorreram em ao menos oito Estados; prazo para substituições terminou em 14 de setembro. Veja as alterações nas chapas.",
-      "publicado_em": "2026-09-16T14:57:11-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 52,
-      "tags": [
-        "prazo"
-      ],
-      "coletado_em": "2026-09-17T14:48:52-03:00"
-    },
-    {
-      "id": "8de6a36cb8746703",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Erika Kokay quer proibir familiares como suplentes de vaga no Senado",
-      "link": "https://www.congressoemfoco.com.br/noticia/122324/erika-kokay-quer-proibir-familiares-como-suplentes-de-vaga-no-senado",
-      "resumo": "Deputada disputa vaga na Casa contra Michelle Bolsonaro (PL) e Bia Kicis (PL), ambas com familiares na chapa.",
-      "publicado_em": "2026-09-16T14:55:59-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-16T16:22:03-03:00"
-    },
-    {
-      "id": "c905adfd242e5e69",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Proteger o professor não é proibir que ele seja ajudado",
-      "link": "https://www.congressoemfoco.com.br/artigo/122323/proteger-o-professor-nao-e-proibir-que-ele-seja-ajudado",
-      "resumo": "Antes de homologar as diretrizes sobre IA, o MEC precisa separar assistência de decisão e explicar o que acontece com os programas públicos que já corrigem redações.",
-      "publicado_em": "2026-09-16T14:39:14-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 52,
-      "tags": [
-        "decisao"
-      ],
-      "coletado_em": "2026-09-16T16:22:03-03:00"
-    },
-    {
-      "id": "1b436d16b5b543e8",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Deputado propõe pena de até seis anos para corrupção no setor privado",
-      "link": "https://www.congressoemfoco.com.br/noticia/122322/deputado-propoe-pena-de-ate-seis-anos-para-corrupcao-no-setor-privado",
-      "resumo": "Proposta alcança atividades econômicas, empresariais, financeiras, comerciais, associativas e profissionais.",
-      "publicado_em": "2026-09-16T14:36:16-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-16T16:22:03-03:00"
-    },
-    {
-      "id": "14cbe2d39256399d",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Lula afirma que Moraes prestou \"grandes serviços à democracia\" no TSE",
-      "link": "https://www.congressoemfoco.com.br/noticia/122321/lula-afirma-que-moraes-prestou-grandes-servicos-a-democracia-no-tse",
-      "resumo": "Presidente relembra embates de Moraes com Bolsonaro nas eleições de 2022 e defende investigação com ampla defesa.",
-      "publicado_em": "2026-09-16T14:31:39-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-09-16T14:48:28-03:00"
-    },
-    {
-      "id": "b5fed2d67ff364f3",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "O Supremo pode ser juiz de sua própria crise?",
-      "link": "https://www.congressoemfoco.com.br/artigo/122320/o-supremo-pode-ser-juiz-de-sua-propria-crise",
-      "resumo": "Episódio mostra a necessidade de critérios objetivos para julgar casos que alcançam integrantes do próprio Tribunal.",
-      "publicado_em": "2026-09-16T14:24:41-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 50,
-      "tags": [
-        "julga"
-      ],
-      "coletado_em": "2026-09-16T14:48:28-03:00"
-    },
-    {
-      "id": "9b197748c292ad2e",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Por que cuidar de São Paulo começa pelo olhar de bairro",
-      "link": "https://www.congressoemfoco.com.br/artigo/122319/por-que-cuidar-de-sao-paulo-comeca-pelo-olhar-de-bairro",
-      "resumo": "Em uma cidade com as dimensões de São Paulo, olhar de perto não significa perder de vista o conjunto. É uma condição para cuidar melhor dele.",
-      "publicado_em": "2026-09-16T14:23:20-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-16T16:22:03-03:00"
-    },
-    {
-      "id": "911ae9f3b928b382",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "OAB reage a fala de Dino e critica \"criminalização da advocacia\"",
-      "link": "https://www.congressoemfoco.com.br/noticia/122318/oab-reage-a-fala-de-dino-e-critica-criminalizacao-da-advocacia",
-      "resumo": "Entidade critica declaração do ministro de que não existe venda de sentença sem advogado comprando.",
-      "publicado_em": "2026-09-16T14:18:18-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 66,
-      "tags": [
-        "acao",
-        "oab",
-        "advogado"
-      ],
-      "coletado_em": "2026-09-16T16:22:03-03:00"
-    },
-    {
-      "id": "be66ad7dbcd2218f",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Pessoas em situação de rua podem votar mesmo sem endereço fixo",
-      "link": "https://www.congressoemfoco.com.br/noticia/122316/pessoas-em-situacao-de-rua-podem-votar-mesmo-sem-endereco-fixo",
-      "resumo": "Justiça Eleitoral permite que vínculos afetivos, familiares, profissionais ou comunitários sejam usados para definir o domicílio eleitoral.",
-      "publicado_em": "2026-09-16T13:37:13-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-09-16T16:22:03-03:00"
-    },
-    {
-      "id": "438d857b6645d540",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Mais de mil candidaturas foram barradas; 73% estão em fase de recurso",
-      "link": "https://www.congressoemfoco.com.br/noticia/122315/mais-de-mil-candidaturas-foram-barradas-73-estao-em-fase-de-recurso",
-      "resumo": "Falhas formais e causas de inelegibilidade, como as previstas na Lei da Ficha Limpa, estão entre os principais motivos. TSE já analisou mais de 99% dos pedidos de registro de candidatura.",
-      "publicado_em": "2026-09-16T12:56:52-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 48,
-      "tags": [
-        "recurso"
-      ],
-      "coletado_em": "2026-09-16T14:48:28-03:00"
-    },
-    {
-      "id": "17f24a4f49bfaf3f",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Projeto permite acompanhar evolução patrimonial de autoridades",
-      "link": "https://www.congressoemfoco.com.br/noticia/122314/projeto-permite-acompanhar-evolucao-patrimonial-de-autoridades",
-      "resumo": "Informações deverão ser atualizadas anualmente e disponibilizadas em sistema que permita comparar a evolução dos bens ao longo do tempo.",
-      "publicado_em": "2026-09-16T12:18:33-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-19T13:51:50-03:00"
-    },
-    {
-      "id": "4d13343223916049",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Livro celebra dez anos de Ney Bello como desembargador do TRF-1",
-      "link": "https://www.congressoemfoco.com.br/noticia/122313/livro-celebra-dez-anos-de-ney-bello-como-desembargador-do-trf-1",
-      "resumo": "Coletânea reúne artigos sobre Direito Penal e Processual Penal e tem prefácio do ministro Alexandre de Moraes.",
-      "publicado_em": "2026-09-16T11:40:19-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-16T16:22:03-03:00"
-    },
-    {
-      "id": "27cf41a143e84a9d",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Deputado propõe assistência jurídica 24h a PMs e bombeiros militares",
-      "link": "https://www.congressoemfoco.com.br/noticia/122312/deputado-propoe-assistencia-juridica-24h-a-pms-e-bombeiros-militares",
-      "resumo": "Medida alcança procedimentos administrativos, investigações e processos ligados ao exercício da função.",
-      "publicado_em": "2026-09-16T11:26:03-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 46,
-      "tags": [
-        "processo"
-      ],
-      "coletado_em": "2026-09-19T15:24:36-03:00"
-    },
-    {
-      "id": "c3796e8ae3468c8d",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "PF mira Adail Filho em operação contra fraudes na prefeitura do pai",
-      "link": "https://www.congressoemfoco.com.br/noticia/122311/pf-mira-adail-filho-em-operacao-contra-fraudes-na-prefeitura-do-pai",
-      "resumo": "Adail Pinheiro, pai do deputado, foi afastado da administração pública.",
-      "publicado_em": "2026-09-16T11:25:52-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-09-16T12:20:19-03:00"
-    },
-    {
-      "id": "c0d4f85d22804191",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Projeto proíbe uso eleitoral de perfis com mais de 100 mil seguidores",
-      "link": "https://www.congressoemfoco.com.br/noticia/122310/projeto-proibe-uso-eleitoral-de-perfis-com-mais-de-100-mil-seguidores",
-      "resumo": "Medida veda propaganda, impulsionamento e collabs em contas de grande alcance durante o período eleitoral.",
-      "publicado_em": "2026-09-16T11:04:56-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-16T14:48:28-03:00"
-    },
-    {
-      "id": "c8334e8209e2e680",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Anvisa proíbe venda e uso da caneta emagrecedora T36 no Brasil",
-      "link": "https://www.congressoemfoco.com.br/noticia/122309/anvisa-proibe-venda-e-uso-da-caneta-emagrecedora-t36-no-brasil",
-      "resumo": "Produto à base de tirzepatida, fabricado no Paraguai, não tem registro sanitário nem teve segurança e eficácia avaliadas no país.",
-      "publicado_em": "2026-09-16T10:28:20-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-16T12:20:19-03:00"
-    },
-    {
-      "id": "b7b80f08cd7eb7db",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "\"O Supremo sem os ministros de Lula, tem solução\", diz Flávio",
-      "link": "https://www.congressoemfoco.com.br/noticia/122308/o-supremo-sem-os-ministros-de-lula-tem-solucao--diz-flavio",
-      "resumo": "Presidenciável acusa indicados por Lula de tentar blindar Moraes e promete nomear cinco ministros para a Corte se eleito.",
-      "publicado_em": "2026-09-16T08:53:52-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-16T12:20:19-03:00"
-    },
-    {
-      "id": "c9e359c01610393b",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Lula chama adversários de \"mequetrefes\": \"olha o meu vice e o deles\"",
-      "link": "https://www.congressoemfoco.com.br/noticia/122307/lula-chama-adversarios-de-mequetrefes--olha-o-meu-vice-e-o-deles",
-      "resumo": "Candidato à reeleição compara sua chapa às dos concorrentes, elogia Geraldo Alckmin e diz que pretende \"fazer muito mais\" em eventual quarto mandato.",
-      "publicado_em": "2026-09-16T08:33:27-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-16T12:20:19-03:00"
-    },
-    {
-      "id": "d357aa96b10647eb",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Após sessão do STF, Nikolas convoca manifestação",
-      "link": "https://www.congressoemfoco.com.br/noticia/122306/apos-sessao-do-stf-nikolas-convoca-manifestacao",
-      "resumo": "Em vídeo, Nikolas Ferreira afirmou que o país precisa recuperar o \"sentimento de 2016\".",
-      "publicado_em": "2026-09-16T08:20:46-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-09-16T12:20:19-03:00"
-    },
-    {
-      "id": "bda4c8bcf8bd20bf",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Master: Lula acusa Mendonça de soltar só o que \"interessava a ele\"",
-      "link": "https://www.congressoemfoco.com.br/noticia/122305/master-lula-acusa-mendonca-de-soltar-so-o-que-interessava-a-ele",
-      "resumo": "Presidente critica Mendonça, defende abertura dos sigilos do caso Master e questiona por que Toffoli e Nunes Marques não participaram do julgamento no STF.",
-      "publicado_em": "2026-09-16T07:58:19-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 62,
-      "tags": [
-        "julgamento",
-        "julga"
-      ],
-      "coletado_em": "2026-09-16T12:20:19-03:00"
-    },
-    {
-      "id": "939b014131172617",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "iFood anuncia no MOVE investimento recorde de R$ 24 bilhões no Brasil",
-      "link": "https://www.congressoemfoco.com.br/noticia/122304/ifood-anuncia-no-move-investimento-recorde-de-r-24-bilhoes-no-brasil",
-      "resumo": "Recursos serão destinados à expansão do delivery, tecnologia, crédito para restaurantes e novas frentes de negócios.",
-      "publicado_em": "2026-09-16T07:56:51-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 48,
-      "tags": [
-        "recurso"
-      ],
-      "coletado_em": "2026-09-16T12:20:19-03:00"
-    },
-    {
-      "id": "125334e32dde9ccf",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Lula promete reforma do Judiciário e cobra \"critério de moralização\"",
-      "link": "https://www.congressoemfoco.com.br/noticia/122302/lula-promete-reforma-do-judiciario-e-cobra-criterio-de-moralizacao",
-      "resumo": "Presidente diz que integrantes do Judiciário \"não podem querer ficar ricos\" e defende mudanças nas regras de escolha e permanência de magistrados.",
-      "publicado_em": "2026-09-16T07:26:20-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-09-16T12:20:19-03:00"
-    },
-    {
-      "id": "30b0d323cf72fd71",
-      "fonte_id": "cnj",
-      "fonte_nome": "CNJ",
-      "titulo": "TRT-CE define rodízio da coleta seletiva entre associações de catadores",
-      "link": "https://www.cnj.jus.br/trt-ce-define-rodizio-da-coleta-seletiva-entre-associacoes-de-catadores/",
-      "resumo": "O Tribunal Regional do Trabalho da 7ª Região (TRT-CE) definiu, em sessão pública realizada nesta quinta-feira (3/9), a ordem de rodízio das associações e cooperativas de catadores credenciadas para a prestação de serviços de coleta seletiva. Cada entidade ficará responsável pelo serviço por quatro m",
-      "publicado_em": "2026-09-16T12:00:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": true,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-09-16T12:20:19-03:00"
-    },
-    {
-      "id": "e96d47bcb17e31d8",
-      "fonte_id": "cnj",
-      "fonte_nome": "CNJ",
-      "titulo": "CNJ destaca prevenção e liberdade de escolha em capacitação contra assédio eleitoral",
-      "link": "https://www.cnj.jus.br/cnj-destaca-prevencao-e-liberdade-de-escolha-em-capacitacao-contra-assedio-eleitoral/",
-      "resumo": "O reconhecimento, a prevenção e o enfrentamento de situações de assédio eleitoral são abordados em minicurso gratuito sobre o tema oferecido pelo Conselho Nacional de Justiça (CNJ) nesta quarta-feira (16/9). Apesar de ter como principal objetivo capacitar servidores e servidoras do Poder Judiciário,",
-      "publicado_em": "2026-09-16T12:00:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": true,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-09-16T19:29:52-03:00"
-    },
-    {
-      "id": "6d5776a38e9c8794",
-      "fonte_id": "cnj",
-      "fonte_nome": "CNJ",
-      "titulo": "Estados se mobilizam para implantar Agenda Justiça Juvenil no sistema socioeducativo",
-      "link": "https://www.cnj.jus.br/estados-se-mobilizam-para-implantar-agenda-justica-juvenil-no-sistema-socioeducativo/",
-      "resumo": "O Conselho Nacional de Justiça promove reuniões com representantes dos tribunais em cada unidade da federação para monitorar planos de ação da Agenda Justiça Juvenil, criada pelo CNJ para qualificar a atuação do Judiciário no sistema socioeducativo. O acompanhamento é conduzido pelo Departamento de ",
-      "publicado_em": "2026-09-16T12:00:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": true,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-09-17T12:26:20-03:00"
-    },
-    {
-      "id": "5f7e760a65471ecc",
-      "fonte_id": "cnj",
-      "fonte_nome": "CNJ",
-      "titulo": "Delegação de Timor-Leste conhece ações da Justiça brasileira de atenção à mulher",
-      "link": "https://www.cnj.jus.br/delegacao-de-timor-leste-conhece-acoes-da-justica-brasileira-de-atencao-a-mulher/",
-      "resumo": "O Conselho Nacional de Justiça (CNJ) e a Defensoria Pública da União (DPU) receberam, nesta quarta-feira (16/9), uma delegação da Defensoria Pública de Timor-Leste para ações de cooperação internacional bilateral. A reunião, realizada na sede do CNJ, em Brasília, foi conduzida pela conselheira do CN",
-      "publicado_em": "2026-09-16T12:00:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": true,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-09-17T14:48:52-03:00"
-    },
-    {
-      "id": "443607b5f691c62c",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Projeto prioriza armazenagem de hortifrutis em programas federais de infraestrutura",
-      "link": "https://www.camara.leg.br/noticias/1302605-projeto-prioriza-armazenagem-de-hortifrutis-em-programas-federais-de-infraestrutura",
-      "resumo": "",
-      "publicado_em": "2026-09-16T20:06:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-17T12:26:20-03:00"
-    },
-    {
-      "id": "a478acc5b954db5d",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Nova lei cria a Política Nacional de Minerais Críticos e Estratégicos",
-      "link": "https://www.camara.leg.br/noticias/1305164-nova-lei-cria-a-politica-nacional-de-minerais-criticos-e-estrategicos",
-      "resumo": "",
-      "publicado_em": "2026-09-16T19:50:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-17T12:26:20-03:00"
-    },
-    {
-      "id": "e084597f78b82ca2",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Projeto limita anuidade da OAB e de outros conselhos de classe a até R$ 250",
-      "link": "https://www.camara.leg.br/noticias/1303782-projeto-limita-anuidade-da-oab-e-de-outros-conselhos-de-classe-a-ate-r-250",
-      "resumo": "",
-      "publicado_em": "2026-09-16T18:44:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 50,
-      "tags": [
-        "oab"
-      ],
-      "coletado_em": "2026-09-16T19:29:52-03:00"
-    },
-    {
-      "id": "9f199061a6792b9f",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Projeto estende a institutos estaduais de pesquisa agropecuária a isenção de taxas já concedida à Embrapa",
-      "link": "https://www.camara.leg.br/noticias/1304996-projeto-estende-a-institutos-estaduais-de-pesquisa-agropecuaria-a-isencao-de-taxas-ja-concedida-a-embrapa",
-      "resumo": "",
-      "publicado_em": "2026-09-16T17:58:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-16T19:29:52-03:00"
-    },
-    {
-      "id": "0c30d94d6a36a235",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Comissão aprova criação de datas comemorativas e homenagens a eventos e figuras históricas",
-      "link": "https://www.camara.leg.br/noticias/1305025-comissao-aprova-criacao-de-datas-comemorativas-e-homenagens-a-eventos-e-figuras-historicas",
-      "resumo": "",
-      "publicado_em": "2026-09-16T17:23:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 38,
-      "tags": [
-        "aprova",
-        "acao",
-        "comemora"
-      ],
-      "coletado_em": "2026-09-16T19:29:52-03:00"
-    },
-    {
-      "id": "6dc0df4f3aa8c971",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Projeto proíbe uso de recursos da União para hospedagem de luxo de autoridades",
-      "link": "https://www.camara.leg.br/noticias/1303514-projeto-proibe-uso-de-recursos-da-uniao-para-hospedagem-de-luxo-de-autoridades",
-      "resumo": "",
-      "publicado_em": "2026-09-16T16:16:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 48,
-      "tags": [
-        "recurso"
-      ],
-      "coletado_em": "2026-09-16T16:22:03-03:00"
-    },
-    {
-      "id": "383bba048ea4e1eb",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Lei que cria exceções a regras fiscais em 2026 é sancionada com veto",
-      "link": "https://www.camara.leg.br/noticias/1304952-lei-que-cria-excecoes-a-regras-fiscais-em-2026-e-sancionada-com-veto",
-      "resumo": "",
-      "publicado_em": "2026-09-16T16:12:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 52,
-      "tags": [
-        "sancionada"
-      ],
-      "coletado_em": "2026-09-16T16:22:03-03:00"
-    },
-    {
-      "id": "994cb8e5575d5d3b",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Projeto aumenta pena para lesão corporal e homicídio causados por drones",
-      "link": "https://www.camara.leg.br/noticias/1304705-projeto-aumenta-pena-para-lesao-corporal-e-homicidio-causados-por-drones",
-      "resumo": "",
-      "publicado_em": "2026-09-16T16:06:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-16T16:22:03-03:00"
-    },
-    {
-      "id": "b109bb4b8306ab8f",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Nova lei cria incentivo fiscal para instalação de datacenters no Brasil",
-      "link": "https://www.camara.leg.br/noticias/1304932-nova-lei-cria-incentivo-fiscal-para-instalacao-de-datacenters-no-brasil",
-      "resumo": "",
-      "publicado_em": "2026-09-16T15:52:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-09-16T16:22:03-03:00"
-    },
-    {
-      "id": "4f6d773a79c75dd5",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Diretor de Comunicação da Câmara ressalta desafio de aproximar o Legislativo do cidadão",
-      "link": "https://www.camara.leg.br/noticias/1305022-diretor-de-comunicacao-da-camara-ressalta-desafio-de-aproximar-o-legislativo-do-cidadao",
-      "resumo": "",
-      "publicado_em": "2026-09-16T13:10:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-09-16T14:48:28-03:00"
-    },
-    {
-      "id": "f46d6e13fda35a16",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Lei cria política para diagnosticar e tratar doença pulmonar rara",
-      "link": "https://www.camara.leg.br/noticias/1304915-lei-cria-politica-para-diagnosticar-e-tratar-doenca-pulmonar-rara",
-      "resumo": "",
-      "publicado_em": "2026-09-16T12:28:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-16T14:48:28-03:00"
-    },
-    {
-      "id": "7aa430fd44b815a0",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Sem votação do Congresso, medida provisória dos mototaxistas perde validade",
-      "link": "https://www.camara.leg.br/noticias/1304911-sem-votacao-do-congresso-medida-provisoria-dos-mototaxistas-perde-validade",
-      "resumo": "",
-      "publicado_em": "2026-09-16T09:49:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 58,
-      "tags": [
-        "medida provisoria",
-        "acao"
-      ],
-      "coletado_em": "2026-09-16T12:20:19-03:00"
-    },
-    {
-      "id": "86b3a6757d06a88f",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Projeto exige temporizador em semáforos com fiscalização eletrônica",
-      "link": "https://www.camara.leg.br/noticias/1302638-projeto-exige-temporizador-em-semaforos-com-fiscalizacao-eletronica",
-      "resumo": "",
-      "publicado_em": "2026-09-16T09:19:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-09-16T12:20:19-03:00"
-    },
-    {
-      "id": "6a660e611c738057",
-      "fonte_id": "anpd",
-      "fonte_nome": "ANPD",
-      "titulo": "ECA Digital completa um ano e é marco na proteção de crianças e adolescentes na internet",
-      "link": "https://www.gov.br/anpd/pt-br/assuntos/noticias/eca-digital-completa-um-ano-e-e-marco-na-protecao-de-criancas-e-adolescentes-na-internet",
-      "resumo": "Lei abriu caminho para a ANPD regular e fiscalizar plataformas digitais para garantir segurança do público infantojuvenil na internet",
-      "publicado_em": "2026-09-16T20:27:59-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-17T12:26:20-03:00"
-    },
-    {
-      "id": "d3dd74c4afd283a8",
-      "fonte_id": "anpd",
-      "fonte_nome": "ANPD",
-      "titulo": "Servidores da ANPD participam de curso de formação promovido em parceria com a EGI",
-      "link": "https://www.gov.br/anpd/pt-br/assuntos/noticias/servidores-anpd-curso-formacao-egi",
-      "resumo": "Curso presencial reuniu mais de 40 participantes para discutir os desafios técnicos e políticos da Internet e suas relações com a proteção de dados e os direitos fundamentais",
-      "publicado_em": "2026-09-16T17:33:00-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 60,
-      "tags": [
-        "protecao de dados",
-        "acao"
-      ],
-      "coletado_em": "2026-10-27T13:12:35-03:00"
-    },
-    {
-      "id": "5a962d5af6ecd456",
-      "fonte_id": "anpd",
-      "fonte_nome": "ANPD",
-      "titulo": "Projeto Sandbox Regulatório de IA da ANPD é finalista de prêmio internacional",
-      "link": "https://www.gov.br/anpd/pt-br/assuntos/noticias/projeto-sandbox-regulatorio-de-ia-da-anpd-e-finalista-de-premio-internacional",
-      "resumo": "Iniciativa pioneira da Agência concorre na edição 2026 do Global Privacy and Data Protection Awards e disputa também a categoria de voto popular",
-      "publicado_em": "2026-09-16T09:19:53-03:00",
-      "dia": "2026-09-16",
-      "data_estimada": false,
-      "score": 28,
-      "tags": [
-        "premio"
-      ],
-      "coletado_em": "2026-09-16T12:20:19-03:00"
     }
   ]
 }
