@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-17T11:00:03-03:00",
+  "gerado_em": "2026-12-17T13:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -161,7 +161,7 @@
     {
       "id": "senado",
       "status": "ok",
-      "itens": 18,
+      "itens": 19,
       "erro": null
     },
     {
@@ -349,6 +349,69 @@
       "coletado_em": "2026-12-17T11:00:03-03:00"
     },
     {
+      "id": "7bc6f45b0db0490e",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "Presidência e CGJ apresentam ao OE as principais realizações de 2026",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116356&pagina=1",
+      "resumo": "Ação atende Art. 26, II, r do Regimento Interno.\n \n\tO presidente do Tribunal de Justiça de São Paulo, desembargador Francisco Eduardo Loureiro, em atendimento ao",
+      "publicado_em": "2026-12-17T12:00:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-17T13:00:03-03:00"
+    },
+    {
+      "id": "3537105b2812c679",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "Daps promove reflexão sobre estatuto da pessoa idosa e etarismo",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116342&pagina=1",
+      "resumo": "Bem-estar e disposição ao envelhecer.\n \n\tA Diretoria de Apoio aos Servidores (Daps) do Tribunal de Justiça de São Paulo, em parceria com a Secretaria de",
+      "publicado_em": "2026-12-17T12:00:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-17T13:00:03-03:00"
+    },
+    {
+      "id": "a2d5497fb5932109",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Dosimetria: STF inicia recálculo das penas dos condenados por atos contra o Estado Democrático de Direito",
+      "link": "https://noticias.stf.jus.br/postsnoticias/dosimetria-stf-inicia-recalculo-das-penas-dos-condenados-por-atos-contra-o-estado-democratico-de-direito/",
+      "resumo": "O critério para análise foi para as pessoas que estão presas e àquelas condenadas a penas menores",
+      "publicado_em": "2026-12-17T12:27:40-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 60,
+      "tags": [
+        "condenada",
+        "condenado"
+      ],
+      "coletado_em": "2026-12-17T13:00:03-03:00"
+    },
+    {
+      "id": "395ff8eb69a9f777",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Acordo no STF prevê aumento gradual do limite orçamentário da Defensoria Pública da União",
+      "link": "https://noticias.stf.jus.br/postsnoticias/acordo-no-stf-preve-aumento-gradual-do-limite-orcamentario-da-defensoria-publica-da-uniao/",
+      "resumo": "Medida busca ampliar a presença da instituição no território nacional e garantir à população o acesso à assistência jurídica gratuita",
+      "publicado_em": "2026-12-17T12:25:32-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-17T13:00:03-03:00"
+    },
+    {
       "id": "86bf28f26857bdc6",
       "fonte_id": "stf",
       "fonte_nome": "STF",
@@ -363,6 +426,97 @@
         "adi"
       ],
       "coletado_em": "2026-12-17T11:00:03-03:00"
+    },
+    {
+      "id": "343cd987f1fa128d",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "CDH aprova protocolo para atendimento a mulheres vítimas de violência",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/cdh-aprova-protocolo-para-atendimento-a-mulheres-vitimas-de-violencia",
+      "resumo": "",
+      "publicado_em": "2026-12-17T12:51:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-17T13:00:03-03:00"
+    },
+    {
+      "id": "34c86e99e2c31915",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Izalci cobra votação de medida provisória que proíbe bets",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/izalci-cobra-votacao-de-medida-provisoria-que-proibe-bets",
+      "resumo": "",
+      "publicado_em": "2026-12-17T12:45:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "medida provisoria",
+        "acao"
+      ],
+      "coletado_em": "2026-12-17T13:00:03-03:00"
+    },
+    {
+      "id": "a38bd001d7e1b0b1",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Girão propõe restringir sessões remotas no Senado",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/girao-propoe-restringir-sessoes-remotas-no-senado",
+      "resumo": "",
+      "publicado_em": "2026-12-17T12:35:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-17T13:00:03-03:00"
+    },
+    {
+      "id": "b3b5abdf10d8df2c",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Em despedida, Soraya Thronicke destaca atuação em defesa das mulheres",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/em-despedida-soraya-thronicke-destaca-atuacao-em-defesa-das-mulheres",
+      "resumo": "",
+      "publicado_em": "2026-12-17T12:35:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-17T13:00:03-03:00"
+    },
+    {
+      "id": "158de458b67baa0b",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Crédito rural para energia solar volta à Câmara",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/credito-rural-para-energia-solar-volta-a-camara",
+      "resumo": "",
+      "publicado_em": "2026-12-17T12:08:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-17T13:00:03-03:00"
+    },
+    {
+      "id": "cde44e0c85e23789",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Roberta Acioly pede continuidade de projetos em despedida do Senado",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/roberta-acioly-pede-continuidade-de-projetos-em-despedida-do-senado",
+      "resumo": "",
+      "publicado_em": "2026-12-17T11:00:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-17T13:00:03-03:00"
     },
     {
       "id": "070c43e6cab09e13",
@@ -701,6 +855,50 @@
       "coletado_em": "2026-12-17T08:00:03-03:00"
     },
     {
+      "id": "b2ccdd91978cfbae",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Receita Federal comenta nesta sexta-feira (18/12) a arrecadação do mês de novembro",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-comenta-nesta-sexta-feira-18-12-a-arrecadacao-do-mes-de-novembro",
+      "resumo": "",
+      "publicado_em": "2026-12-17T12:27:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-17T13:00:03-03:00"
+    },
+    {
+      "id": "331d204ec50e31fd",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Receita Federal viabiliza transações tributárias de aproximadamente R$ 30 bilhões com os Grupos Americanas e Raízen",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-viabiliza-transacoes-tributarias-de-aproximadamente-r-30-bilhoes-com-os-grupos-americanas-e-raizen",
+      "resumo": "",
+      "publicado_em": "2026-12-17T12:11:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-17T13:00:03-03:00"
+    },
+    {
+      "id": "704b09c8031f7cc3",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Receita Federal recebe missão da OMA para fortalecimento do controle de bens sensíveis",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-recebe-missao-da-oma-para-fortalecimento-do-controle-de-bens-sensiveis",
+      "resumo": "",
+      "publicado_em": "2026-12-17T12:10:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-17T13:00:03-03:00"
+    },
+    {
       "id": "13528ad9b4e94d68",
       "fonte_id": "receita_federal",
       "fonte_nome": "Receita Federal",
@@ -713,6 +911,52 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-17T11:00:03-03:00"
+    },
+    {
+      "id": "749598eeedd9c517",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Lula entrega medalhas Oswaldo Cruz e celebra 15 anos da Força Nacional do SUS",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/lula-entrega-medalhas-oswaldo-cruz-e-torna-perene-a-forca-nacional-do-sus",
+      "resumo": "",
+      "publicado_em": "2026-12-17T10:58:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 22,
+      "tags": [
+        "medalha"
+      ],
+      "coletado_em": "2026-12-17T13:00:03-03:00"
+    },
+    {
+      "id": "737b8060ed7f1451",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "No fim de ano, Governo Federal mantém mobilização no combate a incêndios da Região Norte",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/governo-federal-segue-mobilizado-durante-o-fim-do-ano-no-combate-aos-incendios-no-oeste-do-para-e-no-amazonas",
+      "resumo": "",
+      "publicado_em": "2026-12-17T10:22:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-17T13:00:03-03:00"
+    },
+    {
+      "id": "56d5e9ad00da1d17",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Estudantes cotistas e do ProUni e universidades federais lideram as notas altas no Enamed",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/prounistas-e-cotistas-tem-desempenho-acima-da-media-no-enamed",
+      "resumo": "",
+      "publicado_em": "2026-12-17T09:23:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-17T13:00:03-03:00"
     },
     {
       "id": "73a599d98cf76f79",
@@ -731,6 +975,23 @@
       "coletado_em": "2026-12-17T11:00:03-03:00"
     },
     {
+      "id": "07d184c46a3f6b18",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Consulta pública sobre a Portaria de Atividades, Fontes e Gases será prorrogada",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/consulta-publica-sobre-a-portaria-de-atividades-fontes-e-gases-sera-prorrogada",
+      "resumo": "",
+      "publicado_em": "2026-12-17T12:00:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": true,
+      "score": 58,
+      "tags": [
+        "portaria",
+        "prorrogad"
+      ],
+      "coletado_em": "2026-12-17T13:00:03-03:00"
+    },
+    {
       "id": "6be18674093fc720",
       "fonte_id": "cvm",
       "fonte_nome": "CVM",
@@ -743,6 +1004,147 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-17T11:00:03-03:00"
+    },
+    {
+      "id": "89522972c4d67e4a",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Lula confirma que Padilha continuará à frente do Ministério da Saúde",
+      "link": "https://www.congressoemfoco.com.br/noticia/132572/lula-confirma-que-padilha-continuara-a-frente-do-ministerio-da-saude",
+      "resumo": "Ministro comanda a Pasta desde 10 de março de 2025, quando substituiu Nísia Trindade.",
+      "publicado_em": "2026-12-17T12:28:40-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "adi"
+      ],
+      "coletado_em": "2026-12-17T13:00:03-03:00"
+    },
+    {
+      "id": "74f856be35bffb45",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Eventos climáticos extremos exigem prevenção",
+      "link": "https://www.congressoemfoco.com.br/artigo/132570/eventos-climaticos-extremos-exigem-prevencao",
+      "resumo": "Congresso tem papel estratégico na destinação de recursos para reduzir riscos climáticos e proteger as populações mais vulneráveis.",
+      "publicado_em": "2026-12-17T12:08:33-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "recurso",
+        "acao"
+      ],
+      "coletado_em": "2026-12-17T13:00:03-03:00"
+    },
+    {
+      "id": "2b8cb15f6125af8f",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Lula sanciona lei que torna permanente a Força Nacional do SUS",
+      "link": "https://www.congressoemfoco.com.br/noticia/132569/lula-sanciona-lei-que-torna-permanente-a-forca-nacional-do-sus",
+      "resumo": "Medida estabelece as bases legais para a atuação de equipes especializadas na prevenção e no enfrentamento de emergências sanitárias.",
+      "publicado_em": "2026-12-17T11:55:52-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-17T13:00:03-03:00"
+    },
+    {
+      "id": "1d1a2b0c1f06ce6a",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "O tarifaço de Trump e os dois tabuleiros do poder",
+      "link": "https://www.congressoemfoco.com.br/artigo/132568/o-tarifaco-de-trump-e-os-dois-tabuleiros-do-poder",
+      "resumo": "Teoria dos jogos de dois níveis, de Robert Putnam, ajuda a compreender as negociações entre Brasil e Estados Unidos e seus efeitos domésticos.",
+      "publicado_em": "2026-12-17T11:34:27-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-17T13:00:03-03:00"
+    },
+    {
+      "id": "5421f707778c4187",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "O silêncio em torno do futuro da tarifa de água no Brasil",
+      "link": "https://www.congressoemfoco.com.br/artigo/132567/o-silencio-em-torno-do-futuro-da-tarifa-de-agua-no-brasil",
+      "resumo": "Entre a universalização do saneamento, a implementação da tarifa social e a Reforma Tributária, o Congresso Nacional precisa discutir os efeitos de uma nova estrutura tarifária.",
+      "publicado_em": "2026-12-17T11:22:30-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 64,
+      "tags": [
+        "reforma tributaria",
+        "acao"
+      ],
+      "coletado_em": "2026-12-17T13:00:03-03:00"
+    },
+    {
+      "id": "25148afef9fd19e3",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Sargento Gonçalves propõe criar \"bancada dos brancos\" na Câmara",
+      "link": "https://www.congressoemfoco.com.br/noticia/132566/sargento-goncalves-propoe-criar-bancada-dos-brancos-na-camara",
+      "resumo": "Deputado do PL mencionou a existência da Bancada Negra para justificar a sugestão.",
+      "publicado_em": "2026-12-17T11:17:12-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-17T13:00:03-03:00"
+    },
+    {
+      "id": "ae52f8dc07c74a9f",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Câmara cria Bancada Cristã com direito a voto na reunião de líderes",
+      "link": "https://www.congressoemfoco.com.br/noticia/132565/camara-cria-bancada-crista-com-direito-a-voto-na-reuniao-de-lideres",
+      "resumo": "Relator, Diego Garcia defendeu a representatividade dos parlamentares cristãos; texto foi aprovado em Plenário na noite de quarta-feira.",
+      "publicado_em": "2026-12-17T10:50:18-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "aprovado",
+        "aprova"
+      ],
+      "coletado_em": "2026-12-17T13:00:03-03:00"
+    },
+    {
+      "id": "1f228d5eb41628f2",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Vai ao Senado projeto que aumenta pena para roubo com uso de capacete",
+      "link": "https://www.congressoemfoco.com.br/noticia/132564/vai-ao-senado-projeto-que-aumenta-pena-para-roubo-com-uso-de-capacete",
+      "resumo": "Medida busca dificultar a impunidade sem criminalizar o uso regular de equipamentos de proteção, segundo o relator.",
+      "publicado_em": "2026-12-17T10:29:56-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-17T13:00:03-03:00"
+    },
+    {
+      "id": "682f361aca36d830",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "O paradoxo da prevenção à lavagem de dinheiro",
+      "link": "https://www.congressoemfoco.com.br/artigo/132563/o-paradoxo-da-prevencao-a-lavagem-de-dinheiro",
+      "resumo": "Nova previsão penal expõe contradições entre os mecanismos de prevenção à lavagem de dinheiro e a garantia de acesso aos serviços financeiros.",
+      "publicado_em": "2026-12-17T10:17:39-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "adi"
+      ],
+      "coletado_em": "2026-12-17T13:00:03-03:00"
     },
     {
       "id": "4335123f866e9e56",
@@ -876,7 +1278,7 @@
       "id": "d5026b2e2cbdd036",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
-      "titulo": "TSE julga elegibilidade de Deltan Dallagnol após impasse no STF",
+      "titulo": "AO VIVO: TSE julga elegibilidade de Deltan Dallagnol",
       "link": "https://www.congressoemfoco.com.br/noticia/132554/tse-julga-elegibilidade-de-deltan-dallagnol-apos-impasse-no-stf",
       "resumo": "Após mais de dois meses de indefinição, Corte Eleitoral analisa validade da candidatura do ex-procurador no mesmo dia previsto para sua diplomação ao Senado.",
       "publicado_em": "2026-12-17T07:38:38-03:00",
@@ -906,6 +1308,72 @@
         "acao"
       ],
       "coletado_em": "2026-12-17T08:00:03-03:00"
+    },
+    {
+      "id": "0abb13e1da14f8af",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova criação de fundo para financiar atividades da Polícia Rodoviária Federal",
+      "link": "https://www.camara.leg.br/noticias/1330978-comissao-aprova-criacao-de-fundo-para-financiar-atividades-da-policia-rodoviaria-federal",
+      "resumo": "",
+      "publicado_em": "2026-12-17T12:50:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-17T13:00:03-03:00"
+    },
+    {
+      "id": "1d6cb4c19f1fe0d1",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova projeto que corrige redação de regra sobre venda de bens entre parentes",
+      "link": "https://www.camara.leg.br/noticias/1330987-comissao-aprova-projeto-que-corrige-redacao-de-regra-sobre-venda-de-bens-entre-parentes",
+      "resumo": "",
+      "publicado_em": "2026-12-17T12:45:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-17T13:00:03-03:00"
+    },
+    {
+      "id": "a96c4a316d4d5157",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova pena mais severa para quem oferece drogas a pessoas em situação de rua",
+      "link": "https://www.camara.leg.br/noticias/1330916-comissao-aprova-pena-mais-severa-para-quem-oferece-drogas-a-pessoas-em-situacao-de-rua",
+      "resumo": "",
+      "publicado_em": "2026-12-17T12:34:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 34,
+      "tags": [
+        "aprova",
+        "acao",
+        "droga"
+      ],
+      "coletado_em": "2026-12-17T13:00:03-03:00"
+    },
+    {
+      "id": "e924a1178402ff52",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Lei dá nome de Raul Randon a trecho da BR-116 entre Rio Grande do Sul e Santa Catarina",
+      "link": "https://www.camara.leg.br/noticias/1329589-lei-da-nome-de-raul-randon-a-trecho-da-br-116-entre-rio-grande-do-sul-e-santa-catarina",
+      "resumo": "",
+      "publicado_em": "2026-12-17T11:34:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-17T13:00:03-03:00"
     },
     {
       "id": "170e6bd9c40a576b",
@@ -1167,6 +1635,22 @@
         "acao"
       ],
       "coletado_em": "2026-12-17T08:00:03-03:00"
+    },
+    {
+      "id": "3d85082c4f2c6e04",
+      "fonte_id": "cade",
+      "fonte_nome": "Cade",
+      "titulo": "Cade condena empresa e pessoas físicas por cartel em licitações públicas de medicamentos",
+      "link": "https://www.gov.br/cade/pt-br/assuntos/noticias/cade-condena-empresa-e-pessoas-fisicas-por-cartel-em-licitacoes-publicas-de-medicamentos",
+      "resumo": "",
+      "publicado_em": "2026-12-17T12:00:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": true,
+      "score": 50,
+      "tags": [
+        "cade"
+      ],
+      "coletado_em": "2026-12-17T13:00:03-03:00"
     },
     {
       "id": "cb5e7474cbe1ae1a",
