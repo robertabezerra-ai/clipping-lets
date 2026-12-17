@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-12-17T08:00:03-03:00",
+  "gerado_em": "2026-12-17T11:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -161,7 +161,7 @@ window.DADOS = {
     {
       "id": "senado",
       "status": "ok",
-      "itens": 16,
+      "itens": 18,
       "erro": null
     },
     {
@@ -208,9 +208,9 @@ window.DADOS = {
     },
     {
       "id": "coaf",
-      "status": "falhou",
-      "itens": 0,
-      "erro": "respondeu, mas 0 itens reconhecidos"
+      "status": "ok",
+      "itens": 20,
+      "erro": null
     },
     {
       "id": "cade",
@@ -251,6 +251,56 @@ window.DADOS = {
   ],
   "noticias": [
     {
+      "id": "30eb3e8b9a1cfb60",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Justiça valida expedição de ofícios a plataformas digitais e e-commerce para localizar ativos para execução",
+      "link": "https://www.tst.jus.br/noticias?p_p_id=89Dk&p_p_lifecycle=0&refererPlid=10730&_89Dk_articleId=37770636&_89Dk_groupId=10157",
+      "resumo": "Baixe o áudio Reproduzir o áudio Pausar o áudio Aumentar o volume Diminuir o volume A 1ª Turma do TRT da 2ª Região reformou, por maioria, decisão de primeiro grau para autorizar a expedição de ofícios a plataformas digitais e empresas de tecnologia que operam comércio eletrônico e serviços digitais,",
+      "publicado_em": "2026-12-17T10:12:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 52,
+      "tags": [
+        "decisao"
+      ],
+      "coletado_em": "2026-12-17T11:00:03-03:00"
+    },
+    {
+      "id": "fc4f4e81be3a105b",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Rádio TST lança série sobre a nova escala de trabalho 5x2",
+      "link": "https://www.tst.jus.br/noticias?p_p_id=89Dk&p_p_lifecycle=0&refererPlid=10730&_89Dk_articleId=37770105&_89Dk_groupId=10157",
+      "resumo": "Baixe o áudio Reproduzir o áudio Pausar o áudio Aumentar o volume Diminuir o volume O direito à folga semanal é garantido pela Justiça do Trabalho. Em agosto de 2025, o Tribunal Superior do Trabalho reafirmou esse entendimento no julgamento do Tema 265 : ninguém pode trabalhar mais de seis dias segu",
+      "publicado_em": "2026-12-17T09:56:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 72,
+      "tags": [
+        "julgamento",
+        "julga",
+        "adi"
+      ],
+      "coletado_em": "2026-12-17T11:00:03-03:00"
+    },
+    {
+      "id": "b6b7a9ca5627ba60",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Trabalhador envolvido em agressões durante confraternização de fim de ano da empresa é demitido por justa causa",
+      "link": "https://www.tst.jus.br/noticias?p_p_id=89Dk&p_p_lifecycle=0&refererPlid=10730&_89Dk_articleId=37770073&_89Dk_groupId=10157",
+      "resumo": "Baixe o áudio Reproduzir o áudio Pausar o áudio Aumentar o volume Diminuir o volume 17/12/2026 - A Terceira Turma do Tribunal Regional do Trabalho da 18ª Região (TRT-GO) manteve, por unanimidade, a dispensa por justa causa de um operador de máquina de uma indústria de laticínios, em Piranhas (GO), e",
+      "publicado_em": "2026-12-17T09:50:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-17T11:00:03-03:00"
+    },
+    {
       "id": "fe04828082f2496c",
       "fonte_id": "tst",
       "fonte_nome": "TST",
@@ -280,6 +330,144 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-17T08:00:03-03:00"
+    },
+    {
+      "id": "2c93a9bab8135fbd",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "“Ler Adianta” arrecada mais de 2,5 mil livros para o sistema prisional em 2026",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116353&pagina=1",
+      "resumo": "Campanha realizada desde 2022.\n\n\n \n\n\n\tO projeto “Ler Adianta”, do Grupo de Monitoramento e Fiscalização do Sistema Carcerário (GMF) do Tribunal de Justiça de São Paulo,",
+      "publicado_em": "2026-12-17T12:00:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": true,
+      "score": 56,
+      "tags": [
+        "adi",
+        "acao"
+      ],
+      "coletado_em": "2026-12-17T11:00:03-03:00"
+    },
+    {
+      "id": "86bf28f26857bdc6",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Confira a pauta do STF desta quinta-feira (17)",
+      "link": "https://noticias.stf.jus.br/postsnoticias/confira-a-pauta-do-stf-desta-quinta-feira-17/",
+      "resumo": "Sessão começa às 14h e será transmitida ao vivo pela Rádio e TV Justiça e pelo canal do STF no YouTube",
+      "publicado_em": "2026-12-17T09:07:59-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "adi"
+      ],
+      "coletado_em": "2026-12-17T11:00:03-03:00"
+    },
+    {
+      "id": "070c43e6cab09e13",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Carlos Viana faz balanço dos oito anos de mandato no Senado",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/carlos-viana-faz-balanco-dos-oito-anos-de-mandato-no-senado",
+      "resumo": "",
+      "publicado_em": "2026-12-17T10:42:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-17T11:00:03-03:00"
+    },
+    {
+      "id": "067db2c4306f928a",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Dra. Eudócia encerra mandato com balanço de oito leis aprovadas",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/dra-eudocia-encerra-mandato-com-balanco-de-oito-leis-aprovadas",
+      "resumo": "",
+      "publicado_em": "2026-12-17T10:30:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-17T11:00:03-03:00"
+    },
+    {
+      "id": "e9f4afe9a90bac38",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Redução da conta de luz na Amazônia Legal avança no Senado",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/reducao-da-conta-de-luz-na-amazonia-legal-avanca-no-senado",
+      "resumo": "",
+      "publicado_em": "2026-12-17T10:23:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-17T11:00:03-03:00"
+    },
+    {
+      "id": "f2067d0591238499",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Plenário aprova Política Nacional de Bioeconomia",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/plenario-aprova-politica-nacional-de-bioeconomia",
+      "resumo": "",
+      "publicado_em": "2026-12-17T10:17:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-17T11:00:03-03:00"
+    },
+    {
+      "id": "9bde143c8cdd2086",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Tereza Cristina exalta o legado político de Esperidião Amin",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/tereza-cristina-exalta-o-legado-politico-de-esperidiao-amin",
+      "resumo": "",
+      "publicado_em": "2026-12-17T10:04:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-17T11:00:03-03:00"
+    },
+    {
+      "id": "63bf6c1df47e86df",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Vai à sanção prioridade habitacional para famílias de jovens com câncer",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/vai-a-sancao-prioridade-habitacional-para-familias-de-jovens-com-cancer",
+      "resumo": "",
+      "publicado_em": "2026-12-17T08:46:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 62,
+      "tags": [
+        "sancao",
+        "vai a sancao"
+      ],
+      "coletado_em": "2026-12-17T11:00:03-03:00"
+    },
+    {
+      "id": "e29c3f883e417ddf",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "MP do Desenrola Brasil 3.0 é modificada e volta à Câmara",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/mp-do-desenrola-brasil-3-e-modificada-e-volta-a-camara",
+      "resumo": "",
+      "publicado_em": "2026-12-17T08:32:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-17T11:00:03-03:00"
     },
     {
       "id": "a5384458915c29fb",
@@ -513,6 +701,196 @@ window.DADOS = {
       "coletado_em": "2026-12-17T08:00:03-03:00"
     },
     {
+      "id": "13528ad9b4e94d68",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Receita Federal publica versão 2.0 do leiaute e atualiza o Manual da DeCripto",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-publica-versao-2-0-do-leiaute-e-atualiza-o-manual-da-decripto",
+      "resumo": "",
+      "publicado_em": "2026-12-17T10:22:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-17T11:00:03-03:00"
+    },
+    {
+      "id": "73a599d98cf76f79",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Ministério da Fazenda participa do Fórum Norte de Economia Circular e debate financiamento da transformação ecológica na Amazônia",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-participa-do-forum-norte-de-economia-circular-e-debate-financiamento-da-transformacao-ecologica-na-amazonia",
+      "resumo": "",
+      "publicado_em": "2026-12-17T12:00:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-17T11:00:03-03:00"
+    },
+    {
+      "id": "6be18674093fc720",
+      "fonte_id": "cvm",
+      "fonte_nome": "CVM",
+      "titulo": "Colegiado da CVM aceita proposta de Termo de Compromisso com diretor da PDG Realty S.A. Empreendimentos e Participações",
+      "link": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/colegiado-da-cvm-aceita-proposta-de-termo-de-compromisso-com-diretor-da-pdg-realty-s-a-empreendimentos-e-participacoes",
+      "resumo": "Reunião, realizada em 15/12/2026, também rejeitou proposta de colaborador da XP Investimentos Corretora de Câmbio, Títulos e Valores Mobiliários S.A.",
+      "publicado_em": "2026-12-17T09:06:43-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-17T11:00:03-03:00"
+    },
+    {
+      "id": "4335123f866e9e56",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Lula escolhe Márcio Elias Rosa para comandar o Ministério da Defesa",
+      "link": "https://www.congressoemfoco.com.br/noticia/132562/lula-escolhe-marcio-elias-rosa-para-comandar-o-ministerio-da-defesa",
+      "resumo": "Ex-procurador-geral de Justiça de São Paulo, ministro assumiu o Mdic após a saída de Geraldo Alckmin para disputar as eleições deste ano.",
+      "publicado_em": "2026-12-17T10:09:38-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-17T11:00:03-03:00"
+    },
+    {
+      "id": "ea27b72a4656638f",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "O autismo não termina aos 18 anos",
+      "link": "https://www.congressoemfoco.com.br/artigo/132561/o-autismo-nao-termina-aos-18-anos",
+      "resumo": "Projeto aprovado pela Câmara amplia as diretrizes de prevenção da depressão, da automutilação e do suicídio entre pessoas autistas.",
+      "publicado_em": "2026-12-17T09:57:52-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 62,
+      "tags": [
+        "aprovado",
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-17T11:00:03-03:00"
+    },
+    {
+      "id": "fdd09958832a003b",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "De radar oculto a sinal vermelho, Câmara reformula Código de Trânsito",
+      "link": "https://www.congressoemfoco.com.br/noticia/132560/de-radar-oculto-a-sinal-vermelho-camara-reformula-codigo-de-transito",
+      "resumo": "Projeto autoriza o avanço do sinal vermelho na madrugada, reduz limites de velocidade em vias urbanas e amplia a carga horária das aulas de direção, entre outras mudanças. Conheça 11 medidas.",
+      "publicado_em": "2026-12-17T09:12:58-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-17T11:00:03-03:00"
+    },
+    {
+      "id": "fd07fe29e115d8e6",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Fachin pede posição da PGR sobre julgamento conjunto no caso Master",
+      "link": "https://www.congressoemfoco.com.br/noticia/132559/fachin-pede-posicao-da-pgr-sobre-julgamento-conjunto-no-caso-master",
+      "resumo": "Decisão ocorre após Flávio Dino devolver os autos do julgamento que discute a reunião dos processos envolvendo Moraes e Mendonça.",
+      "publicado_em": "2026-12-17T09:08:23-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 80,
+      "tags": [
+        "decisao",
+        "julgamento",
+        "julga",
+        "processo"
+      ],
+      "coletado_em": "2026-12-17T11:00:03-03:00"
+    },
+    {
+      "id": "0dfd89c5d0d1dba1",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Câmara aprova texto-base de projeto sobre registro digital de imóveis",
+      "link": "https://www.congressoemfoco.com.br/noticia/132558/camara-aprova-texto-base-de-projeto-sobre-registro-digital-de-imoveis",
+      "resumo": "Medida busca ampliar as possibilidades de investimento no setor e garantir segurança jurídica às transações.",
+      "publicado_em": "2026-12-17T08:53:57-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-17T11:00:03-03:00"
+    },
+    {
+      "id": "98e7e26d7754d016",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Câmara aprova projeto que permite dirigir a partir dos 16 anos",
+      "link": "https://www.congressoemfoco.com.br/noticia/132557/camara-aprova-projeto-que-permite-dirigir-a-partir-dos-16-anos",
+      "resumo": "Adolescentes poderão conduzir automóveis em vias urbanas, com acompanhante habilitado e restrição de horário. Proposta volta ao Senado.",
+      "publicado_em": "2026-12-17T08:49:40-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-17T11:00:03-03:00"
+    },
+    {
+      "id": "eec95802638f2174",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Em dia de alagamentos, Câmara de SP aprova uso obrigatório de gravata",
+      "link": "https://www.congressoemfoco.com.br/noticia/132556/em-dia-de-alagamentos-camara-de-sp-aprova-uso-obrigatorio-de-gravata",
+      "resumo": "Lucas Pavanato defendeu a medida sem usar o acessório e bateu boca com colegas. A exigência havia sido abolida em 2019.",
+      "publicado_em": "2026-12-17T08:06:30-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 60,
+      "tags": [
+        "obrigatorio",
+        "aprova"
+      ],
+      "coletado_em": "2026-12-17T11:00:03-03:00"
+    },
+    {
+      "id": "168aaf059207ce16",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Com presença de Lula, Boulos e Erika Hilton se filiam ao PT na sexta",
+      "link": "https://www.congressoemfoco.com.br/noticia/132555/boulos-erika-hilton-e-outros-14-do-psol-se-filiam-ao-pt-nesta-sexta",
+      "resumo": "Segundo anúncio do ministro, ato terá a presença de Lula e Dilma Rousseff. Entre os novos filiados estão deputados federais, estaduais e vereadores, além de milhares de militantes.",
+      "publicado_em": "2026-12-17T07:59:33-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-17T11:00:03-03:00"
+    },
+    {
+      "id": "d5026b2e2cbdd036",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "TSE julga elegibilidade de Deltan Dallagnol após impasse no STF",
+      "link": "https://www.congressoemfoco.com.br/noticia/132554/tse-julga-elegibilidade-de-deltan-dallagnol-apos-impasse-no-stf",
+      "resumo": "Após mais de dois meses de indefinição, Corte Eleitoral analisa validade da candidatura do ex-procurador no mesmo dia previsto para sua diplomação ao Senado.",
+      "publicado_em": "2026-12-17T07:38:38-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 42,
+      "tags": [
+        "julga",
+        "acao",
+        "diploma"
+      ],
+      "coletado_em": "2026-12-17T11:00:03-03:00"
+    },
+    {
       "id": "30a48666078f0641",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -528,6 +906,104 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-17T08:00:03-03:00"
+    },
+    {
+      "id": "170e6bd9c40a576b",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova proposta que agrava penas de crimes sexuais praticados por parceiros íntimos",
+      "link": "https://www.camara.leg.br/noticias/1330944-comissao-aprova-proposta-que-agrava-penas-de-crimes-sexuais-praticados-por-parceiros-intimos",
+      "resumo": "",
+      "publicado_em": "2026-12-17T10:49:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-17T11:00:03-03:00"
+    },
+    {
+      "id": "a84ee664f7341f1c",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Lei amplia número de desembargadores no Tribunal Regional do Trabalho com sede em Goiânia",
+      "link": "https://www.camara.leg.br/noticias/1329558-lei-amplia-numero-de-desembargadores-no-tribunal-regional-do-trabalho-com-sede-em-goiania",
+      "resumo": "",
+      "publicado_em": "2026-12-17T10:29:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-17T11:00:03-03:00"
+    },
+    {
+      "id": "10dd6ebc1a9a72b1",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão de Constituição e Justiça aprova prazo de 24 horas para emissão da permissão de dirigir",
+      "link": "https://www.camara.leg.br/noticias/1330350-comissao-de-constituicao-e-justica-aprova-prazo-de-24-horas-para-emissao-da-permissao-de-dirigir",
+      "resumo": "",
+      "publicado_em": "2026-12-17T10:26:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 60,
+      "tags": [
+        "prazo",
+        "aprova"
+      ],
+      "coletado_em": "2026-12-17T11:00:03-03:00"
+    },
+    {
+      "id": "6687f10ff0e6d3f5",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Câmara pode retomar votação de projeto sobre registro digital de imóveis",
+      "link": "https://www.camara.leg.br/noticias/1330911-camara-pode-retomar-votacao-de-projeto-sobre-registro-digital-de-imoveis",
+      "resumo": "",
+      "publicado_em": "2026-12-17T10:12:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-17T11:00:03-03:00"
+    },
+    {
+      "id": "2a4784d48218ab55",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Projeto aprovado estabelece regras de formação e contratação de brigadistas florestais",
+      "link": "https://www.camara.leg.br/noticias/1330888-projeto-aprovado-estabelece-regras-de-formacao-e-contratacao-de-brigadistas-florestais",
+      "resumo": "",
+      "publicado_em": "2026-12-17T10:06:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 72,
+      "tags": [
+        "adi",
+        "aprovado",
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-17T11:00:03-03:00"
+    },
+    {
+      "id": "4109bb25df3cdd27",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Proposta aprovada obriga provedores a comunicar imediatamente às autoridades indícios de emergência",
+      "link": "https://www.camara.leg.br/noticias/1330885-proposta-aprovada-obriga-provedores-a-comunicar-imediatamente-as-autoridades-indicios-de-emergencia",
+      "resumo": "",
+      "publicado_em": "2026-12-17T09:18:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-17T11:00:03-03:00"
     },
     {
       "id": "9fc164b3bd008a44",
