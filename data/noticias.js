@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-12-18T11:00:03-03:00",
+  "gerado_em": "2026-12-18T13:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -208,9 +208,9 @@ window.DADOS = {
     },
     {
       "id": "coaf",
-      "status": "ok",
-      "itens": 20,
-      "erro": null
+      "status": "falhou",
+      "itens": 0,
+      "erro": "respondeu, mas 0 itens reconhecidos"
     },
     {
       "id": "cade",
@@ -250,6 +250,22 @@ window.DADOS = {
     }
   ],
   "noticias": [
+    {
+      "id": "2258d569a52842cb",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "CNJ - Resolução n. 712, de 4.12.2026. DJE de 16.12.2026",
+      "link": "https://www.tst.jus.br/-/cnj-resolucao-n.-712-de-4.12.2026.-dje-de-16.12.2026",
+      "resumo": "Altera a Resolução CNJ nº 343, de 9 de setembro de 2020, que institui condições especiais de trabalho para magistradas e magistrados e servidoras e servidores com deficiência, necessidades especiais ou doença grave ou que sejam pais ou responsáveis por dependentes nessa mesma condição e dá outras pr",
+      "publicado_em": "2026-12-18T11:01:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "resolucao"
+      ],
+      "coletado_em": "2026-12-18T13:00:03-03:00"
+    },
     {
       "id": "83ff03bb3ab4e974",
       "fonte_id": "tst",
@@ -432,6 +448,22 @@ window.DADOS = {
       "coletado_em": "2026-12-18T08:00:03-03:00"
     },
     {
+      "id": "e272f6a8028b206b",
+      "fonte_id": "trt15",
+      "fonte_nome": "TRT-15",
+      "titulo": "TRT-15 confere o Colar do Mérito Judiciário ao Instituto Adimax",
+      "link": "https://trt15.jus.br/noticia/2026/trt-15-confere-o-colar-do-merito-judiciario-ao-instituto-adimax",
+      "resumo": "TRT-15 confere o Colar do Mérito Judiciário ao Instituto Adimax anagatto Sex, 18/12/2026 - 11:45 TRT-15 confere o Colar do Mérito Judiciário ao Instituto Adimax Conteúdo da Notícia A presidente do Tribunal Regional do Trabalho da 15ª Região, desembargadora Ana Paula Pellegrina Lockmann, conduziu nes",
+      "publicado_em": "2026-12-18T11:45:02-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "adi"
+      ],
+      "coletado_em": "2026-12-18T13:00:03-03:00"
+    },
+    {
       "id": "45d2bdfdbe16c1ee",
       "fonte_id": "tjsp",
       "fonte_nome": "TJSP",
@@ -444,6 +476,52 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-17T08:00:03-03:00"
+    },
+    {
+      "id": "626bbf7be2dbb8d0",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Ministro Fachin encerra Ano Judiciário de 2026 com destaque para elaboração do Código de Conduta do STF",
+      "link": "https://noticias.stf.jus.br/postsnoticias/ministro-fachin-encerra-ano-judiciario-de-2026-com-destaque-para-elaboracao-do-codigo-de-conduta-do-stf/",
+      "resumo": "Presidente da Corte apresentou balanço das atividades do ano, que registrou quase 24 mil decisões colegiadas",
+      "publicado_em": "2026-12-18T12:10:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T13:00:03-03:00"
+    },
+    {
+      "id": "ffd418253df98811",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "STF determina recálculo de penas em mais 30 execuções penais por crimes contra a democracia",
+      "link": "https://noticias.stf.jus.br/postsnoticias/stf-determina-recalculo-de-penas-em-mais-30-execucoes-penais-por-crimes-contra-a-democracia/",
+      "resumo": "Com os novos despachos, chega a 67 o número de execuções penais em que houve a aplicação dos critérios previstos na nova legislação",
+      "publicado_em": "2026-12-18T11:14:44-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T13:00:03-03:00"
+    },
+    {
+      "id": "c83d28855d19e12e",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Confira os destaques do Plenário Virtual",
+      "link": "https://noticias.stf.jus.br/postsnoticias/confira-os-destaques-do-plenario-virtual-31/",
+      "resumo": "Sessão virtual começou nesta sexta-feira (18) e vai até 5 de fevereiro de 2027",
+      "publicado_em": "2026-12-18T11:07:11-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T13:00:03-03:00"
     },
     {
       "id": "987e144ecd3d951f",
@@ -474,6 +552,67 @@ window.DADOS = {
         "adi"
       ],
       "coletado_em": "2026-12-18T11:00:03-03:00"
+    },
+    {
+      "id": "cc6e712bd95a43da",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Lei aumenta pena para tráfico de animais silvestres",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/lei-aumenta-pena-para-trafico-de-animais-silvestres",
+      "resumo": "",
+      "publicado_em": "2026-12-18T12:44:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T13:00:03-03:00"
+    },
+    {
+      "id": "382602d594394fbb",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Izalci faz balanço do mandato e ressalta PEC da autonomia do DF",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/18/izalci-faz-balanco-do-mandato-e-ressalta-pec-da-autonomia-do-df",
+      "resumo": "",
+      "publicado_em": "2026-12-18T12:42:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T13:00:03-03:00"
+    },
+    {
+      "id": "f669b1d8300242ef",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "CI aprova regras para reaproveitar plataformas de petróleo",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/18/ci-aprova-regras-para-reaproveitar-plataformas-de-petroleo",
+      "resumo": "",
+      "publicado_em": "2026-12-18T11:21:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-18T13:00:03-03:00"
+    },
+    {
+      "id": "2c792f1f00603940",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Aprovado acompanhamento infantil até cinco anos para identificar autismo",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/aprovado-acompanhamento-infantil-ate-cinco-anos-para-identificar-autismo",
+      "resumo": "",
+      "publicado_em": "2026-12-18T11:15:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "aprovado",
+        "aprova"
+      ],
+      "coletado_em": "2026-12-18T13:00:03-03:00"
     },
     {
       "id": "e7ed329244e34df3",
@@ -564,18 +703,165 @@ window.DADOS = {
       "coletado_em": "2026-12-18T11:00:03-03:00"
     },
     {
+      "id": "13aab2e3fb5cad57",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "8,8 milhões de estudantes da rede pública têm ensino em tempo integral, crescimento de 40%",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/8-8-milhoes-de-estudantes-da-rede-publica-tem-ensino-em-tempo-integral-crescimento-de-40",
+      "resumo": "",
+      "publicado_em": "2026-12-18T12:54:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T13:00:03-03:00"
+    },
+    {
+      "id": "6960322150f55093",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Ao menos 8,8 milhões de brasileiras sofreram violência sexual entre os nove e os 18 anos",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/ao-menos-8-8-milhoes-de-brasileiras-sofreram-violencia-sexual-entre-os-nove-e-os-18-anos",
+      "resumo": "",
+      "publicado_em": "2026-12-18T12:24:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T13:00:03-03:00"
+    },
+    {
       "id": "88f090cdad8c52f5",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
       "titulo": "Lula participa de encontro nacional e do Natal dos catadores e catadoras em São Paulo",
       "link": "https://agenciagov.ebc.com.br/noticias/202612/lula-participa-de-encontro-nacional-e-do-natal-dos-catadores-em-sao-paulo",
       "resumo": "",
-      "publicado_em": "2026-12-18T08:11:00-03:00",
+      "publicado_em": "2026-12-18T11:35:00-03:00",
       "dia": "2026-12-18",
       "data_estimada": false,
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-18T11:00:03-03:00"
+    },
+    {
+      "id": "de6f26b646d3d034",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Número de homicídios dolosos cai e é o menor dos últimos doze anos no Brasil",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/numero-de-homicidios-dolosos-cai-e-e-o-menor-desde-2014-no-brasil",
+      "resumo": "",
+      "publicado_em": "2026-12-18T11:20:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T13:00:03-03:00"
+    },
+    {
+      "id": "40e7ddd7df67d109",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Lula sanciona incentivos fiscais à reciclagem, à cultura e ao esporte",
+      "link": "https://www.congressoemfoco.com.br/noticia/132645/lula-sanciona-incentivos-fiscais-a-reciclagem-a-cultura-e-ao-esporte",
+      "resumo": "Medida também estabelece regras tributárias para companhias aéreas, empresas ligadas ao SUS e a Copa do Mundo Feminina de 2027.",
+      "publicado_em": "2026-12-18T12:36:42-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T13:00:03-03:00"
+    },
+    {
+      "id": "dc58cf36765afaaf",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Esposa de Eduardo diz que filha perguntou se Bolsonaro havia morrido",
+      "link": "https://www.congressoemfoco.com.br/noticia/132643/esposa-de-eduardo-diz-que-filha-perguntou-se-bolsonaro-havia-morrido",
+      "resumo": "A psicóloga afirmou que a menina questiona por que o avô paterno é o único familiar que não mantém contato.",
+      "publicado_em": "2026-12-18T12:00:27-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T13:00:03-03:00"
+    },
+    {
+      "id": "481714e33531be0d",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Nikolas diz não ver mais sentido em caminho dos filhos de Bolsonaro",
+      "link": "https://www.congressoemfoco.com.br/noticia/132641/nikolas-diz-nao-ver-mais-sentido-em-caminho-dos-filhos-de-bolsonaro",
+      "resumo": "Em meio à crise interna da direita, o parlamentar negou intenção de deixar o partido e minimizou ataques.",
+      "publicado_em": "2026-12-18T11:59:05-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T13:00:03-03:00"
+    },
+    {
+      "id": "7fa509970912e975",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Fachin anuncia 90 dias de debate sobre Código de Conduta do STF",
+      "link": "https://www.congressoemfoco.com.br/noticia/132639/fachin-anuncia-90-dias-de-debate-sobre-codigo-de-conduta-do-stf",
+      "resumo": "Estudo elaborado pela ministra Cármen Lúcia foi encaminhado aos integrantes da Corte, que poderão apresentar críticas e sugestões.",
+      "publicado_em": "2026-12-18T11:46:16-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T13:00:03-03:00"
+    },
+    {
+      "id": "1bb4d2109a7b69d6",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "STF analisa ação sobre sugestão de perfis de candidatos nas redes",
+      "link": "https://www.congressoemfoco.com.br/noticia/132635/stf-analisa-acao-sobre-sugestao-de-perfis-de-candidatos-nas-redes",
+      "resumo": "Relator da ação, o ministro Flávio Dino votou pela rejeição do pedido apresentado pelo partido Missão e pela manutenção integral da norma eleitoral.",
+      "publicado_em": "2026-12-18T11:16:30-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T13:00:03-03:00"
+    },
+    {
+      "id": "fa940d2df1a6abe4",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Projeto de Duda Ramos veda exigência de receitas médicas impressas",
+      "link": "https://www.congressoemfoco.com.br/noticia/132632/projeto-de-duda-ramos-veda-exigencia-de-receitas-medicas-impressas",
+      "resumo": "Proposta busca garantir o acesso a medicamentos prescritos por meio eletrônico sem custos ou deslocamentos adicionais para os pacientes.",
+      "publicado_em": "2026-12-18T10:47:36-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "adi"
+      ],
+      "coletado_em": "2026-12-18T13:00:03-03:00"
+    },
+    {
+      "id": "e7c69721d8599f13",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Girão diz que Deltan está se tornando símbolo para próximas gerações",
+      "link": "https://www.congressoemfoco.com.br/noticia/132628/girao-diz-que-deltan-esta-se-tornando-simbolo-para-proximas-geracoes",
+      "resumo": "Parlamentar criticou a \"guerra de liminares\" e associou o impasse à atuação do ex-procurador na Lava Jato.",
+      "publicado_em": "2026-12-18T10:27:33-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "liminar",
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T13:00:03-03:00"
     },
     {
       "id": "049d106d7c315bdc",
@@ -592,6 +878,38 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-18T11:00:03-03:00"
+    },
+    {
+      "id": "6dce8fbd9b12f2eb",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Cinco anos de mudanças no transporte rodoviário",
+      "link": "https://www.congressoemfoco.com.br/artigo/132624/cinco-anos-de-mudancas-no-transporte-rodoviario",
+      "resumo": "Inovação tecnológica, diversidade de modelos de negócio e estabilidade regulatória são pilares para o desenvolvimento do setor.",
+      "publicado_em": "2026-12-18T09:51:24-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T13:00:03-03:00"
+    },
+    {
+      "id": "1d299337620ee469",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "A engenharia que transforma políticas em aprendizagem",
+      "link": "https://www.congressoemfoco.com.br/artigo/132623/a-engenharia-que-transforma-politicas-em-aprendizagem",
+      "resumo": "Efetivação das metas do novo Plano Nacional de Educação depende da capacidade das redes de transformar diretrizes em práticas pedagógicas.",
+      "publicado_em": "2026-12-18T09:33:38-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T13:00:03-03:00"
     },
     {
       "id": "3a844161b4fe1e53",
@@ -746,6 +1064,36 @@ window.DADOS = {
       "coletado_em": "2026-12-18T08:00:03-03:00"
     },
     {
+      "id": "f717db8c6bc98664",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Seminário debate políticas públicas para pessoas com deficiência",
+      "link": "https://www.camara.leg.br/noticias/1331371-seminario-debate-politicas-publicas-para-pessoas-com-deficiencia",
+      "resumo": "",
+      "publicado_em": "2026-12-18T11:49:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 30,
+      "tags": [
+        "seminario"
+      ],
+      "coletado_em": "2026-12-18T13:00:03-03:00"
+    },
+    {
+      "id": "fe25abdcfe8e33a0",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Lei institucionaliza Força Nacional do SUS",
+      "link": "https://www.camara.leg.br/noticias/1331405-lei-institucionaliza-forca-nacional-do-sus",
+      "resumo": "",
+      "publicado_em": "2026-12-18T11:25:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T13:00:03-03:00"
+    },
+    {
       "id": "9925c1da37bc29fc",
       "fonte_id": "camara",
       "fonte_nome": "Câmara dos Deputados",
@@ -790,6 +1138,22 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-18T11:00:03-03:00"
+    },
+    {
+      "id": "d5bdd7c4111f2cdb",
+      "fonte_id": "anpd",
+      "fonte_nome": "ANPD",
+      "titulo": "ANPD atualiza Regimento Interno com a nova organização e o funcionamento da Agência",
+      "link": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-atualiza-regimento-interno-com-a-nova-organizacao-e-funcionamento-da-agencia",
+      "resumo": "Entre as novidades apresentadas pelo documento está a qualificação da Agência como ICT, com a criação e manutenção de um Núcleo de Inovação Tecnológica",
+      "publicado_em": "2026-12-18T12:25:52-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T13:00:03-03:00"
     },
     {
       "id": "d3779067eb4fe731",
@@ -4359,6 +4723,20 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-17T08:00:03-03:00"
+    },
+    {
+      "id": "61eac5dbee6d5482",
+      "fonte_id": "trt2",
+      "fonte_nome": "TRT-2",
+      "titulo": "Acesso indevido ao Malote Digital: verifique se seus dados foram acessados",
+      "link": "https://ww2.trt2.jus.br/noticias/noticias/noticia/acesso-indevido-ao-malote-digital-verifique-se-seus-dados-foram-acessados-1",
+      "resumo": "",
+      "publicado_em": "2026-12-16T12:00:00-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-14T13:00:03-03:00"
     },
     {
       "id": "fc628fc3f148f0c0",
@@ -10305,20 +10683,6 @@ window.DADOS = {
         "advogado"
       ],
       "coletado_em": "2026-12-14T08:00:03-03:00"
-    },
-    {
-      "id": "61eac5dbee6d5482",
-      "fonte_id": "trt2",
-      "fonte_nome": "TRT-2",
-      "titulo": "Acesso indevido ao Malote Digital: verifique se seus dados foram acessados",
-      "link": "https://ww2.trt2.jus.br/noticias/noticias/noticia/acesso-indevido-ao-malote-digital-verifique-se-seus-dados-foram-acessados-1",
-      "resumo": "",
-      "publicado_em": "2026-12-14T12:00:00-03:00",
-      "dia": "2026-12-14",
-      "data_estimada": true,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-12-14T13:00:03-03:00"
     },
     {
       "id": "5fd4012d86fed099",
