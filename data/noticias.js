@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-12-18T08:00:03-03:00",
+  "gerado_em": "2026-12-18T11:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -208,9 +208,9 @@ window.DADOS = {
     },
     {
       "id": "coaf",
-      "status": "falhou",
-      "itens": 0,
-      "erro": "respondeu, mas 0 itens reconhecidos"
+      "status": "ok",
+      "itens": 20,
+      "erro": null
     },
     {
       "id": "cade",
@@ -251,6 +251,170 @@ window.DADOS = {
   ],
   "noticias": [
     {
+      "id": "83ff03bb3ab4e974",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "TST realiza mediação entre aeronautas e companhias aéreas",
+      "link": "https://www.tst.jus.br/-/tst-realiza-mediacao-entre-aeronautas-e-companhias-aereas",
+      "resumo": "Negociação continua em andamento; próxima reunião será em 22 de dezembro Imprimir 18/12/2026 – O Tribunal Superior do Trabalho (TST) realizou, nessa quinta-feira (17), uma reunião bilateral de trabalho e negociação entre representantes das companhias aéreas e da categoria dos aeronautas, formada por",
+      "publicado_em": "2026-12-18T10:50:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T11:00:03-03:00"
+    },
+    {
+      "id": "035b338eb6c356ef",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Trabalho impulsiona a integração de migrantes no Brasil",
+      "link": "https://www.tst.jus.br/noticias?p_p_id=89Dk&p_p_lifecycle=0&refererPlid=10730&_89Dk_articleId=37778671&_89Dk_groupId=10157",
+      "resumo": "Baixe o áudio Reproduzir o áudio Pausar o áudio Aumentar o volume Diminuir o volume 18/12/2026 - A Justiça do Trabalho realizou uma ação itinerante em Pacaraima (RR), entre 16 e 19 de novembro, para ampliar o acesso à Justiça, especialmente para venezuelanos que enfrentam barreiras como idioma e fal",
+      "publicado_em": "2026-12-18T09:51:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T11:00:03-03:00"
+    },
+    {
+      "id": "ae77eabe17d43e08",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Plantão judiciário para atender casos de assédio eleitoral é prorrogado até hoje 18 de dezembro",
+      "link": "https://www.tst.jus.br/noticias?p_p_id=89Dk&p_p_lifecycle=0&refererPlid=10730&_89Dk_articleId=37778540&_89Dk_groupId=10157",
+      "resumo": "Baixe o áudio Reproduzir o áudio Pausar o áudio Aumentar o volume Diminuir o volume 18/12/2026 - O Conselho Superior da Justiça do Trabalho (CSJT) prorrogou até 18 de dezembro o Plantão Judiciário Eleitoral, criado para receber denúncias e atender casos de assédio eleitoral nas relações de trabalho.",
+      "publicado_em": "2026-12-18T09:47:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "prorrogad"
+      ],
+      "coletado_em": "2026-12-18T11:00:03-03:00"
+    },
+    {
+      "id": "21f3c410ad17ee86",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "TST determina reintegração de 212 trabalhadores dispensados pela Casa da Moeda",
+      "link": "https://www.tst.jus.br/-/tst-determina-reintegracao-de-212-trabalhadores-dispensados-pela-casa-da-moeda",
+      "resumo": "18/12/2026 - A demissão de 212 trabalhadores da Casa da Moeda do Brasil, em 2018, foi considerada discriminatória pelo TST. Na ocasião, os empregados foram dispensados por já estarem aposentados ou terem direito à aposentadoria. A empresa alegou que os desligamentos faziam parte de uma reestruturaçã",
+      "publicado_em": "2026-12-18T09:47:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T11:00:03-03:00"
+    },
+    {
+      "id": "aba66745d570e45e",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Etarismo: como identificar a discriminação por idade no trabalho | Explica em 1 minuto",
+      "link": "https://www.tst.jus.br/-/etarismo-como-identificar-a-discriminacao-por-idade-no-trabalho-%7C-explica-em-1-minuto",
+      "resumo": "18/12/2026 - A discriminação por idade pode atingir tanto profissionais mais velhos quanto os mais jovens. No ambiente de trabalho, o etarismo pode aparecer em processos seletivos, piadas, constrangimentos, assédio e até em demissões motivadas pela idade. No quadro Explica em 1 Minuto, o juiz do Tra",
+      "publicado_em": "2026-12-18T09:44:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 52,
+      "tags": [
+        "processo",
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T11:00:03-03:00"
+    },
+    {
+      "id": "9f2a730393063ec2",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Salão de beleza deve indenizar cabeleireira por críticas ao cabelo crespo",
+      "link": "https://www.tst.jus.br/-/salao-de-beleza-deve-indenizar-cabeleireira-por-criticas-ao-cabelo-crespo",
+      "resumo": "18/12/2026 - A Sétima Turma do TST manteve a condenação de um salão de beleza ao pagamento de R$ 50 mil por danos morais a uma cabeleireira. Ela foi pressionada a retirar um aplique usado para alongar o cabelo crespo sob a justificativa de que o estilo não combinava com o perfil da empresa. Depois d",
+      "publicado_em": "2026-12-18T09:39:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 66,
+      "tags": [
+        "condenacao",
+        "indenizar",
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T11:00:03-03:00"
+    },
+    {
+      "id": "d92898b3add22c99",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Corregedorias da Justiça do Trabalho discutem transparência, segurança e uso de tecnologia",
+      "link": "https://www.tst.jus.br/-/corregedorias-da-justica-do-trabalho-discutem-transparencia-seguranca-e-uso-de-tecnologia",
+      "resumo": "18/12/2026 - Representantes dos 24 Tribunais Regionais do Trabalho se reuniram no TST para discutir o papel das corregedorias da Justiça do Trabalho e fortalecer a atuação conjunta. O encontro abordou temas como eficiência, transparência e relevância social. Entre os assuntos debatidos, estiveram o ",
+      "publicado_em": "2026-12-18T09:36:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T11:00:03-03:00"
+    },
+    {
+      "id": "4735e85c3452512d",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Mantida decisão que nega indenização a atendente com nódulos nas cordas vocais",
+      "link": "https://www.tst.jus.br/-/mantida-decisao-que-nega-indenizacao-a-atendente-com-nodulos-nas-cordas-vocais",
+      "resumo": "18/12/2026 - Uma atendente de telemarketing desenvolveu nódulos nas cordas vocais e alegou que a doença foi causada pelas condições de trabalho, como uso contínuo da voz, ruído, falta de pausas e pressão por metas. A perícia apontou contribuição da atividade profissional para o surgimento do problem",
+      "publicado_em": "2026-12-18T09:32:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 68,
+      "tags": [
+        "decisao",
+        "indenizacao",
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T11:00:03-03:00"
+    },
+    {
+      "id": "ef6c3acc54556666",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Empresa de ônibus deve indenizar motorista que sofreu queimaduras graves em acidente",
+      "link": "https://www.tst.jus.br/-/empresa-de-onibus-deve-indenizar-motorista-que-sofreu-queimaduras-graves-em-acidente",
+      "resumo": "18/12/2026 - A Viação Mauá terá de pagar R$ 200 mil a um motorista que sofreu queimaduras graves em um acidente de trânsito em São Gonçalo (RJ). O trabalhador ficou totalmente incapacitado para o trabalho após o ônibus em que dirigia bater em um poste durante uma manobra para desviar de um caminhão ",
+      "publicado_em": "2026-12-18T09:29:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "indenizar",
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T11:00:03-03:00"
+    },
+    {
+      "id": "4634ca087e9bcdac",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Ludopatia: como o vício em apostas pode afetar a vida profissional? | Direto da Rede",
+      "link": "https://www.tst.jus.br/-/ludopatia-como-o-vicio-em-apostas-pode-afetar-a-vida-profissional-%7C-direto-da-rede",
+      "resumo": "18/12/2026 - O afastamento de trabalhadores por transtornos relacionados ao vício em jogos cresceu mais de 400% entre 2023 e 2025. Os dados acendem um alerta sobre os impactos da ludopatia, que não afeta apenas quem aposta, mas também familiares, colegas e o ambiente profissional. No Direto da Rede,",
+      "publicado_em": "2026-12-18T09:25:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T11:00:03-03:00"
+    },
+    {
       "id": "edceb5316e4b2273",
       "fonte_id": "tst",
       "fonte_nome": "TST",
@@ -282,6 +446,275 @@ window.DADOS = {
       "coletado_em": "2026-12-17T08:00:03-03:00"
     },
     {
+      "id": "987e144ecd3d951f",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Direito sem Juridiquês mostra diferença entre dolo e culpa no direito penal",
+      "link": "https://noticias.stf.jus.br/postsnoticias/direito-sem-juridiques-mostra-diferenca-entre-dolo-e-culpa-no-direito-penal/",
+      "resumo": "Vídeo da série explica, de forma simples, o significado dos dois termos",
+      "publicado_em": "2026-12-18T10:00:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T11:00:03-03:00"
+    },
+    {
+      "id": "fc4d608e195de908",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "STF realiza sessão de encerramento do Ano Judiciário 2026 nesta sexta-feira (18)",
+      "link": "https://noticias.stf.jus.br/postsnoticias/stf-realiza-sessao-de-encerramento-do-ano-judiciario-2026-nesta-sexta-feira-18/",
+      "resumo": "Sessão terá transmissão ao vivo pela TV Justiça, pela Rádio Justiça e pelo canal do STF no YouTube, a partir das 10h",
+      "publicado_em": "2026-12-18T09:23:36-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "adi"
+      ],
+      "coletado_em": "2026-12-18T11:00:03-03:00"
+    },
+    {
+      "id": "e7ed329244e34df3",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Lei cria Força Nacional do SUS e estabelece regras para atuação em emergências",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/18/lei-cria-forca-nacional-do-sus-e-estabelece-regras-para-atuacao-em-emergencias",
+      "resumo": "",
+      "publicado_em": "2026-12-18T10:49:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T11:00:03-03:00"
+    },
+    {
+      "id": "e1dd983de76374f0",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Reajustes de servidores e primeiro emprego marcam sessão do Congresso",
+      "link": "https://www12.senado.leg.br/noticias/videos/2026/12/congresso-derruba-vetos-sobre-reajuste-de-servidores-e-lei-do-primeiro-emprego",
+      "resumo": "",
+      "publicado_em": "2026-12-18T09:06:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T11:00:03-03:00"
+    },
+    {
+      "id": "41526f7dc0ae537d",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Alunos e professores que participaram da Oficina Legislativa são premiados",
+      "link": "https://www12.senado.leg.br/noticias/videos/2026/12/alunos-e-professores-que-participaram-da-oficina-legislativa-sao-premiados",
+      "resumo": "",
+      "publicado_em": "2026-12-18T08:53:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T11:00:03-03:00"
+    },
+    {
+      "id": "4f12260bb0bdff5a",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Série 'Orçamento Fácil' retorna com vídeo que explica créditos adicionais",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/18/serie-orcamento-facil-retorna-com-video-que-explica-creditos-adicionais",
+      "resumo": "",
+      "publicado_em": "2026-12-18T08:35:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "adi"
+      ],
+      "coletado_em": "2026-12-18T11:00:03-03:00"
+    },
+    {
+      "id": "1ada5f224586f359",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Orçamento de 2027: confira os principais pontos",
+      "link": "https://www12.senado.leg.br/noticias/videos/2026/12/orcamento-de-2027-confira-os-principais-pontos",
+      "resumo": "",
+      "publicado_em": "2026-12-18T08:33:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T11:00:03-03:00"
+    },
+    {
+      "id": "b5cc7b2efad7be91",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Receita Federal terá ajuste em sua estrutura organizacional",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-tera-ajuste-em-sua-estrutura-organizacional",
+      "resumo": "",
+      "publicado_em": "2026-12-18T10:18:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T11:00:03-03:00"
+    },
+    {
+      "id": "88f090cdad8c52f5",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Lula participa de encontro nacional e do Natal dos catadores e catadoras em São Paulo",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/lula-participa-de-encontro-nacional-e-do-natal-dos-catadores-em-sao-paulo",
+      "resumo": "",
+      "publicado_em": "2026-12-18T08:11:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T11:00:03-03:00"
+    },
+    {
+      "id": "049d106d7c315bdc",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Coronel Meira propõe regras para gestão de riscos em ações policiais",
+      "link": "https://www.congressoemfoco.com.br/noticia/132626/coronel-meira-propoe-regras-para-gestao-de-riscos-em-acoes-policiais",
+      "resumo": "Texto estabelece parâmetros nacionais para a execução segura de intervenções policiais e para a avaliação posterior da conduta dos agentes.",
+      "publicado_em": "2026-12-18T10:24:22-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T11:00:03-03:00"
+    },
+    {
+      "id": "3a844161b4fe1e53",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "O que as empresas precisam rever antes da virada do ano",
+      "link": "https://www.congressoemfoco.com.br/artigo/132621/o-que-as-empresas-precisam-rever-antes-da-virada-do-ano",
+      "resumo": "Com a entrada de uma nova etapa do sistema tributário em janeiro, empresas precisam revisar preços, contratos e processos para evitar que a mudança comprometa margens e operações.",
+      "publicado_em": "2026-12-18T09:19:43-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "tributario",
+        "processo"
+      ],
+      "coletado_em": "2026-12-18T11:00:03-03:00"
+    },
+    {
+      "id": "8e888568facf1aed",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Flávio parabeniza atuação de Mendonça e Fux no caso Deltan",
+      "link": "https://www.congressoemfoco.com.br/noticia/132620/flavio-parabeniza-atuacao-de-mendonca-e-fux-no-caso-deltan",
+      "resumo": "Ex-procurador da Lava Jato recebeu o diploma de senador eleito, mas ainda aguarda a conclusão do julgamento sobre sua elegibilidade.",
+      "publicado_em": "2026-12-18T09:18:52-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "julgamento",
+        "julga",
+        "acao",
+        "diploma"
+      ],
+      "coletado_em": "2026-12-18T11:00:03-03:00"
+    },
+    {
+      "id": "586dee23bffc8fa1",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "O \"apocalipse hacker\" da IA está a caminho?",
+      "link": "https://www.congressoemfoco.com.br/artigo/132619/o-apocalipse-hacker-da-ia-esta-a-caminho",
+      "resumo": "Automação de ataques e sofisticação de golpes digitais exigem novas estratégias de prevenção, proteção de dados e resposta a incidentes.",
+      "publicado_em": "2026-12-18T08:43:33-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 60,
+      "tags": [
+        "protecao de dados",
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T11:00:03-03:00"
+    },
+    {
+      "id": "3b8881282845e0f7",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Caso Deltan: Fachin cobra decisão do TSE e pede autocontenção no STF",
+      "link": "https://www.congressoemfoco.com.br/noticia/132617/caso-deltan-fachin-cobra-decisao-do-tse-e-pede-autocontencao-no-stf",
+      "resumo": "Presidente do Supremo defende convocação urgente de sessão virtual e sinaliza que poderá adotar medidas caso impasse jurídico persista.",
+      "publicado_em": "2026-12-18T08:13:46-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "decisao",
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T11:00:03-03:00"
+    },
+    {
+      "id": "384e57fcf418d8c0",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Reforma Tributária reparte IBS de consórcios públicos entre municípios",
+      "link": "https://www.congressoemfoco.com.br/artigo/132616/reforma-tributaria-reparte-ibs-de-consorcios-publicos-entre-municipios",
+      "resumo": "A partir de janeiro, o tributo das compras feitas por consórcios públicos deve ser dividido entre os municípios que as financiam, sem que a Receita Federal e o Comitê Gestor do IBS tenham definido o procedimento.",
+      "publicado_em": "2026-12-18T07:53:30-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 70,
+      "tags": [
+        "reforma tributaria",
+        "ibs"
+      ],
+      "coletado_em": "2026-12-18T11:00:03-03:00"
+    },
+    {
+      "id": "1432df9235c8de42",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Câmara adia votação do marco da inteligência artificial para segunda",
+      "link": "https://www.congressoemfoco.com.br/noticia/132615/camara-adia-votacao-do-marco-da-inteligencia-artificial-para-segunda",
+      "resumo": "Acordo entre Hugo Motta e Davi Alcolumbre prevê análise do projeto pelas duas Casas no mesmo dia. Diplomação de parlamentares alterou calendário de votações.",
+      "publicado_em": "2026-12-18T07:47:33-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 42,
+      "tags": [
+        "adi",
+        "acao",
+        "diploma"
+      ],
+      "coletado_em": "2026-12-18T11:00:03-03:00"
+    },
+    {
+      "id": "744bbf887d14711f",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Cleitinho viraliza por comentário sem vírgula: \"jamais conte comigo\"",
+      "link": "https://www.congressoemfoco.com.br/noticia/132614/cleitinho-viraliza-por-comentario-sem-virgula--jamais-conte-comigo",
+      "resumo": "Governador eleito respondeu a um seguidor que cobrou o cumprimento de uma promessa de campanha, mas a falta de pontuação inverteu o sentido da mensagem.",
+      "publicado_em": "2026-12-18T07:35:51-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T11:00:03-03:00"
+    },
+    {
       "id": "cdecc266548af8bd",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -311,6 +744,52 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-18T08:00:03-03:00"
+    },
+    {
+      "id": "9925c1da37bc29fc",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão debate aplicação da Convenção de Haia em casos de violência doméstica",
+      "link": "https://www.camara.leg.br/noticias/1331368-comissao-debate-aplicacao-da-convencao-de-haia-em-casos-de-violencia-domestica",
+      "resumo": "",
+      "publicado_em": "2026-12-18T10:00:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T11:00:03-03:00"
+    },
+    {
+      "id": "9d31fc454eafcde8",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão de Constituição e Justiça aprova mudanças em regras sobre testemunhas, interdição e cobrança de dívidas",
+      "link": "https://www.camara.leg.br/noticias/1331375-comissao-de-constituicao-e-justica-aprova-mudancas-em-regras-sobre-testemunhas-interdicao-e-cobranca-de-dividas",
+      "resumo": "",
+      "publicado_em": "2026-12-18T09:32:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-18T11:00:03-03:00"
+    },
+    {
+      "id": "32239fdd744604b4",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Projeto prevê teleperícia médica permanente do INSS em todo o País",
+      "link": "https://www.camara.leg.br/noticias/1309872-projeto-preve-telepericia-medica-permanente-do-inss-em-todo-o-pais",
+      "resumo": "",
+      "publicado_em": "2026-12-18T09:19:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T11:00:03-03:00"
     },
     {
       "id": "d3779067eb4fe731",
