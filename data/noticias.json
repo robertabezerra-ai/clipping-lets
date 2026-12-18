@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-18T13:00:03-03:00",
+  "gerado_em": "2026-12-18T17:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -161,7 +161,7 @@
     {
       "id": "senado",
       "status": "ok",
-      "itens": 20,
+      "itens": 19,
       "erro": null
     },
     {
@@ -208,9 +208,9 @@
     },
     {
       "id": "coaf",
-      "status": "falhou",
-      "itens": 0,
-      "erro": "respondeu, mas 0 itens reconhecidos"
+      "status": "ok",
+      "itens": 20,
+      "erro": null
     },
     {
       "id": "cade",
@@ -251,6 +251,120 @@
   ],
   "noticias": [
     {
+      "id": "a877f18ceec2f738",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "25 de dezembro e 1º de janeiro são feriados, mas as vésperas podem ter expediente normal",
+      "link": "https://www.tst.jus.br/-/25-de-dezembro-e-1-de-janeiro-sao-feriados-mas-as-vesperas-podem-ter-expediente-normal",
+      "resumo": "Quem trabalha no Natal e no Ano-Novo tem direito à compensação; regras variam conforme categoria profissional Imprimir 18/12/2026 - As festas de fim de ano estão chegando, mas nem todos os trabalhadores terão dias de descanso durante as comemorações. Apesar do clima de confraternização, apenas 25 de",
+      "publicado_em": "2026-12-18T16:03:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 30,
+      "tags": [
+        "acao",
+        "comemora"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "53625e477513029d",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "TST encerra ano judiciário com mais de 578 mil processos julgados e redução do acervo",
+      "link": "https://www.tst.jus.br/-/tst-encerra-ano-judiciario-com-mais-de-578-mil-processos-julgados-e-reducao-do-acervo",
+      "resumo": "Ao apresentar o balanço de 2026, o presidente, ministro Vieira de Mello Filho, destacou os avanços no acesso à Justiça e os desafios para a consolidação do TST como Corte de precedentes Imprimir 18/12/2026 - O Tribunal Superior do Trabalho (TST) julgou 578.511 processos em 2026, um aumento de 12,9% ",
+      "publicado_em": "2026-12-18T15:08:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 76,
+      "tags": [
+        "julga",
+        "precedente",
+        "processo",
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "9335d0e8dbc2f4e9",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "15 anos do PJe: digitalização proporciona agilidade, segurança e economia de recursos",
+      "link": "https://www.tst.jus.br/-/15-anos-do-pje-digitalizacao-proporciona-agilidade-seguranca-e-economia-de-recursos",
+      "resumo": "18/12/2026 - O Processo Judicial Eletrônico da Justiça do Trabalho (PJe-JT) completou 15 anos! A ferramenta pôs fim aos autos em papel e permitiu a completa digitalização das petições, sentenças e recursos. Assista e saiba mais sobre essa evolução!",
+      "publicado_em": "2026-12-18T14:59:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 68,
+      "tags": [
+        "judicial",
+        "processo",
+        "recurso",
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "fdd0677fb78aaca3",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Justiça Itinerante amplia acesso à Justiça e fortalece cidadania",
+      "link": "https://www.tst.jus.br/-/justica-itinerante-amplia-acesso-a-justica-e-fortalece-cidadania",
+      "resumo": "Em 2026, foram realizadas cinco ações que beneficiaram mais de quatro mil pessoas em cinco municípios brasileiros Imprimir 18/12/2026 - Oferecer serviços judiciais a regiões distantes ou vulneráveis e garantir o exercício da cidadania. Com o slogan “Cidadania Aqui com você”, o projeto de Justiça Iti",
+      "publicado_em": "2026-12-18T14:43:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "e7b1d79d820967f8",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Horas extras podem ser incorporadas ao salário?",
+      "link": "https://www.tst.jus.br/-/horas-extras-podem-ser-incorporadas-ao-salario-",
+      "resumo": "Baixe o áudio 18/12/2026 - Quem faz horas extras com frequência tem direito a continuar recebendo esse valor quando a empresa deixa de solicitar o trabalho adicional? A juíza Audrey Colquer Vaz explica que, conforme a Súmula 291 do TST, a supressão de horas extras habituais por mais de um ano pode g",
+      "publicado_em": "2026-12-18T14:04:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 64,
+      "tags": [
+        "sumula",
+        "adi"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "e20ea151781ccbc9",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "“O Bonde de São Januário”: a história por trás da música que exaltou o trabalhador",
+      "link": "https://www.tst.jus.br/-/o-bonde-de-sao-januario-a-historia-por-tras-da-musica-que-exaltou-o-trabalhador",
+      "resumo": "Baixe o áudio 18/12/2026 - No Work Songs desta edição, Rafael Silva conta a história de “O Bonde de São Januário”, de Ataulfo Alves e Wilson Batista. A música teve a letra original censurada nos anos 1940 e ganhou uma nova versão, que valoriza o trabalhador e deixa de lado a figura do malandro. O bo",
+      "publicado_em": "2026-12-18T13:53:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "54212a6adc0b58df",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Trabalho temporário, horas extras e decisões da Justiça do Trabalho",
+      "link": "https://www.tst.jus.br/-/trabalho-temporario-horas-extras-e-decisoes-da-justica-do-trabalho",
+      "resumo": "Baixe o áudio 18/12/2026 - As contratações temporárias aumentam no fim do ano, mas quem ocupa essas vagas também tem direitos garantidos. Nesta edição, saiba quais são as regras para esse tipo de contrato, os benefícios previstos em lei e quando uma vaga temporária pode se transformar em emprego fix",
+      "publicado_em": "2026-12-18T13:34:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
       "id": "2258d569a52842cb",
       "fonte_id": "tst",
       "fonte_nome": "TST",
@@ -286,9 +400,9 @@
       "id": "035b338eb6c356ef",
       "fonte_id": "tst",
       "fonte_nome": "TST",
-      "titulo": "Trabalho impulsiona a integração de migrantes no Brasil",
+      "titulo": "Ações itinerantes ampliam a integração de migrantes no Brasil",
       "link": "https://www.tst.jus.br/noticias?p_p_id=89Dk&p_p_lifecycle=0&refererPlid=10730&_89Dk_articleId=37778671&_89Dk_groupId=10157",
-      "resumo": "Baixe o áudio Reproduzir o áudio Pausar o áudio Aumentar o volume Diminuir o volume 18/12/2026 - A Justiça do Trabalho realizou uma ação itinerante em Pacaraima (RR), entre 16 e 19 de novembro, para ampliar o acesso à Justiça, especialmente para venezuelanos que enfrentam barreiras como idioma e fal",
+      "resumo": "Baixe o áudio Reproduzir o áudio Pausar o áudio Aumentar o volume Diminuir o volume 18/12/2026 - Em 2026, a Justiça Itinerante passou por cinco estados, realizou 14,6 mil atendimentos e alcançou mais de 33,7 mil pessoas. Em 2027, a iniciativa será ampliada com a primeira Semana Nacional da Justiça I",
       "publicado_em": "2026-12-18T09:51:00-03:00",
       "dia": "2026-12-18",
       "data_estimada": false,
@@ -448,6 +562,48 @@
       "coletado_em": "2026-12-18T08:00:03-03:00"
     },
     {
+      "id": "6930ab10665b78d1",
+      "fonte_id": "trt2",
+      "fonte_nome": "TRT-2",
+      "titulo": "TRT-2 sedia encontro de membros do Judiciário para debater gestão de pessoas e políticas sociais",
+      "link": "https://ww2.trt2.jus.br/noticias/noticias/noticia/trt-2-sedia-encontro-de-membros-do-judiciario-para-debater-gestao-de-pessoas-e-politicas-sociais",
+      "resumo": "",
+      "publicado_em": "2026-12-18T12:00:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "fbe9932fb414ffb2",
+      "fonte_id": "trt2",
+      "fonte_nome": "TRT-2",
+      "titulo": "Recesso do Judiciário ocorre de 20 de dezembro a 6 de janeiro",
+      "link": "https://ww2.trt2.jus.br/noticias/noticias/noticia/recesso-do-judiciario-ocorre-de-20-de-dezembro-a-6-de-janeiro-3",
+      "resumo": "",
+      "publicado_em": "2026-12-18T12:00:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "6c4a253d9df6874f",
+      "fonte_id": "trt2",
+      "fonte_nome": "TRT-2",
+      "titulo": "Atendimento ao público tem novo horário em janeiro; obras alteram expediente presencial no Fórum Ruy Barbosa",
+      "link": "https://ww2.trt2.jus.br/noticias/noticias/noticia/atendimento-ao-publico-tem-novo-horario-em-janeiro-obras-alteram-expediente-presencial-no-forum-ruy-barbosa",
+      "resumo": "",
+      "publicado_em": "2026-12-18T12:00:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
       "id": "e272f6a8028b206b",
       "fonte_id": "trt15",
       "fonte_nome": "TRT-15",
@@ -478,6 +634,82 @@
       "coletado_em": "2026-12-17T08:00:03-03:00"
     },
     {
+      "id": "995878a41dccb087",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "Casos Forenses revisita a história do “Monstro de Guaianases”, um dos primeiros serial killers do Brasil",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116382&pagina=1",
+      "resumo": "Podcast/Videocast resgata casos judiciais que marcaram época.\n\n\n \n\n\n\tSão Paulo, madrugada de 29 de agosto de 1952. Policiais disfarçados de operários estacionam um caminhão em uma",
+      "publicado_em": "2026-12-18T12:00:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": true,
+      "score": 28,
+      "tags": [
+        "visita"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "1b1ae6d143f7de8a",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "Violência doméstica: saiba como registrar ocorrência e solicitar medidas protetivas",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116381&pagina=1",
+      "resumo": "Serviços disponíveis 24 horas por dia. \n \n\tEm situações de violência doméstica e familiar, é possível registrar um boletim de ocorrência (BO) e solicitar medidas protetivas",
+      "publicado_em": "2026-12-18T12:00:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "bd4545b102781a08",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "Tribunal promove Cantata de Natal no Palácio da Justiça",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116380&pagina=1",
+      "resumo": "Evento encerra a campanha \"Talento não tem idade\".\n \n\tEm clima natalino, o Tribunal de Justiça de São Paulo realizou, ontem (17), uma Cantata de Natal",
+      "publicado_em": "2026-12-18T12:00:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "3779a0da03080798",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "Comissão Regional de Soluções Fundiárias conquista acordos e encaminha alternativas para ocupações na Capital",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116378&pagina=1",
+      "resumo": "Reuniões discutiram desocupação e regularização de imóveis.\n \n\n\n\tA Comissão Regional de Soluções Fundiárias do Tribunal de Justiça de São Paulo realizou, em dezembro, reuniões para",
+      "publicado_em": "2026-12-18T12:00:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "a8e5f4cb4b8e69ee",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Confira o funcionamento do STF no recesso e em janeiro",
+      "link": "https://noticias.stf.jus.br/postsnoticias/confira-o-funcionamento-do-stf-no-recesso-e-em-janeiro/",
+      "resumo": "Prazos processuais observarão as regras previstas no CPP e no CPC",
+      "publicado_em": "2026-12-18T16:15:17-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 52,
+      "tags": [
+        "prazo"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
       "id": "626bbf7be2dbb8d0",
       "fonte_id": "stf",
       "fonte_nome": "STF",
@@ -497,7 +729,7 @@
       "id": "ffd418253df98811",
       "fonte_id": "stf",
       "fonte_nome": "STF",
-      "titulo": "STF determina recálculo de penas em mais 30 execuções penais por crimes contra a democracia",
+      "titulo": "STF recalcula penas em mais 30 execuções penais por crimes contra a democracia",
       "link": "https://noticias.stf.jus.br/postsnoticias/stf-determina-recalculo-de-penas-em-mais-30-execucoes-penais-por-crimes-contra-a-democracia/",
       "resumo": "Com os novos despachos, chega a 67 o número de execuções penais em que houve a aplicação dos critérios previstos na nova legislação",
       "publicado_em": "2026-12-18T11:14:44-03:00",
@@ -552,6 +784,142 @@
         "adi"
       ],
       "coletado_em": "2026-12-18T11:00:03-03:00"
+    },
+    {
+      "id": "ee43d2799e3d5bbf",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Plano Nacional de Cultura 2026-2036 é sancionado",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/plano-nacional-de-cultura-2026-2036-e-sancionado",
+      "resumo": "",
+      "publicado_em": "2026-12-18T16:43:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "e077307ec312319b",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Relatora prevê herança digital e regime de bens 'sob medida' no Código Civil",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/18/relatora-preve-heranca-digital-e-regime-de-bens-sob-medida-no-codigo-civil",
+      "resumo": "",
+      "publicado_em": "2026-12-18T16:15:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 52,
+      "tags": [
+        "codigo civil"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "2e17f713d7a449f0",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Projeto facilita reconhecimento de diplomas de mestrado e doutorado do exterior",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-facilita-reconhecimento-de-diplomas-de-mestrado-e-doutorado-do-exterior",
+      "resumo": "",
+      "publicado_em": "2026-12-18T14:02:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 26,
+      "tags": [
+        "diploma"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "39e14dbef17c1137",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Senado Aprova: Desenrola para MEIs",
+      "link": "https://www12.senado.leg.br/noticias/videos/2026/12/senado-aprova-desenrola-para-meis",
+      "resumo": "",
+      "publicado_em": "2026-12-18T13:56:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "3fae85a680ab93c2",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Projeto reconhece Festa do Bom Jesus dos Navegantes como manifestação da cultural nacional",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-reconhece-festa-do-bom-jesus-dos-navegantes-como-manifestacao-da-cultural-nacional",
+      "resumo": "",
+      "publicado_em": "2026-12-18T13:36:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "9bd3b0ae1132b76a",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Penas para crimes envolvendo falsa doença podem ter penas aumentadas",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/penas-para-crimes-envolvendo-falsa-doenca-podem-ter-penas-aumentadas",
+      "resumo": "",
+      "publicado_em": "2026-12-18T13:29:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "0e61a45254432af9",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Uso de carros voadores no transporte urbano avança no Senado",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/18/uso-de-carros-voadores-no-transporte-urbano-avanca-no-senado",
+      "resumo": "",
+      "publicado_em": "2026-12-18T13:21:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "cc1d636984a3c343",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Comissão recomenda medidas sobre desaparecimento de crianças no Maranhão",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/comissao-recomenda-medidas-sobre-desaparecimento-de-criancas-no-maranhao",
+      "resumo": "",
+      "publicado_em": "2026-12-18T13:20:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 20,
+      "tags": [
+        "comenda"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "72313c72c94910a9",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Relatório aponta caminhos para viabilizar memorial dos Lanceiros Negros",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/relatorio-aponta-caminhos-para-viabilizar-memorial-dos-lanceiros-negros",
+      "resumo": "",
+      "publicado_em": "2026-12-18T13:08:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
     },
     {
       "id": "cc6e712bd95a43da",
@@ -689,6 +1057,34 @@
       "coletado_em": "2026-12-18T11:00:03-03:00"
     },
     {
+      "id": "7a1d0695fda1dc02",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Receita Federal abre consulta ao lote residual de restituição do IRPF 2026 nesta terça-feira (22)",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-irpf-2026-nesta-terca-feira-22",
+      "resumo": "",
+      "publicado_em": "2026-12-18T16:19:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "dc47119707c88785",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "COMUNICADO: Receita Federal publica edital de concurso para a Carreira Tributária e Aduaneira",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-receita-federal-publica-edital-de-concurso-para-a-carreira-tributaria-e-aduaneira",
+      "resumo": "",
+      "publicado_em": "2026-12-18T13:45:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
       "id": "b5cc7b2efad7be91",
       "fonte_id": "receita_federal",
       "fonte_nome": "Receita Federal",
@@ -701,6 +1097,150 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-18T11:00:03-03:00"
+    },
+    {
+      "id": "542f771dee9538af",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Senacon formaliza adesão ao Protocolo Não é Não em parceria com os Ministérios das Mulheres e do Esporte e o Ministério Público do Trabalho",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-formaliza-adesao-ao-protocolo-nao-e-nao-em-parceria-com-os-ministerios-das-mulheres-e-do-esporte-e-o-ministerio-publico-do-trabalho",
+      "resumo": "",
+      "publicado_em": "2026-12-18T12:00:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "826067b5f5850302",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Senacon realiza 41ª Reunião Ordinária com órgãos do Sistema Nacional de Defesa do Consumidor",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-realiza-41a-reuniao-ordinaria-com-orgaos-do-sistema-nacional-de-defesa-do-consumidor",
+      "resumo": "",
+      "publicado_em": "2026-12-18T12:00:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "c649034a24935737",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Curso sobre procedimentos policiais eletrônicos está disponível na Rede EaD Senasp",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/curso-sobre-procedimentos-policiais-eletronicos-esta-disponivel-na-rede-ead-senasp",
+      "resumo": "",
+      "publicado_em": "2026-12-18T12:00:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "efab6d7b53b6f26a",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Brasil Contra o Crime Organizado causa prejuízo de R$ 7,93 bilhões às organizações criminosas e contabiliza mais de 113 mil pessoas presas",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/brasil-contra-o-crime-organizado-causa-prejuizo-de-r-7-93-bilhoes-as-organizacoes-criminosas-e-contabiliza-mais-de-113-mil-pessoas-presas",
+      "resumo": "",
+      "publicado_em": "2026-12-18T12:00:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "2e02c45850b895f2",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Operação Égide 1 realiza mais de 4,9 mil ações ostensivas contra mortes violentas na Bahia",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/operacao-egide-1-realiza-mais-de-4-9-mil-acoes-ostensivas-contra-mortes-violentas-na-bahia",
+      "resumo": "",
+      "publicado_em": "2026-12-18T12:00:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "2d8b897b4e8c3064",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Polícia Federal forma 757 novos agentes em maior curso da história da instituição",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/policia-federal-forma-757-novos-agentes-em-maior-curso-da-historia-da-instituicao",
+      "resumo": "",
+      "publicado_em": "2026-12-18T12:00:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "8d215ab8d636fed6",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Lula anuncia linhas de R$ 274,8 milhões para catadores e incentivo fiscal à reciclagem",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/lula-anuncia-linhas-de-r-274-8-mi-para-catadores-e-incentivo-fiscal-a-reciclagem",
+      "resumo": "",
+      "publicado_em": "2026-12-18T16:42:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "e085d22a0a724047",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Polícia Federal forma 757 novos agentes em maior curso da história da instituição",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/policia-federal-forma-757-novos-agentes-em-maior-curso-da-historia-da-instituicao",
+      "resumo": "",
+      "publicado_em": "2026-12-18T14:51:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "cd93927031d37989",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Petrobras anuncia R$ 51 milhões para projetos de catadores de recicláveis",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/petrobras-anuncia-mais-de-r-51-milhoes-para-fortalecer-catadores-e-impulsionar-a-economia-circular-no-brasil",
+      "resumo": "",
+      "publicado_em": "2026-12-18T14:50:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "a3708efec71d34c4",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Pesquisa mostra que sensação de boa saúde mental é maior entre pessoas mais velhas",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/sensacao-de-boa-saude-mental-e-maior-entre-homens-e-mulheres-mais-velhos",
+      "resumo": "",
+      "publicado_em": "2026-12-18T14:41:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
     },
     {
       "id": "13aab2e3fb5cad57",
@@ -759,6 +1299,160 @@
       "coletado_em": "2026-12-18T13:00:03-03:00"
     },
     {
+      "id": "9f11042e96eaae7c",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Receita Federal abre consulta ao lote residual de restituição do IRPF 2026 na terça-feira, 22/12",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-irpf-2026-na-terca-feira-22-12",
+      "resumo": "",
+      "publicado_em": "2026-12-18T12:00:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "0c8b2b59149f8615",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Receita Federal publica edital de concurso para a Carreira Tributária e Aduaneira",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-publica-edital-de-concurso-para-a-carreira-tributaria-e-aduaneira",
+      "resumo": "",
+      "publicado_em": "2026-12-18T12:00:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "919789a33b4dd457",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Tesouro Nacional publica a 12ª edição do Manual de Contabilidade Aplicada ao Setor Público",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-nacional-publica-a-12a-edicao-do-manual-de-contabilidade-aplicada-ao-setor-publico",
+      "resumo": "",
+      "publicado_em": "2026-12-18T12:00:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "363a0c4b17a903a6",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Fazenda aprova novo regimento interno da Receita Federal",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/fazenda-aprova-novo-regimento-interno-da-receita-federal",
+      "resumo": "",
+      "publicado_em": "2026-12-18T12:00:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": true,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "3bc41815cfaf0cf0",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Receita Federal amplia lista de benefícios tributários da Declaração de Incentivos, Renúncias, Benefícios e Imunidades de Natureza Tributária (Dirbi)",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-lista-de-beneficios-tributarios-da-declaracao-de-incentivos-renuncias-beneficios-e-imunidades-de-natureza-tributaria-dirbi-1",
+      "resumo": "",
+      "publicado_em": "2026-12-18T12:00:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": true,
+      "score": 58,
+      "tags": [
+        "tributario",
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "5caf12908744893d",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Congresso Nacional aprova projeto de lei que fortalece a concorrência nos mercados digitais",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/congresso-nacional-aprova-projeto-de-lei-que-fortalece-a-concorrencia-nos-mercados-digitais",
+      "resumo": "",
+      "publicado_em": "2026-12-18T12:00:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": true,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "d44a17f349baa4a6",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Orçamento condiciona R$ 14,6 bi do Bolsa Família a crédito extra",
+      "link": "https://www.congressoemfoco.com.br/noticia/132656/orcamento-condiciona-r-14-6-bi-do-bolsa-familia-a-credito-extra",
+      "resumo": "Liberação de parte dos recursos dependerá da inflação de 2026 e da abertura de crédito suplementar. Medida não implica corte automático de benefícios.",
+      "publicado_em": "2026-12-18T15:52:07-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "recurso",
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "e55d4c338f0d3499",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Orçamento de 2027 prevê R$ 3,3 bi para preencher 34 mil cargos",
+      "link": "https://www.congressoemfoco.com.br/noticia/132654/orcamento-de-2027-preve-r-3-3-bi-para-preencher-34-mil-cargos",
+      "resumo": "Mais da metade das vagas está nas instituições federais de ensino. Congresso também aprovou proteção contra contingenciamento de verbas para universidades e defesa civil.",
+      "publicado_em": "2026-12-18T15:21:27-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "33ce1966c8f5649f",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Lula rebate críticas à escolha de Trabuco: \"sei o caráter desse homem\"",
+      "link": "https://www.congressoemfoco.com.br/noticia/132649/lula-rebate-criticas-a-escolha-de-trabuco--sei-o-carater-desse-homem",
+      "resumo": "Presidente rebateu questionamentos sobre a escolha de um banqueiro para comandar a equipe econômica e relembrou tentativa de convidá-lo em 2015.",
+      "publicado_em": "2026-12-18T13:32:41-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "7059bdbf15916135",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Câmara aumenta verba de gabinete em 19% e libera cota para Airbnb",
+      "link": "https://www.congressoemfoco.com.br/noticia/132647/camara-aumenta-verba-de-gabinete-em-19-e-libera-cota-para-airbnb",
+      "resumo": "Reajustes aprovados neste ano elevarão em 48,6% o limite mensal de despesas de cada gabinete com a remuneração de assessores.",
+      "publicado_em": "2026-12-18T13:11:12-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 62,
+      "tags": [
+        "aprovado",
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
       "id": "40e7ddd7df67d109",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -771,6 +1465,22 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-18T13:00:03-03:00"
+    },
+    {
+      "id": "15a601a52e4a57c2",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Projeto reduz imposto sobre carros de representantes comerciais",
+      "link": "https://www.congressoemfoco.com.br/noticia/132644/projeto-reduz-imposto-sobre-carros-de-representantes-comerciais",
+      "resumo": "Proposta de Cabo Gilberto Silva estabelece limite de preço, critérios de eficiência energética e intervalo de dois anos entre compras.",
+      "publicado_em": "2026-12-18T12:15:57-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "imposto"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
     },
     {
       "id": "dc58cf36765afaaf",
@@ -801,6 +1511,20 @@
       "coletado_em": "2026-12-18T13:00:03-03:00"
     },
     {
+      "id": "fa241cc324461513",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Projeto amplia proteção a mulheres em conventos, abrigos e clínicas",
+      "link": "https://www.congressoemfoco.com.br/noticia/132640/projeto-amplia-protecao-a-mulheres-em-conventos-abrigos-e-clinicas",
+      "resumo": "Proposta obriga instituições a adotar planos de segurança e prevê agravamento de penas para crimes que explorem o isolamento da vítima.",
+      "publicado_em": "2026-12-18T11:48:19-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
       "id": "7fa509970912e975",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -813,6 +1537,39 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-18T13:00:03-03:00"
+    },
+    {
+      "id": "5823f0636903046d",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Apenas 20 palavras, em apenas cinco minutos",
+      "link": "https://www.congressoemfoco.com.br/artigo/132637/apenas-20-palavras-em-apenas-cinco-minutos",
+      "resumo": "Retomada das doações de empresas abre espaço para a coexistência de recursos privados e públicos no financiamento das campanhas eleitorais.",
+      "publicado_em": "2026-12-18T11:31:51-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "recurso"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "1830058bafcc7f6d",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Deputado defende habilitação específica para atuação de psicopedagogos",
+      "link": "https://www.congressoemfoco.com.br/noticia/132636/deputado-defende-habilitacao-especifica-para-atuacao-de-psicopedagogos",
+      "resumo": "Projeto busca preencher lacuna na regulamentação da psicopedagogia após veto presidencial aos critérios de formação profissional.",
+      "publicado_em": "2026-12-18T11:20:10-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 60,
+      "tags": [
+        "regulamenta",
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
     },
     {
       "id": "1bb4d2109a7b69d6",
@@ -831,6 +1588,36 @@
       "coletado_em": "2026-12-18T13:00:03-03:00"
     },
     {
+      "id": "2bd63955121715a4",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Sísifo e a regularização fundiária no DF",
+      "link": "https://www.congressoemfoco.com.br/artigo/132634/sisifo-e-a-regularizacao-fundiaria-no-df",
+      "resumo": "Projeto que prevê a criação de uma agência de regularização fundiária e a extinção da Seduh suscita questionamentos jurídicos e institucionais.",
+      "publicado_em": "2026-12-18T11:02:15-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "c02bd9a11bda425f",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Turista doente: de quem é a conta?",
+      "link": "https://www.congressoemfoco.com.br/artigo/132633/turista-doente-de-quem-e-a-conta",
+      "resumo": "Enquanto o litoral reforça os plantões para o verão, a Câmara ainda discute como compensar quem atende pelo SUS pacientes de outros municípios.",
+      "publicado_em": "2026-12-18T10:54:28-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
       "id": "fa940d2df1a6abe4",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -845,6 +1632,38 @@
         "adi"
       ],
       "coletado_em": "2026-12-18T13:00:03-03:00"
+    },
+    {
+      "id": "ce89aac1fabfc8fc",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "PSB mira Ciência e Tecnologia e prevê candidatura própria em 2030",
+      "link": "https://www.congressoemfoco.com.br/noticia/132631/psb-mira-ciencia-e-tecnologia-e-preve-candidatura-propria-em-2030",
+      "resumo": "Líder do partido na Câmara, Jonas Donizette afirma que Alckmin é escolha pessoal de Lula e que há consenso na bancada sobre a indicação de João Campos. Partido também articula novas alianças.",
+      "publicado_em": "2026-12-18T10:45:07-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "c7e9554a006eba34",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Redução da maioridade penal não garante combate à criminalidade",
+      "link": "https://www.congressoemfoco.com.br/artigo/132630/reducao-da-maioridade-penal-nao-garante-combate-a-criminalidade",
+      "resumo": "Proposta em tramitação na Câmara suscita questionamentos sobre a eficácia do endurecimento penal e seus impactos no sistema prisional.",
+      "publicado_em": "2026-12-18T10:31:59-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
     },
     {
       "id": "e7c69721d8599f13",
@@ -864,6 +1683,22 @@
       "coletado_em": "2026-12-18T13:00:03-03:00"
     },
     {
+      "id": "72bd12db77ea99b9",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Jonas Donizette prevê apoio a Lula na Câmara mesmo com PL maior",
+      "link": "https://www.congressoemfoco.com.br/noticia/132627/jonas-donizette-preve-apoio-a-lula-na-camara-mesmo-com-pl-maior",
+      "resumo": "Líder do PSB aponta desarticulação da oposição, prevê maior aproximação do Centrão com o governo e admite resistências no próprio PT. Deputado defende contenção de gastos nos dois primeiros anos do novo mandato.",
+      "publicado_em": "2026-12-18T10:26:30-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
       "id": "049d106d7c315bdc",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -878,6 +1713,20 @@
         "acao"
       ],
       "coletado_em": "2026-12-18T11:00:03-03:00"
+    },
+    {
+      "id": "c2701c57329a943c",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Deputada propõe ampliar pena por homicídio de menores de 18 anos",
+      "link": "https://www.congressoemfoco.com.br/noticia/132625/deputada-propoe-ampliar-pena-por-homicidio-de-menores-de-18-anos",
+      "resumo": "Texto estende a qualificadora do homicídio a adolescentes de 14 a 17 anos e reforça o combate à violência doméstica.",
+      "publicado_em": "2026-12-18T10:21:33-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
     },
     {
       "id": "6dce8fbd9b12f2eb",
@@ -1050,6 +1899,23 @@
       "coletado_em": "2026-12-18T08:00:03-03:00"
     },
     {
+      "id": "99f193f9e1e4a8ac",
+      "fonte_id": "coaf",
+      "fonte_nome": "Coaf",
+      "titulo": "Coaf inaugura Galeria de Presidentes em homenagem à trajetória institucional",
+      "link": "https://www.gov.br/coaf/pt-br/assuntos/noticias/ultimas-noticias/coaf-inaugura-galeria-de-presidentes-em-homenagem-a-trajetoria-institucional",
+      "resumo": "",
+      "publicado_em": "2026-12-18T11:24:09-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 2,
+      "tags": [
+        "homenagem",
+        "galeria"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
       "id": "336a6f9a3d8d48f0",
       "fonte_id": "cnj",
       "fonte_nome": "CNJ",
@@ -1062,6 +1928,122 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-18T08:00:03-03:00"
+    },
+    {
+      "id": "6465e9e5e6533c3f",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova reconhecimento de direitos previdenciários a mulheres da pesca artesanal",
+      "link": "https://www.camara.leg.br/noticias/1331588-comissao-aprova-reconhecimento-de-direitos-previdenciarios-a-mulheres-da-pesca-artesanal",
+      "resumo": "",
+      "publicado_em": "2026-12-18T15:30:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "314b4bc07ca5f3e1",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova inclusão da prevenção de problemas reprodutivos na Lei do Planejamento Familiar",
+      "link": "https://www.camara.leg.br/noticias/1331628-comissao-aprova-inclusao-da-prevencao-de-problemas-reprodutivos-na-lei-do-planejamento-familiar",
+      "resumo": "",
+      "publicado_em": "2026-12-18T15:25:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "179058a6dd25fe47",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão de Constituição e Justiça aprova criação da Central do Jovem Trabalhador Inovador",
+      "link": "https://www.camara.leg.br/noticias/1331591-comissao-de-constituicao-e-justica-aprova-criacao-da-central-do-jovem-trabalhador-inovador",
+      "resumo": "",
+      "publicado_em": "2026-12-18T15:03:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "d8f903752c6abbc4",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova criação de programa de parentalidade consciente para pais em processo de divórcio",
+      "link": "https://www.camara.leg.br/noticias/1331540-comissao-aprova-criacao-de-programa-de-parentalidade-consciente-para-pais-em-processo-de-divorcio",
+      "resumo": "",
+      "publicado_em": "2026-12-18T14:25:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 60,
+      "tags": [
+        "aprova",
+        "processo",
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "1ff83ae13f566f29",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão de Constituição e Justiça aprova proibição gradual do uso de amálgama na odontologia",
+      "link": "https://www.camara.leg.br/noticias/1331453-comissao-de-constituicao-e-justica-aprova-proibicao-gradual-do-uso-de-amalgama-na-odontologia",
+      "resumo": "",
+      "publicado_em": "2026-12-18T13:17:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "dcf4130cf607409c",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova projeto que regulamenta a profissão de ecólogo",
+      "link": "https://www.camara.leg.br/noticias/1331479-comissao-aprova-projeto-que-regulamenta-a-profissao-de-ecologo",
+      "resumo": "",
+      "publicado_em": "2026-12-18T13:14:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 62,
+      "tags": [
+        "regulamenta",
+        "aprova"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "49d2937b739e3f30",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão de Constituição e Justiça aprova distinção entre câmbio manual e automático na CNH",
+      "link": "https://www.camara.leg.br/noticias/1331448-comissao-de-constituicao-e-justica-aprova-distincao-entre-cambio-manual-e-automatico-na-cnh",
+      "resumo": "",
+      "publicado_em": "2026-12-18T13:13:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
     },
     {
       "id": "f717db8c6bc98664",
@@ -1138,6 +2120,58 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-18T11:00:03-03:00"
+    },
+    {
+      "id": "c60b620c17d43e7c",
+      "fonte_id": "cade",
+      "fonte_nome": "Cade",
+      "titulo": "Cade abre seleção para contratação de consultoria em curadoria de dados",
+      "link": "https://www.gov.br/cade/pt-br/assuntos/noticias/cade-abre-selecao-para-contratacao-de-consultoria-em-curadoria-de-dados",
+      "resumo": "",
+      "publicado_em": "2026-12-18T12:00:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": true,
+      "score": 56,
+      "tags": [
+        "cade",
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "c5b3f95a73f15a53",
+      "fonte_id": "bacen",
+      "fonte_nome": "Bacen",
+      "titulo": "Banco Central e APPA firmam parceria para implantação do novo Museu de Valores",
+      "link": "https://www.bcb.gov.br/detalhenoticia/21368/nota",
+      "resumo": "Acordo inclui captação de recursos privados e apoio à gestão após a reabertura. Projeto museográfico terá atrações interativas e foco em educação financeira para escolas públicas.",
+      "publicado_em": "2026-12-18T16:39:02-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "recurso",
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "9b0a2b0f14e22646",
+      "fonte_id": "anpd",
+      "fonte_nome": "ANPD",
+      "titulo": "ANPD publica estudo sobre mecanismos de denúncia das plataformas e devido processo digital",
+      "link": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-estudo-sobre-mecanismos-de-denuncia-plataformas-devido-processo-digital",
+      "resumo": "Sitec analisou obrigações das plataformas previstas no ECA Digital, nos decretos do Marco Civil da Internet e em normativos internacionais para subsidiar atuação da Agência",
+      "publicado_em": "2026-12-18T15:35:49-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 64,
+      "tags": [
+        "decreto",
+        "processo",
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
     },
     {
       "id": "d5bdd7c4111f2cdb",
@@ -1436,7 +2470,7 @@
       "id": "05bff3c32ecf9f74",
       "fonte_id": "stf",
       "fonte_nome": "STF",
-      "titulo": "Miguel Godoy integrará o Centro de Estudos Constitucionais do STF",
+      "titulo": "Centro de Estudos Constitucionais do STF empossa novo integrante",
       "link": "https://noticias.stf.jus.br/postsnoticias/miguel-godoy-integrara-o-centro-de-estudos-constitucionais-do-stf/",
       "resumo": "Professor da UFPR e da UnB assumirá a vaga deixada por João Maurício Adeodato",
       "publicado_em": "2026-12-17T14:34:51-03:00",
@@ -4709,20 +5743,6 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-16T17:00:04-03:00"
-    },
-    {
-      "id": "26559a799c229bf5",
-      "fonte_id": "trt2",
-      "fonte_nome": "TRT-2",
-      "titulo": "TRT-2 terá novo horário de atendimento ao público a partir de janeiro de 2027",
-      "link": "https://ww2.trt2.jus.br/noticias/noticias/noticia/trt-2-tera-novo-horario-de-atendimento-ao-publico-a-partir-de-janeiro-de-2027",
-      "resumo": "",
-      "publicado_em": "2026-12-16T12:00:00-03:00",
-      "dia": "2026-12-16",
-      "data_estimada": true,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-12-17T08:00:03-03:00"
     },
     {
       "id": "61eac5dbee6d5482",
@@ -10683,6 +11703,20 @@
         "advogado"
       ],
       "coletado_em": "2026-12-14T08:00:03-03:00"
+    },
+    {
+      "id": "26559a799c229bf5",
+      "fonte_id": "trt2",
+      "fonte_nome": "TRT-2",
+      "titulo": "TRT-2 terá novo horário de atendimento ao público a partir de janeiro de 2027",
+      "link": "https://ww2.trt2.jus.br/noticias/noticias/noticia/trt-2-tera-novo-horario-de-atendimento-ao-publico-a-partir-de-janeiro-de-2027",
+      "resumo": "",
+      "publicado_em": "2026-12-14T12:00:00-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-17T08:00:03-03:00"
     },
     {
       "id": "5fd4012d86fed099",
