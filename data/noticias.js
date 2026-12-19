@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-12-19T08:00:03-03:00",
+  "gerado_em": "2026-12-19T11:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -208,9 +208,9 @@ window.DADOS = {
     },
     {
       "id": "coaf",
-      "status": "falhou",
-      "itens": 0,
-      "erro": "respondeu, mas 0 itens reconhecidos"
+      "status": "ok",
+      "itens": 20,
+      "erro": null
     },
     {
       "id": "cade",
@@ -250,6 +250,52 @@ window.DADOS = {
     }
   ],
   "noticias": [
+    {
+      "id": "7d9e936a39e8c75b",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "TJSP inicia hoje plantão especial de recesso de fim de ano",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116374&pagina=1",
+      "resumo": "Atendimento entre 19/12 e 6/1.\n \n\tO plantão especial de recesso de final de ano do Tribunal de Justiça de São Paulo começa hoje (19) e",
+      "publicado_em": "2026-12-19T12:00:00-03:00",
+      "dia": "2026-12-19",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-19T11:00:03-03:00"
+    },
+    {
+      "id": "03d1a64b7f76d583",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Com menor número de casos em 48 anos, Brasil se aproxima da eliminação da malária",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/brasil-se-aproxima-da-meta-de-eliminacao-da-malaria-com-acoes-de-prevencao-diagnostico-e-controle",
+      "resumo": "",
+      "publicado_em": "2026-12-19T10:00:00-03:00",
+      "dia": "2026-12-19",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-19T11:00:03-03:00"
+    },
+    {
+      "id": "3a89e88231f27db0",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Alencar Santana propõe instalação de postos da Anac em aeroportos",
+      "link": "https://www.congressoemfoco.com.br/noticia/132660/alencar-santana-propoe-instalacao-de-postos-da-anac-em-aeroportos",
+      "resumo": "Proposta busca ampliar a proteção dos usuários do transporte aéreo mediante o acesso a canais independentes das empresas do setor.",
+      "publicado_em": "2026-12-19T08:35:37-03:00",
+      "dia": "2026-12-19",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-19T11:00:03-03:00"
+    },
     {
       "id": "105a88e4bcb3303c",
       "fonte_id": "tst",
@@ -1502,6 +1548,20 @@ window.DADOS = {
       "coletado_em": "2026-12-19T08:00:03-03:00"
     },
     {
+      "id": "9fb9decc5111e8f1",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Inaugurações do Minha Casa, Minha Vida reconstroem comunidade vitimada por enchentes",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/201ce-o-mais-importante-programa-habitacional-da-historia-desse-pais201d-diz-lula-na-entrega-de-2-254-moradias-do-minha-casa-minha-vida",
+      "resumo": "",
+      "publicado_em": "2026-12-18T19:46:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-19T11:00:03-03:00"
+    },
+    {
       "id": "1348bddb03434b88",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
@@ -1886,6 +1946,20 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "f0977fe10a0cc513",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Governar é fazer escolhas",
+      "link": "https://www.congressoemfoco.com.br/coluna/132648/governar-e-fazer-escolhas",
+      "resumo": "A gestão democrática exige conciliar demandas da sociedade, estabelecer prioridades e administrar os limites do orçamento público.",
+      "publicado_em": "2026-12-18T13:16:56-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-19T11:00:03-03:00"
     },
     {
       "id": "7059bdbf15916135",
@@ -13543,6 +13617,22 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-15T08:00:03-03:00"
+    },
+    {
+      "id": "3988b704b7b747bd",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Deputado propõe fim da prescrição da pena em caso de fuga da prisão",
+      "link": "https://www.congressoemfoco.com.br/noticia/132452/deputado-propoe-fim-da-prescricao-da-pena-em-caso-de-fuga-da-prisao",
+      "resumo": "Proposta de Kim Kataguiri determina que presos recapturados cumpram a pena restante, independentemente do tempo de fuga.",
+      "publicado_em": "2026-12-14T17:33:39-03:00",
+      "dia": "2026-12-14",
+      "data_estimada": false,
+      "score": 52,
+      "tags": [
+        "prescricao"
+      ],
+      "coletado_em": "2026-12-19T11:00:03-03:00"
     },
     {
       "id": "4304438d98f96418",
