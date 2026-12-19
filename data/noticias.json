@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-19T11:00:03-03:00",
+  "gerado_em": "2026-12-19T13:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -208,9 +208,9 @@
     },
     {
       "id": "coaf",
-      "status": "ok",
-      "itens": 20,
-      "erro": null
+      "status": "falhou",
+      "itens": 0,
+      "erro": "respondeu, mas 0 itens reconhecidos"
     },
     {
       "id": "cade",
@@ -265,6 +265,70 @@
       "coletado_em": "2026-12-19T11:00:03-03:00"
     },
     {
+      "id": "62f879ad9f32b860",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Supremo na Semana comenta validade do início da cobrança da CBS e do IBS em janeiro de 2027",
+      "link": "https://noticias.stf.jus.br/postsnoticias/168752/",
+      "resumo": "Episódio #215 está disponível nas principais plataformas de áudio e no YouTube",
+      "publicado_em": "2026-12-19T12:00:00-03:00",
+      "dia": "2026-12-19",
+      "data_estimada": false,
+      "score": 64,
+      "tags": [
+        "ibs",
+        "cbs"
+      ],
+      "coletado_em": "2026-12-19T13:00:03-03:00"
+    },
+    {
+      "id": "b118b390225d0f66",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Câmara de Conformidade de Precatórios vai prevenir irregularidades e ampliar segurança jurídica",
+      "link": "https://noticias.stf.jus.br/postsnoticias/camara-de-conformidade-de-precatorios-vai-prevenir-irregularidades-e-ampliar-seguranca-juridica/",
+      "resumo": "O novo colegiado, que funcionará no âmbito do CNJ, foi instituído pelo ministro Edson Fachin",
+      "publicado_em": "2026-12-19T11:28:32-03:00",
+      "dia": "2026-12-19",
+      "data_estimada": false,
+      "score": 52,
+      "tags": [
+        "precatorio"
+      ],
+      "coletado_em": "2026-12-19T13:00:03-03:00"
+    },
+    {
+      "id": "2632ac7d27265c3b",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "8 de janeiro: confira o recálculo das penas dos condenados",
+      "link": "https://noticias.stf.jus.br/postsnoticias/8-de-janeiro-confira-o-recalculo-das-penas-dos-condenados/",
+      "resumo": "Relação de execuções penais será atualizada à medida que novas decisões forem assinadas pelo ministro Alexandre de Moraes",
+      "publicado_em": "2026-12-19T11:10:58-03:00",
+      "dia": "2026-12-19",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "condenado",
+        "acao"
+      ],
+      "coletado_em": "2026-12-19T13:00:03-03:00"
+    },
+    {
+      "id": "9ddde6a161bf826e",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Senacon notifica três empresas responsáveis por shows de Shakira no Brasil e cobra informações sobre ingressos, reembolsos e plano de contingência",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-notifica-tres-empresas-responsaveis-por-shows-de-shakira-no-brasil-e-cobra-informacoes-sobre-ingressos-reembolsos-e-plano-de-contingencia",
+      "resumo": "",
+      "publicado_em": "2026-12-19T12:00:00-03:00",
+      "dia": "2026-12-19",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-19T13:00:03-03:00"
+    },
+    {
       "id": "03d1a64b7f76d583",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
@@ -279,6 +343,20 @@
         "acao"
       ],
       "coletado_em": "2026-12-19T11:00:03-03:00"
+    },
+    {
+      "id": "9d6932300357e063",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "1ª Turma do STF condena Tagliaferro a 11 anos e quatro meses de prisão",
+      "link": "https://www.congressoemfoco.com.br/noticia/132661/1-turma-do-stf-condena-tagliaferro-a-11-anos-e-quatro-meses-de-prisao",
+      "resumo": "Colegiado reconheceu a prática de crimes contra a Justiça e a ordem democrática pelo ex-assessor do ministro Alexandre de Moraes.",
+      "publicado_em": "2026-12-19T12:40:00-03:00",
+      "dia": "2026-12-19",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-19T13:00:03-03:00"
     },
     {
       "id": "3a89e88231f27db0",
@@ -11288,6 +11366,20 @@
         "acao"
       ],
       "coletado_em": "2026-12-16T08:00:03-03:00"
+    },
+    {
+      "id": "dfcd165eb3bc5c6c",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Projeto destina verba federal à saúde de profissionais da segurança",
+      "link": "https://www.congressoemfoco.com.br/noticia/132484/projeto-destina-verba-federal-a-saude-de-profissionais-da-seguranca",
+      "resumo": "Medida busca reduzir desigualdades no acesso à assistência médica entre profissionais de segurança pública de diferentes Estados.",
+      "publicado_em": "2026-12-15T12:29:08-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-19T13:00:03-03:00"
     },
     {
       "id": "d6721a947c9cfcc6",
