@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-12-18T17:00:03-03:00",
+  "gerado_em": "2026-12-19T08:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -161,7 +161,7 @@ window.DADOS = {
     {
       "id": "senado",
       "status": "ok",
-      "itens": 19,
+      "itens": 18,
       "erro": null
     },
     {
@@ -208,9 +208,9 @@ window.DADOS = {
     },
     {
       "id": "coaf",
-      "status": "ok",
-      "itens": 20,
-      "erro": null
+      "status": "falhou",
+      "itens": 0,
+      "erro": "respondeu, mas 0 itens reconhecidos"
     },
     {
       "id": "cade",
@@ -250,6 +250,20 @@ window.DADOS = {
     }
   ],
   "noticias": [
+    {
+      "id": "105a88e4bcb3303c",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Ouvidoria - Aviso de Indisponibilidade",
+      "link": "https://www.tst.jus.br/formulario-de-atendimento",
+      "resumo": "PREZADO (A) USUÁRIO (A), Informamos que não haverá expediente no TST no período de 19/12/2026 a 06/01/2027, em conformidade com o Art. 62, inciso I, da Lei nº 5.010/1966. AGRADECEMOS A SUA ATENÇÃO.",
+      "publicado_em": "2026-12-18T19:00:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-05T08:00:03-03:00"
+    },
     {
       "id": "a877f18ceec2f738",
       "fonte_id": "tst",
@@ -604,6 +618,132 @@ window.DADOS = {
       "coletado_em": "2026-12-18T17:00:03-03:00"
     },
     {
+      "id": "e9e84838c8059fb9",
+      "fonte_id": "trt2",
+      "fonte_nome": "TRT-2",
+      "titulo": "Regional encerra ano judiciário com mensagem de agradecimento da presidente à sociedade e colaboradores(as)",
+      "link": "https://ww2.trt2.jus.br/noticias/noticias/noticia/regional-encerra-ano-judiciario-com-mensagem-de-agradecimento-da-presidente-a-sociedade-e-colaboradoresas",
+      "resumo": "",
+      "publicado_em": "2026-12-18T12:00:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-19T08:00:03-03:00"
+    },
+    {
+      "id": "acd0143ce5c493d2",
+      "fonte_id": "trt15",
+      "fonte_nome": "TRT-15",
+      "titulo": "40 anos de história e um futuro de novas esperanças",
+      "link": "https://trt15.jus.br/noticia/2026/40-anos-de-historia-e-um-futuro-de-novas-esperancas",
+      "resumo": "40 anos de história e um futuro de novas esperanças anasiqueira Sex, 18/12/2026 - 17:25 40 anos de história e um futuro de novas esperanças Conteúdo da Notícia Chegamos ao final de um ano muito especial para o Tribunal Regional do Trabalho da 15ª Região, em que celebramos 40 anos de uma história mar",
+      "publicado_em": "2026-12-18T17:25:08-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-19T08:00:03-03:00"
+    },
+    {
+      "id": "a1c0a217d4be04fb",
+      "fonte_id": "trt15",
+      "fonte_nome": "TRT-15",
+      "titulo": "TRT-15 celebra acordos de cooperação com dois Regionais para compartilhamento do Simetria",
+      "link": "https://trt15.jus.br/noticia/2026/trt-15-celebra-acordos-de-cooperacao-com-dois-regionais-para-compartilhamento-do",
+      "resumo": "TRT-15 celebra acordos de cooperação com dois Regionais para compartilhamento do Simetria anasiqueira Sex, 18/12/2026 - 16:56 TRT-15 celebra acordos de cooperação com dois Regionais para compartilhamento do Simetria Conteúdo da Notícia O Tribunal Regional do Trabalho da 15ª Região firmou, nesta quin",
+      "publicado_em": "2026-12-18T16:56:02-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-19T08:00:03-03:00"
+    },
+    {
+      "id": "14e6893d773a95a4",
+      "fonte_id": "trt15",
+      "fonte_nome": "TRT-15",
+      "titulo": "TRT-15 divulga plantão judiciário para o recesso forense",
+      "link": "https://trt15.jus.br/noticia/2026/trt-15-divulga-plantao-judiciario-para-o-recesso-forense",
+      "resumo": "TRT-15 divulga plantão judiciário para o recesso forense anagatto Sex, 18/12/2026 - 16:47 TRT-15 divulga plantão judiciário para o recesso forense Conteúdo da Notícia As unidades judiciárias do Tribunal Regional do Trabalho da 15ª Região funcionarão em regime de plantão de 20 de dezembro de 2026 a 6",
+      "publicado_em": "2026-12-18T16:47:40-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-19T08:00:03-03:00"
+    },
+    {
+      "id": "8792ae8de8f81867",
+      "fonte_id": "trt15",
+      "fonte_nome": "TRT-15",
+      "titulo": "Concerto comemorativo dos 30 anos do Coral do TRT-15 embala confraternização de final de ano no Espaço Cultural",
+      "link": "https://trt15.jus.br/noticia/2026/concerto-comemorativo-dos-30-anos-do-coral-do-trt-15-embala-confraternizacao-de-final",
+      "resumo": "Concerto comemorativo dos 30 anos do Coral do TRT-15 embala confraternização de final de ano no Espaço Cultural anasiqueira Sex, 18/12/2026 - 16:31 Concerto comemorativo dos 30 anos do Coral do TRT-15 embala confraternização de final de ano no Espaço Cultural Conteúdo da Notícia O Coral do Tribunal ",
+      "publicado_em": "2026-12-18T16:31:11-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 30,
+      "tags": [
+        "acao",
+        "comemora"
+      ],
+      "coletado_em": "2026-12-19T08:00:03-03:00"
+    },
+    {
+      "id": "92f6f68916af1163",
+      "fonte_id": "trt15",
+      "fonte_nome": "TRT-15",
+      "titulo": "Centro de Inteligência do TRT-15 ganha espaço próprio na sede judicial",
+      "link": "https://trt15.jus.br/noticia/2026/centro-de-inteligencia-do-trt-15-ganha-espaco-proprio-na-sede-judicial",
+      "resumo": "Centro de Inteligência do TRT-15 ganha espaço próprio na sede judicial anasiqueira Sex, 18/12/2026 - 16:10 Centro de Inteligência do TRT-15 ganha espaço próprio na sede judicial Conteúdo da Notícia A presidente do Tribunal Regional do Trabalho da 15ª Região, desembargadora Ana Paula Pellegrina Lockm",
+      "publicado_em": "2026-12-18T16:10:26-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "judicial"
+      ],
+      "coletado_em": "2026-12-19T08:00:03-03:00"
+    },
+    {
+      "id": "1c2e1c7ecfa5a3ee",
+      "fonte_id": "trt15",
+      "fonte_nome": "TRT-15",
+      "titulo": "Cejusc de Jundiaí soluciona 21 execuções trabalhistas em processos que tramitavam desde 2013",
+      "link": "https://trt15.jus.br/noticia/2026/cejusc-de-jundiai-soluciona-21-execucoes-trabalhistas-em-processos-que-tramitavam",
+      "resumo": "Cejusc de Jundiaí soluciona 21 execuções trabalhistas em processos que tramitavam desde 2013 anasiqueira Sex, 18/12/2026 - 16:08 Cejusc de Jundiaí soluciona 21 execuções trabalhistas em processos que tramitavam desde 2013 Conteúdo da Notícia A disposição das partes para a conciliação, aliada ao trab",
+      "publicado_em": "2026-12-18T16:08:20-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 62,
+      "tags": [
+        "trabalhista",
+        "processo",
+        "acao"
+      ],
+      "coletado_em": "2026-12-19T08:00:03-03:00"
+    },
+    {
+      "id": "645d753c47b87ebf",
+      "fonte_id": "trt15",
+      "fonte_nome": "TRT-15",
+      "titulo": "Desembargador Edmundo Fraga Lopes toma posse como presidente do TRT-15 para o biênio 2027-2028",
+      "link": "https://trt15.jus.br/noticia/2026/desembargador-edmundo-fraga-lopes-toma-posse-como-presidente-do-trt-15-para-o-bienio",
+      "resumo": "Desembargador Edmundo Fraga Lopes toma posse como presidente do TRT-15 para o biênio 2027-2028 anasiqueira Sex, 18/12/2026 - 15:00 Desembargador Edmundo Fraga Lopes toma posse como presidente do TRT-15 para o biênio 2027-2028 Conteúdo da Notícia Clima de festa nesta sexta-feira, 11/12, no Plenário M",
+      "publicado_em": "2026-12-18T15:00:05-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 0,
+      "tags": [
+        "posse",
+        "toma posse"
+      ],
+      "coletado_em": "2026-12-12T08:00:03-03:00"
+    },
+    {
       "id": "e272f6a8028b206b",
       "fonte_id": "trt15",
       "fonte_nome": "TRT-15",
@@ -692,6 +832,123 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "b7570d1960d9d7f8",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "Justiça nega pedido de dirigente de clube para que torcedor remova conteúdo e o indenize",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116393&pagina=1",
+      "resumo": "Liberdade de expressão inclui direito de questionamento.\n \n \n\tA 42ª Vara Cível Central negou pedido de dirigente de clube paulista que pedia que torcedor removesse",
+      "publicado_em": "2026-12-18T12:00:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-19T08:00:03-03:00"
+    },
+    {
+      "id": "f994cd86ae989243",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "TJSP prestigia diplomação dos políticos eleitos em São Paulo",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116390&pagina=1",
+      "resumo": "Pleito elegeu 172 representantes.\n\n\n \n\n\n\tO presidente do Tribunal de Justiça de São Paulo, desembargador Francisco Eduardo Loureiro; a corregedora-geral da Justiça, desembargadora Silvia Rocha; o",
+      "publicado_em": "2026-12-18T12:00:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": true,
+      "score": 32,
+      "tags": [
+        "acao",
+        "diploma"
+      ],
+      "coletado_em": "2026-12-19T08:00:03-03:00"
+    },
+    {
+      "id": "cc071cc6c28e5429",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "Agenda institucional_TJSP",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116388&pagina=1",
+      "resumo": "Compromissos internos e externos do Poder Judiciário.\n \n\n\tO presidente do Tribunal de Justiça de São Paulo, desembargador Francisco Eduardo Loureiro, participou, hoje (18), da homenagem",
+      "publicado_em": "2026-12-18T12:00:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": true,
+      "score": 20,
+      "tags": [
+        "homenagem"
+      ],
+      "coletado_em": "2026-12-19T08:00:03-03:00"
+    },
+    {
+      "id": "5a755bcce11941df",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Riscos psicossociais no trabalho: STF prorroga até março suspensão de penalidades previstas na NR-1",
+      "link": "https://noticias.stf.jus.br/postsnoticias/riscos-psicossociais-no-trabalho-stf-prorroga-ate-marco-suspensao-de-penalidades-previstas-na-nr-1/",
+      "resumo": "Novo prazo começa em 23 de dezembro e busca favorecer a conciliação entre as partes",
+      "publicado_em": "2026-12-18T19:17:07-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "prazo",
+        "acao"
+      ],
+      "coletado_em": "2026-12-19T08:00:03-03:00"
+    },
+    {
+      "id": "8ffe6b793c867c92",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "STF homologa acordo entre DF e União para proteger depósitos judiciais administrados pelo BRB",
+      "link": "https://noticias.stf.jus.br/postsnoticias/stf-homologa-acordo-entre-df-e-uniao-para-proteger-depositos-judiciais-administrados-pelo-brb/",
+      "resumo": "Decisão do ministro Luiz Fux condiciona eficácia do acordo à concordância dos cinco Tribunais de Justiça que mantêm depósitos judiciais no banco",
+      "publicado_em": "2026-12-18T18:55:28-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 52,
+      "tags": [
+        "decisao"
+      ],
+      "coletado_em": "2026-12-19T08:00:03-03:00"
+    },
+    {
+      "id": "e4a131e19b41c2d9",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "STF confirma início da cobrança de CBS e IBS em janeiro de 2027",
+      "link": "https://noticias.stf.jus.br/postsnoticias/stf-confirma-inicio-da-cobranca-de-cbs-e-ibs-em-janeiro-de-2027/",
+      "resumo": "Por maioria, Plenário manteve decisão do ministro Dias Toffoli que negou pedidos para adiar a implementação de nova etapa da reforma tributária",
+      "publicado_em": "2026-12-18T18:22:11-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 100,
+      "tags": [
+        "decisao",
+        "adi",
+        "reforma tributaria",
+        "ibs",
+        "cbs",
+        "acao"
+      ],
+      "coletado_em": "2026-12-19T08:00:03-03:00"
+    },
+    {
+      "id": "5b047bacac5d657a",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "STF arquiva inquérito que investigava Bolsonaro e Moro por suposta interferência na PF",
+      "link": "https://noticias.stf.jus.br/postsnoticias/stf-arquiva-inquerito-que-investigava-bolsonaro-e-moro-por-suposta-interferencia-na-pf/",
+      "resumo": "Ministro Alexandre de Moraes atendeu a pedido da PGR, que apontou falta de elementos para justificar uma ação penal",
+      "publicado_em": "2026-12-18T17:01:19-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-19T08:00:03-03:00"
     },
     {
       "id": "a8e5f4cb4b8e69ee",
@@ -784,6 +1041,50 @@ window.DADOS = {
         "adi"
       ],
       "coletado_em": "2026-12-18T11:00:03-03:00"
+    },
+    {
+      "id": "8626ffa52b265a97",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Defesa do fortalecimento da indústria da informação no DF marca sessão especial",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/18/defesa-do-fortalecimento-da-industria-da-informacao-no-df-marca-sessao-especial",
+      "resumo": "",
+      "publicado_em": "2026-12-18T17:27:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-19T08:00:03-03:00"
+    },
+    {
+      "id": "e3ff253f0a4852da",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Definidos integrantes da Comissão Representativa do Congresso Nacional",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/definidos-integrantes-da-comissao-representativa-do-congresso-nacional",
+      "resumo": "",
+      "publicado_em": "2026-12-18T17:07:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-19T08:00:03-03:00"
+    },
+    {
+      "id": "b51b5d78630d23a6",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Senadores criticam suspensão de insumos importados para 'canetas emagrecedoras'",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/18/senadores-criticam-suspensao-de-insumos-importados-para-canetas-emagrecedoras",
+      "resumo": "",
+      "publicado_em": "2026-12-18T16:58:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-19T08:00:03-03:00"
     },
     {
       "id": "ee43d2799e3d5bbf",
@@ -1185,6 +1486,53 @@ window.DADOS = {
       "coletado_em": "2026-12-18T17:00:03-03:00"
     },
     {
+      "id": "57e2c930fff10711",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Dia Internacional do Migrante: Brasil avança na integração de migrantes com acesso ao trabalho, à documentação e a direitos",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/dia-internacional-do-migrante-brasil-avanca-na-integracao-de-migrantes-com-acesso-ao-trabalho-a-documentacao-e-a-direitos",
+      "resumo": "",
+      "publicado_em": "2026-12-18T12:00:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-19T08:00:03-03:00"
+    },
+    {
+      "id": "1348bddb03434b88",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "AGU processa Meta e TikTok por lucrarem com anúncios de bets",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/agu-processa-meta-e-tiktok-por-lucrarem-com-anuncios-de-bets",
+      "resumo": "",
+      "publicado_em": "2026-12-18T18:00:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-19T08:00:03-03:00"
+    },
+    {
+      "id": "73534962806dab52",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Lula participa da entrega simultânea de 2.254 novas moradias em oito estados",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/presidente-lula-participa-da-entrega-simultanea-de-2-254-novas-moradias-em-oito-estados",
+      "resumo": "",
+      "publicado_em": "2026-12-18T17:35:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 60,
+      "tags": [
+        "adi",
+        "multa"
+      ],
+      "coletado_em": "2026-12-19T08:00:03-03:00"
+    },
+    {
       "id": "8d215ab8d636fed6",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
@@ -1197,6 +1545,22 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "2677ed3685eee07c",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "SUS passa a ter uma estratégia nacional para a formação de doulas",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/sus-passa-a-ter-uma-estrategia-nacional-para-a-formacao-de-doulas-em-todo-o-territorio-nacional",
+      "resumo": "",
+      "publicado_em": "2026-12-18T16:24:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-19T08:00:03-03:00"
     },
     {
       "id": "e085d22a0a724047",
@@ -1299,6 +1663,20 @@ window.DADOS = {
       "coletado_em": "2026-12-18T13:00:03-03:00"
     },
     {
+      "id": "49b04a85a82cad9a",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Correios e AliExpress registram entrega com velocidade recorde",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/correios-e-aliexpress-registram-entrega-recorde-no-11-11-de-2026",
+      "resumo": "",
+      "publicado_em": "2026-12-18T00:00:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-19T08:00:03-03:00"
+    },
+    {
       "id": "9f11042e96eaae7c",
       "fonte_id": "fazenda",
       "fonte_nome": "Ministério da Fazenda",
@@ -1390,6 +1768,67 @@ window.DADOS = {
       "coletado_em": "2026-12-18T17:00:03-03:00"
     },
     {
+      "id": "d45b5c4e097973f0",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Tesouro Nacional estima necessidade de R$ 2,17 trilhões para financiar o Governo Federal em 2027",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-nacional-estima-necessidade-de-r-2-17-trilhoes-para-financiar-o-governo-federal-em-2027",
+      "resumo": "",
+      "publicado_em": "2026-12-18T12:00:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-19T08:00:03-03:00"
+    },
+    {
+      "id": "5ebbe21628a5bd87",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Cartilha da Receita Federal tira dúvidas sobre a CBS e desmonta boatos sobre a Reforma Tributária",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/cartilha-da-receita-federal-tira-duvidas-sobre-a-cbs-e-desmonta-boatos-sobre-a-reforma-tributaria",
+      "resumo": "",
+      "publicado_em": "2026-12-18T12:00:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": true,
+      "score": 70,
+      "tags": [
+        "reforma tributaria",
+        "cbs"
+      ],
+      "coletado_em": "2026-12-19T08:00:03-03:00"
+    },
+    {
+      "id": "7a640c666c5b4ad5",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Na filiação de Boulos e Erika, Lula defende fim do Fundo Eleitoral",
+      "link": "https://www.congressoemfoco.com.br/noticia/132659/na-filiacao-de-boulos-e-erika-lula-defende-fim-do-fundo-eleitoral",
+      "resumo": "Presidente critica a influência do dinheiro público na atividade partidária durante cerimônia de ingresso de antigas lideranças do Psol.",
+      "publicado_em": "2026-12-18T21:47:42-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-19T08:00:03-03:00"
+    },
+    {
+      "id": "8646dbff8e42a40f",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Fux homologa acordo entre União e GDF para socorrer o BRB com R$ 3 bi",
+      "link": "https://www.congressoemfoco.com.br/noticia/132657/fux-homologa-acordo-entre-uniao-e-gdf-para-socorrer-o-brb-com-r-3-bi",
+      "resumo": "Solução prevê a retirada de parte das obrigações do balanço do banco e a transferência desses compromissos para uma empresa pública.",
+      "publicado_em": "2026-12-18T17:23:32-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-19T08:00:03-03:00"
+    },
+    {
       "id": "d44a17f349baa4a6",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -1419,6 +1858,20 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "ce899188018d8252",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Projeto inclui autonomia tecnológica no fomento à ciência na Amazônia",
+      "link": "https://www.congressoemfoco.com.br/noticia/132650/projeto-inclui-autonomia-tecnologica-no-fomento-a-ciencia-na-amazonia",
+      "resumo": "Proposta busca maior protagonismo das instituições amazônicas na produção de conhecimento e no desenvolvimento de soluções para a região.",
+      "publicado_em": "2026-12-18T13:38:54-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-19T08:00:03-03:00"
     },
     {
       "id": "33ce1966c8f5649f",
@@ -1451,6 +1904,22 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "3cbbc66e2f329386",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Deputado propõe 30 minutos diários de atividade física nas escolas",
+      "link": "https://www.congressoemfoco.com.br/noticia/132646/deputado-propoe-30-minutos-diarios-de-atividade-fisica-nas-escolas",
+      "resumo": "Proposta estabelece meta de 30 minutos diários de práticas corporais, sem reduzir a carga horária das aulas de educação física.",
+      "publicado_em": "2026-12-18T12:36:56-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-19T08:00:03-03:00"
     },
     {
       "id": "40e7ddd7df67d109",
@@ -1497,6 +1966,26 @@ window.DADOS = {
       "coletado_em": "2026-12-18T13:00:03-03:00"
     },
     {
+      "id": "be71eec97f0a0d14",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Mercados digitais: O Brasil ainda pode regular melhor do que a Europa",
+      "link": "https://www.congressoemfoco.com.br/artigo/132642/mercados-digitais-o-brasil-ainda-pode-regular-melhor-do-que-a-europa",
+      "resumo": "Sanção presidencial e regulamentação pelo Cade serão decisivas para definir os impactos das novas regras sobre os pequenos negócios.",
+      "publicado_em": "2026-12-18T11:59:48-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 94,
+      "tags": [
+        "sancao",
+        "regulamenta",
+        "novas regras",
+        "cade",
+        "acao"
+      ],
+      "coletado_em": "2026-12-19T08:00:03-03:00"
+    },
+    {
       "id": "481714e33531be0d",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -1537,6 +2026,23 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-18T13:00:03-03:00"
+    },
+    {
+      "id": "518f926cdc3250d8",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Fim do adicional da CSLL pode deslocar arrecadação para o exterior",
+      "link": "https://www.congressoemfoco.com.br/artigo/132638/fim-do-adicional-da-csll-pode-deslocar-arrecadacao-para-o-exterior",
+      "resumo": "Projeto em tramitação na Câmara pode levar o Brasil a abrir mão da prioridade na cobrança do complemento da tributação mínima global.",
+      "publicado_em": "2026-12-18T11:40:57-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "adi",
+        "acao"
+      ],
+      "coletado_em": "2026-12-19T08:00:03-03:00"
     },
     {
       "id": "5823f0636903046d",
@@ -1664,6 +2170,20 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "e2d81c06142e44df",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Rollemberg propõe pena de até 10 anos para esquema de pirâmide",
+      "link": "https://www.congressoemfoco.com.br/noticia/132629/rollemberg-propoe-pena-de-ate-10-anos-para-esquema-de-piramide",
+      "resumo": "Proposta também pune quem divulga conscientemente esquemas fraudulentos e estabelece mecanismos de bloqueio de bens e ressarcimento das vítimas.",
+      "publicado_em": "2026-12-18T10:28:16-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-19T08:00:03-03:00"
     },
     {
       "id": "e7c69721d8599f13",
@@ -1930,6 +2450,129 @@ window.DADOS = {
       "coletado_em": "2026-12-18T08:00:03-03:00"
     },
     {
+      "id": "21055fe52f7bfd09",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Decisões da Justiça em meio ambiente recebem reconhecimento do CNJ",
+      "link": "https://www.cnj.jus.br/decisoes-da-justica-em-meio-ambiente-recebem-reconhecimento-do-cnj/",
+      "resumo": "Os vencedores do II Concurso Nacional de Decisões Interlocutórias, Sentenças e Acórdãos sobre Meio Ambiente receberam o reconhecimento do Conselho Nacional de Justiça (CNJ) na quinta-feira (17/12), durante o 1º Encontro Nacional dos Juízes Ambientais. As decisões vencedoras abordaram diferentes desa",
+      "publicado_em": "2026-12-18T12:00:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": true,
+      "score": 50,
+      "tags": [
+        "acordao"
+      ],
+      "coletado_em": "2026-12-19T08:00:03-03:00"
+    },
+    {
+      "id": "2aeea9319295d63b",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Tribunal do RJ lança programa de acolhimento para mulheres do Judiciário em situação de violência",
+      "link": "https://www.cnj.jus.br/tribunal-do-rj-lanca-programa-de-acolhimento-para-mulheres-do-judiciario-em-situacao-de-violencia/",
+      "resumo": "“Nenhuma mulher deve enfrentar sozinha uma situação de violência. E isso vale também para nós, mulheres que trabalhamos no Poder Judiciário.” Com essa mensagem, a desembargadora Maria Cristina de Brito Lima abriu, na quinta-feira, 17 de dezembro, a cerimônia de lançamento do Programa Mulher Protegid",
+      "publicado_em": "2026-12-18T12:00:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-19T08:00:03-03:00"
+    },
+    {
+      "id": "d0d5fa9b443c7782",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "TJPA apoia projeto que leva cidadania a pessoas egressas em Santarém",
+      "link": "https://www.cnj.jus.br/tjpa-apoia-projeto-que-leva-cidadania-a-pessoas-egressas-em-santarem/",
+      "resumo": "O projeto de extensão “Vozes em Cena: construindo direitos e cidadania com pessoas egressas do sistema prisional”, iniciativa da Universidade do Estado do Pará (Uepa), em parceria com a Vara de Execução Penal da Comarca de Santarém,  o Escritório Social e o Centro de Atenção Psicossocial (CAPS) III ",
+      "publicado_em": "2026-12-18T12:00:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-19T08:00:03-03:00"
+    },
+    {
+      "id": "337959e22896a31b",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "CNJ conhece boas práticas em Goiás para a proteção à infância e à juventude",
+      "link": "https://www.cnj.jus.br/cnj-conhece-boas-praticas-em-goias-para-a-protecao-a-infancia-e-juventude/",
+      "resumo": "O supervisor da Política Judiciária Nacional da Infância e Juventude, conselheiro do Conselho Nacional de Justiça (CNJ) Fabio Esteves, juntamente com o coordenador da política, juiz auxiliar da Presidência do CNJ Hugo Zaher, recebeu, na quinta-feira (17/12), representantes da Corregedoria-Geral da J",
+      "publicado_em": "2026-12-18T12:00:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-19T08:00:03-03:00"
+    },
+    {
+      "id": "e2bb910b9222f7ac",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Por que elas não vão embora? As histórias de mulheres que sobreviveram à violência física",
+      "link": "https://www.cnj.jus.br/por-que-elas-nao-vao-embora-as-historias-de-mulheres-que-sobreviveram-a-violencia-fisica/",
+      "resumo": "“Porque fiquei constrangida com os olhares na primeira vez que fui parar na emergência.” “Porque ele dizia que iria me matar.” “Porque ele dizia que iria machucar meus pais.” “Porque ele ameaçava machucar meus filhos.” “Porque eu estava emocionalmente fragilizada quando o conheci.” “Porque, no iníci",
+      "publicado_em": "2026-12-18T12:00:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-19T08:00:03-03:00"
+    },
+    {
+      "id": "706222c82e285f69",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova projeto que inclui diretrizes da Visão Zero no Código de Trânsito e reduz limites de velocidade",
+      "link": "https://www.camara.leg.br/noticias/1331636-comissao-aprova-projeto-que-inclui-diretrizes-da-visao-zero-no-codigo-de-transito-e-reduz-limites-de-velocidade",
+      "resumo": "",
+      "publicado_em": "2026-12-18T18:43:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-19T08:00:03-03:00"
+    },
+    {
+      "id": "179058a6dd25fe47",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão de Constituição e Justiça aprova criação da Central do Jovem Trabalhador Inovador",
+      "link": "https://www.camara.leg.br/noticias/1331591-comissao-de-constituicao-e-justica-aprova-criacao-da-central-do-jovem-trabalhador-inovador",
+      "resumo": "",
+      "publicado_em": "2026-12-18T17:23:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "314b4bc07ca5f3e1",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova inclusão da prevenção de problemas reprodutivos na Lei do Planejamento Familiar",
+      "link": "https://www.camara.leg.br/noticias/1331628-comissao-aprova-inclusao-da-prevencao-de-problemas-reprodutivos-na-lei-do-planejamento-familiar",
+      "resumo": "",
+      "publicado_em": "2026-12-18T16:25:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
       "id": "6465e9e5e6533c3f",
       "fonte_id": "camara",
       "fonte_nome": "Câmara dos Deputados",
@@ -1942,39 +2585,6 @@ window.DADOS = {
       "score": 48,
       "tags": [
         "aprova"
-      ],
-      "coletado_em": "2026-12-18T17:00:03-03:00"
-    },
-    {
-      "id": "314b4bc07ca5f3e1",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Comissão aprova inclusão da prevenção de problemas reprodutivos na Lei do Planejamento Familiar",
-      "link": "https://www.camara.leg.br/noticias/1331628-comissao-aprova-inclusao-da-prevencao-de-problemas-reprodutivos-na-lei-do-planejamento-familiar",
-      "resumo": "",
-      "publicado_em": "2026-12-18T15:25:00-03:00",
-      "dia": "2026-12-18",
-      "data_estimada": false,
-      "score": 48,
-      "tags": [
-        "aprova"
-      ],
-      "coletado_em": "2026-12-18T17:00:03-03:00"
-    },
-    {
-      "id": "179058a6dd25fe47",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Comissão de Constituição e Justiça aprova criação da Central do Jovem Trabalhador Inovador",
-      "link": "https://www.camara.leg.br/noticias/1331591-comissao-de-constituicao-e-justica-aprova-criacao-da-central-do-jovem-trabalhador-inovador",
-      "resumo": "",
-      "publicado_em": "2026-12-18T15:03:00-03:00",
-      "dia": "2026-12-18",
-      "data_estimada": false,
-      "score": 54,
-      "tags": [
-        "aprova",
-        "acao"
       ],
       "coletado_em": "2026-12-18T17:00:03-03:00"
     },
@@ -2036,7 +2646,7 @@ window.DADOS = {
       "titulo": "Comissão de Constituição e Justiça aprova distinção entre câmbio manual e automático na CNH",
       "link": "https://www.camara.leg.br/noticias/1331448-comissao-de-constituicao-e-justica-aprova-distincao-entre-cambio-manual-e-automatico-na-cnh",
       "resumo": "",
-      "publicado_em": "2026-12-18T13:13:00-03:00",
+      "publicado_em": "2026-12-18T12:13:00-03:00",
       "dia": "2026-12-18",
       "data_estimada": false,
       "score": 48,
@@ -4116,6 +4726,22 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-18T08:00:03-03:00"
+    },
+    {
+      "id": "db04812d109b0480",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Prêmio Congresso em Foco, 20 anos: Onde estão os primeiros vencedores?",
+      "link": "https://www.congressoemfoco.com.br/noticia/132599/premio-congresso-em-foco-20-anos-onde-estao-os-primeiros-vencedores",
+      "resumo": "De Fernando Gabeira a Alvaro Dias, a trajetória dos homenageados em 2006 revela quanto mudou a política brasileira em duas décadas. Dos 40 finalistas, sete morreram e apenas três estarão no Congresso em 2027.",
+      "publicado_em": "2026-12-17T16:19:17-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 28,
+      "tags": [
+        "premio"
+      ],
+      "coletado_em": "2026-12-19T08:00:03-03:00"
     },
     {
       "id": "5fe122021398cae4",
@@ -11748,23 +12374,6 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-15T08:00:03-03:00"
-    },
-    {
-      "id": "645d753c47b87ebf",
-      "fonte_id": "trt15",
-      "fonte_nome": "TRT-15",
-      "titulo": "Desembargador Edmundo Fraga Lopes toma posse como presidente do TRT-15 para o biênio 2027-2028",
-      "link": "https://trt15.jus.br/noticia/2026/desembargador-edmundo-fraga-lopes-toma-posse-como-presidente-do-trt-15-para-o-bienio",
-      "resumo": "Desembargador Edmundo Fraga Lopes toma posse como presidente do TRT-15 para o biênio 2027-2028 anasiqueira Seg, 14/12/2026 - 21:31 Desembargador Edmundo Fraga Lopes toma posse como presidente do TRT-15 para o biênio 2027-2028 Conteúdo da Notícia Clima de festa nesta sexta-feira, 11/12, no Plenário M",
-      "publicado_em": "2026-12-14T21:31:05-03:00",
-      "dia": "2026-12-14",
-      "data_estimada": false,
-      "score": 0,
-      "tags": [
-        "posse",
-        "toma posse"
-      ],
-      "coletado_em": "2026-12-12T08:00:03-03:00"
     },
     {
       "id": "03875e35f67e4cbb",
@@ -28657,20 +29266,6 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-05T13:00:03-03:00"
-    },
-    {
-      "id": "105a88e4bcb3303c",
-      "fonte_id": "tst",
-      "fonte_nome": "TST",
-      "titulo": "Ouvidoria - Aviso de Indisponibilidade",
-      "link": "https://www.tst.jus.br/formulario-de-atendimento",
-      "resumo": "PREZADO (A) USUÁRIO (A), Informamos que não haverá expediente no TST no período de 04/12/2026 a 09/12/2026, em conformidade com o art. 62, inciso IV, da Lei nº 5.010/1966 e Ato n. 829/GDGSET.GP, de 10 de dezembro de 2025. AGRADECEMOS A SUA ATENÇÃO.",
-      "publicado_em": "2026-12-04T19:00:00-03:00",
-      "dia": "2026-12-04",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-12-05T08:00:03-03:00"
     },
     {
       "id": "2df77eb5af33fb0f",
@@ -143261,127 +143856,6 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-09-20T15:28:40-03:00"
-    },
-    {
-      "id": "b24181c25fdf5d97",
-      "fonte_id": "tjsp",
-      "fonte_nome": "TJSP",
-      "titulo": "Jurado voluntário: últimos dias para inscrição em Ribeirão Preto",
-      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=115355&pagina=1",
-      "resumo": "Cadastro até 20/9. \n \n\tA 1ª Vara do Júri e das Execuções Criminais de Ribeirão Preto está com inscrições abertas até amanhã (20) para voluntários que",
-      "publicado_em": "2026-09-19T12:00:00-03:00",
-      "dia": "2026-09-19",
-      "data_estimada": true,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-19T11:11:32-03:00"
-    },
-    {
-      "id": "7a2b4a5adc292ee8",
-      "fonte_id": "tjsp",
-      "fonte_nome": "TJSP",
-      "titulo": "TJSP recebe alunos de Direito para atividade prática de julgamento",
-      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=115359&pagina=1",
-      "resumo": "Simulação de Tribunal do Júri.\n \n\tO Tribunal de Justiça de São Paulo recebeu, na quarta-feira (16), estudantes da Escola Paulista de Direito para júri simulado.",
-      "publicado_em": "2026-09-19T12:00:00-03:00",
-      "dia": "2026-09-19",
-      "data_estimada": true,
-      "score": 68,
-      "tags": [
-        "julgamento",
-        "julga",
-        "acao"
-      ],
-      "coletado_em": "2026-09-19T13:51:50-03:00"
-    },
-    {
-      "id": "cf20993ebcc42c70",
-      "fonte_id": "stf",
-      "fonte_nome": "STF",
-      "titulo": "Início do julgamento sobre petição ligada ao caso Master é destaque no Supremo na Semana",
-      "link": "https://noticias.stf.jus.br/postsnoticias/inicio-do-julgamento-sobre-peticao-ligada-ao-caso-master-e-destaque-no-supremo-na-semana/",
-      "resumo": "Episódio #202 está disponível nas principais plataformas de áudio e no YouTube",
-      "publicado_em": "2026-09-19T12:00:00-03:00",
-      "dia": "2026-09-19",
-      "data_estimada": false,
-      "score": 62,
-      "tags": [
-        "julgamento",
-        "julga"
-      ],
-      "coletado_em": "2026-09-19T13:51:50-03:00"
-    },
-    {
-      "id": "b9fa2e18f9afd9dc",
-      "fonte_id": "governo_federal",
-      "fonte_nome": "Governo Federal",
-      "titulo": "Ministério da Saúde lamenta falecimento de Paulo Roberto Teixeira",
-      "link": "https://agenciagov.ebc.com.br/noticias/202609/ministerio-da-saude-lamenta-falecimento-de-paulo-roberto-teixeira",
-      "resumo": "",
-      "publicado_em": "2026-09-19T19:30:00-03:00",
-      "dia": "2026-09-19",
-      "data_estimada": false,
-      "score": 22,
-      "tags": [
-        "falecimento"
-      ],
-      "coletado_em": "2026-09-20T11:30:53-03:00"
-    },
-    {
-      "id": "567feeab17f373fb",
-      "fonte_id": "governo_federal",
-      "fonte_nome": "Governo Federal",
-      "titulo": "Os Ministérios da Igualdade Racial e do Esporte repudiam ataques racistas contra o atleta Evandro, do vôlei de praia",
-      "link": "https://agenciagov.ebc.com.br/noticias/202609/os-ministerios-da-igualdade-racial-e-do-esporte-repudiam-ataques-racistas-contra-o-atleta-evandro-do-volei-de-praia",
-      "resumo": "",
-      "publicado_em": "2026-09-19T15:13:00-03:00",
-      "dia": "2026-09-19",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-19T18:57:26-03:00"
-    },
-    {
-      "id": "d9f630f0d3a9d464",
-      "fonte_id": "governo_federal",
-      "fonte_nome": "Governo Federal",
-      "titulo": "A Anvisa na história recente de 36 anos do Sistema Único de Saúde",
-      "link": "https://agenciagov.ebc.com.br/noticias/202609/a-anvisa-tambem-faz-parte-dessa-historia",
-      "resumo": "",
-      "publicado_em": "2026-09-19T11:05:00-03:00",
-      "dia": "2026-09-19",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-19T13:51:50-03:00"
-    },
-    {
-      "id": "3bb0f7ca643cf736",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Nikolas pede afastamento de Gonet por foto fumando charuto com Vorcaro",
-      "link": "https://www.congressoemfoco.com.br/noticia/122421/nikolas-pede-afastamento-de-gonet-por-foto-fumando-charuto-com-vorcaro",
-      "resumo": "Deputado afirma que vazamento de fotos e de mensagens do procurador-geral da República indicam falta de isenção para acompanhar caso Master.",
-      "publicado_em": "2026-09-19T18:47:59-03:00",
-      "dia": "2026-09-19",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-20T11:30:53-03:00"
-    },
-    {
-      "id": "fa725c4ef685c14d",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Lula rebate clubes de futebol e fala em \"acabar com as bets\"",
-      "link": "https://www.congressoemfoco.com.br/noticia/122420/lula-rebate-clubes-de-futebol-e-fala-em-acabar-com-as-bets",
-      "resumo": "Presidente cita títulos conquistados antes das bets e rebate clubes que apontam risco de perdas financeiras com restrições ao setor.",
-      "publicado_em": "2026-09-19T10:17:14-03:00",
-      "dia": "2026-09-19",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-19T11:11:32-03:00"
     }
   ]
 };
