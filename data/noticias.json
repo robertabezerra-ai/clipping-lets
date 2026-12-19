@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-19T13:00:03-03:00",
+  "gerado_em": "2026-12-19T17:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -126,7 +126,7 @@
       "id": "stj",
       "status": "falhou",
       "itens": 0,
-      "erro": "'padrao_link'"
+      "erro": "falhou após 3 tentativas: 400 Client Error: Bad Request for url: https://www.stj.jus.br/sites/portalp/Inicio"
     },
     {
       "id": "tst",
@@ -287,7 +287,7 @@
       "fonte_nome": "STF",
       "titulo": "Câmara de Conformidade de Precatórios vai prevenir irregularidades e ampliar segurança jurídica",
       "link": "https://noticias.stf.jus.br/postsnoticias/camara-de-conformidade-de-precatorios-vai-prevenir-irregularidades-e-ampliar-seguranca-juridica/",
-      "resumo": "O novo colegiado, que funcionará no âmbito do CNJ, foi instituído pelo ministro Edson Fachin",
+      "resumo": "Novo colegiado, que funcionará no âmbito do CNJ, foi instituído pelo ministro Edson Fachin",
       "publicado_em": "2026-12-19T11:28:32-03:00",
       "dia": "2026-12-19",
       "data_estimada": false,
@@ -301,15 +301,14 @@
       "id": "2632ac7d27265c3b",
       "fonte_id": "stf",
       "fonte_nome": "STF",
-      "titulo": "8 de janeiro: confira o recálculo das penas dos condenados",
+      "titulo": "8 de janeiro: confira recálculo das penas (atualizado)",
       "link": "https://noticias.stf.jus.br/postsnoticias/8-de-janeiro-confira-o-recalculo-das-penas-dos-condenados/",
       "resumo": "Relação de execuções penais será atualizada à medida que novas decisões forem assinadas pelo ministro Alexandre de Moraes",
       "publicado_em": "2026-12-19T11:10:58-03:00",
       "dia": "2026-12-19",
       "data_estimada": false,
-      "score": 56,
+      "score": 46,
       "tags": [
-        "condenado",
         "acao"
       ],
       "coletado_em": "2026-12-19T13:00:03-03:00"
@@ -345,6 +344,24 @@
       "coletado_em": "2026-12-19T11:00:03-03:00"
     },
     {
+      "id": "232c7e98ee4f911b",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Decisão contra diplomação de Deltan chegou durante cerimônia, diz TRE",
+      "link": "https://www.congressoemfoco.com.br/noticia/132662/decisao-contra-diplomacao-de-deltan-chegou-durante-cerimonia-diz-tre",
+      "resumo": "Presidente do tribunal paranaense justificou a entrega do diploma ao senador eleito com base na determinação do ministro Luiz Fux.",
+      "publicado_em": "2026-12-19T16:26:09-03:00",
+      "dia": "2026-12-19",
+      "data_estimada": false,
+      "score": 44,
+      "tags": [
+        "decisao",
+        "acao",
+        "diploma"
+      ],
+      "coletado_em": "2026-12-19T17:00:03-03:00"
+    },
+    {
       "id": "9d6932300357e063",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -373,6 +390,22 @@
         "acao"
       ],
       "coletado_em": "2026-12-19T11:00:03-03:00"
+    },
+    {
+      "id": "674f2ad96a173838",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "CNJ institui Câmara de Conformidade de Precatórios para prevenir irregularidades e ampliar segurança jurídica",
+      "link": "https://www.cnj.jus.br/cnj-institui-camara-de-conformidade-de-precatorios-para-prevenir-irregularidades-e-ampliar-seguranca-juridica/",
+      "resumo": "O presidente do Conselho Nacional de Justiça (CNJ) e do Supremo Tribunal Federal (STF), ministro Edson Fachin, instituiu, nesta sexta-feira (18/12), a Câmara de Conformidade de Precatórios. O novo colegiado será responsável por analisar questionamentos relacionados à regularidade dos precatórios, co",
+      "publicado_em": "2026-12-19T12:00:00-03:00",
+      "dia": "2026-12-19",
+      "data_estimada": true,
+      "score": 52,
+      "tags": [
+        "precatorio"
+      ],
+      "coletado_em": "2026-12-19T17:00:03-03:00"
     },
     {
       "id": "105a88e4bcb3303c",
@@ -2674,6 +2707,22 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-19T08:00:03-03:00"
+    },
+    {
+      "id": "cccf270d2d36a38e",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Tribunais devem fortalecer comitês de Gestão de Pessoas e integrar Políticas de Cuidados",
+      "link": "https://www.cnj.jus.br/tribunais-devem-fortalecer-comites-de-gestao-de-pessoas-e-integrar-politicas-de-cuidados/",
+      "resumo": "A valorização das pessoas, a promoção de condições dignas e sustentáveis de trabalho e a incorporação da perspectiva do cuidado foram destacadas em reunião sobre Gestão de Pessoas no Judiciário nessa quinta-feira (17/12), em São Paulo. Coordenada pelo Conselho Nacional de Justiça (CNJ), as três polí",
+      "publicado_em": "2026-12-18T12:00:00-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-19T17:00:03-03:00"
     },
     {
       "id": "706222c82e285f69",
@@ -8308,6 +8357,22 @@
       "coletado_em": "2026-12-16T13:00:03-03:00"
     },
     {
+      "id": "1ee9e7c6a8ffe46c",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Projeto propõe incluir felicidade e fraternidade no currículo escolar",
+      "link": "https://www.congressoemfoco.com.br/noticia/132517/projeto-propoe-incluir-felicidade-e-fraternidade-no-curriculo-escolar",
+      "resumo": "Proposta prevê que os conteúdos sejam integrados às disciplinas existentes, sem a criação de matéria ou carga horária específica.",
+      "publicado_em": "2026-12-16T10:29:54-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-19T17:00:03-03:00"
+    },
+    {
       "id": "001c1a9ba9b7820e",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -11564,6 +11629,23 @@
         "acao"
       ],
       "coletado_em": "2026-12-15T13:00:03-03:00"
+    },
+    {
+      "id": "9be692f3018ed0ac",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Deputado propõe dispensar autorização prévia para leilões beneficentes",
+      "link": "https://www.congressoemfoco.com.br/noticia/132471/deputado-propoe-dispensar-autorizacao-previa-para-leiloes-beneficentes",
+      "resumo": "Parlamentar quer simplificar a arrecadação de recursos para causas sociais sem abrir mão da fiscalização e da transparência.",
+      "publicado_em": "2026-12-15T10:36:57-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "recurso",
+        "acao"
+      ],
+      "coletado_em": "2026-12-19T17:00:03-03:00"
     },
     {
       "id": "8255808fae6d0da9",
