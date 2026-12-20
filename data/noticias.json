@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-20T13:00:03-03:00",
+  "gerado_em": "2026-12-20T17:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -126,7 +126,7 @@
       "id": "stj",
       "status": "falhou",
       "itens": 0,
-      "erro": "falhou após 3 tentativas: 400 Client Error: Bad Request for url: https://www.stj.jus.br/sites/portalp/Inicio"
+      "erro": "'padrao_link'"
     },
     {
       "id": "tst",
@@ -202,9 +202,9 @@
     },
     {
       "id": "bacen",
-      "status": "ok",
-      "itens": 100,
-      "erro": null
+      "status": "falhou",
+      "itens": 0,
+      "erro": "falhou após 3 tentativas: 403 Client Error: Forbidden for url: https://www.bcb.gov.br/api/servico/sitebcb/noticias?quantidade=30"
     },
     {
       "id": "coaf",
@@ -280,6 +280,36 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-20T11:00:03-03:00"
+    },
+    {
+      "id": "59da0db05ffac768",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Lula promete \"afastar imediatamente\" ministros acusados de corrupção",
+      "link": "https://www.congressoemfoco.com.br/noticia/132666/lula-promete-afastar-imediatamente-ministros-acusados-de-corrupcao",
+      "resumo": "Presidente pretende comunicar aos ministros a regra de tolerância zero contra a corrupção logo na primeira reunião do próximo governo.",
+      "publicado_em": "2026-12-20T13:21:46-03:00",
+      "dia": "2026-12-20",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-20T17:00:03-03:00"
+    },
+    {
+      "id": "b2a750fbff4b6f24",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Lula confirma troca no MRE e permanência de Marinho, Dweck e Margareth",
+      "link": "https://www.congressoemfoco.com.br/noticia/132665/lula-confirma-troca-no-mre-e-permanencia-de-marinho-dweck-e-margareth",
+      "resumo": "Composição do primeiro escalão do próximo governo chega a nove nomes confirmados a pouco mais de duas semanas da posse presidencial.",
+      "publicado_em": "2026-12-20T12:51:50-03:00",
+      "dia": "2026-12-20",
+      "data_estimada": false,
+      "score": 22,
+      "tags": [
+        "posse"
+      ],
+      "coletado_em": "2026-12-20T17:00:03-03:00"
     },
     {
       "id": "8e77e66ada48f968",
@@ -2752,7 +2782,7 @@
       "fonte_nome": "CNJ",
       "titulo": "Tribunal do RJ lança programa de acolhimento para mulheres do Judiciário em situação de violência",
       "link": "https://www.cnj.jus.br/tribunal-do-rj-lanca-programa-de-acolhimento-para-mulheres-do-judiciario-em-situacao-de-violencia/",
-      "resumo": "“Nenhuma mulher deve enfrentar sozinha uma situação de violência. E isso vale também para nós, mulheres que trabalhamos no Poder Judiciário.” Com essa mensagem, a desembargadora Maria Cristina de Brito Lima abriu, na quinta-feira, 17 de dezembro, a cerimônia de lançamento do Programa Mulher Protegid",
+      "resumo": "“Nenhuma mulher deve enfrentar sozinha uma situação de violência. E isso vale também para nós, mulheres que trabalhamos no Poder Judiciário.” Com essa mensagem, a desembargadora Maria Cristina de Brito Lima abriu, naquinta-feira, 17 de dezembro, a cerimônia de lançamento do Programa Mulher Protegida",
       "publicado_em": "2026-12-18T12:00:00-03:00",
       "dia": "2026-12-18",
       "data_estimada": true,
@@ -2768,7 +2798,7 @@
       "fonte_nome": "CNJ",
       "titulo": "TJPA apoia projeto que leva cidadania a pessoas egressas em Santarém",
       "link": "https://www.cnj.jus.br/tjpa-apoia-projeto-que-leva-cidadania-a-pessoas-egressas-em-santarem/",
-      "resumo": "O projeto de extensão “Vozes em Cena: construindo direitos e cidadania com pessoas egressas do sistema prisional”, iniciativa da Universidade do Estado do Pará (Uepa), em parceria com a Vara de Execução Penal da Comarca de Santarém,  o Escritório Social e o Centro de Atenção Psicossocial (CAPS) III ",
+      "resumo": "O projeto de extensão “Vozes em Cena: Construindo Direitos e Cidadania com Pessoas Egressas do Sistema Prisional”, iniciativa da Universidade do Estado do Pará (Uepa), em parceria com a Vara de Execução Penal da Comarca de Santarém,  Escritório Social e o Centro de Atenção Psicossocial (CAPS) III do",
       "publicado_em": "2026-12-18T12:00:00-03:00",
       "dia": "2026-12-18",
       "data_estimada": true,
@@ -4927,6 +4957,22 @@
       "coletado_em": "2026-12-18T08:00:03-03:00"
     },
     {
+      "id": "5be93656e6d341be",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Alencar Santana propõe juros menores em financiamentos do BNDES",
+      "link": "https://www.congressoemfoco.com.br/noticia/132607/alencar-santana-propoe-juros-menores-em-financiamentos-do-bndes",
+      "resumo": "Proposta destina condições especiais de crédito a empresas de menor porte e a projetos de modernização industrial e de infraestrutura.",
+      "publicado_em": "2026-12-17T18:25:10-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-20T17:00:03-03:00"
+    },
+    {
       "id": "0b073175e8bb6439",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -5327,6 +5373,26 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-17T17:00:03-03:00"
+    },
+    {
+      "id": "aaa498c59342e809",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Projeto retira IBS e CBS do cálculo de comissões comerciais",
+      "link": "https://www.congressoemfoco.com.br/noticia/132577/projeto-retira-ibs-e-cbs-do-calculo-de-comissoes-comerciais",
+      "resumo": "Texto de Vitor Lippi busca adequar a remuneração dos representantes comerciais autônomos às novas regras da reforma tributária.",
+      "publicado_em": "2026-12-17T12:52:00-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 100,
+      "tags": [
+        "novas regras",
+        "reforma tributaria",
+        "ibs",
+        "cbs",
+        "acao"
+      ],
+      "coletado_em": "2026-12-20T17:00:03-03:00"
     },
     {
       "id": "baafec76eb299be0",
