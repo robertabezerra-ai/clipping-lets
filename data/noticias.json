@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-20T08:00:03-03:00",
+  "gerado_em": "2026-12-20T11:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -208,9 +208,9 @@
     },
     {
       "id": "coaf",
-      "status": "falhou",
-      "itens": 0,
-      "erro": "respondeu, mas 0 itens reconhecidos"
+      "status": "ok",
+      "itens": 20,
+      "erro": null
     },
     {
       "id": "cade",
@@ -250,6 +250,37 @@
     }
   ],
   "noticias": [
+    {
+      "id": "54dc743bf85aea67",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "Mantida obrigatoriedade de selo fiscal em garrafas de água provenientes de outros estados",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116318&pagina=1",
+      "resumo": "Fiscalização e controle sanitário. \n \n\tA 1ª Câmara de Direito Público do Tribunal de Justiça de São Paulo manteve a obrigatoriedade do uso de selo fiscal",
+      "publicado_em": "2026-12-20T12:00:00-03:00",
+      "dia": "2026-12-20",
+      "data_estimada": true,
+      "score": 60,
+      "tags": [
+        "obrigatoriedade",
+        "acao"
+      ],
+      "coletado_em": "2026-12-20T11:00:03-03:00"
+    },
+    {
+      "id": "877bc67515a06448",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "MEI faz 18 anos e segmento tem expansão de 21% nos registros a partir de 2023",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/mei-faz-18-anos-e-segmento-tem-expansao-de-21-nos-registros-a-partir-de-2023",
+      "resumo": "",
+      "publicado_em": "2026-12-20T08:10:00-03:00",
+      "dia": "2026-12-20",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-20T11:00:03-03:00"
+    },
     {
       "id": "7d9e936a39e8c75b",
       "fonte_id": "tjsp",
@@ -11695,6 +11726,22 @@
         "acao"
       ],
       "coletado_em": "2026-12-15T13:00:03-03:00"
+    },
+    {
+      "id": "2752afa7b5e99e1b",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Isidório quer proteger militares de punições por opiniões políticas",
+      "link": "https://www.congressoemfoco.com.br/noticia/132473/isidorio-quer-proteger-militares-de-punicoes-por-opinioes-politicas",
+      "resumo": "Deputado defende a atualização da legislação de 1969 diante da ampliação do debate público nas redes sociais.",
+      "publicado_em": "2026-12-15T10:51:18-03:00",
+      "dia": "2026-12-15",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-20T11:00:03-03:00"
     },
     {
       "id": "aef7a3a12f9d98b5",
