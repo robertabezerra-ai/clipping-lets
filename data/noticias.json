@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-20T11:00:03-03:00",
+  "gerado_em": "2026-12-20T13:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -280,6 +280,23 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-20T11:00:03-03:00"
+    },
+    {
+      "id": "8e77e66ada48f968",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Presidente Lula diz lamentar ações no STF contra o fim da escala 6x1",
+      "link": "https://www.congressoemfoco.com.br/noticia/132664/presidente-lula-diz-lamentar-acoes-no-stf-contra-o-fim-da-escala-6x1",
+      "resumo": "Julgamento de quatro ações de confederações empresariais confirmou o calendário de transição para a jornada semanal de 40 horas.",
+      "publicado_em": "2026-12-20T12:21:17-03:00",
+      "dia": "2026-12-20",
+      "data_estimada": false,
+      "score": 62,
+      "tags": [
+        "julgamento",
+        "julga"
+      ],
+      "coletado_em": "2026-12-20T13:00:03-03:00"
     },
     {
       "id": "7d9e936a39e8c75b",
@@ -8435,6 +8452,23 @@
         "acao"
       ],
       "coletado_em": "2026-12-16T13:00:03-03:00"
+    },
+    {
+      "id": "be8cb0dbf7bb88a8",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Venda de imóvel para construir nova moradia poderá ter isenção de IR",
+      "link": "https://www.congressoemfoco.com.br/noticia/132520/venda-de-imovel-para-construir-nova-moradia-podera-ter-isencao-de-ir",
+      "resumo": "Proposta estende o benefício a quem utilizar os recursos da venda de imóveis na compra de terrenos ou na construção de moradias.",
+      "publicado_em": "2026-12-16T10:46:38-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "adi",
+        "recurso"
+      ],
+      "coletado_em": "2026-12-20T13:00:03-03:00"
     },
     {
       "id": "497913f2604ce0f1",
