@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-12-19T17:00:03-03:00",
+  "gerado_em": "2026-12-20T08:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -328,6 +328,20 @@ window.DADOS = {
       "coletado_em": "2026-12-19T13:00:03-03:00"
     },
     {
+      "id": "ae05ec94a4dc4543",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Brasil registra menor número de vítimas de latrocínio e de roubos de veículos da série histórica e recorde de prisões por mandados",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/brasil-registra-menor-numero-de-vitimas-de-latrocinio-e-de-roubos-de-veiculos-da-serie-historica-e-recorde-de-prisoes-por-mandados",
+      "resumo": "",
+      "publicado_em": "2026-12-19T12:00:00-03:00",
+      "dia": "2026-12-19",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-20T08:00:03-03:00"
+    },
+    {
       "id": "03d1a64b7f76d583",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
@@ -342,6 +356,24 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-19T11:00:03-03:00"
+    },
+    {
+      "id": "cb8eee25604ec218",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Governo pede adiamento de implementação da reforma tributária ao STF",
+      "link": "https://www.congressoemfoco.com.br/noticia/132663/governo-pede-adiamento-de-implementacao-da-reforma-tributaria-ao-stf",
+      "resumo": "Proposta prevê a manutenção das regras atuais de tributação do consumo durante o período adicional de adaptação das empresas.",
+      "publicado_em": "2026-12-19T17:15:30-03:00",
+      "dia": "2026-12-19",
+      "data_estimada": false,
+      "score": 74,
+      "tags": [
+        "adi",
+        "reforma tributaria",
+        "acao"
+      ],
+      "coletado_em": "2026-12-20T08:00:03-03:00"
     },
     {
       "id": "232c7e98ee4f911b",
@@ -1984,6 +2016,22 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-19T08:00:03-03:00"
+    },
+    {
+      "id": "290d9e91162c7fe5",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "LDB faz 30 anos com 76 leis que redesenharam a educação",
+      "link": "https://www.congressoemfoco.com.br/noticia/132658/ldb-faz-30-anos-com-76-leis-que-redesenharam-a-educacao",
+      "resumo": "Levantamento exclusivo do Congresso em Foco mostra que a legislação foi alterada, em média, a cada cinco meses, em um período marcado pela ampliação do acesso ao ensino e pela queda do analfabetismo.",
+      "publicado_em": "2026-12-18T17:58:30-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-20T08:00:03-03:00"
     },
     {
       "id": "8646dbff8e42a40f",
@@ -5202,6 +5250,23 @@ window.DADOS = {
       "coletado_em": "2026-12-17T17:00:03-03:00"
     },
     {
+      "id": "59b2ba734faa8d7f",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Projeto prevê proteção a quem perde acesso a jogos e livros digitais",
+      "link": "https://www.congressoemfoco.com.br/noticia/132581/projeto-preve-protecao-a-quem-perde-acesso-a-jogos-e-livros-digitais",
+      "resumo": "Aviso prévio de pelo menos 180 dias será obrigatório para a remoção de conteúdos digitais comercializados sem prazo de acesso.",
+      "publicado_em": "2026-12-17T13:28:28-03:00",
+      "dia": "2026-12-17",
+      "data_estimada": false,
+      "score": 64,
+      "tags": [
+        "prazo",
+        "obrigatorio"
+      ],
+      "coletado_em": "2026-12-20T08:00:03-03:00"
+    },
+    {
       "id": "a16a397b7ac856cb",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -8026,6 +8091,24 @@ window.DADOS = {
         "diploma"
       ],
       "coletado_em": "2026-12-16T17:00:04-03:00"
+    },
+    {
+      "id": "fb83298f9888b780",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Projeto reduz repasses sociais para elevar prêmios de loterias",
+      "link": "https://www.congressoemfoco.com.br/noticia/132539/projeto-reduz-repasses-sociais-para-elevar-premios-de-loterias",
+      "resumo": "Deputados argumentam que a ampliação dos recursos destinados à premiação é necessária para preservar a atratividade das loterias oficiais.",
+      "publicado_em": "2026-12-16T14:48:31-03:00",
+      "dia": "2026-12-16",
+      "data_estimada": false,
+      "score": 42,
+      "tags": [
+        "recurso",
+        "acao",
+        "premio"
+      ],
+      "coletado_em": "2026-12-20T08:00:03-03:00"
     },
     {
       "id": "13911e0c77e6dc57",
@@ -144026,100 +144109,6 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-10-26T14:07:55-03:00"
-    },
-    {
-      "id": "6b32c2e9701ed9b1",
-      "fonte_id": "tjsp",
-      "fonte_nome": "TJSP",
-      "titulo": "Município é responsabilizado por submeter paciente a cirurgia desnecessária",
-      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=115249&pagina=1",
-      "resumo": "Procedimento retirou parte da mama da autora.\n \n\tA 13ª Câmara de Direito Público do Tribunal de Justiça de São Paulo manteve decisão da 4ª Vara",
-      "publicado_em": "2026-09-20T12:00:00-03:00",
-      "dia": "2026-09-20",
-      "data_estimada": true,
-      "score": 52,
-      "tags": [
-        "decisao"
-      ],
-      "coletado_em": "2026-09-20T11:30:53-03:00"
-    },
-    {
-      "id": "596af415fe6a34e6",
-      "fonte_id": "governo_federal",
-      "fonte_nome": "Governo Federal",
-      "titulo": "Caminhos da Reportagem desta segunda destaca o voto de jovens e idosos",
-      "link": "https://agenciagov.ebc.com.br/noticias/202609/caminhos-da-reportagem-desta-segunda-destaca-o-voto-de-jovens-e-idosos",
-      "resumo": "",
-      "publicado_em": "2026-09-20T17:00:00-03:00",
-      "dia": "2026-09-20",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-20T19:03:22-03:00"
-    },
-    {
-      "id": "099a0ec0d762d53e",
-      "fonte_id": "governo_federal",
-      "fonte_nome": "Governo Federal",
-      "titulo": "Pioneiro, Núcleo de Telessaúde de Parintins completa 20 anos de acesso à saúde na Amazônia",
-      "link": "https://agenciagov.ebc.com.br/noticias/202609/pioneiro-no-pais-nucleo-de-telessaude-de-parintins-completa-20-anos-ampliando-acesso-a-saude-na-amazonia",
-      "resumo": "",
-      "publicado_em": "2026-09-20T14:35:00-03:00",
-      "dia": "2026-09-20",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-09-21T13:48:02-03:00"
-    },
-    {
-      "id": "0e4f1e83707008ec",
-      "fonte_id": "governo_federal",
-      "fonte_nome": "Governo Federal",
-      "titulo": "Rádio Nacional transmite Corinthians x Fluminense pelo Brasileirão neste domingo (20)",
-      "link": "https://agenciagov.ebc.com.br/noticias/202609/radio-nacional-transmite-corinthians-x-fluminense-pelo-brasileirao-neste-domingo-20",
-      "resumo": "",
-      "publicado_em": "2026-09-20T07:30:00-03:00",
-      "dia": "2026-09-20",
-      "data_estimada": false,
-      "score": 50,
-      "tags": [
-        "adi"
-      ],
-      "coletado_em": "2026-09-20T11:30:53-03:00"
-    },
-    {
-      "id": "7653d51b03cecf4d",
-      "fonte_id": "governo_federal",
-      "fonte_nome": "Governo Federal",
-      "titulo": "Rádio MEC transmite ao vivo concerto da Orquestra Filarmônica de Minas Gerais neste domingo (20)",
-      "link": "https://agenciagov.ebc.com.br/noticias/202609/radio-mec-transmite-ao-vivo-concerto-da-orquestra-filarmonica-de-minas-gerais-neste-domingo-20",
-      "resumo": "",
-      "publicado_em": "2026-09-20T06:05:00-03:00",
-      "dia": "2026-09-20",
-      "data_estimada": false,
-      "score": 50,
-      "tags": [
-        "adi"
-      ],
-      "coletado_em": "2026-09-20T11:30:53-03:00"
-    },
-    {
-      "id": "0a276d05dc97e2f6",
-      "fonte_id": "congresso_em_foco",
-      "fonte_nome": "Congresso em Foco",
-      "titulo": "Porchat narra julgamento do STF como jogo de futebol e diverte a web",
-      "link": "https://www.congressoemfoco.com.br/noticia/122422/porchat-narra-julgamento-do-stf-como-jogo-de-futebol-e-diverte-a-web",
-      "resumo": "Humorista transformou embates entre ministros em partida com escalação, faltas, catimba, pedido de vista e até intervalo patrocinado pelo Banco Master.",
-      "publicado_em": "2026-09-20T13:55:09-03:00",
-      "dia": "2026-09-20",
-      "data_estimada": false,
-      "score": 68,
-      "tags": [
-        "julgamento",
-        "julga",
-        "acao"
-      ],
-      "coletado_em": "2026-09-20T15:28:40-03:00"
     }
   ]
 };
