@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-12-21T08:00:03-03:00",
+  "gerado_em": "2026-12-21T11:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -251,6 +251,448 @@ window.DADOS = {
   ],
   "noticias": [
     {
+      "id": "b019d4c541eb1edd",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "Adicional de insalubridade: quem tem direito e como é calculado?",
+      "link": "https://www.tst.jus.br/-/adicional-de-insalubridade-quem-tem-direito-e-como-e-calculado-",
+      "resumo": "Tema liderou a lista de assuntos mais recorrentes na Justiça do Trabalho em 2026; saiba o que caracteriza essa situação e o que fazer quando a empresa não paga o valor devido Imprimir 16/12/2026 – Duas pessoas podem exercer a mesma profissão, realizar as mesmas tarefas, mas ter direitos diferentes q",
+      "publicado_em": "2026-12-21T10:30:00-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "adi",
+        "acao"
+      ],
+      "coletado_em": "2026-12-16T11:00:03-03:00"
+    },
+    {
+      "id": "7371908e17a1ce30",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "Autorização eletrônica de viagem para crianças e adolescentes",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116367&pagina=1",
+      "resumo": "Requerimento não substitui autorização judicial. \n \n\tA Autorização Eletrônica de Viagem (AEV), instituída pelo Comunicado CG nº 1001/2026, da Corregedoria Geral da Justiça, pode ser emitida",
+      "publicado_em": "2026-12-21T12:00:00-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": true,
+      "score": 54,
+      "tags": [
+        "judicial",
+        "acao"
+      ],
+      "coletado_em": "2026-12-21T11:00:03-03:00"
+    },
+    {
+      "id": "b0080e6bfdad3fbd",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "STF marca audiência sobre reparação de Brumadinho",
+      "link": "https://noticias.stf.jus.br/postsnoticias/stf-marca-audiencia-sobre-reparacao-de-brumadinho/",
+      "resumo": "Encontro será realizado em 25 de janeiro de 2027, data em que a tragédia completa oito anos, e vai discutir indenizações e continuidade do auxílio emergencial",
+      "publicado_em": "2026-12-21T09:54:50-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "adi",
+        "acao"
+      ],
+      "coletado_em": "2026-12-21T11:00:03-03:00"
+    },
+    {
+      "id": "03e91868c989dc2c",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Presidente do STF convoca sessão extraordinária para análise de questão de ordem sobre decisões monocráticas",
+      "link": "https://noticias.stf.jus.br/postsnoticias/presidente-do-stf-convoca-sessao-extraordinaria-para-analise-de-questao-de-ordem-sobre-decisoes-monocraticas/",
+      "resumo": "Julgamento virtual terá início às 12h desta segunda-feira (21/12) e será encerrado às 12h de 8 de janeiro",
+      "publicado_em": "2026-12-21T09:19:53-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 62,
+      "tags": [
+        "julgamento",
+        "julga"
+      ],
+      "coletado_em": "2026-12-21T11:00:03-03:00"
+    },
+    {
+      "id": "fc79e38583919a85",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Senadores criticam suspensão de insumos importados para canetas emagrecedoras",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/senadores-criticam-suspensao-de-insumos-importados-para-canetas-emagrecedoras",
+      "resumo": "",
+      "publicado_em": "2026-12-21T08:42:00-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-21T11:00:03-03:00"
+    },
+    {
+      "id": "2a0bcd632dca50ba",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Posse presidencial será pela manhã, com público no gramado do Congresso",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/posse-presidencial-sera-pela-manha-com-publico-no-gramado-do-congresso",
+      "resumo": "",
+      "publicado_em": "2026-12-21T08:30:00-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 22,
+      "tags": [
+        "posse"
+      ],
+      "coletado_em": "2026-12-21T11:00:03-03:00"
+    },
+    {
+      "id": "7ce328cdee71e6d4",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Girão defende retomada da PEC do fim da reeleição",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/girao-defende-retomada-da-pec-do-fim-da-reeleicao",
+      "resumo": "",
+      "publicado_em": "2026-12-21T08:24:00-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-21T11:00:03-03:00"
+    },
+    {
+      "id": "a052adc816dc61e5",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Brasil registra menor número de vítimas de latrocínio e de roubos de veículos da história",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/vitimas-de-latrocinio-e-de-roubos-de-veiculos-no-brasil-chegam-ao-menor-patamar-da-serie-historica-e-pais-tem-recorde-de-prisoes-por-mandados",
+      "resumo": "",
+      "publicado_em": "2026-12-21T10:28:00-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-21T11:00:03-03:00"
+    },
+    {
+      "id": "453174dbd824bc2b",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Pé-de-Meia: parcelas de outubro começam a ser pagas nesta segunda-feira (21)",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/pe-de-meia-parcelas-de-outubro-comecam-a-ser-pagas-nesta-segunda-feira-21-12",
+      "resumo": "",
+      "publicado_em": "2026-12-21T09:25:00-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-21T11:00:03-03:00"
+    },
+    {
+      "id": "df2c33d9b3c33fbd",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Da inteligência artificial aos saberes ancestrais, ministério fortalece proteção dos direitos de quem cria",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/da-inteligencia-artificial-aos-saberes-ancestrais-minc-fortalece-a-protecao-dos-direitos-de-quem-cria",
+      "resumo": "",
+      "publicado_em": "2026-12-21T08:14:00-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-21T11:00:03-03:00"
+    },
+    {
+      "id": "1701df8897144587",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Brasil com +Direitos: acolhimento de repatriados e migrantes abre caminhos",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/brasil-com-direitos-acolhimento-que-abre-caminhos",
+      "resumo": "",
+      "publicado_em": "2026-12-21T08:00:00-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-21T11:00:03-03:00"
+    },
+    {
+      "id": "85cda38b44c85da0",
+      "fonte_id": "cvm",
+      "fonte_nome": "CVM",
+      "titulo": "CVM multa em quase R$ 90 milhões acusados em processos de suposta operação fraudulenta envolvendo Laep Investments Ltd.",
+      "link": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/cvm-multa-em-quase-r-90-milhoes-acusados-em-processos-de-suposta-operacao-fraudulenta-envolvendo-laep-investments-ltd",
+      "resumo": "Colegiado também analisou mais dois casos na mesma sessão",
+      "publicado_em": "2026-12-21T10:36:33-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 62,
+      "tags": [
+        "multa",
+        "processo",
+        "acao"
+      ],
+      "coletado_em": "2026-12-21T11:00:03-03:00"
+    },
+    {
+      "id": "2848749f20b88019",
+      "fonte_id": "cvm",
+      "fonte_nome": "CVM",
+      "titulo": "Sessão de Julgamento em 21/12",
+      "link": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/sessao-de-julgamento-em-21-12",
+      "resumo": "Processos serão julgados a partir das 14h, com transmissão ao vivo no Youtube da CVM",
+      "publicado_em": "2026-12-21T08:56:16-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 68,
+      "tags": [
+        "julgamento",
+        "julga",
+        "processo"
+      ],
+      "coletado_em": "2026-12-21T11:00:03-03:00"
+    },
+    {
+      "id": "031107cfc06ba5ef",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Neymar chama Nikolas Ferreira de futuro presidente do Brasil",
+      "link": "https://www.congressoemfoco.com.br/noticia/132674/neymar-chama-nikolas-ferreira-de-futuro-presidente-do-brasil",
+      "resumo": "Jogador pediu aplausos ao deputado federal durante festa de encerramento de um torneio de pôquer em São Paulo.",
+      "publicado_em": "2026-12-21T10:17:18-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-21T11:00:03-03:00"
+    },
+    {
+      "id": "6033d04f1b837387",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Carro da prefeita de Aracaju é atingido por tiros após evento de Natal",
+      "link": "https://www.congressoemfoco.com.br/noticia/132673/carro-da-prefeita-de-aracaju-e-atingido-por-tiros-apos-evento-de-natal",
+      "resumo": "Emília Corrêa saiu ilesa; suspeito foi preso na manhã desta segunda-feira e admitiu ter efetuado os disparos.",
+      "publicado_em": "2026-12-21T09:56:09-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-21T11:00:03-03:00"
+    },
+    {
+      "id": "37d7ae8c3e38c92d",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Fachin convoca sessão para julgar limites de decisões monocráticas",
+      "link": "https://www.congressoemfoco.com.br/noticia/132672/fachin-convoca-sessao-para-julgar-limites-de-decisoes-monocraticas",
+      "resumo": "Plenário virtual extraordinário terá início nesta segunda-feira (21) e se estenderá até 8 de janeiro. Julgamento ocorre após decisões conflitantes de Fux e Dino sobre Deltan Dallagnol.",
+      "publicado_em": "2026-12-21T09:20:49-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 62,
+      "tags": [
+        "julgamento",
+        "julga"
+      ],
+      "coletado_em": "2026-12-21T11:00:03-03:00"
+    },
+    {
+      "id": "8144be00d987ed51",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Posse de Lula terá 77 atrações musicais; veja a lista dos artistas",
+      "link": "https://www.congressoemfoco.com.br/noticia/132671/posse-de-lula-tera-77-atracoes-musicais-veja-a-lista-dos-artistas",
+      "resumo": "Janja anuncia mais 39 atrações, entre elas Ney Matogrosso, Pabllo Vittar, Alceu Valença e Fernanda Abreu. Artistas não receberão cachê.",
+      "publicado_em": "2026-12-21T09:02:04-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 22,
+      "tags": [
+        "posse"
+      ],
+      "coletado_em": "2026-12-21T11:00:03-03:00"
+    },
+    {
+      "id": "731969bc2f9f18a4",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Lula autoriza por MP empréstimo de R$ 3 bilhões da Caixa ao BRB",
+      "link": "https://www.congressoemfoco.com.br/noticia/132670/lula-autoriza-por-mp-emprestimo-de-r-3-bilhoes-da-caixa-ao-brb",
+      "resumo": "Acordo homologado pelo STF prevê a criação de uma estatal para garantir o pagamento de depósitos judiciais e preservar o controle do banco pelo Distrito Federal, que terá de comprometer parte de suas receitas futuras.",
+      "publicado_em": "2026-12-21T08:22:13-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-21T11:00:03-03:00"
+    },
+    {
+      "id": "8d444bc18f3ddc44",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Câmara vota hoje regulação da inteligência artificial; veja o que muda",
+      "link": "https://www.congressoemfoco.com.br/noticia/132668/camara-vota-hoje-regulacao-da-inteligencia-artificial-veja-o-que-muda",
+      "resumo": "Projeto prevê proteção a crianças, pagamento de direitos autorais, multas para empresas e direito de contestar determinadas decisões automatizadas.",
+      "publicado_em": "2026-12-21T07:26:09-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "multa",
+        "acao"
+      ],
+      "coletado_em": "2026-12-21T11:00:03-03:00"
+    },
+    {
+      "id": "ccfc2bce9f7bcf73",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Pena Justa concretizou melhorias no sistema penal em 2026",
+      "link": "https://www.cnj.jus.br/pena-justa-concretizou-melhorias-no-sistema-penal-em-2026/",
+      "resumo": "O ano de 2026 marcou novos avanços do Plano Pena Justa, coordenado pelo Conselho Nacional de Justiça (CNJ) com o Poder Executivo desde o início em janeiro de 2025, a partir de decisão do Supremo Tribunal Federal para transformar as prisões brasileiras. Ao longo deste ano, o plano seguiu com o cumpri",
+      "publicado_em": "2026-12-21T12:00:00-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": true,
+      "score": 52,
+      "tags": [
+        "decisao"
+      ],
+      "coletado_em": "2026-12-21T11:00:03-03:00"
+    },
+    {
+      "id": "fb8f92a536d98cda",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova proposta que amplia prazo para regularização de núcleos urbanos informais",
+      "link": "https://www.camara.leg.br/noticias/1331640-comissao-aprova-proposta-que-amplia-prazo-para-regularizacao-de-nucleos-urbanos-informais",
+      "resumo": "",
+      "publicado_em": "2026-12-21T10:53:00-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 66,
+      "tags": [
+        "prazo",
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-21T11:00:03-03:00"
+    },
+    {
+      "id": "715d7931c0d81759",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Medida Provisória prevê empréstimo de R$ 3 bilhões ao Banco de Brasília e proteção a depósitos judiciais",
+      "link": "https://www.camara.leg.br/noticias/1331796-medida-provisoria-preve-emprestimo-de-r-3-bilhoes-ao-banco-de-brasilia-e-protecao-a-depositos-judiciais",
+      "resumo": "",
+      "publicado_em": "2026-12-21T10:32:00-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 52,
+      "tags": [
+        "medida provisoria"
+      ],
+      "coletado_em": "2026-12-21T11:00:03-03:00"
+    },
+    {
+      "id": "7425f20a84e3a17f",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova vale-cultura em formato de cartão com chip e com permissão para uso online",
+      "link": "https://www.camara.leg.br/noticias/1331639-comissao-aprova-vale-cultura-em-formato-de-cartao-com-chip-e-com-permissao-para-uso-online",
+      "resumo": "",
+      "publicado_em": "2026-12-21T09:28:00-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-21T11:00:03-03:00"
+    },
+    {
+      "id": "b425cbb04a9d33b9",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Câmara pode votar hoje projeto que institui a Lei Geral de Inteligência Artificial",
+      "link": "https://www.camara.leg.br/noticias/1331756-camara-pode-votar-hoje-projeto-que-institui-a-lei-geral-de-inteligencia-artificial",
+      "resumo": "",
+      "publicado_em": "2026-12-21T09:00:00-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-21T11:00:03-03:00"
+    },
+    {
+      "id": "4cd70009dad7c334",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão externa discute e vota relatório sobre enfrentamento da tuberculose",
+      "link": "https://www.camara.leg.br/noticias/1329186-comissao-externa-discute-e-vota-relatorio-sobre-enfrentamento-da-tuberculose",
+      "resumo": "",
+      "publicado_em": "2026-12-21T08:15:00-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-15T17:00:03-03:00"
+    },
+    {
+      "id": "f717db8c6bc98664",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Seminário debate políticas públicas para pessoas com deficiência",
+      "link": "https://www.camara.leg.br/noticias/1331371-seminario-debate-politicas-publicas-para-pessoas-com-deficiencia",
+      "resumo": "",
+      "publicado_em": "2026-12-21T08:14:00-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 30,
+      "tags": [
+        "seminario"
+      ],
+      "coletado_em": "2026-12-18T13:00:03-03:00"
+    },
+    {
+      "id": "0f93baa07775b644",
+      "fonte_id": "cade",
+      "fonte_nome": "Cade",
+      "titulo": "Cade abre processo seletivo para contratação de consultoria técnica especializada em diversidade, equidade e inclusão",
+      "link": "https://www.gov.br/cade/pt-br/assuntos/noticias/cade-abre-processo-seletivo-para-contratacao-de-consultoria-tecnica-especializada-em-diversidade-equidade-e-inclusao",
+      "resumo": "",
+      "publicado_em": "2026-12-21T12:00:00-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": true,
+      "score": 62,
+      "tags": [
+        "cade",
+        "processo",
+        "acao"
+      ],
+      "coletado_em": "2026-12-21T11:00:03-03:00"
+    },
+    {
+      "id": "825cd6c17856c3b7",
+      "fonte_id": "cade",
+      "fonte_nome": "Cade",
+      "titulo": "Guia H+10: Guia H completa 10 anos e Cade seleciona consultor para estudo que dará início à sua revisão",
+      "link": "https://www.gov.br/cade/pt-br/assuntos/noticias/guia-h-10-guia-h-completa-10-anos-e-cade-seleciona-consultor-para-estudo-que-dara-inicio-a-sua-revisao",
+      "resumo": "",
+      "publicado_em": "2026-12-21T12:00:00-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": true,
+      "score": 50,
+      "tags": [
+        "cade"
+      ],
+      "coletado_em": "2026-12-21T11:00:03-03:00"
+    },
+    {
       "id": "9792870cba50fc22",
       "fonte_id": "anpd",
       "fonte_nome": "ANPD",
@@ -280,6 +722,66 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-20T11:00:03-03:00"
+    },
+    {
+      "id": "912dcae22e1d57a1",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Integração do São Francisco reduz perdas agrícolas, mortalidade infantil e abandono escolar na seca",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/pisf-reduz-perdas-agricolas-mortalidade-infantil-e-abandono-escolar-na-seca",
+      "resumo": "",
+      "publicado_em": "2026-12-20T17:49:00-03:00",
+      "dia": "2026-12-20",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-21T11:00:03-03:00"
+    },
+    {
+      "id": "67ba424eaaa9788b",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Confira lista final de shows do festival da posse do quarto mandato de Lula",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/confira-lista-final-de-shows-do-festival-da-posse-do-quarto-mandato-de-lula",
+      "resumo": "",
+      "publicado_em": "2026-12-20T14:15:00-03:00",
+      "dia": "2026-12-20",
+      "data_estimada": false,
+      "score": 22,
+      "tags": [
+        "posse"
+      ],
+      "coletado_em": "2026-12-21T11:00:03-03:00"
+    },
+    {
+      "id": "ea10650f5f5d12a7",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Governo monitora litoral do Nordeste e não identifica agravamento de óleo",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/governo-federal-amplia-monitoramento-do-litoral-do-nordeste-e-nao-identifica-agravamento-da-ocorrencia-de-oleo",
+      "resumo": "",
+      "publicado_em": "2026-12-20T13:54:00-03:00",
+      "dia": "2026-12-20",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-21T11:00:03-03:00"
+    },
+    {
+      "id": "720158e47767e553",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Presidente confirma nomes de mais quatro ministros para o próximo mandato",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/nota-a-imprensa-2",
+      "resumo": "",
+      "publicado_em": "2026-12-20T12:38:00-03:00",
+      "dia": "2026-12-20",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-21T11:00:03-03:00"
     },
     {
       "id": "877bc67515a06448",
@@ -2187,6 +2689,54 @@ window.DADOS = {
       "coletado_em": "2026-12-18T17:00:03-03:00"
     },
     {
+      "id": "a8a0be16e348d8d5",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Em 1988, lutei pelo direito de votar",
+      "link": "https://www.congressoemfoco.com.br/artigo/132653/em-1988-lutei-pelo-direito-de-votar",
+      "resumo": "Não é preciso fraudar uma urna quando se consegue manipular a consciência de quem deposita nela o seu voto.",
+      "publicado_em": "2026-12-18T14:46:39-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-21T11:00:03-03:00"
+    },
+    {
+      "id": "ccebee79794df1c5",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Pejotização: A rotina de trabalho precisa prevalecer sobre o contrato",
+      "link": "https://www.congressoemfoco.com.br/artigo/132652/pejotizacao-a-rotina-de-trabalho-precisa-prevalecer-sobre-o-contrato",
+      "resumo": "Julgamento no STF coloca em debate os critérios de reconhecimento do vínculo empregatício e a responsabilidade pela produção de provas.",
+      "publicado_em": "2026-12-18T14:38:02-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 68,
+      "tags": [
+        "julgamento",
+        "julga",
+        "acao"
+      ],
+      "coletado_em": "2026-12-21T11:00:03-03:00"
+    },
+    {
+      "id": "55d3ff3126f002e5",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Lei do saidão expõe limites entre punição e execução penal",
+      "link": "https://www.congressoemfoco.com.br/artigo/132651/lei-do-saidao-expoe-limites-entre-punicao-e-execucao-penal",
+      "resumo": "Aplicação das novas restrições à saída temporária deve respeitar o princípio constitucional da irretroatividade da lei penal mais severa.",
+      "publicado_em": "2026-12-18T14:27:54-03:00",
+      "dia": "2026-12-18",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-21T11:00:03-03:00"
+    },
+    {
       "id": "ce899188018d8252",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -3011,22 +3561,6 @@ window.DADOS = {
         "aprova"
       ],
       "coletado_em": "2026-12-18T17:00:03-03:00"
-    },
-    {
-      "id": "f717db8c6bc98664",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Seminário debate políticas públicas para pessoas com deficiência",
-      "link": "https://www.camara.leg.br/noticias/1331371-seminario-debate-politicas-publicas-para-pessoas-com-deficiencia",
-      "resumo": "",
-      "publicado_em": "2026-12-18T11:49:00-03:00",
-      "dia": "2026-12-18",
-      "data_estimada": false,
-      "score": 30,
-      "tags": [
-        "seminario"
-      ],
-      "coletado_em": "2026-12-18T13:00:03-03:00"
     },
     {
       "id": "fe25abdcfe8e33a0",
@@ -6624,23 +7158,6 @@ window.DADOS = {
       "coletado_em": "2026-12-16T11:00:03-03:00"
     },
     {
-      "id": "b019d4c541eb1edd",
-      "fonte_id": "tst",
-      "fonte_nome": "TST",
-      "titulo": "Adicional de insalubridade: quem tem direito e como é calculado?",
-      "link": "https://www.tst.jus.br/-/adicional-de-insalubridade-quem-tem-direito-e-como-e-calculado-",
-      "resumo": "Tema liderou a lista de assuntos mais recorrentes na Justiça do Trabalho em 2026; saiba o que caracteriza essa situação e o que fazer quando a empresa não paga o valor devido Imprimir 16/12/2026 – Duas pessoas podem exercer a mesma profissão, realizar as mesmas tarefas, mas ter direitos diferentes q",
-      "publicado_em": "2026-12-16T10:30:00-03:00",
-      "dia": "2026-12-16",
-      "data_estimada": false,
-      "score": 56,
-      "tags": [
-        "adi",
-        "acao"
-      ],
-      "coletado_em": "2026-12-16T11:00:03-03:00"
-    },
-    {
       "id": "30d29106fcfd12a5",
       "fonte_id": "tst",
       "fonte_nome": "TST",
@@ -9353,20 +9870,6 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-16T08:00:03-03:00"
-    },
-    {
-      "id": "4cd70009dad7c334",
-      "fonte_id": "camara",
-      "fonte_nome": "Câmara dos Deputados",
-      "titulo": "Comissão externa discute e vota relatório sobre enfrentamento da tuberculose",
-      "link": "https://www.camara.leg.br/noticias/1329186-comissao-externa-discute-e-vota-relatorio-sobre-enfrentamento-da-tuberculose",
-      "resumo": "",
-      "publicado_em": "2026-12-16T07:45:00-03:00",
-      "dia": "2026-12-16",
-      "data_estimada": false,
-      "score": 40,
-      "tags": [],
-      "coletado_em": "2026-12-15T17:00:03-03:00"
     },
     {
       "id": "fa1a988905b217e7",
