@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-21T11:00:03-03:00",
+  "gerado_em": "2026-12-21T13:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -208,9 +208,9 @@
     },
     {
       "id": "coaf",
-      "status": "ok",
-      "itens": 20,
-      "erro": null
+      "status": "falhou",
+      "itens": 0,
+      "erro": "respondeu, mas 0 itens reconhecidos"
     },
     {
       "id": "cade",
@@ -288,7 +288,7 @@
       "id": "b0080e6bfdad3fbd",
       "fonte_id": "stf",
       "fonte_nome": "STF",
-      "titulo": "STF marca audiência sobre reparação de Brumadinho",
+      "titulo": "STF marca audiência de contextualização sobre reparação de danos em Brumadinho",
       "link": "https://noticias.stf.jus.br/postsnoticias/stf-marca-audiencia-sobre-reparacao-de-brumadinho/",
       "resumo": "Encontro será realizado em 25 de janeiro de 2027, data em que a tragédia completa oito anos, e vai discutir indenizações e continuidade do auxílio emergencial",
       "publicado_em": "2026-12-21T09:54:50-03:00",
@@ -317,6 +317,37 @@
         "julga"
       ],
       "coletado_em": "2026-12-21T11:00:03-03:00"
+    },
+    {
+      "id": "0f0d14749d61c5fc",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Lei cria Força Nacional do SUS para atuar em emergências",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/lei-cria-forca-nacional-do-sus-para-atuar-em-emergencias",
+      "resumo": "",
+      "publicado_em": "2026-12-21T12:49:00-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-21T13:00:03-03:00"
+    },
+    {
+      "id": "c6fae1e12256c0b2",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Sancionada lei que altera tributação de passagens aéreas e projetos culturais",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/sancionada-lei-que-altera-tributacao-de-passagens-aereas-e-projetos-culturais",
+      "resumo": "",
+      "publicado_em": "2026-12-21T12:16:00-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "sancionada",
+        "acao"
+      ],
+      "coletado_em": "2026-12-21T13:00:03-03:00"
     },
     {
       "id": "fc79e38583919a85",
@@ -363,6 +394,34 @@
       "coletado_em": "2026-12-21T11:00:03-03:00"
     },
     {
+      "id": "b95faf20d4bc30cb",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Gastos de turistas internacionais batem recorde no Brasil",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/gastos-de-turistas-internacionais-batem-recorde-no-brasil-para-o-periodo-de-janeiro-e-novembro-de-2026-com-r-55-5-bilhoes",
+      "resumo": "",
+      "publicado_em": "2026-12-21T10:46:00-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-21T13:00:03-03:00"
+    },
+    {
+      "id": "70e421faf3d0d6fd",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "INSS tem novos benefícios para garantir mais proteção social. Confira",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/inss-tem-novos-beneficios-para-garantir-mais-protecao-social",
+      "resumo": "",
+      "publicado_em": "2026-12-21T10:32:00-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-21T13:00:03-03:00"
+    },
+    {
       "id": "a052adc816dc61e5",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
@@ -375,6 +434,20 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-21T11:00:03-03:00"
+    },
+    {
+      "id": "dc6ec7e9f549a3b5",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Natal e Ano-Novo devem movimentar mais de 8,5 milhões de passageiros nos aeroportos",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/natal-e-o-ano-novo-devem-movimentar-mais-de-8-5-milhoes-de-passageiros-nos-aeroportos-de-todo-o-pais",
+      "resumo": "",
+      "publicado_em": "2026-12-21T09:47:00-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-21T13:00:03-03:00"
     },
     {
       "id": "453174dbd824bc2b",
@@ -394,7 +467,7 @@
       "id": "df2c33d9b3c33fbd",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
-      "titulo": "Da inteligência artificial aos saberes ancestrais, ministério fortalece proteção dos direitos de quem cria",
+      "titulo": "Da IA aos saberes ancestrais, ministério fortalece proteção dos direitos de quem cria",
       "link": "https://agenciagov.ebc.com.br/noticias/202612/da-inteligencia-artificial-aos-saberes-ancestrais-minc-fortalece-a-protecao-dos-direitos-de-quem-cria",
       "resumo": "",
       "publicado_em": "2026-12-21T08:14:00-03:00",
@@ -417,6 +490,25 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-21T11:00:03-03:00"
+    },
+    {
+      "id": "e785643e838dcdeb",
+      "fonte_id": "cvm",
+      "fonte_nome": "CVM",
+      "titulo": "CVM retoma julgamento de processo envolvendo Ano Bom Incorporação e Empreendimentos S.A.",
+      "link": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/cvm-retoma-julgamento-de-processo-envolvendo-ano-bom-incorporacao-e-empreendimentos-s-a",
+      "resumo": "Colegiado também absolveu membros do Conselho de Administração da Renova Energia S.A.",
+      "publicado_em": "2026-12-21T11:43:53-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 74,
+      "tags": [
+        "julgamento",
+        "julga",
+        "processo",
+        "acao"
+      ],
+      "coletado_em": "2026-12-21T13:00:03-03:00"
     },
     {
       "id": "85cda38b44c85da0",
@@ -453,6 +545,51 @@
         "processo"
       ],
       "coletado_em": "2026-12-21T11:00:03-03:00"
+    },
+    {
+      "id": "e1bfbbd94612ed77",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Gilmar critica Fux e vota para limitar decisões monocráticas no STF",
+      "link": "https://www.congressoemfoco.com.br/noticia/132684/gilmar-critica-fux-e-vota-para-limitar-decisoes-monocraticas-no-stf",
+      "resumo": "Decano alerta para risco de \"autofagia institucional\" e apresenta sete diretrizes para evitar conflitos entre determinações de ministros da Corte.",
+      "publicado_em": "2026-12-21T12:28:59-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-21T13:00:03-03:00"
+    },
+    {
+      "id": "a53b3db8f2f7d4d1",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "A volta do financiamento empresarial das eleições",
+      "link": "https://www.congressoemfoco.com.br/artigo/132677/a-volta-do-financiamento-empresarial-das-eleicoes",
+      "resumo": "Aprovação da PEC do ajuste fiscal reacende questionamentos constitucionais sobre a influência do poder econômico nas eleições.",
+      "publicado_em": "2026-12-21T10:41:11-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-21T13:00:03-03:00"
+    },
+    {
+      "id": "dfcc5165b605c131",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Idade não tira o direito de decidir sobre a própria saúde",
+      "link": "https://www.congressoemfoco.com.br/artigo/132675/idade-nao-tira-o-direito-de-decidir-sobre-a-propria-saude",
+      "resumo": "Estatuto dos Direitos do Paciente garante às pessoas idosas voz nas decisões sobre o tratamento.",
+      "publicado_em": "2026-12-21T10:32:38-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-21T13:00:03-03:00"
     },
     {
       "id": "031107cfc06ba5ef",
@@ -563,6 +700,57 @@
         "decisao"
       ],
       "coletado_em": "2026-12-21T11:00:03-03:00"
+    },
+    {
+      "id": "fb0e6146f83e8aac",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "CNJ regulamenta mutirões penais semestrais em todo o país",
+      "link": "https://www.cnj.jus.br/cnj-regulamenta-mutiroes-penais-semestrais-em-todo-o-pais/",
+      "resumo": "O Conselho Nacional de Justiça (CNJ) aprovou, nesta sexta-feira (18/12), resolução que estabelece diretrizes permanentes para a realização de mutirões processuais penais a cada seis meses em todo o país. A medida, aprovada na 19ª Sessão Virtual de 2026, busca fortalecer a revisão periódica de proces",
+      "publicado_em": "2026-12-21T12:00:00-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": true,
+      "score": 78,
+      "tags": [
+        "resolucao",
+        "regulamenta",
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-21T13:00:03-03:00"
+    },
+    {
+      "id": "24cac842175e1c23",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova plano de logística integrada para a Zona Franca de Manaus e a Amazônia Legal",
+      "link": "https://www.camara.leg.br/noticias/1331810-comissao-aprova-plano-de-logistica-integrada-para-a-zona-franca-de-manaus-e-a-amazonia-legal",
+      "resumo": "",
+      "publicado_em": "2026-12-21T11:54:00-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-21T13:00:03-03:00"
+    },
+    {
+      "id": "11a35838c132e088",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova projeto que cria estatuto de proteção financeira da pessoa idosa",
+      "link": "https://www.camara.leg.br/noticias/1331802-comissao-aprova-projeto-que-cria-estatuto-de-protecao-financeira-da-pessoa-idosa",
+      "resumo": "",
+      "publicado_em": "2026-12-21T11:32:00-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-21T13:00:03-03:00"
     },
     {
       "id": "fb8f92a536d98cda",
