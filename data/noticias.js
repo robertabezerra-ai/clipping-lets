@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-12-22T11:00:03-03:00",
+  "gerado_em": "2026-12-22T13:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -126,7 +126,7 @@ window.DADOS = {
       "id": "stj",
       "status": "falhou",
       "itens": 0,
-      "erro": "falhou após 3 tentativas: 400 Client Error: Bad Request for url: https://www.stj.jus.br/sites/portalp/Inicio"
+      "erro": "'padrao_link'"
     },
     {
       "id": "tst",
@@ -161,7 +161,7 @@ window.DADOS = {
     {
       "id": "senado",
       "status": "ok",
-      "itens": 16,
+      "itens": 18,
       "erro": null
     },
     {
@@ -268,6 +268,23 @@ window.DADOS = {
       "coletado_em": "2026-12-22T11:00:03-03:00"
     },
     {
+      "id": "1aecc795715cbdc8",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "Gapri divulga nova edição do Repertório de Jurisprudência",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116391&pagina=1",
+      "resumo": "Publicação reúne julgados do Direito Privado.\n \n\tO Grupo de Apoio ao Direito Privado (Gapri) disponibilizou a edição de novembro de 2026 do Repertório de Jurisprudência.",
+      "publicado_em": "2026-12-22T12:00:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": true,
+      "score": 56,
+      "tags": [
+        "julga",
+        "acao"
+      ],
+      "coletado_em": "2026-12-22T13:00:03-03:00"
+    },
+    {
       "id": "35a22eac94614b60",
       "fonte_id": "stf",
       "fonte_nome": "STF",
@@ -284,6 +301,99 @@ window.DADOS = {
         "resolucao"
       ],
       "coletado_em": "2026-12-22T11:00:03-03:00"
+    },
+    {
+      "id": "8bfc1bf5e15fea08",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Senado Cultural mantém programação no período da posse presidencial",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-cultural-mantem-programacao-no-periodo-da-posse-presidencial",
+      "resumo": "",
+      "publicado_em": "2026-12-22T12:51:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 28,
+      "tags": [
+        "acao",
+        "posse"
+      ],
+      "coletado_em": "2026-12-22T13:00:03-03:00"
+    },
+    {
+      "id": "becebc46f771a42e",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Flávio Arns destaca política industrial e inovação entre avanços da CCT",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/flavio-arns-destaca-politica-industrial-e-inovacao-entre-avancos-da-cct",
+      "resumo": "",
+      "publicado_em": "2026-12-22T12:40:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-22T13:00:03-03:00"
+    },
+    {
+      "id": "6a3521d2204e57db",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Em pronunciamento, Zequinha Marinho se despede do Senado",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/22/em-pronunciamento-zequinha-marinho-se-despede-do-senado",
+      "resumo": "",
+      "publicado_em": "2026-12-22T12:38:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T13:00:03-03:00"
+    },
+    {
+      "id": "179a8fad0bf083fa",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Girão cobra apuração de conflitos de interesse no futebol brasileiro",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/22/girao-cobra-apuracao-de-conflitos-de-interesse-no-futebol-brasileiro",
+      "resumo": "",
+      "publicado_em": "2026-12-22T12:32:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-22T13:00:03-03:00"
+    },
+    {
+      "id": "e2ad0ca195af9fb0",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Izalci cobra transparência sobre medidas para recuperar BRB",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/22/izalci-cobra-transparencia-sobre-medidas-para-recuperar-brb",
+      "resumo": "",
+      "publicado_em": "2026-12-22T12:25:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T13:00:03-03:00"
+    },
+    {
+      "id": "72085ed6e22c6422",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Nova lei altera tributação de passagens aéreas e de projetos culturais",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/lei-preserva-incentivos-fiscais-a-cultura-ao-audiovisual-e-ao-esporte",
+      "resumo": "",
+      "publicado_em": "2026-12-22T11:18:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-22T13:00:03-03:00"
     },
     {
       "id": "29fe74a101bfc853",
@@ -380,6 +490,64 @@ window.DADOS = {
       "coletado_em": "2026-12-22T11:00:03-03:00"
     },
     {
+      "id": "a2c681443e71214c",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Enaju e UnB lançam trilha gratuita de cursos sobre acesso à justiça em 2027",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/enaju-e-unb-lancam-trilha-gratuita-de-cursos-sobre-acesso-a-justica-em-2027",
+      "resumo": "",
+      "publicado_em": "2026-12-22T12:00:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T13:00:03-03:00"
+    },
+    {
+      "id": "f6fa66da4e4f2021",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Senad e Capes lançam edital de R$ 27,2 milhões para criação de núcleos do Programa CRIA",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/senad-e-capes-lancam-edital-de-r-27-2-milhoes-para-criacao-de-nucleos-do-programa-cria",
+      "resumo": "",
+      "publicado_em": "2026-12-22T12:00:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-22T13:00:03-03:00"
+    },
+    {
+      "id": "ce04cdfb54190ea8",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Campanha mobiliza instituições e sociedade por um fim de ano sem violência contra mulheres",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/governo-federal-mobiliza-instituicoes-e-sociedade-por-um-fim-de-ano-sem-violencia-contra-as-mulheres",
+      "resumo": "",
+      "publicado_em": "2026-12-22T10:58:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T13:00:03-03:00"
+    },
+    {
+      "id": "fb147ea13247dc61",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Govinho: mais facilidade para acompanhar saúde e direitos de crianças de até 6 anos",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/govinho-mais-facilidade-para-acompanhar-a-saude-e-os-direitos-dos-seus-filhos",
+      "resumo": "",
+      "publicado_em": "2026-12-22T10:21:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T13:00:03-03:00"
+    },
+    {
       "id": "38bfa4e26b0d8880",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
@@ -452,6 +620,22 @@ window.DADOS = {
       "coletado_em": "2026-12-22T11:00:03-03:00"
     },
     {
+      "id": "95d6e4492da8d4b9",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Ações de governo rompem ciclo de exclusão da população de rua",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/brasil-com-direitos-para-alem-da-indiferenca",
+      "resumo": "",
+      "publicado_em": "2026-12-22T08:00:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-22T13:00:03-03:00"
+    },
+    {
       "id": "64594bbb7f853c70",
       "fonte_id": "cvm",
       "fonte_nome": "CVM",
@@ -484,6 +668,88 @@ window.DADOS = {
         "processo"
       ],
       "coletado_em": "2026-12-22T11:00:03-03:00"
+    },
+    {
+      "id": "1cafcc2d69702c1b",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Motivos para brindar (e para seguir lutando)",
+      "link": "https://www.congressoemfoco.com.br/coluna/132723/motivos-para-brindar-e-para-seguir-lutando",
+      "resumo": "Avanços na representação feminina e na responsabilização de agressores oferecem perspectivas de mudança na luta pela igualdade de gênero.",
+      "publicado_em": "2026-12-22T11:00:58-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-22T13:00:03-03:00"
+    },
+    {
+      "id": "d1b9efd7978d26cc",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "As conquistas de 2026 no transporte público coletivo urbano no Brasil",
+      "link": "https://www.congressoemfoco.com.br/artigo/132722/as-conquistas-de-2026-no-transporte-publico-coletivo-urbano-no-brasil",
+      "resumo": "Regulamentação da nova legislação será decisiva para enfrentar os desafios de financiamento, gestão e qualidade dos serviços de transporte.",
+      "publicado_em": "2026-12-22T10:53:24-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 60,
+      "tags": [
+        "regulamenta",
+        "acao"
+      ],
+      "coletado_em": "2026-12-22T13:00:03-03:00"
+    },
+    {
+      "id": "1020d63b0f0f9353",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Zanatta quer derrubar limites do BC ao uso de dinheiro fora do horário",
+      "link": "https://www.congressoemfoco.com.br/noticia/132721/zanatta-quer-derrubar-limites-do-bc-ao-uso-de-dinheiro-fora-do-horario",
+      "resumo": "Texto também questiona restrições aplicadas a recursos recebidos nos fins de semana e nos feriados.",
+      "publicado_em": "2026-12-22T10:50:24-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "recurso"
+      ],
+      "coletado_em": "2026-12-22T13:00:03-03:00"
+    },
+    {
+      "id": "2401f4024fb7de13",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Entenda como são distribuídos os gabinetes parlamentares no Congresso",
+      "link": "https://www.congressoemfoco.com.br/noticia/132720/entenda-como-sao-distribuidos-os-gabinetes-parlamentares-no-congresso",
+      "resumo": "Escritórios parlamentares variam em tamanho, localização e até vista para o Lago Paranoá. Ex-presidentes da Câmara têm prioridade na escolha; no Senado, Alcolumbre conduz as negociações. Familiares de ex-parlamentares também costumam ter preferência.",
+      "publicado_em": "2026-12-22T10:44:59-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-22T13:00:03-03:00"
+    },
+    {
+      "id": "888b6007416ab4a3",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Entidades pedem veto de Lula por risco a 728 mil vagas de aprendiz",
+      "link": "https://www.congressoemfoco.com.br/noticia/132719/entidades-pedem-veto-de-lula-por-risco-a-728-mil-vagas-de-aprendiz",
+      "resumo": "Mudança nas cotas de contratação obrigatória aprovada pelo Congresso poderá afetar 377 mil vagas já ocupadas e outras 351 mil potenciais, segundo auditores fiscais do trabalho. Entidades empresariais defendem a medida.",
+      "publicado_em": "2026-12-22T10:17:49-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-22T13:00:03-03:00"
     },
     {
       "id": "44fd4e1dd295a2ce",
@@ -606,6 +872,20 @@ window.DADOS = {
       "coletado_em": "2026-12-22T08:00:03-03:00"
     },
     {
+      "id": "7c126103af54c704",
+      "fonte_id": "coaf",
+      "fonte_nome": "Coaf",
+      "titulo": "Coaf participa de workshop internacional na Malásia sobre tipologias de lavagem de dinheiro e fraudes financeiras",
+      "link": "https://www.gov.br/coaf/pt-br/assuntos/noticias/ultimas-noticias/coaf-participa-de-workshop-internacional-na-malasia-sobre-tipologias-de-lavagem-de-dinheiro-e-fraudes-financeiras",
+      "resumo": "",
+      "publicado_em": "2026-12-22T12:08:50-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T13:00:03-03:00"
+    },
+    {
       "id": "bb5aaef7f1a356c9",
       "fonte_id": "cnj",
       "fonte_nome": "CNJ",
@@ -638,6 +918,20 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-22T11:00:03-03:00"
+    },
+    {
+      "id": "27892dd266867fc9",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Projeto cria direitos para cuidador de pessoa com deficiência",
+      "link": "https://www.camara.leg.br/noticias/1309622-projeto-cria-direitos-para-cuidador-de-pessoa-com-deficiencia",
+      "resumo": "",
+      "publicado_em": "2026-12-22T12:30:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T13:00:03-03:00"
     },
     {
       "id": "08699ca4f64a11ad",
