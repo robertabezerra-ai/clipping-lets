@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-12-22T08:00:03-03:00",
+  "gerado_em": "2026-12-22T11:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -126,7 +126,7 @@ window.DADOS = {
       "id": "stj",
       "status": "falhou",
       "itens": 0,
-      "erro": "'padrao_link'"
+      "erro": "falhou após 3 tentativas: 400 Client Error: Bad Request for url: https://www.stj.jus.br/sites/portalp/Inicio"
     },
     {
       "id": "tst",
@@ -161,7 +161,7 @@ window.DADOS = {
     {
       "id": "senado",
       "status": "ok",
-      "itens": 15,
+      "itens": 16,
       "erro": null
     },
     {
@@ -208,9 +208,9 @@ window.DADOS = {
     },
     {
       "id": "coaf",
-      "status": "falhou",
-      "itens": 0,
-      "erro": "respondeu, mas 0 itens reconhecidos"
+      "status": "ok",
+      "itens": 20,
+      "erro": null
     },
     {
       "id": "cade",
@@ -251,6 +251,322 @@ window.DADOS = {
   ],
   "noticias": [
     {
+      "id": "9979109b463f93f3",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "Mantida condenação de homem que matou esposa e filha de 5 anos",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116320&pagina=1",
+      "resumo": "Pena ultrapassa 103 anos de reclusão. \n \n\tA 7ª Câmara de Direito Criminal do Tribunal de Justiça de São Paulo manteve, por unanimidade, a pena de",
+      "publicado_em": "2026-12-22T12:00:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": true,
+      "score": 56,
+      "tags": [
+        "condenacao",
+        "acao"
+      ],
+      "coletado_em": "2026-12-22T11:00:03-03:00"
+    },
+    {
+      "id": "35a22eac94614b60",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "STF vai decidir se gestante tem direito a salário-maternidade com apenas uma contribuição",
+      "link": "https://noticias.stf.jus.br/postsnoticias/stf-vai-decidir-se-gestante-tem-direito-a-salario-maternidade-com-apenas-uma-contribuicao/",
+      "resumo": "Tribunal reconheceu repercussão geral da controvérsia; decisão vai orientar resolução de casos semelhantes em todo o Judiciário",
+      "publicado_em": "2026-12-22T08:36:14-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 80,
+      "tags": [
+        "decisao",
+        "repercussao geral",
+        "resolucao"
+      ],
+      "coletado_em": "2026-12-22T11:00:03-03:00"
+    },
+    {
+      "id": "29fe74a101bfc853",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "CSP aprova atendimento especial a mulheres indígenas vítimas de violência",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/csp-aprova-atendimento-especial-a-mulheres-indigenas-vitimas-de-violencia",
+      "resumo": "",
+      "publicado_em": "2026-12-22T10:43:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-22T11:00:03-03:00"
+    },
+    {
+      "id": "21b0e2f1f2f33d20",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Senado amplia instrumentos de combate à violência contra a mulher em 2026",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/22/senado-amplia-instrumentos-de-combate-a-violencia-contra-a-mulher-em-2026",
+      "resumo": "",
+      "publicado_em": "2026-12-22T10:06:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T11:00:03-03:00"
+    },
+    {
+      "id": "2323e8b394f7818d",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Magno Malta relembra CPI da Pedofilia e destaca mudanças na legislação",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/22/magno-malta-relembra-cpi-da-pedofilia-e-destaca-mudancas-na-legislacao",
+      "resumo": "",
+      "publicado_em": "2026-12-22T09:48:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-22T11:00:03-03:00"
+    },
+    {
+      "id": "81cf96c314bc23bc",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Regulamentação da profissão de brigadista florestal vai à sanção",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/regulamentacao-da-profissao-de-brigadista-florestal-vai-a-sancao",
+      "resumo": "",
+      "publicado_em": "2026-12-22T09:05:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 92,
+      "tags": [
+        "adi",
+        "sancao",
+        "vai a sancao",
+        "regulamenta",
+        "acao"
+      ],
+      "coletado_em": "2026-12-22T11:00:03-03:00"
+    },
+    {
+      "id": "dba20dd48cf03708",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Senado aprovou 30 propostas prioritárias para o Executivo, diz líder do governo",
+      "link": "https://www12.senado.leg.br/noticias/videos/2026/12/senado-aprovou-30-propostas-prioritarias-para-o-executivo-diz-lider-do-governo",
+      "resumo": "",
+      "publicado_em": "2026-12-22T09:00:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T11:00:03-03:00"
+    },
+    {
+      "id": "383ca65e9222b45e",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Senad apresenta resultados de políticas de prevenção às violências e proteção de direitos",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/senad-apresenta-resultados-de-politicas-de-prevencao-as-violencias-e-protecao-de-direitos-1",
+      "resumo": "",
+      "publicado_em": "2026-12-22T12:00:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T11:00:03-03:00"
+    },
+    {
+      "id": "38bfa4e26b0d8880",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Investimentos em operações integradas de segurança pública alcançam recorde histórico",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/com-recursos-da-ordem-de-r-308-milhoes-investimentos-em-operacoes-integradas-de-seguranca-publica-alcancam-recorde-historico",
+      "resumo": "",
+      "publicado_em": "2026-12-22T09:57:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T11:00:03-03:00"
+    },
+    {
+      "id": "7d12f3cb779a1dc7",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Com mais de 94 milhões de passageiros, voos domésticos atingem maior marca da história",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/com-mais-de-94-milhoes-de-passageiros-voos-domesticos-no-brasil-atingem-a-maior-marca-da-historia",
+      "resumo": "",
+      "publicado_em": "2026-12-22T09:16:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T11:00:03-03:00"
+    },
+    {
+      "id": "445b95551669aebd",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Justiça determina remoção imediata de muro irregular no Pontal de Maracaípe",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/justica-determina-remocao-imediata-de-muro-irregular-no-pontal-de-maracaipe",
+      "resumo": "",
+      "publicado_em": "2026-12-22T09:11:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T11:00:03-03:00"
+    },
+    {
+      "id": "56a2b66837020678",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Modernização das bombas de combustíveis vai ampliar segurança e dificultar fraudes",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/modernizacao-das-bombas-de-combustiveis-vai-ampliar-a-seguranca-dos-consumidores-e-dificultar-fraudes",
+      "resumo": "",
+      "publicado_em": "2026-12-22T09:02:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-22T11:00:03-03:00"
+    },
+    {
+      "id": "994dfef93cf74aba",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Anvisa proíbe venda de incensos, cosméticos e produto médico",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/anvisa-proibe-venda-de-incensos-cosmeticos-e-produto-medico-1",
+      "resumo": "",
+      "publicado_em": "2026-12-22T08:30:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T11:00:03-03:00"
+    },
+    {
+      "id": "64594bbb7f853c70",
+      "fonte_id": "cvm",
+      "fonte_nome": "CVM",
+      "titulo": "Área técnica da CVM alerta para atuação irregular de Ebinex LLC",
+      "link": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/area-tecnica-da-cvm-alerta-para-atuacao-irregular-de-ebinex-llc",
+      "resumo": "Determinada suspensão imediata de ofertas públicas de serviços de intermediação de valores mobiliários",
+      "publicado_em": "2026-12-22T10:15:29-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-22T11:00:03-03:00"
+    },
+    {
+      "id": "cfde1188a7438b0d",
+      "fonte_id": "cvm",
+      "fonte_nome": "CVM",
+      "titulo": "Sessão de Julgamento em 22/12",
+      "link": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/sessao-de-julgamento-em-22-12",
+      "resumo": "Processos serão julgados a partir das 14h, com transmissão ao vivo no Youtube da CVM",
+      "publicado_em": "2026-12-22T10:10:32-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 68,
+      "tags": [
+        "julgamento",
+        "julga",
+        "processo"
+      ],
+      "coletado_em": "2026-12-22T11:00:03-03:00"
+    },
+    {
+      "id": "44fd4e1dd295a2ce",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Janones defende Lula após polêmica sobre mpox: \"estão distorcendo\"",
+      "link": "https://www.congressoemfoco.com.br/noticia/132718/janones-defende-lula-apos-polemica-sobre-mpox--estao-distorcendo",
+      "resumo": "Deputado rebate acusações de preconceito após presidente mencionar a existência de um público mais vulnerável à doença.",
+      "publicado_em": "2026-12-22T10:04:22-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T11:00:03-03:00"
+    },
+    {
+      "id": "e8eff5cc14857c9f",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Fachin buscará consenso entre ministros após vista sobre monocráticas",
+      "link": "https://www.congressoemfoco.com.br/noticia/132717/fachin-buscara-consenso-entre-ministros-apos-vista-sobre-monocraticas",
+      "resumo": "Após pedido de vista de André Mendonça, presidente do Supremo afirma que a interrupção do julgamento não limita sua atuação e anuncia que adotará as providências necessárias para preservar a unidade da Corte.",
+      "publicado_em": "2026-12-22T09:37:45-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 68,
+      "tags": [
+        "julgamento",
+        "julga",
+        "acao"
+      ],
+      "coletado_em": "2026-12-22T11:00:03-03:00"
+    },
+    {
+      "id": "3509e7043cd6d870",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Senadores tentam derrubar restrição da Anvisa a canetas emagrecedoras",
+      "link": "https://www.congressoemfoco.com.br/noticia/132716/senadores-tentam-derrubar-restricao-da-anvisa-a-canetas-emagrecedoras",
+      "resumo": "Assinado por 33 senadores, projeto encabeçado por Jorge Seif busca restabelecer a importação de insumos como semaglutida e tirzepatida para medicamentos manipulados, suspensa por 270 dias. Votação foi adiada após negociação com a agência.",
+      "publicado_em": "2026-12-22T09:07:02-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "adi",
+        "acao"
+      ],
+      "coletado_em": "2026-12-22T11:00:03-03:00"
+    },
+    {
+      "id": "46ad0c4782eecd89",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Nikolas grava vídeo após passar mal na Câmara: \"estou bem melhor\"",
+      "link": "https://www.congressoemfoco.com.br/noticia/132715/nikolas-grava-video-apos-passar-mal-na-camara--estou-bem-melhor",
+      "resumo": "Deputado precisou de atendimento médico no último dia de votações da Câmara em 2026 e disse suspeitar de uma virose ou de intoxicação alimentar.",
+      "publicado_em": "2026-12-22T08:31:36-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-22T11:00:03-03:00"
+    },
+    {
+      "id": "56c055bf53202aeb",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "PF faz buscas em escritórios de Flávio Bolsonaro e Willer Tomaz",
+      "link": "https://www.congressoemfoco.com.br/noticia/132714/pf-faz-buscas-em-escritorios-de-flavio-bolsonaro-e-willer-tomaz",
+      "resumo": "Investigação apura suspeitas de lavagem de dinheiro envolvendo sites de apostas e irregularidades na Loterj. Alexandre de Moraes expediu 21 mandados judiciais.",
+      "publicado_em": "2026-12-22T08:13:51-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-22T11:00:03-03:00"
+    },
+    {
       "id": "3d67acaabb10fc38",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -288,6 +604,118 @@ window.DADOS = {
         "processo"
       ],
       "coletado_em": "2026-12-22T08:00:03-03:00"
+    },
+    {
+      "id": "bb5aaef7f1a356c9",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Judiciário terá nova estratégia de governança digital e inovação tecnológica",
+      "link": "https://www.cnj.jus.br/judiciario-tera-nova-estrategia-de-governanca-digital-e-inovacao-tecnologica/",
+      "resumo": "O Plenário do Conselho Nacional de Justiça (CNJ) aprovou a Estratégia Nacional de Governança Digital e Inovação Tecnológica do Poder Judiciário (ENGI-JUD) para o ciclo 2027-2032. A resolução que institui as diretrizes foi aprovada por unanimidade durante a 19ª Sessão Virtual de 2026. A nova estratég",
+      "publicado_em": "2026-12-22T12:00:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": true,
+      "score": 64,
+      "tags": [
+        "resolucao",
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-22T11:00:03-03:00"
+    },
+    {
+      "id": "92ba116d6aef4d6b",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Ações do Justiça Plural em 2026 incluem equidade racial, de gênero e prevenção da violência",
+      "link": "https://www.cnj.jus.br/acoes-do-justica-plural-em-2026-incluem-equidade-racial-de-genero-e-prevencao-da-violencia/",
+      "resumo": "Aproximar o Judiciário das diferentes realidades da população brasileira exige escuta, conhecimento e capacidade de transformar aprendizados em práticas institucionais. É nessa articulação que atua o Programa Justiça Plural, parceria entre o Conselho Nacional de Justiça (CNJ) e o Programa das Nações",
+      "publicado_em": "2026-12-22T12:00:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-22T11:00:03-03:00"
+    },
+    {
+      "id": "08699ca4f64a11ad",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Projeto restringe propaganda e proíbe crédito para apostas online",
+      "link": "https://www.camara.leg.br/noticias/1312665-projeto-restringe-propaganda-e-proibe-credito-para-apostas-online",
+      "resumo": "",
+      "publicado_em": "2026-12-22T10:45:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T11:00:03-03:00"
+    },
+    {
+      "id": "754972184e7b6e9f",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Sessenta deputados se despedem da Câmara em discursos no Plenário",
+      "link": "https://www.camara.leg.br/noticias/1331737-sessenta-deputados-se-despedem-da-camara-em-discursos-no-plenario",
+      "resumo": "",
+      "publicado_em": "2026-12-22T10:02:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T11:00:03-03:00"
+    },
+    {
+      "id": "ec81d5e3a04cbc7e",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova inclusão da imagem da infração nas notificações de infração e de multa de trânsito",
+      "link": "https://www.camara.leg.br/noticias/1332172-comissao-aprova-inclusao-da-imagem-da-infracao-nas-notificacoes-de-infracao-e-de-multa-de-transito",
+      "resumo": "",
+      "publicado_em": "2026-12-22T09:35:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 64,
+      "tags": [
+        "multa",
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-22T11:00:03-03:00"
+    },
+    {
+      "id": "0dc47e8e9daca696",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Projeto dispensa pagamento prévio de multa para recorrer de punição",
+      "link": "https://www.camara.leg.br/noticias/1308072-projeto-dispensa-pagamento-previo-de-multa-para-recorrer-de-punicao",
+      "resumo": "",
+      "publicado_em": "2026-12-22T08:51:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "multa"
+      ],
+      "coletado_em": "2026-12-22T11:00:03-03:00"
+    },
+    {
+      "id": "f17468331a7c5ea0",
+      "fonte_id": "anpd",
+      "fonte_nome": "ANPD",
+      "titulo": "IA e ambiente digital seguro estão entre as prioridades da Agenda Regulatória da ANPD para 2027-2028",
+      "link": "https://www.gov.br/anpd/pt-br/assuntos/noticias/ia-e-ambiente-digital-seguro-estao-entre-as-prioridades-da-agenda-regulatoria-da-anpd-para-2027-2028",
+      "resumo": "Com 21 ações, documento estabelece prioridades regulatórias para os próximos dois anos. Agência também publica Avaliação de Resultado Regulatório para os quatro anos seguintes",
+      "publicado_em": "2026-12-22T10:04:26-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-22T11:00:03-03:00"
     },
     {
       "id": "b019d4c541eb1edd",
@@ -1077,6 +1505,22 @@ window.DADOS = {
       "coletado_em": "2026-12-22T08:00:03-03:00"
     },
     {
+      "id": "8fbc8c500902753d",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Dia do Atleta celebra dedicação ao esporte e destaca a importância da atividade física",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/dia-do-atleta-celebra-dedicacao-ao-esporte-e-destaca-a-importancia-da-atividade-fisica",
+      "resumo": "",
+      "publicado_em": "2026-12-21T22:50:00-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-22T11:00:03-03:00"
+    },
+    {
       "id": "ac6725bb373901e6",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
@@ -1091,10 +1535,24 @@ window.DADOS = {
       "coletado_em": "2026-12-22T08:00:03-03:00"
     },
     {
+      "id": "9886b9e9b3fba3c2",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Ministério dos Transportes alcança maior ciclo de concessões rodoviárias da história",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/balanco-2023-2026-ministerio-dos-transportes-alcanca-maior-ciclo-de-concessoes-rodoviarias-da-historia",
+      "resumo": "",
+      "publicado_em": "2026-12-21T17:58:00-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T11:00:03-03:00"
+    },
+    {
       "id": "2ac7113ce40bd1ba",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
-      "titulo": "É falso que o INSS voltou a ter fila. Número de processos concluídos segue maior que o de novos pedidos",
+      "titulo": "É falso que INSS voltou a ter filas. Processos concluídos seguem maiores que novos pedidos",
       "link": "https://agenciagov.ebc.com.br/noticias/202612/nota-de-esclarecimento-2013-e-falsa-a-informacao-de-que-o-inss-voltou-a-ter-fila-1",
       "resumo": "",
       "publicado_em": "2026-12-21T17:30:00-03:00",
@@ -1597,6 +2055,22 @@ window.DADOS = {
       "coletado_em": "2026-12-21T17:00:04-03:00"
     },
     {
+      "id": "46956f098ed2fc18",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Democracia falha: O que o Brasil precisa corrigir em 2027",
+      "link": "https://www.congressoemfoco.com.br/artigo/132699/democracia-falha-o-que-o-brasil-precisa-corrigir-em-2027",
+      "resumo": "Confiança nas instituições, garantia do Estado de Direito e defesa da liberdade de expressão são desafios que vão além do processo eleitoral.",
+      "publicado_em": "2026-12-21T16:09:24-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "processo"
+      ],
+      "coletado_em": "2026-12-22T11:00:03-03:00"
+    },
+    {
       "id": "2e8c5ca8342c6cdc",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -1617,6 +2091,20 @@ window.DADOS = {
       "coletado_em": "2026-12-21T17:00:04-03:00"
     },
     {
+      "id": "0329483f6e729d47",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Mesmo em ano eleitoral, o Legislativo encontrou caminhos para avançar",
+      "link": "https://www.congressoemfoco.com.br/coluna/132697/mesmo-em-ano-eleitoral-o-legislativo-encontrou-caminhos-para-avancar",
+      "resumo": "Em 2026, pautas com forte apoio social reuniram governo e oposição. O balanço do Legislativo dá motivos para cobrança, mas também para esperança.",
+      "publicado_em": "2026-12-21T15:43:13-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T11:00:03-03:00"
+    },
+    {
       "id": "acb42af6aed8c3c6",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -1631,6 +2119,22 @@ window.DADOS = {
         "condenada"
       ],
       "coletado_em": "2026-12-21T17:00:04-03:00"
+    },
+    {
+      "id": "d66ffba0cd3c9f16",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "O Fisco também precisa cumprir sua parte",
+      "link": "https://www.congressoemfoco.com.br/artigo/132695/o-fisco-tambem-precisa-cumprir-sua-parte",
+      "resumo": "Programa Nacional de Conformidade Tributária representa um avanço, mas exige reciprocidade na relação entre Fisco e contribuintes.",
+      "publicado_em": "2026-12-21T15:11:58-03:00",
+      "dia": "2026-12-21",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-22T11:00:03-03:00"
     },
     {
       "id": "463e7548dea06897",
