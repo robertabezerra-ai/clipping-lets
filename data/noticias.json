@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-22T13:00:03-03:00",
+  "gerado_em": "2026-12-22T17:00:04-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -161,7 +161,7 @@
     {
       "id": "senado",
       "status": "ok",
-      "itens": 18,
+      "itens": 20,
       "erro": null
     },
     {
@@ -251,6 +251,34 @@
   ],
   "noticias": [
     {
+      "id": "5125b5b802b66b4e",
+      "fonte_id": "tst",
+      "fonte_nome": "TST",
+      "titulo": "MPS - Informativo GESCON - Dezembro de 2026. Informativo de 21.12.2026.",
+      "link": "https://www.tst.jus.br/-/mps-informativo-gescon-dezembro-de-2026.-informativo-de-21.12.2026.",
+      "resumo": "Informativo GESCON 2026 - Dezembro de 2026. https://www.gov.br/previdencia/pt-br/assuntos/rpps/gescon/informativo-gescon-dezembro-de-2026",
+      "publicado_em": "2026-12-22T13:30:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T17:00:04-03:00"
+    },
+    {
+      "id": "69932f900f73d091",
+      "fonte_id": "trt2",
+      "fonte_nome": "TRT-2",
+      "titulo": "Primeiros leilões de 2027 do TRT-2 têm imóveis, carrinhos de entrega e mais; confira",
+      "link": "https://ww2.trt2.jus.br/noticias/noticias/noticia/primeiros-leiloes-de-2027-do-trt-2-tem-imoveis-carrinhos-de-entrega-e-mais-confira",
+      "resumo": "",
+      "publicado_em": "2026-12-22T12:00:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T17:00:04-03:00"
+    },
+    {
       "id": "9979109b463f93f3",
       "fonte_id": "tjsp",
       "fonte_nome": "TJSP",
@@ -285,6 +313,88 @@
       "coletado_em": "2026-12-22T13:00:03-03:00"
     },
     {
+      "id": "ae5176cf3fa7334d",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "135 anos do STF: decisão que proibiu a tese da legítima defesa da honra fortaleceu o combate à violência contra a mulher",
+      "link": "https://noticias.stf.jus.br/postsnoticias/135-anos-do-stf-decisao-que-proibiu-a-tese-da-legitima-defesa-da-honra-fortaleceu-o-combate-a-violencia-contra-a-mulher/",
+      "resumo": "Último episódio da série “Tá na Nossa História” relembra julgamento histórico e revisita o papel da Corte na defesa dos direitos fundamentais",
+      "publicado_em": "2026-12-22T16:13:30-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 76,
+      "tags": [
+        "decisao",
+        "julgamento",
+        "julga",
+        "tese",
+        "visita"
+      ],
+      "coletado_em": "2026-12-22T17:00:04-03:00"
+    },
+    {
+      "id": "a8e5f4cb4b8e69ee",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Confira o funcionamento do STF no recesso e em janeiro",
+      "link": "https://noticias.stf.jus.br/postsnoticias/confira-o-funcionamento-do-stf-no-recesso-e-em-janeiro/",
+      "resumo": "Prazos processuais observarão as regras previstas no CPP e no CPC",
+      "publicado_em": "2026-12-22T15:00:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 52,
+      "tags": [
+        "prazo"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "2632ac7d27265c3b",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "8 de janeiro: confira recálculo das penas",
+      "link": "https://noticias.stf.jus.br/postsnoticias/8-de-janeiro-confira-o-recalculo-das-penas-dos-condenados/",
+      "resumo": "Relação de execuções penais será atualizada à medida que novas decisões forem assinadas pelo ministro Alexandre de Moraes",
+      "publicado_em": "2026-12-22T14:59:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-19T13:00:03-03:00"
+    },
+    {
+      "id": "e3e81a090b0bcac2",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Em mensagem de Natal, ministro Fachin reafirma compromisso do STF com a democracia e a Constituição",
+      "link": "https://noticias.stf.jus.br/postsnoticias/em-mensagem-de-natal-ministro-fachin-reafirma-compromisso-do-stf-com-a-democracia-e-a-constituicao/",
+      "resumo": "Presidente do Supremo manifesta confiança no futuro e destaca disposição para o diálogo e para o enfrentamento dos desafios institucionais em 2027",
+      "publicado_em": "2026-12-22T13:34:07-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T17:00:04-03:00"
+    },
+    {
+      "id": "cb479a4724e875fa",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "STF recalcula penas de lideranças regionais e financiadores da tentativa de golpe de Estado",
+      "link": "https://noticias.stf.jus.br/postsnoticias/stf-recalcula-penas-de-liderancas-regionais-e-financiadores-da-tentativa-de-golpe-de-estado/",
+      "resumo": "Decisões integram o conjunto de 220 execuções penais já analisadas em aplicação à Lei da Dosimetria",
+      "publicado_em": "2026-12-22T13:15:27-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-22T17:00:04-03:00"
+    },
+    {
       "id": "35a22eac94614b60",
       "fonte_id": "stf",
       "fonte_nome": "STF",
@@ -301,6 +411,100 @@
         "resolucao"
       ],
       "coletado_em": "2026-12-22T11:00:03-03:00"
+    },
+    {
+      "id": "cf791aad90601383",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Congresso vai analisar autorização de empréstimo de R$ 3 bilhões ao BRB",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/congresso-vai-analisar-autorizacao-de-emprestimo-de-r-3-bilhoes-ao-brb",
+      "resumo": "",
+      "publicado_em": "2026-12-22T16:07:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-22T17:00:04-03:00"
+    },
+    {
+      "id": "a73887166589c77b",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Davi encaminha ao Planalto ofício sobre veto europeu à carne brasileira",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/davi-encaminha-ao-planalto-oficio-sobre-veto-europeu-a-carne-brasileira",
+      "resumo": "",
+      "publicado_em": "2026-12-22T16:07:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T17:00:04-03:00"
+    },
+    {
+      "id": "7d09aad9465c8614",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Idade máxima para vacinação contra HPV no SUS pode passar de 14 para 25 anos",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/idade-maxima-para-vacinacao-contra-hpv-no-sus-pode-passar-de-14-para-25-anos",
+      "resumo": "",
+      "publicado_em": "2026-12-22T16:02:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-22T17:00:04-03:00"
+    },
+    {
+      "id": "6d65802c5819a700",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Senado Cultural alcança quase 1,5 mil visitantes em 10 dias de inauguração",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-cultural-alcanca-quase-1-5-mil-visitantes-em-10-dias-de-inauguracao",
+      "resumo": "",
+      "publicado_em": "2026-12-22T13:34:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 34,
+      "tags": [
+        "acao",
+        "visita"
+      ],
+      "coletado_em": "2026-12-22T17:00:04-03:00"
+    },
+    {
+      "id": "a65ed4ea697db63c",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Projeto que cria o Dia Nacional da Dança Afro-Brasileira vai à sanção",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-que-cria-o-dia-nacional-da-danca-afro-brasileira-vai-a-sancao",
+      "resumo": "",
+      "publicado_em": "2026-12-22T13:28:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 62,
+      "tags": [
+        "sancao",
+        "vai a sancao"
+      ],
+      "coletado_em": "2026-12-22T17:00:04-03:00"
+    },
+    {
+      "id": "593d0195596eafc0",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Veneziano defende mais investigações sobre Daniel Vorcaro e a influência das bets",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/22/veneziano-defende-mais-investigacoes-sobre-daniel-vorcaro-e-a-influencia-das-bets",
+      "resumo": "",
+      "publicado_em": "2026-12-22T13:18:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T17:00:04-03:00"
     },
     {
       "id": "8bfc1bf5e15fea08",
@@ -476,6 +680,20 @@
       "coletado_em": "2026-12-22T11:00:03-03:00"
     },
     {
+      "id": "b418cf847639bce7",
+      "fonte_id": "pgfn",
+      "fonte_nome": "PGFN",
+      "titulo": "Perdão de dívidas do MEI pela PGFN será automático",
+      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico",
+      "resumo": "",
+      "publicado_em": "2026-12-22T12:00:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T17:00:04-03:00"
+    },
+    {
       "id": "383ca65e9222b45e",
       "fonte_id": "mjsp",
       "fonte_nome": "MJSP",
@@ -520,6 +738,118 @@
       "coletado_em": "2026-12-22T13:00:03-03:00"
     },
     {
+      "id": "dc5ef4a881c63255",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "INSS começa pagamentos de benefícios de dezembro nesta terça (22)",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/comeca-nesta-terca-22-o-pagamento-de-beneficios-referentes-ao-mes-de-dezembro",
+      "resumo": "",
+      "publicado_em": "2026-12-22T14:55:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T17:00:04-03:00"
+    },
+    {
+      "id": "7ab757a4965e2011",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Governo não identifica novas manchas de óleo e mantém monitoramento no litoral do Nordeste",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/governo-federal-nao-identifica-novas-manchas-de-oleo-no-mar-e-mantem-monitoramento-no-litoral-do-nordeste",
+      "resumo": "",
+      "publicado_em": "2026-12-22T14:52:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T17:00:04-03:00"
+    },
+    {
+      "id": "8c41af06750bebb5",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Maceió, Rio de Janeiro e Porto de Galinhas são os destinos mais procurados para o verão",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/maceio-al-rio-de-janeiro-rj-e-porto-de-galinhas-pe-sao-os-destinos-mais-procurados-para-o-verao",
+      "resumo": "",
+      "publicado_em": "2026-12-22T14:50:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T17:00:04-03:00"
+    },
+    {
+      "id": "2756850b47363f67",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Novo Viver sem Limite amplia ações e direitos das pessoas com deficiência",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/novo-viver-sem-limite-amplia-acoes-e-fortalece-a-politica-nacional-dos-direitos-das-pessoas-com-deficiencia-ao-longo-da-gestao",
+      "resumo": "",
+      "publicado_em": "2026-12-22T13:49:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T17:00:04-03:00"
+    },
+    {
+      "id": "314bbce8d9598eb0",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Perdão de dívidas do MEI será automático a partir de 1º de janeiro. Saiba mais",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico",
+      "resumo": "",
+      "publicado_em": "2026-12-22T13:12:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T17:00:04-03:00"
+    },
+    {
+      "id": "ced8282c8fd24929",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Com alta de 31%, 5G já representa um em cada quatro acessos móveis no Brasil",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/com-alta-de-31-em-um-ano-5g-ja-representa-um-em-cada-quatro-acessos-moveis-no-brasil",
+      "resumo": "",
+      "publicado_em": "2026-12-22T11:39:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T17:00:04-03:00"
+    },
+    {
+      "id": "41ecc723de1f4f75",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Governo investe R$ 101,8 bilhões em empreendimentos na Amazônia Legal entre 2023 e 2026",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/governo-federal-investe-r-101-8-bi-na-amazonia-legal-entre-2023-e-2026",
+      "resumo": "",
+      "publicado_em": "2026-12-22T11:20:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T17:00:04-03:00"
+    },
+    {
+      "id": "349bd88ed9624e78",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Plano quer criar Inteligência Artificial verde-amarela para um Brasil soberano",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/pbia-inteligencia-artificial-verde-amarela-para-um-brasil-soberano",
+      "resumo": "",
+      "publicado_em": "2026-12-22T11:05:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T17:00:04-03:00"
+    },
+    {
       "id": "ce04cdfb54190ea8",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
@@ -532,6 +862,20 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-22T13:00:03-03:00"
+    },
+    {
+      "id": "e647254bff7e5689",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Chegada do CEP às favelas marca Natal de 16 milhões de brasileiros",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/chegada-do-cep-as-favelas-marca-o-natal-de-milhoes-de-brasileiros",
+      "resumo": "",
+      "publicado_em": "2026-12-22T10:26:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T17:00:04-03:00"
     },
     {
       "id": "fb147ea13247dc61",
@@ -636,6 +980,54 @@
       "coletado_em": "2026-12-22T13:00:03-03:00"
     },
     {
+      "id": "231058c84c682145",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "Perdão de dívidas do MEI pela PGFN será automático, sem solicitação e sem pagar qualquer taxa",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico-sem-solicitacao-e-sem-pagar-qualquer-taxa",
+      "resumo": "",
+      "publicado_em": "2026-12-22T12:00:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-22T17:00:04-03:00"
+    },
+    {
+      "id": "cf58e2d4c24a5bb9",
+      "fonte_id": "fazenda",
+      "fonte_nome": "Ministério da Fazenda",
+      "titulo": "PGFN suspende prazos de manifestação administrativa relacionados à dívida ativa da União e do FGTS",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/pgfn-suspende-prazos-de-manifestacao-administrativa-relacionados-a-divida-ativa-da-uniao-e-do-fgts",
+      "resumo": "",
+      "publicado_em": "2026-12-22T12:00:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": true,
+      "score": 68,
+      "tags": [
+        "prazo",
+        "fgts",
+        "acao"
+      ],
+      "coletado_em": "2026-12-22T17:00:04-03:00"
+    },
+    {
+      "id": "3666bdf76f9ade6c",
+      "fonte_id": "cvm",
+      "fonte_nome": "CVM",
+      "titulo": "CVM lança página Portal de Transparência com Painel de Indicadores da Autarquia",
+      "link": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/cvm-lanca-pagina-portal-de-transparencia-com-painel-de-indicadores-da-autarquia",
+      "resumo": "Conteúdo reúne as últimas atualizações de importantes relatórios e planos oficiais",
+      "publicado_em": "2026-12-22T16:19:30-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T17:00:04-03:00"
+    },
+    {
       "id": "64594bbb7f853c70",
       "fonte_id": "cvm",
       "fonte_nome": "CVM",
@@ -668,6 +1060,145 @@
         "processo"
       ],
       "coletado_em": "2026-12-22T11:00:03-03:00"
+    },
+    {
+      "id": "215910d62866b013",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Marcos Pereira recusa convite de Lula para assumir Portos e Aeroportos",
+      "link": "https://www.congressoemfoco.com.br/noticia/132744/marcos-pereira-recusa-convite-de-lula-para-assumir-portos-e-aeroportos",
+      "resumo": "Presidente do Republicanos nega ter sofrido pressão e atribui decisão ao perfil de centro-direita do eleitorado do partido.",
+      "publicado_em": "2026-12-22T15:17:21-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 52,
+      "tags": [
+        "decisao"
+      ],
+      "coletado_em": "2026-12-22T17:00:04-03:00"
+    },
+    {
+      "id": "ba34a62102f911c6",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Câmara define gabinetes dos 513 deputados; confira a lista",
+      "link": "https://www.congressoemfoco.com.br/noticia/132743/camara-define-gabinetes-dos-513-deputados-confira-a-lista",
+      "resumo": "Distribuição dos espaços para a próxima legislatura foi concluída nesta terça-feira (22). Anexo IV abrigará 429 deputados, enquanto dois ex-presidentes da Câmara terão gabinetes maiores no edifício principal.",
+      "publicado_em": "2026-12-22T15:04:12-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T17:00:04-03:00"
+    },
+    {
+      "id": "cfeedb9d4d44e2f8",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Fachin promete mudanças no STF em 2027 e pede respeito entre ministros",
+      "link": "https://www.congressoemfoco.com.br/noticia/132740/fachin-promete-mudancas-no-stf-em-2027-e-pede-respeito-entre-ministros",
+      "resumo": "Após um ano marcado por crises internas, presidente do Supremo defende que a Corte reconheça seus problemas e esteja aberta a críticas.",
+      "publicado_em": "2026-12-22T14:39:29-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T17:00:04-03:00"
+    },
+    {
+      "id": "d9b1b093485780c3",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Decisões monocráticas: Zanin segue Gilmar e STF tem placar de 2 a 1",
+      "link": "https://www.congressoemfoco.com.br/noticia/132734/decisoes-monocraticas-zanin-segue-gilmar-e-stf-tem-placar-de-2-a-1",
+      "resumo": "Fachin mantém sessão virtual aberta para antecipação de votos e busca consenso entre os integrantes da Corte.",
+      "publicado_em": "2026-12-22T13:10:24-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-22T17:00:04-03:00"
+    },
+    {
+      "id": "db3e4642c09bfd0d",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Os desafios de 2027 exigem um ambiente de negócios mais favorável",
+      "link": "https://www.congressoemfoco.com.br/artigo/132729/os-desafios-de-2027-exigem-um-ambiente-de-negocios-mais-favoravel",
+      "resumo": "Equilíbrio fiscal, juros e implementação da reforma tributária estão entre os principais desafios do setor produtivo brasileiro.",
+      "publicado_em": "2026-12-22T12:03:03-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 64,
+      "tags": [
+        "reforma tributaria",
+        "acao"
+      ],
+      "coletado_em": "2026-12-22T17:00:04-03:00"
+    },
+    {
+      "id": "418f52333ebc8954",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Quem sustenta a cultura brasileira?",
+      "link": "https://www.congressoemfoco.com.br/artigo/132727/quem-sustenta-a-cultura-brasileira",
+      "resumo": "O Plano Nacional de Cultura reconhece mestres e mestras como trabalhadores. O financiamento pela Rouanet e o debate sobre o streaming mostram quem tem acesso ao fomento.",
+      "publicado_em": "2026-12-22T11:51:07-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T17:00:04-03:00"
+    },
+    {
+      "id": "4e0188bd3b8dfb8b",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "O ajuste fiscal e a política salarial de dois pesos e duas medidas",
+      "link": "https://www.congressoemfoco.com.br/artigo/132726/o-ajuste-fiscal-e-a-politica-salarial-de-dois-pesos-e-duas-medidas",
+      "resumo": "Reajustes aprovados para servidores da Câmara após a promulgação da emenda do ajuste fiscal suscitam questionamentos jurídicos e orçamentários.",
+      "publicado_em": "2026-12-22T11:37:52-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 62,
+      "tags": [
+        "aprovado",
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-22T17:00:04-03:00"
+    },
+    {
+      "id": "f46d9afc89b75ab1",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "O que a CNI tem a ensinar ao profissional de lobby?",
+      "link": "https://www.congressoemfoco.com.br/artigo/132725/o-que-a-cni-tem-a-ensinar-ao-profissional-de-lobby",
+      "resumo": "Como a Agenda Legislativa da Indústria organiza a defesa de interesses no Congresso.",
+      "publicado_em": "2026-12-22T11:29:51-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T17:00:04-03:00"
+    },
+    {
+      "id": "3fe29761d9916d4b",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Duda Salabert quer ampliar critérios para aluguel online de imóveis",
+      "link": "https://www.congressoemfoco.com.br/noticia/132724/duda-salabert-quer-ampliar-criterios-para-aluguel-online-de-imoveis",
+      "resumo": "Texto autoriza municípios a restringir a oferta de acomodações por temporada para preservar o mercado de moradia permanente.",
+      "publicado_em": "2026-12-22T11:05:33-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "adi"
+      ],
+      "coletado_em": "2026-12-22T17:00:04-03:00"
     },
     {
       "id": "1cafcc2d69702c1b",
@@ -920,6 +1451,40 @@
       "coletado_em": "2026-12-22T11:00:03-03:00"
     },
     {
+      "id": "21f3616fcc980fe9",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova projeto que atualiza custas judiciais no Distrito Federal",
+      "link": "https://www.camara.leg.br/noticias/1332310-comissao-aprova-projeto-que-atualiza-custas-judiciais-no-distrito-federal",
+      "resumo": "",
+      "publicado_em": "2026-12-22T14:36:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-22T17:00:04-03:00"
+    },
+    {
+      "id": "a5016d23a514f3d8",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova assistência multidisciplinar a idosos em situação de vulnerabilidade em processos judiciais",
+      "link": "https://www.camara.leg.br/noticias/1332305-comissao-aprova-assistencia-multidisciplinar-a-idosos-em-situacao-de-vulnerabilidade-em-processos-judiciais",
+      "resumo": "",
+      "publicado_em": "2026-12-22T13:55:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 60,
+      "tags": [
+        "aprova",
+        "processo",
+        "acao"
+      ],
+      "coletado_em": "2026-12-22T17:00:04-03:00"
+    },
+    {
       "id": "27892dd266867fc9",
       "fonte_id": "camara",
       "fonte_nome": "Câmara dos Deputados",
@@ -994,6 +1559,20 @@
         "multa"
       ],
       "coletado_em": "2026-12-22T11:00:03-03:00"
+    },
+    {
+      "id": "0a6a2213136d2726",
+      "fonte_id": "anpd",
+      "fonte_nome": "ANPD",
+      "titulo": "AI and a safe digital environment are among the priorities in ANPD’s 2027–2028 Regulatory Agenda",
+      "link": "https://www.gov.br/anpd/pt-br/assuntos/noticias/ai-safe-digital-environment-among-priorities-anpd",
+      "resumo": "Featuring 21 initiatives, the document outlines regulatory priorities for the next two years. The Agency also publishes its Regulatory Outcome Evaluation Agenda for the next four years.",
+      "publicado_em": "2026-12-22T15:13:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-22T17:00:04-03:00"
     },
     {
       "id": "f17468331a7c5ea0",
@@ -1077,22 +1656,6 @@
         "aprova"
       ],
       "coletado_em": "2026-12-22T08:00:03-03:00"
-    },
-    {
-      "id": "a8e5f4cb4b8e69ee",
-      "fonte_id": "stf",
-      "fonte_nome": "STF",
-      "titulo": "Confira o funcionamento do STF no recesso e em janeiro",
-      "link": "https://noticias.stf.jus.br/postsnoticias/confira-o-funcionamento-do-stf-no-recesso-e-em-janeiro/",
-      "resumo": "Prazos processuais observarão as regras previstas no CPP e no CPC",
-      "publicado_em": "2026-12-21T16:20:00-03:00",
-      "dia": "2026-12-21",
-      "data_estimada": false,
-      "score": 52,
-      "tags": [
-        "prazo"
-      ],
-      "coletado_em": "2026-12-18T17:00:03-03:00"
     },
     {
       "id": "d4ea5906f3aff1fa",
@@ -3428,22 +3991,6 @@
       "score": 52,
       "tags": [
         "precatorio"
-      ],
-      "coletado_em": "2026-12-19T13:00:03-03:00"
-    },
-    {
-      "id": "2632ac7d27265c3b",
-      "fonte_id": "stf",
-      "fonte_nome": "STF",
-      "titulo": "8 de janeiro: confira recálculo das penas",
-      "link": "https://noticias.stf.jus.br/postsnoticias/8-de-janeiro-confira-o-recalculo-das-penas-dos-condenados/",
-      "resumo": "Relação de execuções penais será atualizada à medida que novas decisões forem assinadas pelo ministro Alexandre de Moraes",
-      "publicado_em": "2026-12-19T11:10:58-03:00",
-      "dia": "2026-12-19",
-      "data_estimada": false,
-      "score": 46,
-      "tags": [
-        "acao"
       ],
       "coletado_em": "2026-12-19T13:00:03-03:00"
     },
