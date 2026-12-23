@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-23T11:00:03-03:00",
+  "gerado_em": "2026-12-23T13:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -208,9 +208,9 @@
     },
     {
       "id": "coaf",
-      "status": "falhou",
-      "itens": 0,
-      "erro": "respondeu, mas 0 itens reconhecidos"
+      "status": "ok",
+      "itens": 20,
+      "erro": null
     },
     {
       "id": "cade",
@@ -251,6 +251,20 @@
   ],
   "noticias": [
     {
+      "id": "9ed92c1680ef2c4d",
+      "fonte_id": "trt2",
+      "fonte_nome": "TRT-2",
+      "titulo": "Café com Cejusc volta em 2027 com nove encontros presenciais",
+      "link": "https://ww2.trt2.jus.br/noticias/noticias/noticia/cafe-com-cejusc-volta-em-2027-com-nove-encontros-presenciais",
+      "resumo": "",
+      "publicado_em": "2026-12-23T12:00:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T13:00:03-03:00"
+    },
+    {
       "id": "411e916291388a68",
       "fonte_id": "tjsp",
       "fonte_nome": "TJSP",
@@ -263,6 +277,22 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "1efd9f6fa91d472d",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "STF libera votação de projeto que autoriza empréstimo de até R$ 30 milhões em município gaúcho",
+      "link": "https://noticias.stf.jus.br/postsnoticias/stf-libera-votacao-de-projeto-que-autoriza-emprestimo-de-ate-r-30-milhoes-em-municipio-gaucho/",
+      "resumo": "Ministro Edson Fachin considerou que o impedimento à votação pode comprometer a autonomia do Legislativo municipal",
+      "publicado_em": "2026-12-23T11:29:05-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-23T13:00:03-03:00"
     },
     {
       "id": "64ff2aaee370225f",
@@ -293,6 +323,50 @@
         "acao"
       ],
       "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "ecfa1040bf210029",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Igualdade salarial no esporte é tema de projeto no Senado",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/igualdade-salarial-no-esporte-e-tema-de-projeto-no-senado",
+      "resumo": "",
+      "publicado_em": "2026-12-23T12:32:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T13:00:03-03:00"
+    },
+    {
+      "id": "8a4b1c57d1415d90",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Projeto aumenta pena para crimes cometidos com uso de máscara",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-aumenta-pena-para-crimes-cometidos-com-uso-de-mascara",
+      "resumo": "",
+      "publicado_em": "2026-12-23T12:17:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T13:00:03-03:00"
+    },
+    {
+      "id": "611686b10246e505",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Plenário do Senado vai analisar reforço da educação inclusiva nas escolas",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/plenario-do-senado-vai-analisar-reforco-da-educacao-inclusiva-nas-escolas",
+      "resumo": "",
+      "publicado_em": "2026-12-23T11:09:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-23T13:00:03-03:00"
     },
     {
       "id": "82ac2a7bd5a4303a",
@@ -362,6 +436,20 @@
       "coletado_em": "2026-12-23T11:00:03-03:00"
     },
     {
+      "id": "43d5811a9c8db5a4",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Receita Federal disponibiliza formulário eletrônico para solicitações relacionadas ao Registro Especial de Controle de Papel Imune",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-disponibiliza-formulario-eletronico-para-solicitacoes-relacionadas-ao-registro-especial-de-controle-de-papel-imune",
+      "resumo": "",
+      "publicado_em": "2026-12-23T11:01:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T13:00:03-03:00"
+    },
+    {
       "id": "e15f9ddfad59ddfc",
       "fonte_id": "receita_federal",
       "fonte_nome": "Receita Federal",
@@ -376,6 +464,53 @@
         "acao"
       ],
       "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "165508c960e4dafe",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "PCDF deflagra Operação Ante Impetum contra o planejamento de atos extremistas em Brasília com apoio do Ciberlab, PF e Abin",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/pcdf-deflagra-operacao-ante-impetum-contra-o-planejamento-de-atos-extremistas-em-brasilia-com-apoio-do-ciberlab-pf-e-abin",
+      "resumo": "",
+      "publicado_em": "2026-12-23T12:00:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-23T13:00:03-03:00"
+    },
+    {
+      "id": "b9ad0b634b5d56ec",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Operação mira suspeitos de planejamento de ataques em Brasília e reforça posse presidencial",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/pcdf-deflagra-operacao-ante-impetum-contra-o-planejamento-de-atos-extremistas-em-brasilia-com-apoio-do-ciberlab-pf-e-abin",
+      "resumo": "",
+      "publicado_em": "2026-12-23T10:51:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 28,
+      "tags": [
+        "acao",
+        "posse"
+      ],
+      "coletado_em": "2026-12-23T13:00:03-03:00"
+    },
+    {
+      "id": "2db31e2ba6794206",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Abono Salarial: R$ 263,3 milhões ainda estão disponíveis para saque",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/abono-salarial-r-263-3-milhoes-ainda-estao-disponiveis-para-saque",
+      "resumo": "",
+      "publicado_em": "2026-12-23T10:47:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T13:00:03-03:00"
     },
     {
       "id": "d01c50896db3d0e8",
@@ -434,6 +569,34 @@
         "acao"
       ],
       "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "35b191c0a68aba02",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Vereadora bate boca com colega após ser impedida de falar em Goiânia",
+      "link": "https://www.congressoemfoco.com.br/noticia/132760/vereadora-bate-boca-com-colega-apos-ser-impedida-de-falar-em-goiania",
+      "resumo": "Parlamentar utilizou o microfone de outro vereador para contestar o encerramento do debate sobre a proposta.",
+      "publicado_em": "2026-12-23T10:57:23-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T13:00:03-03:00"
+    },
+    {
+      "id": "66e1b962f0006b67",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "\"O Tiririca de BC venceu o Xandão de BC\", provoca Renan Bolsonaro",
+      "link": "https://www.congressoemfoco.com.br/noticia/132758/o-tiririca-de-bc-venceu-o-xandao-de-bc--provoca-renan-bolsonaro",
+      "resumo": "Eleito deputado federal, vereador relembrou desentendimento com o presidente da Câmara de Balneário Camboriú durante discurso de despedida.",
+      "publicado_em": "2026-12-23T10:36:05-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T13:00:03-03:00"
     },
     {
       "id": "a9b12a87cb42d260",
@@ -565,6 +728,53 @@
         "acao"
       ],
       "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "df9d843d7913ba18",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Consultoria da Câmara divulga Raio X do Orçamento de 2027",
+      "link": "https://www.camara.leg.br/noticias/1332457-consultoria-da-camara-divulga-raio-x-do-orcamento-de-2027",
+      "resumo": "",
+      "publicado_em": "2026-12-23T11:46:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T13:00:03-03:00"
+    },
+    {
+      "id": "849abbbd7b99f19e",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Retrospectiva 2026: Câmara aprovou tributação das big techs e novas regras de concorrência no mercado digital",
+      "link": "https://www.camara.leg.br/noticias/1332208-retrospectiva-2026-camara-aprovou-tributacao-das-big-techs-e-novas-regras-de-concorrencia-no-mercado-digital",
+      "resumo": "",
+      "publicado_em": "2026-12-23T11:00:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 60,
+      "tags": [
+        "novas regras",
+        "acao"
+      ],
+      "coletado_em": "2026-12-23T13:00:03-03:00"
+    },
+    {
+      "id": "40d0bb1517c5549a",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Retrospectiva 2026: Câmara aprova PEC da Segurança, Lei Antifacção e aumenta penas",
+      "link": "https://www.camara.leg.br/noticias/1332196-retrospectiva-2026-camara-aprova-pec-da-seguranca-lei-antifaccao-e-aumenta-penas",
+      "resumo": "",
+      "publicado_em": "2026-12-23T10:55:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-23T13:00:03-03:00"
     },
     {
       "id": "330fbf50dd2d8418",
@@ -1296,6 +1506,20 @@
       "coletado_em": "2026-12-23T08:00:03-03:00"
     },
     {
+      "id": "7c5737771ba4ebfb",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Pesquisa apoiada pelo Ministério da Justiça identifica 52 ataques a escolas brasileiras em 25 anos",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/pesquisa-apoiada-pelo-ministerio-da-justica-identifica-52-ataques-a-escolas-brasileiras-em-25-anos",
+      "resumo": "",
+      "publicado_em": "2026-12-22T12:00:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T13:00:03-03:00"
+    },
+    {
       "id": "8d1ec45d6f7bdc65",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
@@ -1322,6 +1546,20 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "3b21f9a0e9f73944",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Ao zerar fila, INSS economizou R$ 12,6 bilhões, diz ministro",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/ao-zerar-fila-inss-economizou-r-12-6-bilhoes-diz-ministro",
+      "resumo": "",
+      "publicado_em": "2026-12-22T19:30:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T13:00:03-03:00"
     },
     {
       "id": "f275879707e22384",
@@ -1378,6 +1616,34 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "86335e92ec0deae0",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Senacon determina retirada de 2,4 mil anúncios de produtos em sete plataformas",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/senacon-determina-retirada-de-2-4-mil-anuncios-de-produtos-com-indicios-de-irregularidades-em-sete-plataformas",
+      "resumo": "",
+      "publicado_em": "2026-12-22T16:59:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T13:00:03-03:00"
+    },
+    {
+      "id": "b9943ad0d0569e5b",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Da insulina glargina à transição energética, Nova Indústria Brasil transforma conhecimento em capacidade de produção",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/nova-industria-brasil-transforma-conhecimento-em-capacidade-para-o-pais",
+      "resumo": "",
+      "publicado_em": "2026-12-22T16:13:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T13:00:03-03:00"
     },
     {
       "id": "dc5ef4a881c63255",
@@ -1825,6 +2091,39 @@
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-22T17:00:04-03:00"
+    },
+    {
+      "id": "54246cca55535f59",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "O que acontece depois de uma crise institucional?",
+      "link": "https://www.congressoemfoco.com.br/artigo/132742/o-que-acontece-depois-de-uma-crise-institucional",
+      "resumo": "Perda de legitimidade das instituições compromete os mecanismos de fiscalização do poder e a capacidade dos cidadãos de exercer seus direitos.",
+      "publicado_em": "2026-12-22T14:48:08-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-23T13:00:03-03:00"
+    },
+    {
+      "id": "104d20d4244762b6",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "A tributação da pessoa física em 2027",
+      "link": "https://www.congressoemfoco.com.br/artigo/132741/a-tributacao-da-pessoa-fisica-em-2027",
+      "resumo": "Mudanças promovidas pela Reforma Tributária e nas regras de tributação de dividendos e do ITCMD ampliam os desafios e exigem revisão do planejamento patrimonial e sucessório.",
+      "publicado_em": "2026-12-22T14:40:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 64,
+      "tags": [
+        "reforma tributaria",
+        "acao"
+      ],
+      "coletado_em": "2026-12-23T13:00:03-03:00"
     },
     {
       "id": "cfeedb9d4d44e2f8",
