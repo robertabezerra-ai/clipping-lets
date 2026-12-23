@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-12-23T08:00:03-03:00",
+  "gerado_em": "2026-12-23T11:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -251,6 +251,273 @@ window.DADOS = {
   ],
   "noticias": [
     {
+      "id": "411e916291388a68",
+      "fonte_id": "tjsp",
+      "fonte_nome": "TJSP",
+      "titulo": "Apadrinhamento Afetivo: oportunidade de convivência familiar a crianças acolhidas",
+      "link": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116366&pagina=1",
+      "resumo": "Objetivo é apoiar jovens com remotas chances de adoção. \n \n\tOs programas de Apadrinhamento Afetivo e Financeiro no Estado de São Paulo contam com uma página",
+      "publicado_em": "2026-12-23T12:00:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "64ff2aaee370225f",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "STF valida lei que atualizou custas judiciais no Maranhão",
+      "link": "https://noticias.stf.jus.br/postsnoticias/stf-valida-lei-que-atualizou-custas-judiciais-no-maranhao/",
+      "resumo": "Para o Plenário, norma está de acordo com a jurisprudência do STF sobre o tema e corrige defasagem de 15 anos",
+      "publicado_em": "2026-12-23T08:01:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "eba8cfc1cd02ca04",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Supremo garante aposentadoria diferenciada a mulheres da Polícia Civil de SP",
+      "link": "https://noticias.stf.jus.br/postsnoticias/supremo-garante-aposentadoria-diferenciada-a-mulheres-da-policia-civil-de-sp/",
+      "resumo": "Ministro Flávio Dino determinou redução de três anos nos requisitos exigidos das policiais em relação aos homens",
+      "publicado_em": "2026-12-23T08:00:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "82ac2a7bd5a4303a",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "CSP aprova isenção de taxas para aeronaves estaduais e municipais",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/csp-aprova-isencao-de-taxas-para-aeronaves-estaduais-e-municipais",
+      "resumo": "",
+      "publicado_em": "2026-12-23T10:55:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "657e0501e6450755",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Decreto suspende resolução sobre aborto de criança vítima de violência sexual",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/decreto-suspende-resolucao-sobre-aborto-de-crianca-vitima-de-violencia-sexual",
+      "resumo": "",
+      "publicado_em": "2026-12-23T10:39:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 62,
+      "tags": [
+        "resolucao",
+        "decreto"
+      ],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "ed739686604f6e75",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "2026: um ano de avanços trabalhistas e novas oportunidades para os brasileiros",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/2026-um-ano-de-avancos-trabalhistas-e-novas-oportunidades-para-os-brasileiros",
+      "resumo": "",
+      "publicado_em": "2026-12-23T10:20:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "trabalhista"
+      ],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "0794fe172aafe61b",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Criação do Dia Nacional da Previdência Complementar vai à sanção",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/criacao-do-dia-nacional-da-previdencia-complementar-vai-a-sancao",
+      "resumo": "",
+      "publicado_em": "2026-12-23T09:36:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 68,
+      "tags": [
+        "sancao",
+        "vai a sancao",
+        "acao"
+      ],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "e15f9ddfad59ddfc",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Receita Federal e Polícia Federal atuam na interceptação de fuzil enviado ao Grande Recife",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-policia-federal-atuam-na-interceptacao-de-fuzil-enviado-ao-grande-recife",
+      "resumo": "",
+      "publicado_em": "2026-12-23T09:39:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "d01c50896db3d0e8",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "PREVBarcos realizam mais de 58 mil atendimentos em regiões de difícil acesso em 2026",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/em-2026-prevbarcos-realizaram-mais-de-58-mil-atendimentos-em-regioes-de-dificil-aceso",
+      "resumo": "",
+      "publicado_em": "2026-12-23T10:12:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "86451d6ea889497e",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Natal Seguro: Inmetro identifica mais de 205 mil produtos com irregularidades",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/natal-seguro-inmetro-identifica-mais-de-205-mil-produtos-com-irregularidades",
+      "resumo": "",
+      "publicado_em": "2026-12-23T08:19:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "1cf1dcda9a0a2759",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Disque 100 fortalece redes de proteção e acolhimento a denúncias",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/brasil-com-direitos-direitos-humanos-em-todos-os-lugares",
+      "resumo": "",
+      "publicado_em": "2026-12-23T08:00:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "cd4fb2a6caed330a",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Livro, leitura e formação artística: confira ações dos últimos quatro anos do Ministério da Cultura",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/livro-leitura-e-formacao-artistica-consolidacao-das-acoes-e-oferta-de-politicas-publicas-que-chegam-na-ponta",
+      "resumo": "",
+      "publicado_em": "2026-12-23T07:00:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "a9b12a87cb42d260",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Posse de Lula: Polícia apreende explosivos com suspeito em SP",
+      "link": "https://www.congressoemfoco.com.br/noticia/132756/posse-de-lula-policia-apreende-explosivos-com-suspeito-em-sp",
+      "resumo": "Vídeo mostra buscas em residência em Diadema, onde homem foi preso em flagrante. Operação investiga rede suspeita de planejar ataques contra instituições públicas em Brasília às vésperas da posse presidencial.",
+      "publicado_em": "2026-12-23T10:05:30-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 14,
+      "tags": [
+        "acao",
+        "posse",
+        "apreende"
+      ],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "a79f5115d0e9f5ba",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Nikolas Ferreira é processado por uso de música em campanha eleitoral",
+      "link": "https://www.congressoemfoco.com.br/noticia/132755/nikolas-ferreira-e-processado-por-uso-de-musica-em-campanha-eleitoral",
+      "resumo": "Detentora dos direitos autorais da faixa \"Changes\" pede indenização e retirada dos conteúdos publicados pelo deputado.",
+      "publicado_em": "2026-12-23T10:04:54-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "indenizacao",
+        "acao"
+      ],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "21cb879338cc08f5",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Posse de Lula: Polícia desarticula rede suspeita de planejar ataques",
+      "link": "https://www.congressoemfoco.com.br/noticia/132752/posse-de-lula-policia-desarticula-rede-suspeita-de-planejar-ataques",
+      "resumo": "Operação tem 15 alvos em oito Estados e ocorre em meio aos preparativos para a posse presidencial. Congresso Nacional e Palácio do Planalto são citados nas comunicações dos investigados.",
+      "publicado_em": "2026-12-23T08:35:14-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 28,
+      "tags": [
+        "acao",
+        "posse"
+      ],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "8af2c9d8f662f097",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Brasil e EUA selam acordo sobre embaixadores após meses de impasse",
+      "link": "https://www.congressoemfoco.com.br/noticia/132751/brasil-e-eua-selam-acordo-sobre-embaixadores-apos-meses-de-impasse",
+      "resumo": "Governo Lula dá aval ao indicado de Donald Trump para chefiar a embaixada em Brasília. Em contrapartida, Washington restabelecerá o visto de Maria Luiza Viotti, revogado em agosto.",
+      "publicado_em": "2026-12-23T08:02:54-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "1348e7cc72754041",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Câmara do DF vota criação de estatal para assumir passivos do BRB",
+      "link": "https://www.congressoemfoco.com.br/noticia/132750/camara-do-df-vota-criacao-de-estatal-para-assumir-passivos-do-brb",
+      "resumo": "Projeto de Celina Leão integra o acordo entre o GDF e a União, homologado pelo STF, para reestruturar o banco após a crise do Master. Texto autoriza empréstimo com a Caixa e destinação de receitas distritais para o pagamento das obrigações.",
+      "publicado_em": "2026-12-23T07:34:10-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
       "id": "2b028b4f282bf27a",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -265,6 +532,221 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-23T08:00:03-03:00"
+    },
+    {
+      "id": "1c63c8722d70e3b1",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Programa Justiça 4.0: 10 destaques de 2026 em inovação e tecnologia do Judiciário",
+      "link": "https://www.cnj.jus.br/programa-justica-4-0-10-destaques-em-2026/",
+      "resumo": "Ao longo de 2026, o Programa Justiça 4.0, parceria entre o Conselho Nacional de Justiça (CNJ) e o Programa das Nações Unidas para o Desenvolvimento (Pnud), avançou na transformação digital do Poder Judiciário brasileiro: nacionalizou soluções tecnológicas,  aprimorou serviços e desenvolveu iniciativ",
+      "publicado_em": "2026-12-23T12:00:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "6c49808b0c9f7b09",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "Justiça Itinerante terá rede nacional e calendário integrado de ações",
+      "link": "https://www.cnj.jus.br/justica-itinerante-tera-rede-nacional-e-calendario-integrado-de-acoes/",
+      "resumo": "A oferta de serviços do Poder Judiciário a populações que vivem em regiões de difícil acesso ou em situação de vulnerabilidade social contará com planejamento nacional integrado, previsão de recursos nos orçamentos dos tribunais e indicadores de avaliação do impacto social das ações. As medidas inte",
+      "publicado_em": "2026-12-23T12:00:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": true,
+      "score": 54,
+      "tags": [
+        "recurso",
+        "acao"
+      ],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "330fbf50dd2d8418",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Retrospectiva 2026: Câmara aprovou cancelamento simplificado de assinaturas e medidas contra a obsolescência programada",
+      "link": "https://www.camara.leg.br/noticias/1332210-retrospectiva-2026-camara-aprovou-cancelamento-simplificado-de-assinaturas-e-medidas-contra-a-obsolescencia-programada",
+      "resumo": "",
+      "publicado_em": "2026-12-23T10:18:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "0e128ca03650febe",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Retrospectiva 2026: Câmara aprova novas regras para frete, transporte público, aviação e Código de Trânsito",
+      "link": "https://www.camara.leg.br/noticias/1332191-retrospectiva-2026-camara-aprova-novas-regras-para-frete-transporte-publico-aviacao-e-codigo-de-transito",
+      "resumo": "",
+      "publicado_em": "2026-12-23T10:15:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 68,
+      "tags": [
+        "novas regras",
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "4410cb2d81c4aafb",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Retrospectiva 2026: Câmara aprova acordo Mercosul-UE, ajuste fiscal, Gás do Povo e Desenrola 3.0",
+      "link": "https://www.camara.leg.br/noticias/1332186-retrospectiva-2026-camara-aprova-acordo-mercosul-ue-ajuste-fiscal-gas-do-povo-e-desenrola-3-0",
+      "resumo": "",
+      "publicado_em": "2026-12-23T10:13:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "a70121b979a62e64",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Retrospectiva 2026: Câmara aprova novas regras para reajuste do piso dos professores da educação básica",
+      "link": "https://www.camara.leg.br/noticias/1332200-retrospectiva-2026-camara-aprova-novas-regras-para-reajuste-do-piso-dos-professores-da-educacao-basica",
+      "resumo": "",
+      "publicado_em": "2026-12-23T10:07:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 68,
+      "tags": [
+        "novas regras",
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "79740bd4b84d79b8",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Retrospectiva 2026: Aprovado o fim da escala 6x1, com redução de jornada e sem diminuição do salário",
+      "link": "https://www.camara.leg.br/noticias/1332206-retrospectiva-2026-aprovado-o-fim-da-escala-6x1-com-reducao-de-jornada-e-sem-diminuicao-do-salario",
+      "resumo": "",
+      "publicado_em": "2026-12-23T10:06:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "aprovado",
+        "aprova"
+      ],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "b2c975c6c0b8ac33",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Retrospectiva 2026: Câmara aprova lei que institui Plano Nacional de Cultura",
+      "link": "https://www.camara.leg.br/noticias/1332202-retrospectiva-2026-camara-aprova-lei-que-institui-plano-nacional-de-cultura",
+      "resumo": "",
+      "publicado_em": "2026-12-23T10:00:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "76f065673bfbc28e",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Retrospectiva 2026: Câmara aprova Política Nacional de Minerais Críticos e Estratégicos",
+      "link": "https://www.camara.leg.br/noticias/1332194-retrospectiva-2026-camara-aprova-politica-nacional-de-minerais-criticos-e-estrategicos",
+      "resumo": "",
+      "publicado_em": "2026-12-23T09:59:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "d3c151b3fb894242",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Retrospectiva 2026: Câmara aprova regras para negociação das relações de trabalho no setor público",
+      "link": "https://www.camara.leg.br/noticias/1332181-retrospectiva-2026-camara-aprova-regras-para-negociacao-das-relacoes-de-trabalho-no-setor-publico",
+      "resumo": "",
+      "publicado_em": "2026-12-23T09:56:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "aprova",
+        "acao"
+      ],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "b089ff49b70d158f",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Retrospectiva 2026: Câmara aprova lei de incentivo a fábricas de fertilizantes no Brasil",
+      "link": "https://www.camara.leg.br/noticias/1332204-retrospectiva-2026-camara-aprova-lei-de-incentivo-a-fabricas-de-fertilizantes-no-brasil",
+      "resumo": "",
+      "publicado_em": "2026-12-23T09:54:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "0dcd84c2be7de625",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Retrospectiva 2026: Câmara aprova minirreforma eleitoral, nova agência de dados e filtro de relevância no STJ",
+      "link": "https://www.camara.leg.br/noticias/1332189-retrospectiva-2026-camara-aprova-minirreforma-eleitoral-nova-agencia-de-dados-e-filtro-de-relevancia-no-stj",
+      "resumo": "",
+      "publicado_em": "2026-12-23T09:50:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 48,
+      "tags": [
+        "aprova"
+      ],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "53ea434943be399b",
+      "fonte_id": "anpd",
+      "fonte_nome": "ANPD",
+      "titulo": "ANPD publica relatório de consolidação dos resultados do Sandbox de IA e Proteção de Dados",
+      "link": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-relatorio-de-consolidacao-dos-resultados-do-sandbox-de-ia-e-protecao-de-dados",
+      "resumo": "Comissão do Sandbox da Agência analisa resultados da experimentação, recomendações regulatórias e aprendizados institucionais decorrentes do projeto-piloto",
+      "publicado_em": "2026-12-23T10:48:22-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [
+        "protecao de dados",
+        "acao",
+        "comenda"
+      ],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
     },
     {
       "id": "5125b5b802b66b4e",
@@ -814,6 +1296,90 @@ window.DADOS = {
       "coletado_em": "2026-12-23T08:00:03-03:00"
     },
     {
+      "id": "8d1ec45d6f7bdc65",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Brasil inaugura primeira Casa da Mulher Brasileira de Fronteira em Foz do Iguaçu (PR)",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/brasil-inaugura-primeira-casa-da-mulher-brasileira-de-fronteira-em-foz-do-iguacu",
+      "resumo": "",
+      "publicado_em": "2026-12-22T21:02:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "eb9db6a6ce450af1",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Brasil aceita embaixador dos EUA e países fecham acordo",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/telefonema-com-o-secretario-de-estado-marco-rubio",
+      "resumo": "",
+      "publicado_em": "2026-12-22T20:02:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "f275879707e22384",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Saúde terá o maior orçamento da história em 2027: R$ 299,6 bilhões",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/saude-tera-o-maior-orcamento-da-historia-em-2027-r-299-6-bilhoes",
+      "resumo": "",
+      "publicado_em": "2026-12-22T19:26:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "cbd18c4f3243f4ee",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Campanha mostra que proteção da Previdência Social vai além da aposentadoria",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/campanha-201cai-eu-vi-vantagem201d-mostra-que-a-protecao-da-previdencia-social-vai-alem-da-aposentadoria-1",
+      "resumo": "",
+      "publicado_em": "2026-12-22T18:39:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "9834e9d9828988e4",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Ministério orienta comunidades pesqueiras sobre ocorrências de óleo no litoral do Nordeste",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/mpa-acompanha-ocorrencias-de-oleo-no-litoral-do-nordeste-e-orienta-comunidades-pesqueiras",
+      "resumo": "",
+      "publicado_em": "2026-12-22T18:31:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "a833ae3b5c61aeb4",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Programa do Artesanato Brasileiro gera R$ 23,4 milhões em negócios durante feiras em 2026",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/pab-completa-35-anos-com-r-23-4-milhoes-em-negocios-gerados-nas-feiras-de-artesanato-em-2026",
+      "resumo": "",
+      "publicado_em": "2026-12-22T17:48:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
       "id": "dc5ef4a881c63255",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
@@ -1275,6 +1841,54 @@ window.DADOS = {
       "coletado_em": "2026-12-22T17:00:04-03:00"
     },
     {
+      "id": "8d858acff6817997",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Overcompliance: Quando o controle custa mais do que o risco",
+      "link": "https://www.congressoemfoco.com.br/artigo/132739/overcompliance-quando-o-controle-custa-mais-do-que-o-risco",
+      "resumo": "Da Sarbanes-Oxley às resoluções do CMN, a regulação já descobriu a proporcionalidade. Falta levá-la para dentro das empresas e à pauta dos conselhos.",
+      "publicado_em": "2026-12-22T14:31:28-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 58,
+      "tags": [
+        "compliance",
+        "acao"
+      ],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "8acc31f24ced4c75",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "O futuro das cidades não cabe em um mandato",
+      "link": "https://www.congressoemfoco.com.br/artigo/132738/o-futuro-das-cidades-nao-cabe-em-um-mandato",
+      "resumo": "Convite a Kassab e projeto aprovado pelo Senado recolocam o planejamento urbano na agenda federal.",
+      "publicado_em": "2026-12-22T14:16:02-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 56,
+      "tags": [
+        "aprovado",
+        "aprova"
+      ],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "f588d9b085322030",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "O recado do Focus para 2027",
+      "link": "https://www.congressoemfoco.com.br/artigo/132737/o-recado-do-focus-para-2027",
+      "resumo": "O histórico das projeções ajuda a separar o que costuma se confirmar do que costuma falhar.",
+      "publicado_em": "2026-12-22T14:05:28-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
       "id": "d9b1b093485780c3",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -1648,6 +2262,23 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-22T11:00:03-03:00"
+    },
+    {
+      "id": "92897e48b243e992",
+      "fonte_id": "cnj",
+      "fonte_nome": "CNJ",
+      "titulo": "4º Enac: gabarito definitivo e resultados preliminares já estão disponíveis",
+      "link": "https://www.cnj.jus.br/4o-enac-gabarito-definitivo-e-resultados-preliminares-ja-estao-disponiveis/",
+      "resumo": "O gabarito definitivo da prova objetiva e o resultado preliminar da 4ª edição do Exame Nacional dos Cartórios (Enac) já estão disponíveis para consulta no portal da Fundação Getulio Vargas (FGV), responsável pela organização e aplicação do exame. Também foi divulgado o resultado preliminar da anális",
+      "publicado_em": "2026-12-22T12:00:00-03:00",
+      "dia": "2026-12-22",
+      "data_estimada": true,
+      "score": 58,
+      "tags": [
+        "liminar",
+        "acao"
+      ],
+      "coletado_em": "2026-12-23T11:00:03-03:00"
     },
     {
       "id": "b88d67753552cbde",
