@@ -1,5 +1,5 @@
 window.DADOS = {
-  "gerado_em": "2026-12-23T13:00:03-03:00",
+  "gerado_em": "2026-12-23T17:00:03-03:00",
   "modo": "22 de 22 fontes",
   "limite_alta_relevancia": 50,
   "base_relevancia": 40,
@@ -208,9 +208,9 @@ window.DADOS = {
     },
     {
       "id": "coaf",
-      "status": "ok",
-      "itens": 20,
-      "erro": null
+      "status": "falhou",
+      "itens": 0,
+      "erro": "respondeu, mas 0 itens reconhecidos"
     },
     {
       "id": "cade",
@@ -279,12 +279,42 @@ window.DADOS = {
       "coletado_em": "2026-12-23T11:00:03-03:00"
     },
     {
+      "id": "a8e5f4cb4b8e69ee",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Confira o funcionamento do STF no recesso e em janeiro",
+      "link": "https://noticias.stf.jus.br/postsnoticias/confira-o-funcionamento-do-stf-no-recesso-e-em-janeiro/",
+      "resumo": "Prazos processuais observarão as regras previstas no CPP e no CPC",
+      "publicado_em": "2026-12-23T14:45:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 52,
+      "tags": [
+        "prazo"
+      ],
+      "coletado_em": "2026-12-18T17:00:03-03:00"
+    },
+    {
+      "id": "f908ae7e79163190",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "Nota à imprensa",
+      "link": "https://noticias.stf.jus.br/postsnoticias/nota-a-imprensa-48/",
+      "resumo": "",
+      "publicado_em": "2026-12-23T13:04:38-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T17:00:03-03:00"
+    },
+    {
       "id": "1efd9f6fa91d472d",
       "fonte_id": "stf",
       "fonte_nome": "STF",
-      "titulo": "STF libera votação de projeto que autoriza empréstimo de até R$ 30 milhões em município gaúcho",
+      "titulo": "STF libera votação de projeto que autoriza empréstimo de até R$ 30 milhões a município gaúcho",
       "link": "https://noticias.stf.jus.br/postsnoticias/stf-libera-votacao-de-projeto-que-autoriza-emprestimo-de-ate-r-30-milhoes-em-municipio-gaucho/",
-      "resumo": "Ministro Edson Fachin considerou que o impedimento à votação pode comprometer a autonomia do Legislativo municipal",
+      "resumo": "Ministro Edson Fachin considerou que  impedimento à votação pode comprometer  autonomia do Legislativo municipal",
       "publicado_em": "2026-12-23T11:29:05-03:00",
       "dia": "2026-12-23",
       "data_estimada": false,
@@ -293,6 +323,22 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-23T13:00:03-03:00"
+    },
+    {
+      "id": "2632ac7d27265c3b",
+      "fonte_id": "stf",
+      "fonte_nome": "STF",
+      "titulo": "8 de janeiro: confira recálculo das penas",
+      "link": "https://noticias.stf.jus.br/postsnoticias/8-de-janeiro-confira-o-recalculo-das-penas-dos-condenados/",
+      "resumo": "Relação de execuções penais será atualizada à medida que novas decisões forem assinadas pelo ministro Alexandre de Moraes",
+      "publicado_em": "2026-12-23T10:51:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-19T13:00:03-03:00"
     },
     {
       "id": "64ff2aaee370225f",
@@ -323,6 +369,78 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "f8b21cdbb806b9c8",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Lei destina R$ 2,22 milhões para Tribunal de Justiça do Distrito Federal e dos Territórios",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/lei-destina-r-2-22-milhoes-para-tribunal-de-justica-do-distrito-federal-e-dos-territorios",
+      "resumo": "",
+      "publicado_em": "2026-12-23T16:30:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T17:00:03-03:00"
+    },
+    {
+      "id": "76f4c3c6e5bd4cf2",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Lei libera R$ 2,7 milhões para quatro ministérios",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/lei-libera-r-2-7-milhoes-para-quatro-ministerios",
+      "resumo": "",
+      "publicado_em": "2026-12-23T16:20:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T17:00:03-03:00"
+    },
+    {
+      "id": "1de9c7dd7852cd6b",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Lei libera R$ 3,9 milhões para TRT no Paraná",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/lei-libera-r-3-9-milhoes-para-trt-no-parana",
+      "resumo": "",
+      "publicado_em": "2026-12-23T16:02:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T17:00:03-03:00"
+    },
+    {
+      "id": "cb9107afe341b67c",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Lei destina R$ 15,2 milhões a investimentos em três estatais",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/lei-destina-r-15-2-milhoes-a-investimentos-em-tres-estatais",
+      "resumo": "",
+      "publicado_em": "2026-12-23T15:58:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T17:00:03-03:00"
+    },
+    {
+      "id": "ede6c8afb1385211",
+      "fonte_id": "senado",
+      "fonte_nome": "Senado",
+      "titulo": "Congresso terá comissão sobre proteção de dados e inteligência artificial",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/congresso-tera-comissao-sobre-protecao-de-dados-e-inteligencia-artificial",
+      "resumo": "",
+      "publicado_em": "2026-12-23T15:50:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 54,
+      "tags": [
+        "protecao de dados"
+      ],
+      "coletado_em": "2026-12-23T17:00:03-03:00"
     },
     {
       "id": "ecfa1040bf210029",
@@ -436,6 +554,22 @@ window.DADOS = {
       "coletado_em": "2026-12-23T11:00:03-03:00"
     },
     {
+      "id": "aa587d9a906b6c37",
+      "fonte_id": "receita_federal",
+      "fonte_nome": "Receita Federal",
+      "titulo": "Receita Federal apreende 111 toneladas de mercadorias avaliadas em R$ 50 milhões no Porto do Rio de Janeiro",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-apreende-111-toneladas-de-mercadorias-avaliadas-em-r-50-milhoes-no-porto-do-rio-de-janeiro-1",
+      "resumo": "",
+      "publicado_em": "2026-12-23T15:07:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 26,
+      "tags": [
+        "apreende"
+      ],
+      "coletado_em": "2026-12-23T17:00:03-03:00"
+    },
+    {
       "id": "43d5811a9c8db5a4",
       "fonte_id": "receita_federal",
       "fonte_nome": "Receita Federal",
@@ -482,10 +616,158 @@ window.DADOS = {
       "coletado_em": "2026-12-23T13:00:03-03:00"
     },
     {
+      "id": "3aad2b02a217561a",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Escola Nacional de Segurança Pública abre inscrições para curso de investigação de incêndios florestais",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/escola-nacional-de-seguranca-publica-abre-inscricoes-para-curso-de-investigacao-de-incendios-florestais",
+      "resumo": "",
+      "publicado_em": "2026-12-23T12:00:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-23T17:00:03-03:00"
+    },
+    {
+      "id": "f350d1765c75b130",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Força-tarefa contra o crime organizado na América do Sul avança na implementação com participação da Senad",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/forca-tarefa-contra-o-crime-organizado-na-america-do-sul-avanca-na-implementacao-com-participacao-da-senad",
+      "resumo": "",
+      "publicado_em": "2026-12-23T12:00:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": true,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-23T17:00:03-03:00"
+    },
+    {
+      "id": "5012b743c367de57",
+      "fonte_id": "mjsp",
+      "fonte_nome": "MJSP",
+      "titulo": "Ministérios da Justiça e da Segurança Pública ampliam parceria com Uber para localizar crianças desaparecidas",
+      "link": "https://www.gov.br/mj/pt-br/assuntos/noticias/ministerios-da-justica-e-da-seguranca-publica-ampliam-parceria-com-uber-para-localizar-criancas-desaparecidas",
+      "resumo": "",
+      "publicado_em": "2026-12-23T12:00:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": true,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T17:00:03-03:00"
+    },
+    {
+      "id": "8ff78a82f0e0d66b",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Lula confirma Rui Costa como ministro de Minas e Energia",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/lula-confirma-rui-costa-como-ministro-de-minas-e-energia",
+      "resumo": "",
+      "publicado_em": "2026-12-23T15:02:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T17:00:03-03:00"
+    },
+    {
+      "id": "0c361a3a5959359a",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Governo Federal mantém atuação da Casa de Governo em Roraima até 2030",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/governo-federal-mantem-atuacao-da-casa-de-governo-em-roraima-ate-2030",
+      "resumo": "",
+      "publicado_em": "2026-12-23T15:00:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-23T17:00:03-03:00"
+    },
+    {
+      "id": "7b8bc8726e23eb02",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Inmetro amplia tabela de eficiência veicular para 1.116 modelos e versões de 43 marcas. Confira",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/pbe-veicular-inmetro-amplia-tabela-de-eficiencia-veicular-para-1-116-modelos-e-versoes-de-43-marcas",
+      "resumo": "",
+      "publicado_em": "2026-12-23T12:55:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T17:00:03-03:00"
+    },
+    {
+      "id": "cff74a7deece0215",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Sirius, Orion e Reator Multipropósito: conheça projetos para futuro da ciência brasileira",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/tres-gigantes-para-garantir-o-futuro-da-ciencia-brasileira",
+      "resumo": "",
+      "publicado_em": "2026-12-23T12:37:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T17:00:03-03:00"
+    },
+    {
+      "id": "3e1052626a7c0fa3",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Monitoramento e alertas ajudam população a se proteger de eventos extremos",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/monitoramento-e-alertas-ajudam-populacao-a-se-proteger-de-eventos-extremos",
+      "resumo": "",
+      "publicado_em": "2026-12-23T12:34:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-23T17:00:03-03:00"
+    },
+    {
+      "id": "edbb9d03f321b1ee",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Comunidades indígenas afetadas por enchentes no MS vão receber R$ 24 milhões",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/em-mato-grosso-do-sul-comunidades-indigenas-afetadas-por-enchentes-vao-receber-um-credito-extraordinario-de-r-24-milhoes",
+      "resumo": "",
+      "publicado_em": "2026-12-23T12:01:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T17:00:03-03:00"
+    },
+    {
+      "id": "6de34de285ceb9a0",
+      "fonte_id": "governo_federal",
+      "fonte_nome": "Governo Federal",
+      "titulo": "Brasil investe em microlançador para colocar satélites em órbita sem depender de outros países",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/brasil-investe-em-microlancador-para-colocar-satelites-em-orbita-sem-depender-de-outros-paises",
+      "resumo": "",
+      "publicado_em": "2026-12-23T11:30:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T17:00:03-03:00"
+    },
+    {
       "id": "b9ad0b634b5d56ec",
       "fonte_id": "governo_federal",
       "fonte_nome": "Governo Federal",
-      "titulo": "Operação mira suspeitos de planejamento de ataques em Brasília e reforça posse presidencial",
+      "titulo": "Operação mira suspeitos de plano de ataques em Brasília e reforça posse presidencial",
       "link": "https://agenciagov.ebc.com.br/noticias/202612/pcdf-deflagra-operacao-ante-impetum-contra-o-planejamento-de-atos-extremistas-em-brasilia-com-apoio-do-ciberlab-pf-e-abin",
       "resumo": "",
       "publicado_em": "2026-12-23T10:51:00-03:00",
@@ -571,6 +853,144 @@ window.DADOS = {
       "coletado_em": "2026-12-23T11:00:03-03:00"
     },
     {
+      "id": "3a60ed447a055abe",
+      "fonte_id": "cvm",
+      "fonte_nome": "CVM",
+      "titulo": "Publicada nova nomeação do Concurso Público CVM 2024",
+      "link": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/publicada-nova-nomeacao-do-concurso-publico-cvm-2024",
+      "resumo": "Portaria no Diário Oficial da União indica prazos para posse e entrada em exercício",
+      "publicado_em": "2026-12-23T15:30:33-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 50,
+      "tags": [
+        "portaria",
+        "prazo",
+        "acao",
+        "posse"
+      ],
+      "coletado_em": "2026-12-23T17:00:03-03:00"
+    },
+    {
+      "id": "5c1e5995c5203a44",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Lula concede indulto de Natal e exclui condenados por atos golpistas",
+      "link": "https://www.congressoemfoco.com.br/noticia/132787/lula-concede-indulto-de-natal-e-exclui-condenados-por-atos-golpistas",
+      "resumo": "Decreto também impede a concessão do benefício a líderes de facções criminosas e estabelece condições especiais para mães, idosos e pessoas com deficiência.",
+      "publicado_em": "2026-12-23T15:34:30-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 62,
+      "tags": [
+        "condenado",
+        "decreto"
+      ],
+      "coletado_em": "2026-12-23T17:00:03-03:00"
+    },
+    {
+      "id": "a17cefb0c4e32f12",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "STF repudia ameaças contra ministros e reafirma independência da Corte",
+      "link": "https://www.congressoemfoco.com.br/noticia/132786/stf-repudia-ameacas-contra-ministros-e-reafirma-independencia-da-corte",
+      "resumo": "Polícia Civil do Distrito Federal investiga ameaças de morte a integrantes do Supremo e planejamento de ações violentas contra instituições democráticas.",
+      "publicado_em": "2026-12-23T15:23:55-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T17:00:03-03:00"
+    },
+    {
+      "id": "ea6cc33e5b560f16",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Lula confirma Rui Costa como novo ministro de Minas e Energia",
+      "link": "https://www.congressoemfoco.com.br/noticia/132783/lula-confirma-rui-costa-como-novo-ministro-de-minas-e-energia",
+      "resumo": "Eleito senador pela Bahia, ex-chefe da Casa Civil assumirá a pasta em janeiro de 2027, no lugar de Alexandre Silveira.",
+      "publicado_em": "2026-12-23T14:59:36-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T17:00:03-03:00"
+    },
+    {
+      "id": "a4836a872dbc1e98",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Flávio diz que ficará ao lado de Eduardo em impasse com Nikolas",
+      "link": "https://www.congressoemfoco.com.br/noticia/132782/flavio-diz-que-ficara-ao-lado-de-eduardo-em-impasse-com-nikolas",
+      "resumo": "Senador afirmou gostar do deputado mineiro, mas ressaltou que os laços familiares prevalecem sobre eventuais divergências políticas.",
+      "publicado_em": "2026-12-23T14:36:58-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T17:00:03-03:00"
+    },
+    {
+      "id": "e906df96797877ca",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Flávio compara vitória de Lula a gols de mão: \"não vou aceitar\"",
+      "link": "https://www.congressoemfoco.com.br/noticia/132780/flavio-compara-vitoria-de-lula-a-gols-de-mao--nao-vou-aceitar",
+      "resumo": "Parlamentar afirmou que criminosos teriam obrigado eleitores a votar no petista sob ameaça de armas de fogo, sem apresentar evidências.",
+      "publicado_em": "2026-12-23T14:15:23-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T17:00:03-03:00"
+    },
+    {
+      "id": "883a5ea684c402ca",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Prévia da inflação fecha 2026 em 5,08%, maior taxa desde 2022",
+      "link": "https://www.congressoemfoco.com.br/noticia/132773/previa-da-inflacao-fecha-2026-em-5-08--maior-taxa-desde-2022",
+      "resumo": "IPCA-15 acelera para 0,67% em dezembro. Alimentos lideram a alta de preços no mês e acumulam aumento de 8,13% no ano.",
+      "publicado_em": "2026-12-23T12:54:38-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-23T17:00:03-03:00"
+    },
+    {
+      "id": "6e5f8025cc11edef",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "O risco da extinção da profissão mais importante",
+      "link": "https://www.congressoemfoco.com.br/artigo/132763/o-risco-da-extincao-da-profissao-mais-importante",
+      "resumo": "Baixa atratividade da carreira docente pode comprometer a qualidade do ensino, ampliar desigualdades e limitar o desenvolvimento econômico do país.",
+      "publicado_em": "2026-12-23T11:13:36-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T17:00:03-03:00"
+    },
+    {
+      "id": "c2a6f7768c91a43d",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Meu lado é o do desenvolvimento nacional e da soberania brasileira",
+      "link": "https://www.congressoemfoco.com.br/artigo/132761/meu-lado-e-o-do-desenvolvimento-nacional-e-da-soberania-brasileira",
+      "resumo": "Articulação suprapartidária no Congresso será fundamental para ampliar os investimentos públicos e recuperar a capacidade produtiva do país.",
+      "publicado_em": "2026-12-23T11:06:13-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-23T17:00:03-03:00"
+    },
+    {
       "id": "35b191c0a68aba02",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -585,6 +1005,22 @@ window.DADOS = {
       "coletado_em": "2026-12-23T13:00:03-03:00"
     },
     {
+      "id": "b40298f69c0cfed1",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Desafios para o Brasil livre de desmatamento e incêndios florestais",
+      "link": "https://www.congressoemfoco.com.br/coluna/132759/desafios-para-o-brasil-livre-de-desmatamento-e-incendios-florestais",
+      "resumo": "Consolidação das políticas ambientais exige avanços no combate a incêndios, na governança territorial e no financiamento de atividades sustentáveis.",
+      "publicado_em": "2026-12-23T10:43:52-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 46,
+      "tags": [
+        "acao"
+      ],
+      "coletado_em": "2026-12-23T17:00:03-03:00"
+    },
+    {
       "id": "66e1b962f0006b67",
       "fonte_id": "congresso_em_foco",
       "fonte_nome": "Congresso em Foco",
@@ -597,6 +1033,24 @@ window.DADOS = {
       "score": 40,
       "tags": [],
       "coletado_em": "2026-12-23T13:00:03-03:00"
+    },
+    {
+      "id": "c8696020454e5370",
+      "fonte_id": "congresso_em_foco",
+      "fonte_nome": "Congresso em Foco",
+      "titulo": "Reforma tributária: Nos contratos públicos, só o aumento tem dono",
+      "link": "https://www.congressoemfoco.com.br/artigo/132757/reforma-tributaria-nos-contratos-publicos-so-o-aumento-tem-dono",
+      "resumo": "TCU mostra que contratos iguais podem subir ou cair com a CBS, conforme o imposto da empresa. O aumento tem quem peça; o desconto depende de o governo procurar.",
+      "publicado_em": "2026-12-23T10:28:31-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 80,
+      "tags": [
+        "reforma tributaria",
+        "imposto",
+        "cbs"
+      ],
+      "coletado_em": "2026-12-23T17:00:03-03:00"
     },
     {
       "id": "a9b12a87cb42d260",
@@ -728,6 +1182,37 @@ window.DADOS = {
         "acao"
       ],
       "coletado_em": "2026-12-23T11:00:03-03:00"
+    },
+    {
+      "id": "c9b07ce34714013f",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Comissão aprova projeto que estende benefício tributário de áreas de livre comércio a todos os estados do Norte",
+      "link": "https://www.camara.leg.br/noticias/1332441-comissao-aprova-projeto-que-estende-beneficio-tributario-de-areas-de-livre-comercio-a-todos-os-estados-do-norte",
+      "resumo": "",
+      "publicado_em": "2026-12-23T15:31:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 60,
+      "tags": [
+        "tributario",
+        "aprova"
+      ],
+      "coletado_em": "2026-12-23T17:00:03-03:00"
+    },
+    {
+      "id": "d22a9a22b2caf0d3",
+      "fonte_id": "camara",
+      "fonte_nome": "Câmara dos Deputados",
+      "titulo": "Projeto confirma período de auxílio-doença como tempo de contribuição para a Previdência",
+      "link": "https://www.camara.leg.br/noticias/1308172-projeto-confirma-periodo-de-auxilio-doenca-como-tempo-de-contribuicao-para-a-previdencia",
+      "resumo": "",
+      "publicado_em": "2026-12-23T14:03:00-03:00",
+      "dia": "2026-12-23",
+      "data_estimada": false,
+      "score": 40,
+      "tags": [],
+      "coletado_em": "2026-12-23T17:00:03-03:00"
     },
     {
       "id": "df9d843d7913ba18",
@@ -1041,38 +1526,6 @@ window.DADOS = {
         "visita"
       ],
       "coletado_em": "2026-12-22T17:00:04-03:00"
-    },
-    {
-      "id": "a8e5f4cb4b8e69ee",
-      "fonte_id": "stf",
-      "fonte_nome": "STF",
-      "titulo": "Confira o funcionamento do STF no recesso e em janeiro",
-      "link": "https://noticias.stf.jus.br/postsnoticias/confira-o-funcionamento-do-stf-no-recesso-e-em-janeiro/",
-      "resumo": "Prazos processuais observarão as regras previstas no CPP e no CPC",
-      "publicado_em": "2026-12-22T15:00:00-03:00",
-      "dia": "2026-12-22",
-      "data_estimada": false,
-      "score": 52,
-      "tags": [
-        "prazo"
-      ],
-      "coletado_em": "2026-12-18T17:00:03-03:00"
-    },
-    {
-      "id": "2632ac7d27265c3b",
-      "fonte_id": "stf",
-      "fonte_nome": "STF",
-      "titulo": "8 de janeiro: confira recálculo das penas",
-      "link": "https://noticias.stf.jus.br/postsnoticias/8-de-janeiro-confira-o-recalculo-das-penas-dos-condenados/",
-      "resumo": "Relação de execuções penais será atualizada à medida que novas decisões forem assinadas pelo ministro Alexandre de Moraes",
-      "publicado_em": "2026-12-22T14:59:00-03:00",
-      "dia": "2026-12-22",
-      "data_estimada": false,
-      "score": 46,
-      "tags": [
-        "acao"
-      ],
-      "coletado_em": "2026-12-19T13:00:03-03:00"
     },
     {
       "id": "e3e81a090b0bcac2",
